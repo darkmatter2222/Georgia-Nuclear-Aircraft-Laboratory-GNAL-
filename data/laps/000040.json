@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "atcor-1972-air-duct-report",
+  "summary": "No dated Atcor inspection report was found. The only account is Facing South (1979): Atcor found cobalt-60 coated hot-cell walls, an inspection disclosed the air duct contaminated in 1967, walls were scraped and the duct jackhammered to Barnwell, late March to late June 1972, 24 hours a day.",
+  "searches": [
+    {"query": "Atcor 1972 Georgia Nuclear Laboratory hot cell air duct inspection", "outcome": "OpenCode websearch: Facing South 1979 only; no Atcor report."},
+    {"query": "\"Atcor\" Dawson Forest hot cell 1972", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "\"Atcor\" \"Georgia Nuclear\" 1972 inspection", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "\"hot cell\" \"air duct\" \"1967 accident\" Dawson", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "Atcor Elmwood New York Georgia Nuclear Laboratory 1972", "outcome": "OpenCode websearch: Facing South 1979 only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-atcor-report-not-found",
+      "kind": "claim",
+      "title": "No dated Atcor inspection report found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no dated Atcor, state or Lockheed report giving the hot-cell air-duct finding, date or reading was found. Facing South (1979) alone states Atcor found cobalt-60 coated walls, an inspection disclosed the air duct contaminated in 1967, and work lasted late March to late June 1972.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Dismantling paragraphs", "stance": "supports", "note": "Atcor found cobalt-60 coated walls; inspection disclosed air duct contaminated in 1967; late March to late June 1972."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atcor-report-1972", "question": "What is the Atcor report number and date?", "basis": "claim-atcor-report-not-found", "query": "Atcor report Georgia Nuclear Laboratory 1972 air duct", "test": "A dated Atcor report must give the duct finding; Facing South alone does not."},
+    {"id": "atcor-report-state", "question": "Did the state Radiological Health Service file an Atcor inspection report?", "basis": "claim-atcor-report-not-found", "query": "Radiological Health Service Atcor Georgia Nuclear Laboratory 1972", "test": "A state report must name the duct and date."}
+  ]
+}
