@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "cesium-use-lockheed-1969",
+  "summary": "No Lockheed 1969 report naming a cesium irradiator at Dawsonville was found. Searches returned only ORNL-TM-2807 (11,500 Ci Cs-137 shipped Oct-Nov 1969, no use/building), a 1966 Lockheed gamma irradiation test, and a 1969 Georgia Tech 12,000-Ci Cs-137 irradiator (not Dawsonville). Two searches hit provider errors.",
+  "searches": [
+    {"query": "Lockheed 1969 cesium irradiator Dawsonville report", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "Lockheed cesium irradiator Dawsonville 1969", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "Lockheed-Georgia cesium-137 irradiator building 1969", "outcome": "OpenCode websearch: ORNL-TM-2807 shipment only; no irradiator/building."},
+    {"query": "Georgia Nuclear Laboratories cesium irradiator Lockheed report", "outcome": "OpenCode websearch: 1966 Lockheed gamma test and Georgia Tech Cs-137 irradiator only; no Dawsonville cesium irradiator."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cesium-irradiator-lockheed-1969-not-found",
+      "kind": "claim",
+      "title": "No Lockheed 1969 cesium irradiator at Dawsonville",
+      "date": "2026-12-31",
+      "detail": "No Lockheed 1969 report naming a cesium irradiator, building or use at Dawsonville was found. ORNL-TM-2807 records only an 11,500 Ci Cs-137 shipment to Lockheed-Georgia Nuclear Laboratory (Oct-Nov 1969); the Georgia Tech 12,000-Ci Cs-137 irradiator is a separate facility.",
+      "status": "tentative",
+      "rationale": "Negative search result; two provider errors reduce coverage.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory; no irradiator or building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lockheed-1969-cesium-osti", "question": "Does OSTI list a Lockheed 1969 cesium report?", "basis": "claim-cesium-irradiator-lockheed-1969-not-found", "query": "OSTI Lockheed-Georgia cesium-137 1969 Dawsonville", "test": "OSTI must list a 1969 Lockheed cesium report; ORNL shipment alone does not."}
+  ]
+}
