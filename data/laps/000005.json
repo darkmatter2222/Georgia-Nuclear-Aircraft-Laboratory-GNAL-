@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "lead": "disclosure",
+  "summary": "Deliberate concealment is not established. The evidence inspected shows a classified/top-secret Air Force programme and a 1976 state survey whose full results went unpublished for over a year, but also a Lockheed report to the AEC after the 1967 accident and eventual front-page publication in 1978. No correspondence, reporting obligation, recipient list or proof of intent was found, so an incident or a missing file alone cannot support concealment.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" correspondence notification records archive", "outcome": "OpenCode websearch: Wikipedia (documents remain classified, unsourced), a 1960 AJC photograph, National Archives RG 326/341 finding aids; no GNAL correspondence or notification file."},
+    {"query": "GNAL secret classified documents Dawson Forest 1976 survey unpublished", "outcome": "OpenCode websearch: Facing South 1979 — 1976 survey full results unpublished for over a year until Brooks took Goolrick to the site, then front page 1978-05-14; no intent evidence."},
+    {"query": "\"Georgia Nuclear Laboratories\" 1976 survey unpublished Lockheed AEC reported", "outcome": "OpenCode websearch: Facing South 1979 — Lockheed reported the 1967 accident to the AEC as corrected; 1976 survey was a state EPD survey, not a Lockheed disclosure."},
+    {"query": "\"Dawson Forest\" Lockheed reported AEC 1967 accident corrected", "outcome": "OpenCode websearch: Facing South 1979 only; no AEC receipt date or recipient named."},
+    {"query": "Georgia Nuclear Laboratory concealment secret Dawson County residents notified", "outcome": "OpenCode websearch: Mahaffey (2020) — secrecy was by nature of nuclear work and the site was remote; residents heard rumours, but no deliberate-concealment document was found."}
+  ],
+  "sources": [
+    {"id": "src-wikipedia-gnal", "search": 1, "title": "Georgia Nuclear Aircraft Laboratory", "url": "https://en.wikipedia.org/wiki/Georgia_Nuclear_Aircraft_Laboratory", "publisher": "Wikipedia", "published": "2026-04-07", "family": "wikipedia-gnal", "type": "secondary stub"},
+    {"id": "src-dawson-county-news-mahaffey", "search": 5, "title": "What happened inside the Georgia Nuclear Aircraft Lab? Finding the facts in the forest with Dr. James Mahaffey", "url": "https://www.dawsonnews.com/local/what-happened-inside-georgia-nuclear-aircraft-lab-finding-facts-forest-dr-james-mahaffey/", "publisher": "Dawson County News", "published": "2020-02-19", "family": "dawson-county-news-2020", "type": "secondary local journalism"}
+  ],
+  "records": [
+    {
+      "id": "claim-concealment-not-established",
+      "kind": "claim",
+      "title": "Deliberate concealment not established",
+      "date": "unknown",
+      "detail": "No evidence inspected shows who was responsible for disclosure, what reporting obligation applied, who received a report, or that any omission was deliberate. Secrecy of the programme and delay in publishing the 1976 survey do not by themselves prove deliberate concealment.",
+      "status": "tentative",
+      "rationale": "Positive disclosures (Lockheed to AEC, 1978 newspaper) contradict a simple concealment reading, and no correspondence or obligation document was found.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "1976 survey / publication paragraphs", "stance": "supports", "note": "Full 1976 survey results went unpublished for over a year, then Goolrick's story ran front page 1978-05-14 — delay, not proof of intent."},
+        {"source": "src-dawson-county-news-mahaffey", "locator": "Mahaffey interview, secrecy paragraphs", "stance": "supports", "note": "Mahaffey: everything nuclear was by its nature a secret; the site was remote so nobody would notice — motive/character, not a disclosure record."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-documents-classified",
+      "kind": "claim",
+      "title": "Documents explaining the site remain classified",
+      "date": "unknown",
+      "detail": "Wikipedia's GNAL stub states documents explaining what went on at the site remain classified. The sentence carries no citation in the article, so it is a lead, not proof.",
+      "status": "tentative",
+      "rationale": "Single uncited secondary stub; no archive or declassification record was inspected.",
+      "evidence": [
+        {"source": "src-wikipedia-gnal", "locator": "Lead paragraph", "stance": "supports", "note": "Documents explaining what went on at the site remain classified."}
+      ],
+      "links": []
+    },
+    {
+      "id": "evt-1976-survey-published-1978",
+      "kind": "event",
+      "title": "1976 survey results published front page 1978-05-14",
+      "date": "1978-05-14",
+      "detail": "Full results of the 1976 state survey went unpublished for more than a year; Bill Brooks took Atlanta Constitution reporter Chester Goolrick to the site and his story ran on the front page on Sunday, May 14, 1978.",
+      "status": "confirmed",
+      "rationale": "Two independent families (Facing South 1979 and Unread Signal 2026 synthesis) agree on the 1978 publication.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "1976 survey publication paragraph", "stance": "supports", "note": "Full results unpublished for more than a year; Goolrick front page Sunday, May 14, 1978."},
+        {"source": "src-unread-signal-hot-cell", "locator": "What the Georgia Nuclear Laboratory Left Behind", "stance": "supports", "note": "On May 14, 1978 the Atlanta Constitution ran the story on its front page."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-lockheed-reported-aec-1967",
+      "kind": "claim",
+      "title": "Lockheed reported the 1967 accident to the AEC as corrected",
+      "date": "1967",
+      "detail": "After decontamination, Lockheed reported to the AEC that the 1967 hot-cell accident had been corrected, the laboratory checked out clean and workers returned. No AEC receipt date, recipient or report number was given.",
+      "status": "tentative",
+      "rationale": "Single 1979 family; the concrete air duct was later found still contaminated, so 'corrected' is a Lockheed claim, not a verified clearance.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to the AEC that the accident had been corrected; laboratory checked out clean."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-receipt", "question": "When and to whom did Lockheed report the 1967 hot-cell accident, and what did the AEC record say?", "basis": "claim-lockheed-reported-aec-1967", "query": "\"Georgia Nuclear Laboratories\" AEC 1967 Lockheed reported corrected", "test": "A dated AEC or Lockheed document must name the recipient and date; a 1979 recollection alone leaves it tentative."},
+    {"id": "phillips-1976-report", "question": "Who received T. Roland Phillips's 1976 survey, and when was it first published?", "basis": "evt-1976-survey-published-1978", "query": "\"T. Roland Phillips\" 1976 Dawson Forest survey report", "test": "The original report must name recipients and publication; a later newspaper date alone does not prove concealment."},
+    {"id": "gnal-classified-files", "question": "Which GNAL documents are still classified, under what series, and when were they classified?", "basis": "claim-documents-classified", "query": "\"Georgia Nuclear Laboratories\" classified documents archive Air Force Plant 67", "test": "An archive finding aid must name a series and classification; the Wikipedia sentence alone is not evidence."}
+  ]
+}
