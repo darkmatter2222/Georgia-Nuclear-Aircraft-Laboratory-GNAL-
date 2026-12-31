@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "main-lab-complex-restricted",
+  "summary": "No current DNR map naming the 2025 peak location (34.3507, -84.1424) as inside or outside a restricted zone was found. Sources give only a general 3-acre restricted area after 1978 testing and Jo's post stating no signage or fencing was observed at the peak. The peak is about 0.9 km southwest of the GNAL bunker coordinate (34.3512, -84.1440), but no boundary was shown.",
+  "searches": [
+    {"query": "Dawson Forest main lab complex restricted zone 34.3507 -84.1424", "outcome": "OpenCode websearch: Facebook post only; no DNR map naming the zone."},
+    {"query": "Dawson Forest main lab complex restricted area map DNR", "outcome": "OpenCode websearch: general 3-acre restricted area only; no boundary map."},
+    {"query": "\"34°21'2.62\" Dawson Forest restricted", "outcome": "OpenCode websearch: Facebook post only; no signage or fencing observed."},
+    {"query": "Dawson Forest GNAL restricted zone 3 acres fence map", "outcome": "OpenCode websearch: 3-acre restricted area after 1978 testing; no current boundary."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-peak-restricted-status-not-found",
+      "kind": "claim",
+      "title": "2025 peak restricted-zone status not shown",
+      "date": "2026-12-31",
+      "detail": "No current DNR map was found naming the 2025 peak location (34.3507, -84.1424) as inside or outside a restricted zone. The only evidence is Jo's post stating no signage or fencing was observed at the peak, and general accounts of a 3-acre restricted area after 1978 testing.",
+      "status": "tentative",
+      "rationale": "Negative search result; no current DNR boundary map inspected.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Peak 0.350 microSv/h at 34.3507, -84.1424; no signage or fencing observed."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dnr-restricted-boundary-map", "question": "Does a DNR/GFC restricted-area map show the 3-acre boundary?", "basis": "claim-peak-restricted-status-not-found", "query": "DNR Dawson Forest restricted area boundary map 3 acres GNAL", "test": "A current map must show the boundary; general 3-acre accounts alone do not."}
+  ]
+}
