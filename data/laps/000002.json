@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-30",
+  "lead": "reactors",
+  "summary": "Yes, a second distinct unit is supported, but its identity is not settled. Reactor Atlas (IAEA RRDB data) lists a Lockheed Critical Experiment Reactor, a critical assembly at Dawsonville, 80 W, first critical 1958, distinct from the pool-type RER; a 2023 student account citing Mahaffey likewise describes a second 80-watt Critical Experiment Facility. The 1959 AEC inventory (TID-8200, 1st Rev.) lists a LAC critical-assembly facility at Dawsonville and a CERF entry for RER core configurations, start-up 1958. However, a 1979 Southern Exposure account calls the smaller companion the Critical Experimental Reactor (CER), shielded in concrete, reaching 3 MW, while Reactor Atlas gives the RER itself as 3 MW. Whether CER, CERF and the 80 W assembly are one unit, an upgraded unit, or conflated names remains disputed.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" reactor inventory critical assembly", "outcome": "OpenCode websearch: Reactor Atlas lists two Dawsonville entries — RER (pool, 3 MW) and Lockheed Critical Experiment Reactor (critical assembly, 80 W), both first critical 1958; Facing South says two reactors."},
+    {"query": "\"Critical Experiment Reactor\" Dawsonville 80 watts Lockheed", "outcome": "OpenCode websearch: Reactor Atlas 80 W entry; Facing South 'Leavings of Power' instead says the smaller Critical Experimental Reactor reached 3 MW."},
+    {"query": "\"CERF\" Dawsonville Georgia Nuclear Laboratories critical assembly", "outcome": "OpenCode websearch: OSTI TID-8200 (1st Rev., as of 31 Dec 1959) lists LAC at Dawsonville in Part F.1 and CERF, 'RER core configurations', start-up 1958 in Part F.2."},
+    {"query": "IAEA RRDB Lockheed Critical Experiment Reactor Dawsonville", "outcome": "OpenCode websearch: Reactor Atlas attributes its data to IAEA RRDB (updated 2026-11-10); the IAEA RRDB home page was found but no direct Dawsonville profile was opened."},
+    {"query": "\"Critical Experiment Facility\" \"Radiation Effects Reactor\" Georgia 1958 first critical", "outcome": "OpenCode websearch: UNG Vanguard (2023, citing Mahaffey) describes a second 80-watt Critical Experiment Facility / staging reactor, later sent to Georgia Tech and then Savannah; OSTI 1958 RER report gave no second reactor."},
+    {"query": "\"Critical Experimental Reactor\" Dawsonville \"three megawatts\" CER", "outcome": "OpenCode websearch (deliberate disproof): only Facing South supports a 3 MW CER; Reactor Atlas and Vanguard support 80 W, so the 3 MW claim is left disputed."}
+  ],
+  "sources": [
+    {"id": "src-reactoratlas-cer", "search": 1, "title": "Lockheed Critical Experiment Reactor", "url": "https://reactoratlas.com/en/research/us-lockheed-critical-experiment-reactor", "publisher": "Reactor Atlas (data: IAEA RRDB)", "published": "2026-11-10", "family": "iaea-rrdb-via-reactoratlas", "type": "secondary database mirror"},
+    {"id": "src-reactoratlas-rer", "search": 1, "title": "RER Radiation Effects Reactor", "url": "https://reactoratlas.com/en/research/us-rer-radiation-effects-reactor", "publisher": "Reactor Atlas (data: IAEA RRDB)", "published": "2026-11-10", "family": "iaea-rrdb-via-reactoratlas", "type": "secondary database mirror"},
+    {"id": "src-tid-8200-1959", "search": 3, "title": "Nuclear Reactors Built, Building, or Planned in the United States as of December 31, 1959, TID-8200 (1st Rev.)", "url": "https://www.osti.gov/servlets/purl/4182596", "publisher": "U.S. Atomic Energy Commission, Technical Information Service", "published": "1959-12-31", "family": "tid-8200-1959", "type": "primary inventory"},
+    {"id": "src-facing-south-leavings", "search": 1, "title": "The Leavings of Power", "url": "https://www.facingsouth.org/leavings-power", "publisher": "Facing South / Southern Exposure", "published": "1979-03-01", "family": "facing-south-1979", "type": "secondary journalism"},
+    {"id": "src-ung-vanguard", "search": 5, "title": "Rumors, Urban Legend and Fact: An Investigation into North Georgia's Abandoned Nuclear Laboratory", "url": "https://ungvanguard.org/34420/life/rumors-urban-legend-and-fact-an-investigation-into-north-georgias-abandoned-nuclear-laboratory/", "publisher": "University of North Georgia Vanguard", "published": "2023-12-08", "family": "ung-vanguard-2023", "type": "secondary student journalism"}
+  ],
+  "records": [
+    {
+      "id": "claim-second-critical-assembly-80w",
+      "kind": "claim",
+      "title": "Second distinct reactor: 80 W critical assembly at Dawsonville",
+      "date": "1958",
+      "detail": "A second unit distinct from the RER operated as a critical assembly at Dawsonville: the Lockheed Critical Experiment Reactor (also called the Critical Experiment Facility / staging reactor), 80 W thermal, first critical in 1958, operator Georgia Nuclear Aircraft Laboratory. It is distinct from the RER by name, type (critical assembly vs pool) and power.",
+      "status": "confirmed",
+      "rationale": "Two independent families (IAEA RRDB via Reactor Atlas and the Mahaffey-citing Vanguard account) agree on a distinct 80 W second unit; the 1959 AEC inventory also shows a separate LAC critical-assembly facility.",
+      "evidence": [
+        {"source": "src-reactoratlas-cer", "locator": "Introduction and data fields", "stance": "supports", "note": "Critical assembly, Dawsonville, 80 W, first critical 1958, decommissioned, operator GNAL."},
+        {"source": "src-ung-vanguard", "locator": "Backstory, Johnson and Mahaffey paragraphs", "stance": "supports", "note": "Two reactors: main 10-megawatt and a second 80-watt reactor named the Critical Experiment Facility, restricted to 80 watts."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-cerf-rer-configurations-1958",
+      "kind": "claim",
+      "title": "CERF: RER core configurations, start-up 1958",
+      "date": "1958",
+      "detail": "The AEC 1959 inventory lists, under LAC, an operable critical-assembly experiment designated CERF, subject 'RER core configurations', start-up 1958. No power is shown for CERF in that table.",
+      "status": "tentative",
+      "rationale": "Single primary-inventory family; whether CERF is the same physical unit as the 80 W assembly is not stated in the table.",
+      "evidence": [
+        {"source": "src-tid-8200-1959", "locator": "Part F.2, OPERABLE, LAC row", "stance": "supports", "note": "LAC, 'RER core configurations', CERF, start-up 1958."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-lac-critical-facility-1959",
+      "kind": "claim",
+      "title": "LAC critical-assembly facility at Dawsonville, 1 cell / 1 panel",
+      "date": "1959-12-31",
+      "detail": "As of 31 December 1959 the AEC inventory listed Lockheed Aircraft Corp., Dawsonville, Ga. (USAF) under abbreviation LAC, with 1 cell and 1 control panel. This is a facility listing, not proof of a second power reactor.",
+      "status": "tentative",
+      "rationale": "Single primary-inventory family.",
+      "evidence": [
+        {"source": "src-tid-8200-1959", "locator": "Part F.1 Identification of Facilities, LAC row", "stance": "supports", "note": "LAC, Lockheed Aircraft Corp., Dawsonville, Ga. (USAF), Owner, 1 cell, 1 panel."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-cer-3mw-disputed",
+      "kind": "claim",
+      "title": "Smaller companion reactor reached 3 MW (CER)",
+      "date": "1979-03-01",
+      "detail": "A 1979 account says General Electric supplied two reactors, the smaller called the Critical Experimental Reactor (CER), shielded in concrete, reaching 3 MW, with the companion RER at 10 MW. This contradicts the 80 W critical-assembly identification and may conflate the CER with the RER's 3 MW listing.",
+      "status": "disputed",
+      "rationale": "Facing South supports a 3 MW CER; Reactor Atlas and Vanguard support an 80 W second unit and give the RER itself 3 MW.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Second paragraph on reactors", "stance": "supports", "note": "Smaller CER shielded in concrete, at its height produced three megawatts; RER yielded 10 megawatts."},
+        {"source": "src-reactoratlas-cer", "locator": "Data fields", "stance": "contradicts", "note": "Lockheed Critical Experiment Reactor thermal power is 80 W, not 3 MW."},
+        {"source": "src-reactoratlas-rer", "locator": "Data fields", "stance": "contradicts", "note": "The 3 MW figure is assigned to the RER, not a smaller companion."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-rer-10000kw-1959",
+      "kind": "claim",
+      "title": "RER listed at 10,000 kw(t), start-up 1958",
+      "date": "1958",
+      "detail": "The AEC 1959 inventory lists the Radiation Effects Reactor (RER) at Dawsonville, Lockheed, tank type, 10,000 kw(t), start-up 1958. The later IAEA RRDB mirror gives the RER as 3 MW, so design versus licensed/operated power is unresolved.",
+      "status": "disputed",
+      "rationale": "Two families disagree on power (10,000 kw(t) vs 3 MW) while agreeing on start-up year and place.",
+      "evidence": [
+        {"source": "src-tid-8200-1959", "locator": "Part C.3 Research and Test, OPERABLE, Radiation Effects Reactor row", "stance": "supports", "note": "RER, Dawsonville, Ga., Lockheed, Tank, 10,000, 1958."},
+        {"source": "src-reactoratlas-rer", "locator": "Data fields", "stance": "contradicts", "note": "RER thermal power 3 MW, first critical 1958."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cer-power-origin", "question": "In a primary Lockheed or AEC report, what power and designation (CER, CERF or Critical Experiment Facility) belong to the second unit?", "basis": "claim-cer-3mw-disputed", "query": "\"CERF\" \"Dawsonville\" 1958 critical experiment power", "test": "A primary report must assign both designation and power to the same unit; a 3 MW figure attached only to the RER would refute the CER reading."},
+    {"id": "cer-unit-moved", "question": "Was the 80 W critical assembly later moved to Georgia Tech, then Savannah?", "basis": "claim-second-critical-assembly-80w", "query": "\"Critical Experiment Facility\" Georgia Tech Savannah reactor moved", "test": "A dated transfer record must name the same 80 W unit; oral-history recollection alone leaves the claim tentative."},
+    {"id": "iaea-rrdb-original", "question": "What does the original IAEA RRDB profile (not the Reactor Atlas mirror) give for the Lockheed Critical Experiment Reactor?", "basis": "src-reactoratlas-cer", "query": "site:nucleus.iaea.org/rrdb \"Lockheed Critical Experiment\" Dawsonville", "test": "Compare the original RRDB fields with Reactor Atlas; any difference in power, type or first-criticality date changes the confirmed status."}
+  ]
+}
