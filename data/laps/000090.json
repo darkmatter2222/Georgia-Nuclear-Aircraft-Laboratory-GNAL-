@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-vault",
+  "summary": "No Phillips report record in the Georgia Virtual Vault was found. Searches returned only the Vault portal (53 collections) and unrelated Phillips name lists; no Vault record naming the report, title or 1976 date was shown.",
+  "searches": [
+    {"query": "vault.georgiaarchives.org Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: Virtual Vault portal only; no Phillips record."},
+    {"query": "Georgia Virtual Vault Phillips Dawson Forest", "outcome": "OpenCode websearch: Virtual Vault portal only; no Phillips record."},
+    {"query": "\"T. Roland Phillips\" vault.georgiaarchives.org", "outcome": "OpenCode websearch: Virtual Vault portal only; no Phillips record."},
+    {"query": "Georgia Archives Vault Phillips 1976 EPD", "outcome": "OpenCode websearch: Vault portal and RG 001 Phillips lists only; no EPD record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-vault-not-found",
+      "kind": "claim",
+      "title": "No Phillips report in Georgia Virtual Vault",
+      "date": "2026-12-31",
+      "detail": "No Virtual Vault record naming the Phillips 1976 Dawson Forest report, title or date was found. The Vault portal lists 53 collections but no Phillips EPD record was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; Vault search box itself not queried for Phillips.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Survey headed by T. Roland Phillips paragraph", "stance": "supports", "note": "Survey headed by T. Roland Phillips; no Vault record given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "vault-search-phillips-term", "question": "Query the Vault search box for Phillips?", "basis": "claim-phillips-vault-not-found", "query": "vault.georgiaarchives.org search Phillips 1976", "test": "Vault search must return a Phillips record; portal alone does not."}
+  ]
+}
