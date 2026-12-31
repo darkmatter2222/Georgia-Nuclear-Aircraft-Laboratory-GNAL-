@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "cesium-use-ornl-1970",
+  "summary": "No 1970 ORNL report naming a Lockheed cesium use was found. The only ORNL shipment is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory, billed in previous fiscal year, with no use or building named. The next ORNL-TM found (1973) lists only Shepherd and Radiochimica Centre orders.",
+  "searches": [
+    {"query": "ORNL Radioisotope Program 1970 Lockheed-Georgia cesium-137", "outcome": "OpenCode websearch: ORNL-TM-2807 Oct-Nov 1969 only; no 1970 use."},
+    {"query": "ORNL Radioisotope Program 1970 Lockheed cesium", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 1970 Lockheed use."},
+    {"query": "\"Lockheed-Georgia\" cesium-137 ORNL 1970", "outcome": "OpenCode websearch: ORNL-TM-2807 11,500 Ci Oct-Nov 1969 only."},
+    {"query": "ORNL-TM Radioisotope Program 1970 cesium Lockheed", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 1970 report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cesium-use-ornl-1970-not-found",
+      "kind": "claim",
+      "title": "No 1970 ORNL Lockheed cesium use found",
+      "date": "2026-12-31",
+      "detail": "No 1970 ORNL Radioisotope Program report naming a Lockheed-Georgia cesium-137 use, building or irradiator was found. The only shipment is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory, billed in previous fiscal year, with no use named.",
+      "status": "tentative",
+      "rationale": "Negative search result; ORNL-TM-2808 and later monthly reports not grepped.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory; no use or building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2808-cesium-use", "question": "Does ORNL-TM-2808 name a Lockheed cesium use?", "basis": "claim-cesium-use-ornl-1970-not-found", "query": "ORNL-TM-2808 Lockheed cesium-137", "test": "ORNL-TM-2808 must name use or building; 2807 alone does not."}
+  ]
+}
