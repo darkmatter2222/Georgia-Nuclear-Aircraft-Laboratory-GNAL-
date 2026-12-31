@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "incident-1958-1966-aec-list",
+  "summary": "No GNAL entry was found in the AEC Radiation Incidents lists for 1959-1966. The AEC 1961 report lists 40 licensee incidents (1 July 1960-30 Nov 1961) in Table 1 with no Georgia Nuclear entry in the snippets inspected; the 1965 report lists 7-8 incidents with no GNAL. Full tables for 1959, 1962, 1963, 1964 and 1966 were not grepped, so absence is not proved.",
+  "searches": [
+    {"query": "\"Georgia Nuclear\" \"Radiation Incidents\" AEC 1960 OR 1961 OR 1962", "outcome": "OpenCode websearch: AEC 1961 Table 1 (40 incidents) and 1960 report only; no GNAL entry in snippets."},
+    {"query": "AEC Radiation Incidents 1960 Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: AEC 1960 Tables 2-3 only; no GNAL entry in snippets."},
+    {"query": "AEC annual report 1961 Radiation Incidents Georgia", "outcome": "OpenCode websearch: AEC 1961 40 incidents, Table 1; no GNAL entry in snippets."},
+    {"query": "AEC Radiation Incidents 1963 1964 1965 Georgia Nuclear", "outcome": "OpenCode websearch: AEC 1965 7-8 incidents only; no GNAL entry."}
+  ],
+  "sources": [
+    {"id": "src-aec-1961", "search": 1, "title": "Major Activities in the Atomic Energy Programs, January-December 1961", "url": "https://www.osti.gov/servlets/purl/1364338", "publisher": "U.S. Atomic Energy Commission", "published": "1962", "family": "aec-annual-1961", "type": "primary AEC annual report"},
+    {"id": "src-aec-1960", "search": 2, "title": "Major Activities in the Atomic Energy Programs, January-December 1960", "url": "https://www.osti.gov/servlets/purl/1364334", "publisher": "U.S. Atomic Energy Commission", "published": "1961", "family": "aec-annual-1960", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1959-1966-no-gnal",
+      "kind": "claim",
+      "title": "No GNAL entry in AEC Radiation Incidents lists 1959-1966 (snippets)",
+      "date": "2026-12-31",
+      "detail": "No GNAL, Dawsonville or Lockheed entry was found in AEC Radiation Incidents snippets for 1960, 1961 and 1965. The AEC 1961 report lists 40 licensee incidents for 1 July 1960-30 November 1961 and the 1965 report lists 7-8 incidents, neither naming GNAL in the text inspected. Full tables for 1959, 1962, 1963, 1964 and 1966 were not grepped.",
+      "status": "tentative",
+      "rationale": "Search snippets only; full AEC tables not grepped in this lap.",
+      "evidence": [
+        {"source": "src-aec-1961", "locator": "Radiation Incidents, Table 1", "stance": "supports", "note": "40 licensee incidents, 1 July 1960-30 Nov 1961; no GNAL in snippets."},
+        {"source": "src-aec-1960", "locator": "Radiation Incidents, Tables 2-3", "stance": "supports", "note": "Fiscal years ended 30 June 1959 and 1960; no GNAL in snippets."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-tables-grep-1962-1966", "question": "Grep AEC 1962-1966 Radiation Incidents tables for Georgia?", "basis": "claim-aec-1959-1966-no-gnal", "query": "AEC Radiation Incidents Table Georgia Dawsonville 1964", "test": "Full tables must be grepped; snippets alone do not prove absence."}
+  ]
+}
