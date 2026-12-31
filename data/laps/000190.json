@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "gainesville-times-1991-archive",
+  "summary": "Georgia Historic Newspapers holds no 1991 Gainesville Times issue. The digitized title The times. (sn 89053622) starts 26 Oct 2018; its issues-by-date page offers only years 2018-2025. No Times issue quoting Mark Ham was found; the only Ham account remains Facing South (1991).",
+  "searches": [
+    {"query": "Georgia Historic Newspapers Gainesville Times 1991 Mark Ham", "outcome": "OpenCode websearch: provider error (retried, same error); no 1991 issue."},
+    {"query": "Georgia Historic Newspapers Gainesville Times 1991 nuclear laboratory", "outcome": "OpenCode websearch: provider error; no 1991 issue."},
+    {"query": "site:georgiahistoricnewspapers.galileo.usg.edu Gainesville Times 1991", "outcome": "OpenCode websearch: no results."},
+    {"query": "\"Gainesville Times\" 1991 \"Mark Ham\" Dawson", "outcome": "OpenCode websearch: Facing South only; no Times original."},
+    {"query": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053622/issues/", "outcome": "OpenCode webfetch: first issue 2018-10-26; jump years 2018-2025 only; no 1991."}
+  ],
+  "sources": [
+    {"id": "src-ghn-times", "search": 5, "title": "The times. (Gainesville, Ga.), Georgia Historic Newspapers", "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053622", "publisher": "Digital Library of Georgia", "published": "unknown", "family": "ghn-times", "type": "primary newspaper archive title page"}
+  ],
+  "records": [
+    {
+      "id": "claim-ghn-times-no-1991",
+      "kind": "claim",
+      "title": "GHN holds no 1991 Gainesville Times issue",
+      "date": "2026-12-31",
+      "detail": "Georgia Historic Newspapers digitized The times. (sn 89053622) only from 26 Oct 2018; no 1991 issue quoting Mark Ham was found.",
+      "status": "tentative",
+      "rationale": "Direct title and issues-by-date pages fetched; pre-2018 issues may exist on microfilm only.",
+      "evidence": [
+        {"source": "src-ghn-times", "locator": "First Issue link / issues-by-date jump years", "stance": "supports", "note": "First issue 2018-10-26; jump years 2018-2025 only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "gainesville-times-1991-microfilm", "question": "Which library holds 1991 Gainesville Times microfilm?", "basis": "claim-ghn-times-no-1991", "query": "Gainesville Times microfilm 1991 library Hall County", "test": "A library catalog must name a 1991 microfilm holding; GHN alone does not."}
+  ]
+}
