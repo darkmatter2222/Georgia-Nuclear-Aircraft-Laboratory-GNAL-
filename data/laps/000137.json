@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-rg88-radiological",
+  "summary": "No RG 88 radiological or Environmental Radiation series was found in the RG 88 preliminary inventories. Inventories show Director's Office, Air Quality Control and Water Quality series only; a separate Georgia Archives retention schedule names 0405-03-001 Environmental Surveillance Around Nuclear Facilities Files, with no dates or Phillips entry shown.",
+  "searches": [
+    {"query": "Georgia Archives RG 88 radiological Environmental Radiation series", "outcome": "OpenCode websearch: RG 88 Director's/Air/Water inventories and retention schedule 0405-03-001 only; no RG 88 radiological series."},
+    {"query": "Georgia Archives RG 88 radiological series Environmental Protection Division", "outcome": "OpenCode websearch: RG 88 Director's/Air/Water inventories only."},
+    {"query": "Georgia Archives RG 88 \"Environmental Radiation\" series", "outcome": "OpenCode websearch: RG 88 inventories only; no Environmental Radiation series."},
+    {"query": "site:georgiaarchives.org RG 88 radiological Environmental Radiation", "outcome": "OpenCode websearch: RG 88 Director's/Air/Water inventories only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rg88-radiological-not-found",
+      "kind": "claim",
+      "title": "No RG 88 radiological series found",
+      "date": "2026-12-31",
+      "detail": "No RG 88 radiological or Environmental Radiation series naming Phillips or Dawson Forest was found. RG 88 preliminary inventories show Director's Office, Air Quality Control and Water Quality series; retention schedule 0405-03-001 names Environmental Surveillance Around Nuclear Facilities Files but gives no dates or Phillips entry.",
+      "status": "tentative",
+      "rationale": "Negative search result; RG 88 inventories inspected are Director's, Air and Water only.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Survey headed by T. Roland Phillips paragraph", "stance": "supports", "note": "Survey headed by T. Roland Phillips; no RG 88 series given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg88-0405-001-dates", "question": "Does 0405-03-001 give dates or a Phillips file?", "basis": "claim-rg88-radiological-not-found", "query": "Georgia Archives 0405-03-001 Environmental Surveillance Phillips 1976", "test": "Schedule entry must give dates and a Phillips file; title alone does not."}
+  ]
+}
