@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "lead": "gnl-map-revision",
+  "summary": "No independently archived site plan showing the RER, operations building, Critical Experiment Facility and hot cell in one revision was found. The only archived maps are USGS regional geology plates GP-351 (1963) and GP-488 (1964) at 1:250,000, which do not show buildings. North Georgia History reposts undated maps without a revision block.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratories\" site plan \"Critical Experiment Facility\" hot cell map", "outcome": "OpenCode websearch: no site plan; USGS GP-351 regional map only."},
+    {"query": "\"Georgia Nuclear Laboratories\" map RER operations building hot cell", "outcome": "OpenCode websearch: North Georgia History undated maps only; no revision block."},
+    {"query": "GNAL site map REF NSF SDF hot cell revision", "outcome": "OpenCode websearch: UCS Fig. 1 (DOE source, undated) and North Georgia History maps only."},
+    {"query": "USGS GP-351 Georgia Nuclear Laboratory map 1963", "outcome": "OpenCode websearch: GP-351 is a 1:250,000 natural gamma aeroradioactivity map, not a building plan."},
+    {"query": "\"Georgia Nuclear Laboratory\" plan drawing Lockheed archive map", "outcome": "OpenCode websearch: USGS GP-488 aeromagnetic map (1964) only; no Lockheed plan."}
+  ],
+  "sources": [
+    {"id": "src-usgs-gp351", "search": 4, "title": "Natural gamma aeroradioactivity of the Georgia Nuclear Laboratory area, Georgia, Geophysical Investigations Map 351", "url": "https://pubs.usgs.gov/publication/gp351", "publisher": "U.S. Geological Survey", "published": "1963-01-01", "family": "usgs-gp351", "type": "primary regional map"},
+    {"id": "src-usgs-gp488", "search": 5, "title": "Aeromagnetic map of the Georgia Nuclear Laboratory area, Georgia, Geophysical Investigations Map 488", "url": "https://pubs.usgs.gov/gp/0488/report.pdf", "publisher": "U.S. Geological Survey", "published": "1964-01-01", "family": "usgs-gp488", "type": "primary regional map"}
+  ],
+  "records": [
+    {
+      "id": "claim-no-site-plan-revision-found",
+      "kind": "claim",
+      "title": "No archived site plan with a revision block found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no independently archived site plan showing the RER, operations building, Critical Experiment Facility and hot cell in one revision was found. USGS GP-351 (1963) and GP-488 (1964) are 1:250,000 regional geology/aeromagnetic plates; North Georgia History maps are undated reposts without a revision block.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-usgs-gp351", "locator": "Publication details", "stance": "supports", "note": "GP-351, 1 plate, 1:250,000, natural gamma aeroradioactivity; no building plan."},
+        {"source": "src-usgs-gp488", "locator": "USGS Store product details", "stance": "supports", "note": "GP-488, 1:250,000, aeromagnetic map, survey 1963; no building plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "site-plan-lac147", "question": "Does LAC-147 contain a site plan with a revision block?", "basis": "claim-no-site-plan-revision-found", "query": "\"LAC-147\" site plan revision Radiation Effects Reactor", "test": "The LAC-147 full text must show a dated plan; the abstract alone does not."},
+    {"id": "site-plan-nrc-r86", "question": "Does NRC License R-86 Appendix A show a site plan?", "basis": "claim-no-site-plan-revision-found", "query": "\"R-86\" Radiation Effects Reactor site plan Appendix A", "test": "Technical specifications must show a plan and date; headings alone do not."},
+    {"id": "site-plan-1959-film", "question": "Does NARA film 67567 show a dated site plan?", "basis": "claim-no-site-plan-revision-found", "query": "\"67567\" Georgia Nuclear Laboratory site plan", "test": "A film timestamp must show a dated plan; a summary alone does not."}
+  ]
+}
