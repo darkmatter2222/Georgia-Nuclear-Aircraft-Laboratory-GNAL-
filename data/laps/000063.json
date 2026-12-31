@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-dams-22907",
+  "summary": "No DAMS record beyond the purl was found for dams:22907. Four searches returned only the Emory purl (1950-1970, EUA 179 Box 10 Folder 13, no photographer) and unrelated dam/train results. No DAMS date, photographer or title beyond the purl was shown.",
+  "searches": [
+    {"query": "\"dams:22907\" Emory", "outcome": "OpenCode websearch: Emory Digital Collections portal only; no DAMS record."},
+    {"query": "\"22907\" Emory DAMS Lullwater", "outcome": "OpenCode websearch: unrelated dams and train results only."},
+    {"query": "Emory DAMS 22907 train yard photographer", "outcome": "OpenCode websearch: Lullwater Preserve pages only; no photographer."},
+    {"query": "dams 22907 Emory digital collections", "outcome": "OpenCode websearch: Emory Digital Collections portal only; no DAMS record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dams-22907-beyond-purl-not-found",
+      "kind": "claim",
+      "title": "No DAMS record beyond purl for dams:22907",
+      "date": "2026-12-31",
+      "detail": "No DAMS system record giving a date, photographer or title beyond the Emory purl for dams:22907 was found. The purl gives only Other Identifiers dams:22907, EUA 179, Box 10 Folder 13, Date Created between 1950 and 1970, with no photographer.",
+      "status": "tentative",
+      "rationale": "Negative search result; DAMS system itself not accessed.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "dams:22907, EUA 179, Box 10 Folder 13, 1950-1970; no photographer."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dams-22907-api", "question": "Does the Emory DAMS API return metadata for 22907?", "basis": "claim-dams-22907-beyond-purl-not-found", "query": "Emory DAMS API 22907 metadata", "test": "An API record must give a date or photographer; web search alone does not."}
+  ]
+}
