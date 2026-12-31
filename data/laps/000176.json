@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1967-pdf-grep-georgia",
+  "summary": "Full AEC 1967 PDF grepped: Georgia 11 times (all unrelated: Georgia Tech, Georgia Power, Baxley), Dawson 2 times (surnames Frank G. Dawson and J. M. Dawson), hot cell 0. Radiation Incidents lists 18 incidents, none GNAL.",
+  "searches": [
+    {"query": "AEC 1967 PDF Georgia Dawsonville hot cell", "outcome": "OpenCode websearch: AEC 1967 prose only; no GNAL."},
+    {"query": "AEC 1967 PDF Georgia Dawsonville", "outcome": "OpenCode websearch: AEC 1967 prose only; no GNAL."},
+    {"query": "\"Annual Report to Congress\" 1967 Georgia Dawsonville hot cell", "outcome": "OpenCode websearch: AEC 1967 prose only; no GNAL."},
+    {"query": "AEC 1967 PDF Georgia hot cell", "outcome": "OpenCode websearch: AEC 1967 prose only; no GNAL."},
+    {"query": "osti.gov/servlets/purl/1364395 full PDF grep", "outcome": "OpenCode webfetch: Georgia 11, Dawson 2 (surnames), hot cell 0; Radiation Incidents 18 incidents, none GNAL."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-pdf-grep",
+      "kind": "claim",
+      "title": "AEC 1967 PDF grep: no GNAL, hot cell 0",
+      "date": "1967",
+      "detail": "Full-text grep of AEC 1967 (OSTI 1364395) gives Georgia 11 times (all unrelated), Dawson 2 times (surnames), hot cell 0. Radiation Incidents lists 18 incidents, none GNAL, Dawsonville or hot cell.",
+      "status": "tentative",
+      "rationale": "Direct webfetch full-text grep; scanned OCR may miss a table entry.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Radiation Incidents, p. 145", "stance": "supports", "note": "18 incidents, 14 involving exposures to 22 persons; Georgia 11 unrelated, Dawson 2 surnames, hot cell 0."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-index-georgia", "question": "Does the 1967 index list Georgia Nuclear?", "basis": "claim-aec-1967-pdf-grep", "query": "AEC 1967 index Georgia Nuclear Laboratory", "test": "Index must list GNAL; body grep alone does not."}
+  ]
+}
