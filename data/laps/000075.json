@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "rg326-gnal-series",
+  "summary": "No RG 326 series naming Georgia Nuclear Laboratories was found. The RG 326 Master List (accession 97-001/97-037) shows series 1-11 (AEC Manager's, Classification Office, Contract Division, Chief Counsel, etc.) with no GNAL series in the first 11; the full list and catalog search were not grepped for Georgia/Lockheed.",
+  "searches": [
+    {"query": "NARA RG 326 Georgia Nuclear Laboratories series Lockheed", "outcome": "OpenCode websearch: RG 326 Master List series 1-11 only; no GNAL series."},
+    {"query": "RG 326 Georgia Nuclear Laboratories Lockheed", "outcome": "OpenCode websearch: RG 326 Master List only; no GNAL series."},
+    {"query": "Record Group 326 Georgia Nuclear Laboratory series", "outcome": "OpenCode websearch: RG 326 guide 1923-75 only; no GNAL series."},
+    {"query": "catalog.archives.gov RG 326 Georgia Nuclear Laboratories", "outcome": "OpenCode websearch: RG 326 Master List only; no GNAL series."}
+  ],
+  "sources": [
+    {"id": "src-nara-rg326-master", "search": 1, "title": "RG 326 - Atomic Energy Commission, Master List of Mixed Series", "url": "https://www.archives.gov/atlanta/finding-aids/rg326-master", "publisher": "National Archives at Atlanta", "published": "2018-06-08", "family": "nara-rg326", "type": "primary finding aid"}
+  ],
+  "records": [
+    {
+      "id": "claim-rg326-no-gnal-series",
+      "kind": "claim",
+      "title": "No RG 326 Georgia Nuclear Laboratories series found",
+      "date": "2026-12-31",
+      "detail": "No RG 326 series naming Georgia Nuclear Laboratories, Dawsonville or Lockheed was found in the first 11 series of the Master List. The full Master List (all series) and the NARA catalog search for Georgia/Lockheed were not grepped.",
+      "status": "tentative",
+      "rationale": "Negative search result; full Master List not grepped.",
+      "evidence": [
+        {"source": "src-nara-rg326-master", "locator": "Master List of Series, series 1-11", "stance": "supports", "note": "Series 1-11 are AEC Manager's, Classification Office, Contract Division, Chief Counsel, etc.; no GNAL series."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg326-master-full-grep", "question": "Grep the full RG 326 Master List for Georgia or Lockheed?", "basis": "claim-rg326-no-gnal-series", "query": "RG 326 Master List Georgia Lockheed series number", "test": "Full list must be grepped; first 11 series alone do not prove absence."}
+  ]
+}
