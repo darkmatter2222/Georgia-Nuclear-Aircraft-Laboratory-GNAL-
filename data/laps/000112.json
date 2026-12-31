@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "eua179-folder13-complete",
+  "summary": "No Rose Library finding aid enumerating EUA 179 Box 10 Folder 13 was found. EUA 179 is Emory University Office of Alumni Publications Photographs (11,931 items); only two purls share Box 10 Folder 13 (849t1g1kj4-cor and 552w3r22zm-cor). Completeness is unproved.",
+  "searches": [
+    {"query": "Emory Rose Library EUA 179 finding aid Box 10 Folder 13", "outcome": "OpenCode websearch: ArchivesSpace portal only; no folder enumeration."},
+    {"query": "Emory EUA 179 Box 10 Folder 13 finding aid", "outcome": "OpenCode websearch: EUA 179 purls only (Box 1, Box 16); no Box 10 Folder 13 list."},
+    {"query": "Rose Library finding aid EUA 179 Lullwater", "outcome": "OpenCode websearch: Rose Library guides only; no folder list."},
+    {"query": "Emory University Office of Alumni Publications EUA 179 finding aid", "outcome": "OpenCode websearch: ArchivesSpace portal only; no Box 10 Folder 13 enumeration."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-eua179-folder13-incomplete",
+      "kind": "claim",
+      "title": "EUA 179 Box 10 Folder 13 completeness unproved",
+      "date": "2026-12-31",
+      "detail": "No Rose Library finding aid enumerating EUA 179 Box 10 Folder 13 was found. Only two purls share the folder (849t1g1kj4-cor, 552w3r22zm-cor); whether more items share it is unproved.",
+      "status": "tentative",
+      "rationale": "Negative search result; ArchivesSpace finding aid not queried.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179, Box 10 Folder 13, dams:22907."},
+        {"source": "src-emory-purl-552w3r22zm", "locator": "Find This Item", "stance": "supports", "note": "EUA 179, Box 10 Folder 13, dams:22991."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "archivespace-eua179-box10", "question": "Query ArchivesSpace for EUA 179 Box 10?", "basis": "claim-eua179-folder13-incomplete", "query": "ArchivesSpace EUA 179 Box 10 Emory", "test": "ArchivesSpace must enumerate Box 10 Folder 13; purls alone do not."}
+  ]
+}
