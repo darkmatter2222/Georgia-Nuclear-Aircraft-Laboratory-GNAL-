@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "dnr-followup-epd-report",
+  "summary": "No Georgia EPD environmental radiation report after 2025 mentioning Dawson Forest was found. The latest EPD surveillance report found is 2000-2002 (published March 2004), with Dawson Forest direct radiation under 10 mrem/year. Searches returned only the 2025 Facebook post, EPD programme pages and the 2000-2002 report.",
+  "searches": [
+    {"query": "Georgia EPD environmental radiation surveillance Dawson Forest 2025 2026", "outcome": "OpenCode websearch: 2000-2002 DLG report, 2025 Facebook post and EPD programme pages only; no post-2025 EPD report."},
+    {"query": "Georgia EPD environmental radiation report Dawson Forest 2026", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "site:epd.georgia.gov Dawson Forest radiation 2025", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "Dawson Forest environmental radiation surveillance report after 2002", "outcome": "OpenCode websearch: 2000-2002 and 1997-1999 DLG reports only; no later report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-epd-post-2025-report-not-found",
+      "kind": "claim",
+      "title": "No EPD environmental radiation report after 2025 for Dawson Forest",
+      "date": "2026-12-31",
+      "detail": "No dated Georgia EPD environmental radiation surveillance report after 2025 giving a Dawson Forest reading was found. The latest report found is the 2000-2002 surveillance report (published March 2004), whose Dawson Forest row gives direct radiation under 10 mrem/year for continuous exposure.",
+      "status": "tentative",
+      "rationale": "Negative search result; two searches hit provider errors, so absence is not proven.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) row", "stance": "supports", "note": "Latest report found: 2000-2002, published March 2004; direct radiation less than 10 mrem/year."},
+        {"source": "src-gadnr-facebook-2025", "locator": "Field Observation — Dawson Forest", "stance": "supports", "note": "Only post-2025 source found: single 0.350 microSv/h Facebook peak, 6 July 2025."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "epd-2023-2025-surveillance", "question": "Does an EPD surveillance report covering 2003-2025 exist in DLG?", "basis": "claim-epd-post-2025-report-not-found", "query": "DLG Environmental Radiation Surveillance Report 2003 2025 Georgia EPD", "test": "A DLG record must give coverage dates and a Dawson Forest section; the 2000-2002 report alone does not."}
+  ]
+}
