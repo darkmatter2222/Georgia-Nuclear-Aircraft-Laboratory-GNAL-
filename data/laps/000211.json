@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-aec-letter-osti-lac-prefix",
+  "summary": "No LAC-1xx OSTI record naming a 1967 Lockheed AEC letter was found. OSTI API LAC-1 search returned only modern unrelated reports; websearches returned only AEC 1967 annual report and Facing South. No LAC number, date or letter was shown.",
+  "searches": [
+    {"query": "OSTI LAC-1xx Lockheed 1967 AEC letter", "outcome": "OpenCode websearch: AEC 1967 annual report only; no LAC-1xx."},
+    {"query": "\"LAC-\" Lockheed 1967 AEC letter corrected", "outcome": "OpenCode websearch: Facing South only; no LAC-1xx."},
+    {"query": "site:osti.gov \"LAC-1\" Lockheed 1967", "outcome": "OpenCode websearch: AEC 1967 annual report only."},
+    {"query": "OSTI LAC-1xx Lockheed 1967 hot cell corrected AEC", "outcome": "OpenCode websearch: Facing South only; no OSTI LAC record."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC-1&size=20", "outcome": "Shell Python OSTI API v1: 20 modern unrelated reports; no LAC-1xx."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac-1xx-no-1967-letter",
+      "kind": "claim",
+      "title": "No LAC-1xx 1967 Lockheed AEC letter in OSTI",
+      "date": "2026-12-31",
+      "detail": "No LAC-1xx OSTI record naming a 1967 Lockheed letter to the AEC reporting the hot-cell accident as corrected was found.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI API search may rank modern reports first.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to AEC accident corrected; no LAC number or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac-1xx-1967-identifier-api", "question": "Query OSTI API by identifier LAC-1xx and 1967 date?", "basis": "claim-lac-1xx-no-1967-letter", "query": "OSTI API identifier LAC 1967 Lockheed AEC", "test": "API must return a 1967 LAC-1xx record; keyword search does not."}
+  ]
+}
