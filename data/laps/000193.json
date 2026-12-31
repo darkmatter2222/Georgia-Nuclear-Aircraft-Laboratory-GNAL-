@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "rhs-atcor-state-archive",
+  "summary": "No Atcor report was found in Georgia Archives RG 88. RG 88 is Environmental Protection Division (post-1972); its Director's Subject Files index has Atcor 0. The Radiological Health Service sits in RG 26 (DPH) indexes, which list Radiological Health Service folders but no Atcor. The RHS Atcor report is not named in any finding aid inspected.",
+  "searches": [
+    {"query": "Georgia Archives RG 88 Atcor Radiological Health Service 1972", "outcome": "OpenCode websearch: RG 88 EPD indexes only; no Atcor."},
+    {"query": "Georgia Archives RG 88 \"Atcor\" Dawson Forest", "outcome": "OpenCode websearch: RG 88 solid waste index only; no Atcor."},
+    {"query": "Georgia Archives Radiological Health Service Atcor 1972 finding aid", "outcome": "OpenCode websearch: RG 26 Radiological Health Service folders; no Atcor."},
+    {"query": "site:archives.libs.uga.edu RG 88 Atcor", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG088/088-01-001.htm", "outcome": "Shell Python grep: Atcor 0 in RG 88 Director's Subject Files."}
+  ],
+  "sources": [
+    {"id": "src-ga-archives-rg88-001", "search": 5, "title": "WP-O1 Preliminary Descriptive Inventory, RG 88 Director's Subject Files", "url": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG088/088-01-001.htm", "publisher": "Georgia Archives", "published": "unknown", "family": "ga-archives-rg88", "type": "primary finding aid"}
+  ],
+  "records": [
+    {
+      "id": "claim-rg88-no-atcor",
+      "kind": "claim",
+      "title": "RG 88 finding aid names no Atcor report",
+      "date": "2026-12-31",
+      "detail": "The RG 88 Director's Subject Files index has Atcor 0; RG 26 indexes list Radiological Health Service folders but no Atcor. No RHS Atcor report is named in any Georgia Archives finding aid inspected.",
+      "status": "tentative",
+      "rationale": "Negative search result; Archon finding aids not fully grepped.",
+      "evidence": [
+        {"source": "src-ga-archives-rg88-001", "locator": "Full index grep", "stance": "supports", "note": "Atcor 0; Radiological File 1974-1976 only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "archon-rg26-atcor", "question": "Grep Archon RG 26 finding aids for Atcor?", "basis": "claim-rg88-no-atcor", "query": "find.georgiaarchives.org Archon RG 26 Atcor Radiological Health", "test": "Archon must name an Atcor box/folder; web index alone does not."}
+  ]
+}
