@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-bibliographic",
+  "summary": "No bibliography entry citing the Phillips report with title and date was found. Searches returned only Unread Signal (report by T. Roland Phillips, no title/date) and geology bibliographies; no EPD bibliography entry was shown.",
+  "searches": [
+    {"query": "\"Phillips\" 1976 \"Georgia Nuclear\" bibliography EPD", "outcome": "OpenCode websearch: Unread Signal only; report by T. Roland Phillips, no title/date."},
+    {"query": "\"Phillips\" 1976 bibliography \"Georgia Nuclear\" EPD", "outcome": "OpenCode websearch: Georgia geology bibliography only; no Phillips EPD entry."},
+    {"query": "\"T. Roland Phillips\" 1976 bibliography Georgia Nuclear", "outcome": "OpenCode websearch: Unread Signal and Facing South only; no bibliography entry."},
+    {"query": "Phillips 1976 Dawson Forest bibliography EPD report", "outcome": "OpenCode websearch: Facing South and Grokipedia only; no bibliography entry."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-bibliographic-not-found",
+      "kind": "claim",
+      "title": "No bibliography entry for Phillips 1976 report",
+      "date": "2026-12-31",
+      "detail": "No bibliography entry giving the Phillips 1976 report title and date was found. The report is identified only as a 1976 survey by T. Roland Phillips, via Unread Signal 2026 and Facing South 1991 paraphrase.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Why the 1972 and 1976 Surveys Disagreed", "stance": "supports", "note": "1976 survey documented in a report by T. Roland Phillips; no title or exact date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-bibliographic-osti", "question": "Does OSTI list a Phillips 1976 EPD report?", "basis": "claim-phillips-bibliographic-not-found", "query": "OSTI Phillips 1976 Georgia Environmental Protection Division Dawson", "test": "OSTI record must give title and date; journalism paraphrase does not."}
+  ]
+}
