@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-worldcat",
+  "summary": "No WorldCat holding for LAC-147 was found. Searches returned only ACRS citations to LAC 147 (Hazards Summary, 15 January 1958) and WorldCat help pages; no library, OCLC number or copy was shown. WorldCat.org search itself was not queried by title.",
+  "searches": [
+    {"query": "WorldCat \"Radiation Effects Reactor Safeguards\" LAC-147", "outcome": "OpenCode websearch: ACRS citations only; no WorldCat holding."},
+    {"query": "WorldCat LAC-147 Radiation Effects Reactor Safeguards library", "outcome": "OpenCode websearch: ACRS citations only; no library."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" WorldCat holding", "outcome": "OpenCode websearch: ACRS citations only; no holding."},
+    {"query": "search.worldcat.org LAC-147 4219253", "outcome": "OpenCode websearch: WorldCat help pages only; no record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-lac147-not-found",
+      "kind": "claim",
+      "title": "No WorldCat holding for LAC-147",
+      "date": "2026-12-31",
+      "detail": "No WorldCat holding naming a library, OCLC number or copy for LAC-147 (Radiation Effects Reactor Safeguards) was found. ACRS cites LAC 147 only as Hazards Summary Report, 15 January 1958; WorldCat.org was not queried directly by title.",
+      "status": "tentative",
+      "rationale": "Negative search result; WorldCat.org search not run.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Details", "stance": "supports", "note": "OSTI ID 4219253, Report Number LAC-147; no WorldCat holding shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "worldcat-org-title-search", "question": "Query WorldCat.org by title Radiation Effects Reactor Safeguards?", "basis": "claim-worldcat-lac147-not-found", "query": "WorldCat.org title Radiation Effects Reactor Safeguards", "test": "WorldCat.org must return a record and holdings; snippets alone do not."}
+  ]
+}
