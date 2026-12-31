@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "lead": "lac147-ntis",
+  "summary": "No NTRL accession for LAC-147 was found. The NTRL search is session-based and no LAC-147 title record surfaced; OSTI still states the record is citation-only and maintains a paper/microfiche archive of DOE STI not yet digitized, so a retrievable copy may exist only by request.",
+  "searches": [
+    {"query": "National Technical Reports Library LAC-147 Radiation Effects Reactor", "outcome": "OpenCode websearch: NTRL help page and ACRS citation only; no LAC-147 accession."},
+    {"query": "ntrl.ntis.gov LAC-147", "outcome": "OpenCode websearch: NTRL help/about only."},
+    {"query": "\"LAC-147\" NTIS", "outcome": "OpenCode websearch: no NTIS accession found."},
+    {"query": "OSTI 4219253 paper microfiche LAC-147", "outcome": "OpenCode websearch: OSTI FAQ confirms paper/microfiche archive for citation-only records; no LAC-147 copy found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-ntis-not-found",
+      "kind": "claim",
+      "title": "No NTRL accession for LAC-147 found",
+      "date": "2026-12-30",
+      "detail": "In four searches, no NTRL accession, NTIS number or retrievable LAC-147 copy was found. OSTI ID 4219253 remains citation-only; OSTI maintains a paper/microfiche archive of DOE-funded STI not yet digitized.",
+      "status": "tentative",
+      "rationale": "Negative search result; NTRL search is session-based, so a manual NTRL query may still find it.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract and Details", "stance": "supports", "note": "OSTI does not have a digital full text copy available; Report Number LAC-147."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-osti-request", "question": "What does OSTI's document-availability link say for 4219253?", "basis": "claim-lac147-ntis-not-found", "query": "OSTI 4219253 document availability paper microfiche request", "test": "The availability page must name a request route; OSTI citation-only status alone does not."},
+    {"id": "lac147-worldcat", "question": "Does WorldCat hold LAC-147 in a library?", "basis": "claim-lac147-ntis-not-found", "query": "WorldCat \"Radiation Effects Reactor Safeguards\" LAC-147", "test": "A WorldCat holding must name a library and copy; OSTI alone does not."}
+  ]
+}
