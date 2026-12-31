@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "s2m-serial-calibration",
+  "summary": "No S2m serial number or calibration lab was found. Jo's Facebook post names only Better Geiger Model S2m, peak 0.350 microSv/h on 7/6/2025; no serial, lab or reply naming either was shown.",
+  "searches": [
+    {"query": "Warren Jo Dawson Forest S2m serial calibration lab", "outcome": "OpenCode websearch: Facebook post only; Model S2m, no serial or lab."},
+    {"query": "Warren Jo S2m serial number Dawson Forest", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "\"Warren Jo\" Better Geiger S2m serial", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "Dawson Forest S2m calibration lab serial number", "outcome": "OpenCode websearch: Facebook post and Better Geiger specs only; no lab or serial."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-s2m-serial-calibration-not-found",
+      "kind": "claim",
+      "title": "No S2m serial number or calibration lab found",
+      "date": "2026-12-31",
+      "detail": "No serial number or calibration lab for Warren Jo's Better Geiger S2m was found. The Facebook post gives only Model S2m, peak 0.350 microSv/h, 7/6/2025, with no serial, lab or reply naming either.",
+      "status": "tentative",
+      "rationale": "Negative search result; Facebook comments were not inspected.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Device Better Geiger S2m, peak 0.350 microSv/h, 7/6/2025; no serial or calibration lab."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "s2m-facebook-comments", "question": "Do Facebook comments name a serial or lab?", "basis": "claim-s2m-serial-calibration-not-found", "query": "Warren Jo Dawson Forest Facebook comments S2m serial", "test": "Comment must name serial or lab; post alone does not."}
+  ]
+}
