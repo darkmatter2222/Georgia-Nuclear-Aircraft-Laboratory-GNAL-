@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "savannah-80w-johnson-interview",
+  "summary": "No Johnson interview naming a Savannah site was found. Searches returned only Vanguard 2023 paraphrase: Johnson said the 80-watt reactor was later moved to Savannah before the 1996 Olympics, with no site, name or date.",
+  "searches": [
+    {"query": "Jim Johnson Dawson Forest Savannah reactor interview site", "outcome": "OpenCode websearch: Vanguard only; moved to Savannah before 1996 Olympics, no site."},
+    {"query": "Jim Johnson interview Dawson Forest Savannah 80-watt reactor", "outcome": "OpenCode websearch: Vanguard only; no site or name."},
+    {"query": "\"Jim Johnson\" Dawson Forest Savannah reactor site interview", "outcome": "OpenCode websearch: Vanguard only; no site."},
+    {"query": "Johnson interview Dawson Forest reactor moved Savannah site", "outcome": "OpenCode websearch: Vanguard only; no site."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-savannah-80w-johnson-interview-not-found",
+      "kind": "claim",
+      "title": "No Johnson interview naming a Savannah site",
+      "date": "2026-12-31",
+      "detail": "No Johnson interview naming a Savannah site, institution or address for the 80 W unit was found. Vanguard 2023 alone states Johnson said it was later moved to Savannah before the 1996 Atlanta Olympics.",
+      "status": "tentative",
+      "rationale": "Negative search result; Vanguard is single 2023 student journalism.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Johnson paragraph", "stance": "supports", "note": "80-watt reactor later moved to Savannah before the 1996 Olympics; no site, name or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "savannah-80w-primary-record", "question": "Does a primary record name the Savannah site?", "basis": "claim-savannah-80w-johnson-interview-not-found", "query": "80 watt reactor Savannah Georgia Tech 1996 primary record", "test": "Primary record must name site and date; Vanguard paraphrase does not."}
+  ]
+}
