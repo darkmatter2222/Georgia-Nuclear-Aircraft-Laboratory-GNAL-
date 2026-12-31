@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-title",
+  "summary": "No title or exact date for the Phillips 1976 report was found. Sources give only the year 1976 and the author name T. Roland Phillips (Unread Signal 2026), or the survey team informing Setser and Ledbetter (Facing South 1991). No report title, publication date or EPD series was given in four searches.",
+  "searches": [
+    {"query": "\"Phillips\" \"Dawson Forest\" 1976 report title EPD", "outcome": "OpenCode websearch: Explore Helen and Grokipedia only; 1976 survey, no title or date."},
+    {"query": "\"T. Roland Phillips\" EPD 1976 Dawson", "outcome": "OpenCode websearch: no Phillips EPD record; unrelated Dawson Mining and cardiology results."},
+    {"query": "Phillips 1976 Georgia Environmental Protection Division Dawson Forest survey report", "outcome": "OpenCode websearch: EPD enforcement and Dawson Forest pages only; no Phillips report title."},
+    {"query": "\"Phillips report\" Dawson Forest 1976 title date", "outcome": "OpenCode websearch: Facing South 1991 and Unread Signal 2026 only; no title or exact date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-report-title-not-found",
+      "kind": "claim",
+      "title": "Phillips 1976 report title and exact date not found",
+      "date": "2026-12-31",
+      "detail": "No title, exact date or EPD series for the Phillips 1976 report was found. The report is identified only as a 1976 survey by T. Roland Phillips (Unread Signal 2026) and as a survey team report informing Setser and Ledbetter (Facing South 1991).",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Why the 1972 and 1976 Surveys Disagreed", "stance": "supports", "note": "1976 survey documented in a report by T. Roland Phillips; no title or exact date."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Survey team informed Setser and Ledbetter; no title or exact date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-report-bibliographic", "question": "Is the Phillips report cited in a bibliography with title and date?", "basis": "claim-phillips-report-title-not-found", "query": "\"Phillips\" 1976 \"Georgia Nuclear\" bibliography EPD", "test": "A bibliography entry must give title and date; journalism paraphrases do not."}
+  ]
+}
