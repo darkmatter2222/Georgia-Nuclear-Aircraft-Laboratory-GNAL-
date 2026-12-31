@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-tech-specs-fetch",
+  "summary": "No R-86 technical specifications PDF or Appendix A Buildings was found. Searches returned only ACRS 1964 R-86 correspondence and Appendix A documents for other reactors (R-83, R-106, R-112); no building number was assigned.",
+  "searches": [
+    {"query": "ADAMS R-86 technical specifications Appendix A Buildings Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 report only; no R-86 tech specs PDF."},
+    {"query": "\"R-86\" \"Appendix A\" \"Buildings\" Radiation Effects Reactor ADAMS", "outcome": "OpenCode websearch: ACRS 1964 report only; no Appendix A text."},
+    {"query": "ADAMS ML R-86 technical specifications Lockheed Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS reports and other R-number tech specs; no R-86 PDF."},
+    {"query": "site:nrc.gov/docs R-86 technical specifications Radiation Effects Reactor Appendix A", "outcome": "OpenCode websearch: ACRS 1964 report only; no Appendix A Buildings."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-tech-specs-not-retrieved",
+      "kind": "claim",
+      "title": "R-86 technical specifications not retrieved",
+      "date": "2026-12-31",
+      "detail": "No R-86 technical specifications PDF and no Appendix A Buildings section assigning a building number was found. ACRS correspondence cites License R-86 and Docket 50-172 but names no building number.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS Public Search was not queried directly by license number.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter", "stance": "supports", "note": "Cites License R-86, Docket 50-172; reactor building named generically, no number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "r86-tech-specs-adams-query", "question": "Query ADAMS Public Search by license R-86?", "basis": "claim-r86-tech-specs-not-retrieved", "query": "ADAMS Public Search license R-86 technical specifications", "test": "Direct ADAMS query must return an ML number and Appendix A; web snippets do not."}
+  ]
+}
