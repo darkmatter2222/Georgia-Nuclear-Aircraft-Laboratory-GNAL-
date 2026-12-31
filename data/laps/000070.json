@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-timestamps",
+  "summary": "No timestamp was found for film 67567 (urGYMs0-UcM). No published timestamp log showing a building number or site plan was found; the YouTube page fetched without a chapter or description timestamp. The film itself was not watched, so no timestamp is asserted.",
+  "searches": [
+    {"query": "\"urGYMs0-UcM\" Georgia Nuclear Laboratory timestamp", "outcome": "OpenCode websearch: OSTI and USGS reports only; no film timestamp."},
+    {"query": "urGYMs0-UcM timestamp building number", "outcome": "OpenCode websearch: packgoats link only; no timestamp."},
+    {"query": "\"urGYMs0-UcM\" site plan timestamp", "outcome": "OpenCode websearch: generic site-plan guides only; no film timestamp."},
+    {"query": "urGYMs0-UcM YouTube description chapters", "outcome": "OpenCode websearch: YouTube page fetched; no chapters or timestamps."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-timestamps-not-found",
+      "kind": "claim",
+      "title": "No timestamp log for film 67567",
+      "date": "2026-12-31",
+      "detail": "No timestamp showing a building number or site plan in film 67567 (urGYMs0-UcM, 11 min) was found. The film was not watched in this lap, so no on-screen label is asserted.",
+      "status": "tentative",
+      "rationale": "Negative search result; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Film 11 min, 144p, YouTube urGYMs0-UcM; summary names buildings by function only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-watch-timestamp-log", "question": "Watch film 67567 and log every timestamp with a number or plan?", "basis": "claim-film-67567-timestamps-not-found", "query": "urGYMs0-UcM watch timestamp log building number plan", "test": "A human viewer must log timestamps; search snippets alone do not."}
+  ]
+}
