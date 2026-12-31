@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "dams-22907-manifest-creator",
+  "summary": "IIIF manifest for 849t1g1kj4-cor has metadata only Provided by, Rights Status, Identifier and Persistent URL; creator and photographer hits 0. No creator was named.",
+  "searches": [
+    {"query": "Emory IIIF manifest 849t1g1kj4-cor creator", "outcome": "OpenCode websearch: DLG record only; no creator in manifest snippet."},
+    {"query": "\"849t1g1kj4-cor\" IIIF manifest creator", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "curate.library.emory.edu iiif 849t1g1kj4-cor manifest creator", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "Emory IIIF manifest 849t1g1kj4 creator photographer", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "https://curate.library.emory.edu/iiif/849t1g1kj4-cor/manifest", "outcome": "Shell Python: metadata Provided by/Rights/Identifier/Persistent URL only; creator 0, photographer 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-manifest-no-creator",
+      "kind": "claim",
+      "title": "IIIF manifest names no creator",
+      "date": "2026-12-31",
+      "detail": "The IIIF manifest for 849t1g1kj4-cor has metadata only Provided by, Rights Status, Identifier and Persistent URL; creator and photographer hits 0.",
+      "status": "tentative",
+      "rationale": "Direct manifest JSON fetched.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "metadata array", "stance": "supports", "note": "Provided by, Rights Status, Identifier, Persistent URL only; creator 0."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dams-22907-purl-creator", "question": "Does Emory purl name a creator?", "basis": "claim-manifest-no-creator", "query": "digital.library.emory.edu purl 849t1g1kj4 creator", "test": "Purl must name creator; manifest alone does not."}
+  ]
+}
