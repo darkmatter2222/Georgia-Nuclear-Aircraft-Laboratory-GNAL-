@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-jp2-boxes",
+  "summary": "No ULD box or XMP tag beyond info.json was found. info.json gives only 2649x2167, level2, tiles 1024, formats jpg/tif/gif/png, no metadata field. No JP2 box dump was made, so UUID/XMP presence is unproved.",
+  "searches": [
+    {"query": "\"5403.jp2\" AJCN045 XMP", "outcome": "OpenCode websearch: DLG record only; no XMP tag."},
+    {"query": "5403.jp2 AJCN045 ULD box", "outcome": "OpenCode websearch: IATA ULD pages only; no JP2 box."},
+    {"query": "AJCN045-064f JP2 XMP ULD", "outcome": "OpenCode websearch: DLG record only; no XMP/ULD tag."},
+    {"query": "ajc:5404 info.json ULD XMP", "outcome": "OpenCode websearch: info.json 2649x2167 level2; no metadata."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-jp2-no-uld-xmp",
+      "kind": "claim",
+      "title": "No ULD box or XMP in AJC 5404 JP2 beyond info.json",
+      "date": "2026-12-31",
+      "detail": "No ULD box or XMP tag beyond IIIF info.json was found for 5403.jp2 (AJCN045-064f). info.json gives only dimensions, tiles and formats. No JP2 box dump (jpylyzer/exiftool) was run.",
+      "status": "tentative",
+      "rationale": "Negative search result; JP2 file itself not dumped.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-info", "locator": "info.json", "stance": "supports", "note": "2649x2167, level2, tiles 1024; no metadata field."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-jp2-dump", "question": "Dump 5403.jp2 boxes with jpylyzer/exiftool?", "basis": "claim-ajc-5404-jp2-no-uld-xmp", "query": "5403.jp2 jpylyzer uuidBox XMP", "test": "Box dump must name uuid/XMP tags; info.json alone does not."}
+  ]
+}
