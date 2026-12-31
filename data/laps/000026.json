@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "lead": "gnal-classified-files",
+  "summary": "Only one classified series was found: DOE FOIA HQ-2017-00045-C, a 279-page July 1959 Lockheed proposal (Nuclear Radiation Effects on Materials at Cryogenic Temperatures), passed NASA-DTIC-DOE for nine months. No archive finding aid naming a GNAL series, classification level or classification date was found; the Wikipedia 'remain classified' sentence is uncited and remains a lead.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratories\" classified documents archive Air Force Plant 67", "outcome": "OpenCode websearch: Wikipedia and The Black Vault FOIA only; no finding aid."},
+    {"query": "\"Georgia Nuclear Laboratories\" \"classified\" FOIA HQ-2017-00045", "outcome": "OpenCode websearch: DOE FOIA HQ-2017-00045-C, July 1959 Lockheed proposal, 279 pages."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" documents \"classified\" series", "outcome": "OpenCode websearch: Wikipedia only; no series or date."},
+    {"query": "\"Air Force Plant 67\" classified documents NARA", "outcome": "OpenCode websearch: search provider error; no NARA finding aid found."},
+    {"query": "GNAL classified \"top-secret\" Air Force Plant 67 archive", "outcome": "OpenCode websearch: Mahaffey 'top-secret' characterisation only; no series or date."}
+  ],
+  "sources": [
+    {"id": "src-black-vault-foia-2017-00045", "search": 1, "title": "Proposal Nuclear Radiation Effects on Materials at Cryogenic Temperatures, July 1959 (FOIA HQ-2017-00045-C)", "url": "https://www.theblackvault.com/documentarchive/proposal-nuclear-radiation-effects-materials-cryogenic-temperatures-july-1959", "publisher": "The Black Vault (John Greenewald Jr.)", "published": "2017-06-22", "family": "black-vault-foia", "type": "primary FOIA record"}
+  ],
+  "records": [
+    {
+      "id": "claim-foia-2017-00045-series",
+      "kind": "claim",
+      "title": "DOE FOIA HQ-2017-00045-C declassified a July 1959 GNAL proposal",
+      "date": "2017-06-22",
+      "detail": "The July 1959 Lockheed proposal (279 pages) was located by NASA, passed NASA-DTIC-NASA-DOE-DTIC-NASA-DOE-NASA-DOE over nine months, and released under DOE FOIA HQ-2017-00045-C. The document title is marked (U) in the DOE letter, so this release alone does not prove the site's documents were still classified.",
+      "status": "tentative",
+      "rationale": "Single FOIA account; the PDF itself was not opened in this lap.",
+      "evidence": [
+        {"source": "src-black-vault-foia-2017-00045", "locator": "Background and Document Archive", "stance": "supports", "note": "FOIA journey NASA-DTIC-DOE, nine months; 279-page July 1959 proposal."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-classified-series-not-found",
+      "kind": "claim",
+      "title": "No GNAL classified series, level or date found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no archive finding aid named a GNAL document series, a classification level (Secret, Top Secret, Restricted Data) or a classification date. The only statement is Wikipedia's uncited 'Documents explaining what went on at the site remain classified.'",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-wikipedia-gnal", "locator": "Lead paragraph", "stance": "supports", "note": "Documents explaining what went on at the site remain classified — no citation."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg326-gnal-series", "question": "Does NARA RG 326 name a Georgia Nuclear Laboratories series?", "basis": "claim-classified-series-not-found", "query": "NARA RG 326 Georgia Nuclear Laboratories series Lockheed", "test": "A finding aid must name the series and dates; a general RG 326 list does not."},
+    {"id": "foia-1959-proposal-markings", "question": "What classification markings does the July 1959 proposal itself carry?", "basis": "src-black-vault-foia-2017-00045", "query": "\"HQ-2017-00045-C\" classified markings Lockheed proposal", "test": "The PDF must show a marking and date; the FOIA letter alone does not."},
+    {"id": "air-force-plant-67-classification", "question": "When was Air Force Plant 67 designated classified, and by whom?", "basis": "claim-classified-series-not-found", "query": "\"Air Force Plant No. 67\" classified designation 1956", "test": "An Air Force order must name the designation and date."}
+  ]
+}
