@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-1969-cesium-osti",
+  "summary": "No OSTI Lockheed 1969 cesium report was found. Searches returned only ORNL-TM-2807 (11,500 Ci Cs-137, Oct-Nov 1969) and a Georgia Tech irradiator; no Lockheed cesium report, use or building.",
+  "searches": [
+    {"query": "OSTI Lockheed-Georgia cesium-137 1969 Dawsonville", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no Lockheed cesium report."},
+    {"query": "OSTI Lockheed-Georgia cesium-137 1969", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no report."},
+    {"query": "\"Lockheed-Georgia\" cesium-137 1969 Dawsonville OSTI", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no report."},
+    {"query": "OSTI Lockheed 1969 cesium Dawsonville report", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lockheed-1969-cesium-osti-not-found",
+      "kind": "claim",
+      "title": "No OSTI Lockheed 1969 cesium report",
+      "date": "2026-12-31",
+      "detail": "No OSTI report naming a Lockheed-Georgia cesium-137 use or building in 1969 was found. The only record is ORNL-TM-2807 (11,500 Ci Cs-137 shipped Oct-Nov 1969, no use/building).",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI search not run by LAC prefix.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory; no use or building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lockheed-1969-cesium-lac", "question": "Does a LAC report name 1969 cesium use?", "basis": "claim-lockheed-1969-cesium-osti-not-found", "query": "LAC Lockheed cesium-137 1969 Dawsonville report", "test": "LAC record must name use or building; ORNL shipment alone does not."}
+  ]
+}
