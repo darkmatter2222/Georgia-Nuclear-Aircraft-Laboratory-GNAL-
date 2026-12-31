@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-plan-osti-request",
+  "summary": "No OSTI request for 4219253 was submitted and no dated site plan was found. The OSTI abstract describes site features in prose only; full text was not retrieved. Per the trust boundary, no form was submitted.",
+  "searches": [
+    {"query": "OSTI request 4219253 site plan figure", "outcome": "OpenCode websearch: unrelated site plans only; no LAC-147 plan."},
+    {"query": "\"4219253\" \"site plan\" LAC-147", "outcome": "OpenCode websearch: unrelated site plans only; no LAC-147 plan."},
+    {"query": "OSTI 4219253 site plan dated figure", "outcome": "OpenCode websearch: OSTI abstract only; no plan."},
+    {"query": "site:osti.gov/biblio/4219253 site plan", "outcome": "OpenCode websearch: no results."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-plan-request-not-submitted",
+      "kind": "claim",
+      "title": "No OSTI plan request submitted for 4219253",
+      "date": "2026-12-31",
+      "detail": "No OSTI paper/microfiche request for OSTI 4219253 (LAC-147) was submitted and no dated site plan, figure or revision block was found. The abstract describes site features in prose only.",
+      "status": "tentative",
+      "rationale": "Negative result; request requires submitting a form, excluded by the trust boundary.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "Site features described in prose; no plan or revision block."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-plan-ntrl", "question": "Does NTRL list a LAC-147 site plan figure?", "basis": "claim-lac147-plan-request-not-submitted", "query": "NTRL LAC-147 site plan figure", "test": "NTRL record must name a plan figure; abstract alone does not."}
+  ]
+}
