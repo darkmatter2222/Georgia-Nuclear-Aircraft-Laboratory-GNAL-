@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "docket-50-172-1967-ml",
+  "summary": "No 1967 ML number under Docket 50-172 was found. The Title List of Documents Made Publicly Available (Vol 7 No 5) lists only 1984 FOIA responses (8505200080, 8505200060, 9505200067) for the alleged 1967 hot-cell accident and a 1970 inspection (8505200210). No 1967 ML number naming a report or date was shown.",
+  "searches": [
+    {"query": "NRC ML 1967 \"50-172\" Lockheed", "outcome": "OpenCode websearch: Title List Vol 7 No 5 only; 1984 FOIA, no 1967 ML."},
+    {"query": "\"50-172\" ML 1967 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 LGD letters only; no 1967 ML."},
+    {"query": "NRC ML1967 50-172 Lockheed Georgia", "outcome": "OpenCode websearch: ACRS 1964 only; no 1967 ML."},
+    {"query": "site:nrc.gov/docs/ML1967 \"50-172\"", "outcome": "OpenCode websearch: no results."}
+  ],
+  "sources": [
+    {"id": "src-nrc-title-list-50-172", "search": 1, "title": "Title List of Documents Made Publicly Available Vol 7 No 5", "url": "https://dn760104.eu.archive.org/0/items/in.ernet.dli.2015.165473/2015.165473.Title-List-Of-Documents-Made-Publicly-Available-Vol7-No5.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "unknown", "family": "nrc-title-list-50-172", "type": "primary NRC title list"}
+  ],
+  "records": [
+    {
+      "id": "claim-50-172-1967-ml-not-found",
+      "kind": "claim",
+      "title": "No 1967 ML number under Docket 50-172",
+      "date": "2026-12-31",
+      "detail": "No ML number dated 1967 under Docket 50-172 was found. The Title List shows 1984 FOIA responses (8505200080, 8505200060, 9505200067) for the alleged 1967 accident and a 1970 inspection (8505200210), but no 1967 ML report.",
+      "status": "tentative",
+      "rationale": "Title List snippets only; ADAMS ML1967 series not grepped.",
+      "evidence": [
+        {"source": "src-nrc-title-list-50-172", "locator": "Docket 50-172 entries", "stance": "supports", "note": "8505200080/8505200060 FOIA 25 Oct 1984 alleged 1967 accident; 8505200210 inspection 1970; no 1967 ML."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-ml1967-50-172", "question": "Grep ADAMS ML1967 series for 50-172?", "basis": "claim-50-172-1967-ml-not-found", "query": "ADAMS ML1967 50-172 Radiation Effects Reactor", "test": "An ML1967 number must name a 1967 report; Title List alone does not."}
+  ]
+}
