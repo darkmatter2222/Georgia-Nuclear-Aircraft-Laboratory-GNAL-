@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-shutdate-source",
+  "summary": "No source dated RRDB 570's own shutDate. Facing South (1991) says the second reactor was removed as waste material in 1971 (Lockheed reports) and the main reactor ceased 16 July 1970; DLG EPD 1997-1999 says GNAL was decommissioned by end of 1971. RRDB 570 still has shutDate null and only Decommissioned status.",
+  "searches": [
+    {"query": "Lockheed Critical Experiment Reactor decommissioned year Dawsonville", "outcome": "OpenCode websearch: Reactor Atlas Decommissioned only, no year."},
+    {"query": "\"Critical Experiment Reactor\" Lockheed decommissioned 1971 Dawsonville", "outcome": "OpenCode websearch: Facing South second reactor removed 1971; no 570 date."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" shutdown year", "outcome": "OpenCode websearch: Reactor Atlas first critical 1958 only; no shutdown year."},
+    {"query": "CERF Lockheed Critical Experiment Reactor decommissioned Dawson Forest", "outcome": "OpenCode websearch: Facing South CER 3 MW; no 570 shutDate."}
+  ],
+  "sources": [
+    {"id": "src-dlg-epd-1997-1999", "search": 3, "title": "Environmental radiation surveillance report, 1997 - mid 1999", "url": "https://dlg.usg.edu/record/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b1997-s1999-belec-p-btext", "publisher": "Digital Library of Georgia", "published": "unknown", "family": "dlg-epd-1997-1999", "type": "primary EPD surveillance record"}
+  ],
+  "records": [
+    {
+      "id": "claim-570-decommissioned-1971-general",
+      "kind": "claim",
+      "title": "GNAL decommissioned by end of 1971, not 570-specific",
+      "date": "1971",
+      "detail": "Facing South (1991) says the second reactor was removed as waste in 1971 and the main reactor ceased 16 July 1970; DLG EPD 1997-1999 says GNAL was decommissioned by end of 1971. Neither dates RRDB 570's own shutDate, which remains null.",
+      "status": "tentative",
+      "rationale": "General site decommissioning, not a 570-specific primary date.",
+      "evidence": [
+        {"source": "src-dlg-epd-1997-1999", "locator": "Dawson Forest section", "stance": "supports", "note": "GNAL decommissioned by end of 1971."},
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570", "stance": "supports", "note": "shutDate null; status Decommissioned only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "iaea-570-shutdate-rrdb-history", "question": "Does RRDB history give a 570 shutDate?", "basis": "claim-570-decommissioned-1971-general", "query": "RRDB 570 US0179 history shutDate 1971", "test": "RRDB history must set shutDate; general 1971 alone does not."}
+  ]
+}
