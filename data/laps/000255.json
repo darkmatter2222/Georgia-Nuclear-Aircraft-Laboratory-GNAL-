@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-50-172-api-cesium",
+  "summary": "APS POST (content:true, size=300) for DocketNumber 05000172 returns cesium ML numbers, but none is cesium-titled. q=cesium-137 returns 2: ML20127E804 (1970-10-02) and ML20073B990 (1991-06-18); q=cesium returns 4, adding ML20092M391 and ML20127F015 (both 1971-07-01). No title among all 254 Docket 05000172 documents contains cesium, Cs-137 or 137.",
+  "searches": [
+    {"query": "ADAMS API Docket 50-172 cesium-137 ML", "outcome": "OpenCode websearch: APS guide and unrelated Cs-137 ADAMS records; no 50-172 cesium ML."},
+    {"query": "\"05000172\" cesium ML20092", "outcome": "OpenCode websearch: no 50-172 cesium ML."},
+    {"query": "ADAMS API cesium-137 DocketNumber 05000172", "outcome": "OpenCode websearch: APS guide only."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q cesium-137 content true", "outcome": "Shell Python POST: count 2, ML20127E804 1970-10-02 and ML20073B990 1991-06-18."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q cesium / Cs-137 / 137Cs", "outcome": "Shell Python POST: cesium count 4 (adds ML20092M391, ML20127F015, 1971-07-01); Cs-137 count 2 (ML20127F309 1978-11-30, ML20073B990); 137Cs count 0; title grep of all 254: 0 cesium/Cs-137/137 titles."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-50-172-cesium-ml",
+      "kind": "claim",
+      "title": "APS returns cesium MLs for Docket 05000172, earliest 1970-10-02",
+      "date": "1970-10-02",
+      "detail": "APS POST (content:true, size=300, DocketNumber equals 05000172) q=cesium-137 returns ML20127E804 (1970-10-02, Special Insp Rept 50-172/70-02) and ML20073B990 (1991-06-18, ORAU review). q=cesium returns 4, adding ML20092M391 and ML20127F015 (both 1971-07-01). No DocumentTitle among all 254 Docket 05000172 documents contains cesium, Cs-137 or 137.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; search-result content is truncated to 400 characters, so cesium context inside ML20127E804 is not yet quoted.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "q cesium-137 / q cesium, DocketNumber 05000172, size 300", "stance": "supports", "note": "cesium-137 count 2 (ML20127E804 1970-10-02, ML20073B990 1991-06-18); cesium count 4; all 254 titles grep 0 for cesium/Cs-137/137."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-adams-50-172-cesium-not-found"}]
+    }
+  ],
+  "next": [
+    {"id": "aps-ml20127e804-cesium137-context", "question": "Where in ML20127E804 does cesium-137 occur?", "basis": "claim-aps-50-172-cesium-ml", "query": "ML20127E804 cesium-137 Inspection Report 50-172/70-02", "test": "Full text must quote cesium-137 in context; q count alone does not."},
+    {"id": "aps-ml20127f309-cs137-context", "question": "Where in ML20127F309 does Cs-137 occur?", "basis": "claim-aps-50-172-cesium-ml", "query": "ML20127F309 Cs-137 flyover survey Dawsonville 1978", "test": "Full text must quote Cs-137 in context; q count alone does not."},
+    {"id": "aps-docket-05000176-cesium", "question": "Does paired Docket 05000176 return cesium MLs?", "basis": "claim-aps-50-172-cesium-ml", "query": "APS DocketNumber 05000176 q cesium-137 content true", "test": "API must return an ML for 05000176; 05000172 hits alone do not."}
+  ]
+}
