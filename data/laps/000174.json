@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1959-pdf-grep-building",
+  "summary": "Full ACRS 25 July 1959 PDF grep blocked by NRC 403. Webfetch snippet of the letter body shows 'operating area', controls, 1 MW and 0.3 MW limits, but no 'building' word in the body text shown; LAC 147 only in References.",
+  "searches": [
+    {"query": "ACRS 25 July 1959 PDF building operations", "outcome": "OpenCode websearch: ACRS body only; operating area, no building."},
+    {"query": "ACRS 25 July 1959 PDF building", "outcome": "OpenCode websearch: ACRS body only; no building."},
+    {"query": "\"July 25, 1959\" ACRS building operations Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS body only; no building."},
+    {"query": "ACRS 25 July 1959 building operations Radiation Effects Reactor PDF", "outcome": "OpenCode websearch: ACRS body only; no building."},
+    {"query": "nrc.gov/docs/ML2513/ML25133A258.pdf", "outcome": "OpenCode webfetch: HTTP 403; body snippet shows operating area, no building."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-acrs-1959-pdf-grep-building",
+      "kind": "claim",
+      "title": "ACRS 25 July 1959 PDF grep: no building in body",
+      "date": "1959-07-25",
+      "detail": "The ACRS 25 July 1959 letter body shows 'operating area', controls, 1 MW and 0.3 MW limits, but no 'building' word in the body text shown. LAC 147 appears only in References. Full PDF download was blocked by NRC 403.",
+      "status": "tentative",
+      "rationale": "Webfetch snippet only; full PDF not grepped due to 403.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 25 July 1959 letter body", "stance": "supports", "note": "Operating area, controls; power 1 MW then 0.3 MW thermal; no building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "acrs-1959-ml25133-grep", "question": "Grep ML25133A258 PDF for building?", "basis": "claim-acrs-1959-pdf-grep-building", "query": "ML25133A258 building grep", "test": "Full PDF grep must show zero building; snippet alone does not."}
+  ]
+}
