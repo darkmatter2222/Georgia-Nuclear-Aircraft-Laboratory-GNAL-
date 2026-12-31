@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-activation-original",
+  "summary": "No Phillips 1976 activation statement was retrieved. Searches returned only DLG 1997-1999 EPD reports attributing Co-60/Eu-152 to neutron activation; no Phillips text.",
+  "searches": [
+    {"query": "Phillips 1976 report activation Co-60 Eu-152 Dawson Forest text", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips text."},
+    {"query": "\"Phillips\" 1976 report activation Co-60 Eu-152 Dawson", "outcome": "OpenCode websearch: DLG 1997-1999 only."},
+    {"query": "\"T. Roland Phillips\" activation Co-60 Eu-152", "outcome": "OpenCode websearch: unrelated activation papers only."},
+    {"query": "Phillips 1976 Dawson Forest neutron activation Co-60 Eu-152 text", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips text."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-activation-text-not-found",
+      "kind": "claim",
+      "title": "Phillips activation text not retrieved",
+      "date": "2026-12-31",
+      "detail": "No Phillips 1976 text stating Co-60/Eu-152 are neutron activation products was found. Activation attribution appears only in DLG EPD 1997-1999 and 2000-2002 reports.",
+      "status": "tentative",
+      "rationale": "Negative search result; Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) row", "stance": "supports", "note": "Co-60 up to 11X Bkg and Eu-152 up to 26X Bkg; neutron activation products."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-activation-dlg-fulltext", "question": "Search DLG fulltext for Phillips activation?", "basis": "claim-phillips-activation-text-not-found", "query": "DLG fulltext Phillips activation Dawson Forest", "test": "Fulltext must return Phillips activation text; title search does not."}
+  ]
+}
