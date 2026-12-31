@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-cef-transfer",
+  "summary": "No CEF transfer date in Atomic Adventures (2017) was found. Searches returned only Vanguard 2023 paraphrase (later sent to Georgia Tech, undated) and publisher records; no chapter text giving a date was shown.",
+  "searches": [
+    {"query": "\"Atomic Adventures\" Mahaffey Critical Experiment Facility Georgia Tech date", "outcome": "OpenCode websearch: Vanguard only; undated 'later sent to Georgia Tech'."},
+    {"query": "\"Atomic Adventures\" Mahaffey Critical Experiment Facility Georgia Tech", "outcome": "OpenCode websearch: Vanguard only; no date."},
+    {"query": "Mahaffey Atomic Adventures 2017 Critical Experiment Facility transfer", "outcome": "OpenCode websearch: publisher records only; no transfer date."},
+    {"query": "\"Atomic Adventures\" Dawson Forest Georgia Tech CEF date", "outcome": "OpenCode websearch: Vanguard only; no date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-atomic-adventures-cef-date-not-found",
+      "kind": "claim",
+      "title": "Atomic Adventures gives no CEF transfer date",
+      "date": "2026-12-31",
+      "detail": "No transfer date for the Critical Experiment Facility to Georgia Tech in Atomic Adventures (2017) was found. Vanguard 2023 alone states it was later sent to Georgia Tech, undated.",
+      "status": "tentative",
+      "rationale": "Negative search result; Chapter 2 body text not inspected.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Mahaffey paragraph", "stance": "supports", "note": "Reactor later sent to Georgia Tech; no date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-ch2-cef-grep", "question": "Grep Chapter 2 body for CEF transfer date?", "basis": "claim-atomic-adventures-cef-date-not-found", "query": "Atomic Adventures Chapter 2 CEF Georgia Tech transfer date grep", "test": "Chapter body must state a date; summaries do not."}
+  ]
+}
