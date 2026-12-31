@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "lead": "cesium",
+  "summary": "No evidence was found that a containment building was reused for a cesium production line. Six searches returned no Dawsonville/Lockheed cesium contract, production line or building ID; the only GNAL isotope repeatedly documented is cobalt-60, encapsulated in the hot cell from 1967. Georgia DNR's 2000-2002 report lists GNAL's radioactive facilities as a test reactor, hot cell building, seepage basins and cooling-off area, and its Dawson Forest soil row names only Co-60 and Eu-152. The cesium claim is therefore left refuted on the evidence inspected, but its origin (if any) and any building ID remain unlocated.",
+  "searches": [
+    {"query": "\"Dawsonville\" Lockheed cesium irradiation facility contract", "outcome": "OpenCode websearch: only unrelated modern cesium irradiator contracts (SAM.gov, Navy, Bethesda); no Dawsonville/Lockheed cesium facility."},
+    {"query": "\"Georgia Nuclear Laboratory\" cesium Lockheed", "outcome": "OpenCode websearch: Georgia DNR 2000-2002 report (no cesium in its GNAL facility list) and general GNAL histories; no cesium production line."},
+    {"query": "\"AFP 67\" cesium Lockheed", "outcome": "OpenCode websearch: only unrelated cesium-mineral, clock and CesiumJS results; no AFP 67 cesium link."},
+    {"query": "\"Dawson Forest\" cesium-137 Lockheed hot cell", "outcome": "OpenCode websearch: hot-cell and reactor histories name cobalt-60, not cesium-137; Facing South hot-cell manufacture was described only as radioactive substances."},
+    {"query": "GNAL \"cesium\" reactor building containment", "outcome": "OpenCode websearch: no GNAL cesium/containment result; hits were modern NRC containment and other sites."},
+    {"query": "site:osti.gov \"Georgia Nuclear\" cesium-137", "outcome": "OpenCode websearch (deliberate disproof): OSTI cesium-137 hits were Decatur RSI, Savannah River and Georgia Tech, not Dawsonville GNAL."}
+  ],
+  "sources": [
+    {"id": "src-dlg-2000-2002", "search": 2, "title": "Environmental Radiation Surveillance Report, 2000-2002", "url": "https://dlg.usg.edu/record/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002-belec-p-btext", "publisher": "Georgia Department of Natural Resources, Environmental Protection Division", "published": "2004-03", "family": "georgia-dnr-epd-2004", "type": "primary state surveillance report"},
+    {"id": "src-facing-south-nuclear-forest", "search": 3, "title": "The Nuclear Forest", "url": "https://www.facingsouth.org/1991/12/nuclear-forest", "publisher": "Facing South / Southern Exposure", "published": "1991-12-01", "family": "facing-south-1991", "type": "secondary journalism"}
+  ],
+  "records": [
+    {
+      "id": "claim-cesium-line-not-found",
+      "kind": "claim",
+      "title": "A containment building was reused for a cesium production line",
+      "date": "unknown",
+      "detail": "No containment building, building ID, contract or production line for cesium was documented at GNAL in the searches inspected. This is a negative result on the evidence found, not proof that no such line ever existed.",
+      "status": "refuted",
+      "rationale": "Two independent families positively list GNAL facilities/isotopes without cesium: Georgia DNR lists only a test reactor, hot cell, seepage basins and cooling-off area, and Facing South (1979) identifies the hot-cell reuse as cobalt-60 encapsulation.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Section I, Dawson Forest Wildlife Management Area (2000-2002)", "stance": "contradicts", "note": "Facilities containing radioactive materials are listed as a test reactor, hot cell building, seepage basins and cooling-off area; no cesium facility or production line is named."},
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraph", "stance": "contradicts", "note": "The hot-cell job described is encapsulating Cobalt 60 for hospitals and universities, beginning in 1967; no cesium is mentioned."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-hot-cell-cobalt-60-1967",
+      "kind": "claim",
+      "title": "Hot cell reused for cobalt-60 encapsulation from 1967",
+      "date": "1967",
+      "detail": "After the RER was sunk into its pool, the hot cell was given over to other jobs, including encapsulating Cobalt-60 for hospitals and universities, handled with mechanical arms inside the hot cell. Work with Cobalt-60 began in 1967.",
+      "status": "confirmed",
+      "rationale": "Two Facing South accounts (1979 and 1991) and the Georgia DNR report agree the hot cell / GNAL residue involved cobalt-60; the 1967 start is given by the 1979 account.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Paragraphs after 'The RER had been sunk into its pool'", "stance": "supports", "note": "Hot cell given over to other jobs; Cobalt 60 encapsulation for hospitals and universities began in 1967."},
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) soil row", "stance": "supports", "note": "Detectable Co-60 (up to 11X background) and Eu-152 in soil next to the GNAL reactor site; no cesium row for Dawson Forest."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "Hot-cell building paragraph", "stance": "supports", "note": "Hot-cell building was used in later years to manufacture large quantities of radioactive substances; the article's contamination discussion names cobalt-60."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-gnal-soil-co60-eu152-only",
+      "kind": "claim",
+      "title": "2000-2002 GNAL soil row names Co-60 and Eu-152, not Cs-137",
+      "date": "2004-03",
+      "detail": "Georgia DNR's Table A-1 for Dawson Forest (2000-2002) reports Co-60 up to 11 times background and Eu-152 up to 26 times background in soil next to the decommissioned GNAL reactor site, as neutron-activation products. No Cs-137 is listed in that Dawson Forest row.",
+      "status": "tentative",
+      "rationale": "Single primary state report; absence in one table does not exclude cesium elsewhere in Section I, so a full-text Section I check is a follow-up.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) row", "stance": "supports", "note": "Co-60 (up to 11X Bkg) and Eu-152 (up to 26X Bsv) in soil; direct radiation less than 10 mrem/year for continuous exposure."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cesium-claim-origin", "question": "Where did a cesium production claim for GNAL originate, if anywhere?", "basis": "claim-cesium-line-not-found", "query": "\"cesium\" \"Georgia Nuclear Aircraft Laboratory\" Mahaffey", "test": "A named author, report or contract must state cesium at GNAL; a cobalt-60 source would refute a cesium reading of the same passage."},
+    {"id": "hot-cell-building-id", "question": "What building number or ID was assigned to the GNAL hot cell building?", "basis": "claim-hot-cell-cobalt-60-1967", "query": "\"hot cell building\" \"Georgia Nuclear Laboratories\" LAC building", "test": "A dated primary inventory or plan must give the same ID for the cobalt-60 hot cell; a different ID for a second building would change the reuse trace."},
+    {"id": "cesium-137-dawson-section-i", "question": "Does Section I of the Georgia DNR 2000-2002 report mention Cs-137 at Dawson Forest anywhere?", "basis": "src-dlg-2000-2002", "query": "\"Dawson Forest\" \"Cs-137\" GNAL soil", "test": "Find every Cs-137 occurrence in Section I; a Dawson Forest Cs-137 result would reopen the cesium question, while none preserves the refuted status."}
+  ]
+}
