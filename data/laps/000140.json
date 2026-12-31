@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-human-view-2",
+  "summary": "AJC 5404 landmark remains unidentified. Searches returned only DLG metadata (AJCN045-064f, 23 June 1960, envelope inscription) and no human-viewed landmark name; image pixels were not viewed in this harness.",
+  "searches": [
+    {"query": "ajc:5404 full image landmark human view", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no landmark."},
+    {"query": "ajc:5404 full image landmark", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "gsu_ajc_5404 full image landmark Dawsonville", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "\"AJCN045-064f\" landmark", "outcome": "OpenCode websearch: DLG record only; no landmark."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-landmark-unidentified-2",
+      "kind": "claim",
+      "title": "AJC 5404 landmark unidentified",
+      "date": "1960-06-23",
+      "detail": "No landmark name for AJC 5404 (AJCN045-064f) was found. DLG metadata gives only the envelope inscription 'Dawsonville reactor plant life, atomic reactor'; image pixels were not viewed.",
+      "status": "tentative",
+      "rationale": "Manifest metadata only; human image view not done.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-manifest", "locator": "Manifest metadata and canvas", "stance": "supports", "note": "AJCN045-064f, envelope inscription; no landmark."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-human-view-3", "question": "View the IIIF image by eye and name the landmark?", "basis": "claim-ajc-5404-landmark-unidentified-2", "query": "ajc:5404 IIIF image eye landmark Dawsonville reactor", "test": "A human viewer must name the landmark; metadata alone does not."}
+  ]
+}
