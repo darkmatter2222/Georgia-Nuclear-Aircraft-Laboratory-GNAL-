@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-osti-request",
+  "summary": "OSTI 4219253 is Citation Only: OSTI has no digital full text copy. The availability route is generic: OSTI holds a paper and microfiche archive, contact OSTI (comments@osti.gov, (865) 388-8635) or check the document-availability link under the abstract; no LAC-147-specific paper/microfiche request route, price or holding was shown.",
+  "searches": [
+    {"query": "OSTI 4219253 document availability paper microfiche request", "outcome": "OpenCode websearch: OSTI availability page only; paper/microfiche archive, contact OSTI."},
+    {"query": "OSTI document availability LAC-147 4219253 request", "outcome": "OpenCode websearch: OSTI availability page only; no LAC-147-specific route."},
+    {"query": "\"4219253\" OSTI availability", "outcome": "OpenCode websearch: OSTI FAQs only; paper and microfiche archive, contact OSTI."},
+    {"query": "OSTI 4219253 no digital full text copy available", "outcome": "OpenCode websearch: OSTI record only; no digital full text, see document availability."}
+  ],
+  "sources": [
+    {"id": "src-osti-availability", "search": 1, "title": "Document Availability | OSTI.GOV", "url": "https://www.osti.gov/availability", "publisher": "OSTI", "published": "unknown", "family": "osti-availability", "type": "primary availability guide"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-4219253-citation-only",
+      "kind": "claim",
+      "title": "OSTI 4219253 is Citation Only, paper/microfiche via OSTI contact",
+      "date": "2026-12-31",
+      "detail": "OSTI states it has no digital full text copy for 4219253. The availability guide says OSTI maintains a paper and microfiche archive and to contact OSTI (comments@osti.gov, (865) 388-8635) via the document-availability link under the abstract. No LAC-147-specific request route, price or holding was shown.",
+      "status": "tentative",
+      "rationale": "OSTI record and availability guide inspected; no LAC-147-specific Availability field shown.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract notice", "stance": "supports", "note": "OSTI does not have a digital full text copy available; see document availability."},
+        {"source": "src-osti-availability", "locator": "Other Options", "stance": "supports", "note": "OSTI may hold a copy in paper vaults, available for scanning; contact OSTI."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-4219253-availability-field", "question": "Does the OSTI API availability field name a holder for 4219253?", "basis": "claim-osti-4219253-citation-only", "query": "OSTI API 4219253 availability field", "test": "API availability must name a holder; generic guide alone does not."}
+  ]
+}
