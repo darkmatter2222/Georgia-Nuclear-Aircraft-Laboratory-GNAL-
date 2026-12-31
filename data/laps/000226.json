@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-439-detail-critdate",
+  "summary": "RRDB detail endpoint getreactorlistdetails for 439 (US0178) still gives critDate 1958-01-01T00:00:00, constDate null, shutDate null. No non-January critDate was shown.",
+  "searches": [
+    {"query": "RRDB detail 439 critDate US0179 US0178", "outcome": "OpenCode websearch: RRDB API snippet critDate 1958-01-01."},
+    {"query": "nucleus.iaea.org rrdb getreactorlistdetails 439", "outcome": "OpenCode websearch: RRDB API 439 critDate 1958-01-01."},
+    {"query": "RRDB 439 detail endpoint critDate", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01."},
+    {"query": "IAEA RRDB 439 US0178 detail critDate", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01."},
+    {"query": "https://nucleus.iaea.org/rrdb/api/ReactorListSearch/getreactorlistdetails", "outcome": "Shell Python: 439 critDate 1958-01-01T00:00:00, constDate null, shutDate null, 3000 kW, DECOMMISSIONED."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-439-critdate-still-january",
+      "kind": "claim",
+      "title": "RRDB 439 critDate still 1958-01-01",
+      "date": "1958-01-01",
+      "detail": "The RRDB detail endpoint for 439 (US0178) gives critDate 1958-01-01T00:00:00, constDate null, shutDate null. No non-January critDate was shown.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched; detail endpoint is the list endpoint.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "rreactorId 439 / US0178", "stance": "supports", "note": "critDate 1958-01-01T00:00:00, 3000 kW, DECOMMISSIONED."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-439-critdate-mirror", "question": "Does a mirror set a non-January 439 critDate?", "basis": "claim-rrdb-439-critdate-still-january", "query": "RRDB 439 US0178 critDate June 1958 mirror", "test": "Mirror must set a June day; RRDB January alone does not."}
+  ]
+}
