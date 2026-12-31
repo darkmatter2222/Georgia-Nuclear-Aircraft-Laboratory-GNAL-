@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "lead": "phillips-recipients",
+  "summary": "The only addressee evidence is Facing South (1991): the state survey team informed EPD program coordinator James Setser and then-division director J. Leonard Ledbetter. No original Phillips report was found naming Setser, Ledbetter or the Natural Resources Defense Council, and no title or date was given.",
+  "searches": [
+    {"query": "\"T. Roland Phillips\" Setser Ledbetter Dawson Forest report", "outcome": "OpenCode websearch: Facing South 1979 only; no original report."},
+    {"query": "\"Phillips\" Dawson Forest Setser Ledbetter 1976 report addressees", "outcome": "OpenCode websearch: Facing South 1991 only."},
+    {"query": "\"T. Roland Phillips\" EPD Georgia 1976 biography", "outcome": "OpenCode websearch: no Phillips biography or EPD record found."},
+    {"query": "\"Phillips report\" Dawson Forest 1976 EPD Setser Ledbetter", "outcome": "OpenCode websearch: Facing South 1979 quotes Phillips on internal-exposure hazard; no addressees beyond Setser and Ledbetter."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-recipients-only-1991",
+      "kind": "claim",
+      "title": "Phillips recipients known only from 1991 paraphrase",
+      "date": "1976",
+      "detail": "The 1991 account states the state survey team informed EPD program coordinator James Setser and then-division director J. Leonard Ledbetter. No original Phillips report was found naming the Natural Resources Defense Council or giving a title or date.",
+      "status": "tentative",
+      "rationale": "Single 1991 family paraphrasing the report; the original was not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "State survey team informed Setser and Ledbetter; figures 850, 2,278 and 8,760 mrem/year."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-report-nrdc", "question": "Was the Phillips report sent to the Natural Resources Defense Council?", "basis": "claim-phillips-recipients-only-1991", "query": "\"Phillips\" \"Natural Resources Defense Council\" Dawson Forest 1976", "test": "The original report must name the NRDC; Facing South alone does not."},
+    {"id": "phillips-report-title-date", "question": "What was the Phillips report title and date?", "basis": "claim-phillips-recipients-only-1991", "query": "\"T. Roland Phillips\" report 1976 Dawson Forest title", "test": "The original report must give title and date."}
+  ]
+}
