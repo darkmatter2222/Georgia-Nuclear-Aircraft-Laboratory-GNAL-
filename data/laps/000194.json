@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-original-cover",
+  "summary": "No Phillips report cover page was retrieved. Searches returned only unrelated UK Forestry Commission and Yukon Dawson Forest covers and a 1980 Health Physics abstract naming T. Roland Phillips (Georgia DNR, EPD). No title, date or cover for the 1976 Dawson Forest report was shown.",
+  "searches": [
+    {"query": "Phillips 1976 Dawson Forest report cover title", "outcome": "OpenCode websearch: UK Forestry Commission 1976 cover only; no Phillips cover."},
+    {"query": "\"T. Roland Phillips\" Dawson Forest cover", "outcome": "OpenCode websearch: Yukon Dawson Forest plan only; no Phillips cover."},
+    {"query": "Phillips 1976 Dawson Forest report PDF cover", "outcome": "OpenCode websearch: UK Forestry Commission covers only; no Phillips PDF."},
+    {"query": "\"Phillips\" 1976 Dawson Forest \"cover\" EPD report", "outcome": "OpenCode websearch: Wikipedia GNAL only; no cover."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-cover-not-found",
+      "kind": "claim",
+      "title": "Phillips 1976 cover not retrieved",
+      "date": "2026-12-31",
+      "detail": "No cover page, title or exact date for the Phillips 1976 Dawson Forest report was found. Only year 1976, author T. Roland Phillips, and recipients Setser/Ledbetter via Facing South 1991 were shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Survey team informed Setser and Ledbetter; no title or exact date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-cover-dlg", "question": "Does DLG hold a Phillips 1976 cover scan?", "basis": "claim-phillips-cover-not-found", "query": "DLG Phillips 1976 Dawson Forest cover scan", "test": "DLG record must show a cover image; web search alone does not."}
+  ]
+}
