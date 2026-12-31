@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "archivesspace-eua179-api",
+  "summary": "No ArchivesSpace API enumeration of EUA 179 Box 10 was returned. API endpoints (staff/api/search, staff/api/repositories, PUI search) all returned HTTP 403; no Box 10 Folder 13 list was shown.",
+  "searches": [
+    {"query": "ArchivesSpace API EUA 179 Emory Box 10", "outcome": "OpenCode websearch: ArchivesSpace API docs only; no EUA 179 enumeration."},
+    {"query": "\"ArchivesSpace API\" Emory EUA 179", "outcome": "OpenCode websearch: provider error."},
+    {"query": "site:archives.libraries.emory.edu EUA 179", "outcome": "OpenCode websearch: provider error."},
+    {"query": "Emory ArchivesSpace API staff search EUA 179 Box 10", "outcome": "OpenCode websearch: ArchivesSpace docs only; no Box 10."},
+    {"query": "https://archives.libraries.emory.edu/staff/api/search?q=EUA+179&page=1", "outcome": "Shell Python: HTTP 403 Forbidden; no enumeration."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-archivesspace-api-403",
+      "kind": "claim",
+      "title": "ArchivesSpace API returns 403 for EUA 179",
+      "date": "2026-12-31",
+      "detail": "ArchivesSpace API endpoints for EUA 179 returned HTTP 403; no Box 10 Folder 13 enumeration was shown.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; API may need authentication.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179, Box 10 Folder 13, dams:22907."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "archivesspace-eua179-pui-search", "question": "Search PUI by EUA 179 identifier?", "basis": "claim-archivesspace-api-403", "query": "archives.libraries.emory.edu search EUA 179 identifier", "test": "PUI must enumerate Box 10 Folder 13; API 403 alone does not."}
+  ]
+}
