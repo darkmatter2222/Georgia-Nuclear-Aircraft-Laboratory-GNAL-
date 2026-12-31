@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-original",
+  "summary": "The original IAEA RRDB API matches the mirrors. Reactor 570, US0179, Dawsonville: 0.08 kW, CRIT ASSEMBLY, first critical 1958-06-09, DECOMMISSIONED, materials use. The Zhuang Ge mirror (0.08 kW) and Reactor Atlas (80 W, 1958) agree; the original adds the precise criticality date 1958-06-09 and construction date 1958-04-09.",
+  "searches": [
+    {"query": "nucleus.iaea.org rrdb 570 Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: RRDB API snippet confirms rreactorId 570, US0179, Dawsonville, constDate 1958-04-09."},
+    {"query": "IAEA RRDB 570 Lockheed Critical Experiment Reactor power", "outcome": "OpenCode websearch: Zhuang Ge mirror (0.08 kW) and Reactor Atlas (80 W) only."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" 0.08 kW IAEA mirror", "outcome": "OpenCode websearch: Zhuang Ge mirror only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-iaea-570-mirrors-agree",
+      "kind": "claim",
+      "title": "Original RRDB 570 agrees with both mirrors on power and year",
+      "date": "1958-06-09",
+      "detail": "The original RRDB API gives 0.08 kW, CRIT ASSEMBLY, first criticality 1958-06-09. The Zhuang Ge mirror gives 0.08 kW; Reactor Atlas gives 80 W and first critical 1958. No difference in power or year was found; the original adds the precise criticality date.",
+      "status": "confirmed",
+      "rationale": "Three families agree on power and year: original RRDB API, Zhuang Ge mirror and Reactor Atlas.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "JSON record rreactorId 570", "stance": "supports", "note": "0.08, CRIT ASSEMBLY, critDate 1958-06-09, constDate 1958-04-09, DECOMMISSIONED."},
+        {"source": "src-zhuang-iaea-570", "locator": "Machines and instruments", "stance": "supports", "note": "CRIT ASSEMBLY · 0.08 kW thermal (source reported)."},
+        {"source": "src-reactoratlas-cer", "locator": "Data fields", "stance": "supports", "note": "80 W, critical assembly, first critical 1958."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "iaea-570-shutdate", "question": "What is the RRDB 570 shutDate?", "basis": "claim-iaea-570-mirrors-agree", "query": "IAEA RRDB 570 shutDate Lockheed Critical Experiment", "test": "The API shutDate must be set; null leaves decommissioning undated."}
+  ]
+}
