@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "worldcat-api-title",
+  "summary": "WorldCat API by title returned no OCLC number or holdings. SRU search returned HTTP 520; WorldCat Search API 2.0 requires OAuth 2.0. No OCLC number, library or copy was shown.",
+  "searches": [
+    {"query": "WorldCat API title Radiation Effects Reactor Safeguards OCLC", "outcome": "OpenCode websearch: WorldCat API docs only; no OCLC."},
+    {"query": "WorldCat Search API \"Radiation Effects Reactor Safeguards\"", "outcome": "OpenCode websearch: WorldCat API docs only; no OCLC."},
+    {"query": "WorldCat SRU \"Radiation Effects Reactor Safeguards\" OCLC", "outcome": "OpenCode websearch: WorldCat SRU docs only; no OCLC."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" OCLC number WorldCat", "outcome": "OpenCode websearch: ACRS citation only; no OCLC."},
+    {"query": "http://worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+Radiation+Effects+Reactor+Safeguards", "outcome": "Shell Python: HTTP 520; no OCLC or holdings."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-api-no-oclc",
+      "kind": "claim",
+      "title": "WorldCat API title search gives no OCLC",
+      "date": "2026-12-31",
+      "detail": "WorldCat SRU title search returned HTTP 520; WorldCat Search API 2.0 requires OAuth 2.0. No OCLC number, library or holding was shown.",
+      "status": "tentative",
+      "rationale": "Negative result; no WSKey/OAuth credentials.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Details", "stance": "supports", "note": "OSTI ID 4219253, Report Number LAC-147; no WorldCat OCLC shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "worldcat-sru-wskey", "question": "Query SRU with a WSKey?", "basis": "claim-worldcat-api-no-oclc", "query": "WorldCat SRU wskey Radiation Effects Reactor Safeguards", "test": "SRU must return OCLC and holdings; 520 alone does not."}
+  ]
+}
