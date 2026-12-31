@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "rg88-0405-001-dates",
+  "summary": "0405-03-001 gives no dates, Phillips file or Dawson entry. The Georgia Archives schedule entry (Department of Public Health) names Environmental Surveillance Around Nuclear Facilities Files, retention Permanent only; no dates, Phillips or Dawson Forest.",
+  "searches": [
+    {"query": "Georgia Archives 0405-03-001 Environmental Surveillance Phillips 1976", "outcome": "OpenCode websearch: schedule entry only; no dates or Phillips."},
+    {"query": "\"0405-03-001\" Environmental Surveillance Nuclear Facilities", "outcome": "OpenCode websearch: schedule entry only; Permanent retention."},
+    {"query": "site:georgiaarchives.org \"0405-03-001\"", "outcome": "OpenCode websearch: schedule entry only."},
+    {"query": "\"0405-03-001\" Phillips Dawson", "outcome": "OpenCode websearch: no Phillips/Dawson hit."},
+    {"query": "https://www.georgiaarchives.org/records/agency_view/127/P25/index.html", "outcome": "OpenCode webfetch: 0405-03-001 description and Permanent retention only; no dates, Phillips or Dawson."}
+  ],
+  "sources": [
+    {"id": "src-ga-archives-0405-001", "search": 5, "title": "0405-03-001 Environmental Surveillance Around Nuclear Facilities Files", "url": "https://www.georgiaarchives.org/records/agency_view/127/P25/index.html", "publisher": "Georgia Archives", "published": "unknown", "family": "ga-archives-schedule", "type": "primary retention schedule"}
+  ],
+  "records": [
+    {
+      "id": "claim-0405-001-no-dates-phillips",
+      "kind": "claim",
+      "title": "0405-03-001 gives no dates or Phillips file",
+      "date": "2026-12-31",
+      "detail": "The 0405-03-001 schedule entry gives only a description and Permanent retention; no dates, Phillips file or Dawson Forest entry.",
+      "status": "tentative",
+      "rationale": "Direct schedule page fetched; finding aid for the series not consulted.",
+      "evidence": [
+        {"source": "src-ga-archives-0405-001", "locator": "0405-03-001 entry", "stance": "supports", "note": "Description and Permanent retention only; no dates, Phillips or Dawson."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg88-0405-001-finding-aid", "question": "Does a finding aid enumerate 0405-03-001 boxes?", "basis": "claim-0405-001-no-dates-phillips", "query": "Georgia Archives finding aid 0405-03-001 boxes Environmental Surveillance", "test": "Finding aid must enumerate boxes and dates; schedule alone does not."}
+  ]
+}
