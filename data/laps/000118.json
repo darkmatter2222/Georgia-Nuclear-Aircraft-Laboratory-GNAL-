@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-full-text",
+  "summary": "LAC-147 full text was not retrieved. OSTI 4219253 is Citation Only (no digital full text); the availability route is generic paper/microfiche via OSTI contact. No building number, plan or full text was obtained.",
+  "searches": [
+    {"query": "OSTI 4219253 LAC-147 paper microfiche request", "outcome": "OpenCode websearch: OSTI availability only; paper/microfiche, contact OSTI."},
+    {"query": "LAC-147 full text OSTI 4219253 paper", "outcome": "OpenCode websearch: OSTI record only; no digital full text."},
+    {"query": "Radiation Effects Reactor Safeguards LAC-147 full text", "outcome": "OpenCode websearch: ACRS citations only; no full text."},
+    {"query": "4219253 LAC-147 microfiche", "outcome": "OpenCode websearch: OSTI record only; no microfiche copy."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-full-text-not-retrieved-2",
+      "kind": "claim",
+      "title": "LAC-147 full text not retrieved",
+      "date": "2026-12-31",
+      "detail": "LAC-147 full text was not retrieved. OSTI 4219253 is Citation Only with no digital full text; availability is generic paper/microfiche via OSTI contact. No building number or plan was obtained.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI request not submitted.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract notice", "stance": "supports", "note": "OSTI does not have a digital full text copy available."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-4219253-request-submit", "question": "Submit OSTI paper/microfiche request for 4219253?", "basis": "claim-lac147-full-text-not-retrieved-2", "query": "OSTI request 4219253 paper microfiche submit", "test": "Request must return full text; search alone does not."}
+  ]
+}
