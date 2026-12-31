@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "tornado-state-report-original",
+  "summary": "No state radiation report containing the tornado sentence was found. Explore Helen (2026) alone quotes it as 'believed to be due to a tornado, which scattered a drum of waste materials', citing the 2000-2002 DLG report; no report title, tornado date or original text was shown.",
+  "searches": [
+    {"query": "\"scattered a drum of waste materials\" state radiation report", "outcome": "OpenCode websearch: unrelated radiological reports only; no Dawson Forest state report."},
+    {"query": "\"scattered a drum of waste materials\" Dawson Forest", "outcome": "OpenCode websearch: Explore Helen only; no original report."},
+    {"query": "\"believed to be due to a tornado\" Dawson Forest state radiation report", "outcome": "OpenCode websearch: Explore Helen only; no date."},
+    {"query": "\"scattered a drum\" waste materials tornado state report", "outcome": "OpenCode websearch: unrelated tornado reports only; no Dawson Forest report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-tornado-state-report-not-found",
+      "kind": "claim",
+      "title": "No state report with tornado sentence found",
+      "date": "2026-12-31",
+      "detail": "No state radiation report containing 'believed to be due to a tornado, which scattered a drum of waste materials' was found, with no tornado date. Explore Helen (2026) alone quotes the sentence, citing the 2000-2002 DLG surveillance report.",
+      "status": "tentative",
+      "rationale": "Negative search result; 2000-2002 DLG Section I not grepped for tornado.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Tornado-velocity winds theory; date and details uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "tornado-dlg-section-i-grep", "question": "Grep DLG 2000-2002 Section I for tornado?", "basis": "claim-tornado-state-report-not-found", "query": "DLG 2000-2002 Section I tornado drum Dawson Forest", "test": "Section I must contain the sentence and a date; Explore Helen alone does not."}
+  ]
+}
