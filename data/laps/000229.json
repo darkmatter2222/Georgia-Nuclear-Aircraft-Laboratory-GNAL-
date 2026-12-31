@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiaverse-webmcp-browser-run",
+  "summary": "No WebMCP get_dose_rate_at result for 34.3507, -84.1424 was returned. The SKILL.md confirms get_dose_rate_at registers only in a browser tab via WebMCP; no browser tab was available in this harness, so no H3 cell, median or date was shown.",
+  "searches": [
+    {"query": "Radiaverse WebMCP get_dose_rate_at browser 34.3507", "outcome": "OpenCode websearch: Radiaverse map only; no H3 value."},
+    {"query": "\"get_dose_rate_at\" Radiaverse WebMCP browser", "outcome": "OpenCode websearch: WebMCP guides only; no value."},
+    {"query": "radiaverse.com WebMCP get_dose_rate_at 34.3507", "outcome": "OpenCode websearch: Radiaverse skill only; no value."},
+    {"query": "Radiaverse get_dose_rate_at H3 median date", "outcome": "OpenCode websearch: Radiaverse country stats only; no point value."},
+    {"query": "https://radiaverse.com/.well-known/agent-skills/radiaverse-explore/SKILL.md", "outcome": "OpenCode webfetch: get_dose_rate_at via browser WebMCP only; no REST endpoint."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiaverse-browser-not-run",
+      "kind": "claim",
+      "title": "Radiaverse WebMCP point not run in browser",
+      "date": "2026-12-31",
+      "detail": "No H3 cell ID, median dose rate or date for 34.3507, -84.1424 was returned. get_dose_rate_at registers only in a browser tab via WebMCP; no browser tab was available.",
+      "status": "tentative",
+      "rationale": "Skill inspected; WebMCP browser tool not run.",
+      "evidence": [
+        {"source": "src-radiaverse-skill", "locator": "In the browser / get_dose_rate_at", "stance": "supports", "note": "get_dose_rate_at via WebMCP only; no API URL."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-map-md-point", "question": "Does radiaverse.com/map.md give a point value?", "basis": "claim-radiaverse-browser-not-run", "query": "radiaverse.com/map.md 34.3507 dose rate", "test": "Markdown map must give H3 median and date; skill alone does not."}
+  ]
+}
