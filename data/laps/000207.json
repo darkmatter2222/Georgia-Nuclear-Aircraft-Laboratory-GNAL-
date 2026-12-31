@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-bibliographic-osti",
+  "summary": "No OSTI Phillips 1976 EPD report was found. OSTI API Phillips+Dawson+1976 returned only modern unrelated reports; websearches returned only unrelated Phillips/Dawson papers and Facing South. No OSTI title or date for the Phillips report was shown.",
+  "searches": [
+    {"query": "OSTI Phillips 1976 Georgia Environmental Protection Division Dawson", "outcome": "OpenCode websearch: Facing South only; no OSTI Phillips EPD record."},
+    {"query": "site:osti.gov Phillips 1976 Georgia Environmental Protection Division", "outcome": "OpenCode websearch: unrelated Phillips Power Station only."},
+    {"query": "site:osti.gov/biblio Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: unrelated 1976 OSTI papers only."},
+    {"query": "OSTI \"T. Roland Phillips\" 1976 Dawson", "outcome": "OpenCode websearch: Phillips, Dawson (tantalum oxide) only."},
+    {"query": "https://www.osti.gov/api/v1/records?search=Phillips+Dawson+1976&size=10", "outcome": "Shell Python OSTI API v1: modern unrelated reports only; no Phillips EPD record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-osti-phillips-1976-not-found",
+      "kind": "claim",
+      "title": "No OSTI Phillips 1976 EPD report",
+      "date": "2026-12-31",
+      "detail": "No OSTI record for a Phillips 1976 Georgia EPD Dawson Forest report with title and date was found.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI API search may rank modern reports first.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Why the 1972 and 1976 Surveys Disagreed", "stance": "supports", "note": "1976 survey documented in a report by T. Roland Phillips; no title or exact date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-phillips-author-search", "question": "Search OSTI by author Phillips, T. Roland?", "basis": "claim-osti-phillips-1976-not-found", "query": "OSTI API author Phillips T Roland Dawson", "test": "Author search must return a 1976 Phillips record; keyword search does not."}
+  ]
+}
