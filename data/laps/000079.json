@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-operator",
+  "summary": "The RRDB API list endpoint for 570 (US0179) names no operator: it has no operator/owner field at all. It gives facName Lockheed Critical Experiment Reactor, 0.08 kW, critDate 1958-06-09, DECOMMISSIONED, shutDate null. Operator as GNAL or Lockheed is not stated in this endpoint; Reactor Atlas mirrors name GNAL as operator for the RER, not this record.",
+  "searches": [
+    {"query": "IAEA RRDB US0179 operator Lockheed", "outcome": "OpenCode websearch: RRDB API only; no operator field."},
+    {"query": "RRDB 570 Lockheed Critical Experiment Reactor operator", "outcome": "OpenCode websearch: RRDB API only; name Lockheed, no operator field."},
+    {"query": "US0179 operator GNAL Lockheed Critical Experiment", "outcome": "OpenCode websearch: RRDB API only; no operator."},
+    {"query": "RRDB API 570 operator field US0179", "outcome": "OpenCode websearch: API JSON has no operator/owner/org key for 570."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-570-operator-omitted",
+      "kind": "claim",
+      "title": "RRDB API 570 omits operator",
+      "date": "1958-06-09",
+      "detail": "The RRDB getreactorlistdetails record for rreactorId 570 (US0179, Lockheed Critical Experiment Reactor, 0.08 kW, critDate 1958-06-09) contains no operator, owner or organisation field. The name embeds Lockheed, but the endpoint does not name GNAL or Lockheed as operator.",
+      "status": "tentative",
+      "rationale": "Direct API JSON inspection; detail endpoint may add operator.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570 / US0179", "stance": "supports", "note": "facName Lockheed Critical Experiment Reactor; no operator/owner key; 0.08 kW, critDate 1958-06-09."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-detail-operator", "question": "Does the RRDB detail endpoint for 570 name an operator?", "basis": "claim-rrdb-570-operator-omitted", "query": "RRDB detail 570 operator US0179 Lockheed", "test": "Detail record must name operator; list endpoint alone does not."}
+  ]
+}
