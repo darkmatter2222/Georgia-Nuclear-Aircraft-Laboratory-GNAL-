@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-4219253-availability-field",
+  "summary": "OSTI API v1 record 4219253 has no availability field at all. The JSON lists title, abstract, report_number LAC-147, research_orgs Lockheed Nuclear Products, format Pages: 271, but no availability key naming a holder.",
+  "searches": [
+    {"query": "OSTI API 4219253 availability field", "outcome": "OpenCode websearch: API docs define availability; no 4219253 value."},
+    {"query": "OSTI API 4219253 availability", "outcome": "OpenCode websearch: API docs only; no 4219253 value."},
+    {"query": "\"4219253\" OSTI API availability holder", "outcome": "OpenCode websearch: OSTI record only; no holder."},
+    {"query": "OSTI API availability field 4219253 LAC-147", "outcome": "OpenCode websearch: API docs only; no holder."},
+    {"query": "osti.gov/api/v1/records/4219253", "outcome": "OpenCode webfetch: JSON has no availability key; report_number LAC-147, Pages: 271."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-4219253", "search": 5, "title": "OSTI API v1 record 4219253", "url": "https://osti.gov/api/v1/records/4219253", "publisher": "OSTI", "published": "2016-06-25", "family": "osti-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-4219253-availability-empty",
+      "kind": "claim",
+      "title": "OSTI API 4219253 has no availability field",
+      "date": "2026-12-31",
+      "detail": "OSTI API v1 JSON for 4219253 (RADIATION EFFECTS REACTOR SAFEGUARDS, LAC-147, Pages: 271) contains no availability key naming a holder. The API schema defines availability, but this record omits it.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-osti-api-4219253", "locator": "JSON record, all keys", "stance": "supports", "note": "No availability key; report_number LAC-147, Pages: 271."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-4219253-elink-availability", "question": "Does E-Link 2 availability name a holder?", "basis": "claim-osti-4219253-availability-empty", "query": "OSTI E-Link 4219253 availability", "test": "E-Link record must name a holder; API v1 alone does not."}
+  ]
+}
