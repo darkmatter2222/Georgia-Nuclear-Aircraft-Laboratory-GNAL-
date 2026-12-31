@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-tm-2808",
+  "summary": "No ORNL-TM-2808 was found. The accession list for Radioisotope Program Progress Monthly Reports starts at ORNL/TM 2828 (no 2808), and the only Lockheed delivery is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137. No later report showing delivery was found.",
+  "searches": [
+    {"query": "ORNL-TM-2808 Radioisotope Program Lockheed cesium", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 2808."},
+    {"query": "ORNL-TM-2808 Radioisotope Program 1969", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 2808."},
+    {"query": "ORNL-TM-2808 Lockheed-Georgia cesium-137", "outcome": "OpenCode websearch: ORNL-TM-2807 11,500 Ci only."},
+    {"query": "ORNL-TM-2808 Radioisotope Program next report", "outcome": "OpenCode websearch: accession list starts 2828; no 2808."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2808-not-found",
+      "kind": "claim",
+      "title": "No ORNL-TM-2808 Lockheed delivery found",
+      "date": "2026-12-31",
+      "detail": "No ORNL-TM-2808 or next Radioisotope Program report showing a Lockheed delivery was found. The accession list starts at ORNL/TM 2828; the only Lockheed delivery is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137, billed in previous fiscal year.",
+      "status": "tentative",
+      "rationale": "Negative search result; ORNL/TM 2828 not grepped.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-lockheed", "question": "Does ORNL-TM-2828 show a Lockheed cesium delivery?", "basis": "claim-ornl-tm-2808-not-found", "query": "ORNL-TM-2828 Lockheed cesium-137", "test": "ORNL-TM-2828 must name Lockheed and amount; 2807 alone does not."}
+  ]
+}
