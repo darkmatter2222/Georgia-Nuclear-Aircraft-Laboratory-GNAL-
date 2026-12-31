@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "geos-public-inquiry-phillips",
+  "summary": "No Phillips 1976 record was returned. The GEOS Public Inquiry Portal search form was fetched directly: its filters are submittal, permit, address, city, county, facility name, department, program and application type, with no author, radiation-survey or Phillips field and no Phillips program. Websearches returned only the portal homepage and a modern Dawson Forest water facility. A portal POST search by facility name was not executed.",
+  "searches": [
+    {"query": "GEOS Public Inquiry Portal Phillips Dawson Forest", "outcome": "OpenCode websearch: GEOS portal homepage and instructions only; no Phillips record."},
+    {"query": "\"GEOS Public Inquiry Portal\" \"Dawson Forest\"", "outcome": "OpenCode websearch: GEOS portal homepage and a 2024 Dawson Forest water reclamation facility only; no Phillips."},
+    {"query": "\"GEOS Public Inquiry Portal\" Phillips 1976 radiation", "outcome": "OpenCode websearch: GEOS instructions and an unrelated 1976 Phillips radiation-therapy paper only."},
+    {"query": "site:georgiaepd.maps.arcgis.com Phillips Dawson Forest GEOS", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationList.aspx", "outcome": "OpenCode webfetch: portal search form fetched; filters show no author, radiation-survey or Phillips program."}
+  ],
+  "sources": [
+    {"id": "src-geos-public-portal", "search": 5, "title": "GEOS Public Inquiry Portal: PublicApplicationList", "url": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationList.aspx", "publisher": "Georgia Environmental Protection Division", "published": "unknown", "family": "geos-portal", "type": "primary portal search form"}
+  ],
+  "records": [
+    {
+      "id": "claim-geos-portal-no-phillips-field",
+      "kind": "claim",
+      "title": "GEOS portal has no Phillips/radiation field",
+      "date": "2026-12-31",
+      "detail": "The GEOS Public Inquiry Portal search form has no author, radiation-survey or Phillips field; its program list has no Phillips 1976 radiation entry. No portal POST search was executed, so a facility-name hit cannot be excluded.",
+      "status": "tentative",
+      "rationale": "Direct portal form fetch; POST search not executed.",
+      "evidence": [
+        {"source": "src-geos-public-portal", "locator": "Submitted Applications search form", "stance": "supports", "note": "Filters: submittal, permit, address, city, county, facility name, department, program, application type; no Phillips field."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "geos-portal-post-dawson", "question": "POST GEOS portal search for Dawson Forest facility name?", "basis": "claim-geos-portal-no-phillips-field", "query": "GEOS PublicApplicationList POST Dawson Forest facility name search", "test": "POST result must list a submittal or zero rows; form alone does not."}
+  ]
+}
