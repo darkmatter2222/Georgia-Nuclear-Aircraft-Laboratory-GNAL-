@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1960-ml25161a106-download",
+  "summary": "Full ML25161A106 PDF downloaded (2 pages, 117854 bytes) via Python urllib retry. pypdf grep: building 0, 147 0, hot cell 0, NR 103 1. References are NR 103, Application 20 Sept 1960 and Addendum 25 Nov 1960; no LAC 147.",
+  "searches": [
+    {"query": "ML25161A106 PDF download LAC 147 grep", "outcome": "OpenCode websearch: Canada LAC pages; no ML25161A106 text."},
+    {"query": "\"ML25161A106\" LAC 147", "outcome": "OpenCode websearch: Canada LAC pages; no ML25161A106 text."},
+    {"query": "ML25161A106 ACRS December 1960 Radiation Effects Reactor", "outcome": "OpenCode websearch: NRC 1960 index lists ML25161A106, 12/10/1960."},
+    {"query": "site:nrc.gov/docs/ML2516/ML25161A106.pdf", "outcome": "OpenCode websearch: no results."},
+    {"query": "nrc.gov/docs/ML2516/ML25161A106.pdf urllib retry", "outcome": "Shell Python urllib retry: 117854 bytes, 2 pages; pypdf grep building 0, 147 0, hot cell 0, NR 103 1."}
+  ],
+  "sources": [
+    {"id": "src-nrc-ml25161a106", "search": 5, "title": "ACRS letter 10 December 1960, Radiation Effects Reactor, ML25161A106", "url": "https://nrc.gov/docs/ML2516/ML25161A106.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1960-12-10", "family": "nrc-ml25161a106", "type": "primary ACRS letter PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml25161a106-grep",
+      "kind": "claim",
+      "title": "ML25161A106 full PDF grep: no building, no 147",
+      "date": "1960-12-10",
+      "detail": "Full 2-page ML25161A106 text contains zero building, zero 147 and zero hot cell. References are NR 103 (Sept 1960), Application for Facility License 20 Sept 1960 and Addendum 25 Nov 1960. No LAC 147 appears.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full PDF; single family.",
+      "evidence": [
+        {"source": "src-nrc-ml25161a106", "locator": "full text, pypdf grep", "stance": "supports", "note": "building 0, 147 0, hot cell 0; References NR 103, Application, Addendum only."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-acrs-1960-references-no-lac147"}]
+    }
+  ],
+  "next": [
+    {"id": "ml25161a106-nr103-lac147", "question": "Does NR 103 cite LAC 147?", "basis": "claim-ml25161a106-grep", "query": "NR 103 Radiation Effects Reactor High Power Test Program LAC 147", "test": "NR 103 text must cite LAC 147; ACRS letter alone does not."}
+  ]
+}
