@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "foia-1959-confidential-cover",
+  "summary": "Proposal cover (PDF p. 6, NP-33 July 1959) text layer shows only garbled stamp OCR ('ccMJmJAL', 'DTtc usr:r.c; ONLY'), CONFIDENTIAL count 0 on the cover page. The FOIA letter titles it (U); body pages carry CONFIDENTIAL 183 times. Cover CONFIDENTIAL not cleanly shown.",
+  "searches": [
+    {"query": "HQ-2017-00045-C proposal cover CONFIDENTIAL NP-33", "outcome": "OpenCode websearch: Black Vault cover snippet only; CONFIDENTIAL not in snippet."},
+    {"query": "\"NP-33\" CONFIDENTIAL proposal cover 1959", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "HQ-2017-00045-C cover CONFIDENTIAL NP-33 July 1959", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "\"HQ-2017-00045-C\" proposal cover CONFIDENTIAL", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "HQ-2017-00045-CResponsiveDocument.pdf cover p. 6 CONFIDENTIAL grep", "outcome": "Shell Python pypdf: cover PDF p. 6 NP-33 July 1959, CONFIDENTIAL count 0, stamp OCR garbled."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-foia-cover-confidential-garbled",
+      "kind": "claim",
+      "title": "Proposal cover CONFIDENTIAL not cleanly shown",
+      "date": "1959-07",
+      "detail": "PDF p. 6 (NP-33, July 1959) text layer has CONFIDENTIAL count 0; stamp OCR reads 'ccMJmJAL' and 'DTtc usr:r.c; ONLY'. FOIA letter titles the document (U).",
+      "status": "tentative",
+      "rationale": "Direct pypdf text extraction; stamp may be image-only.",
+      "evidence": [
+        {"source": "src-black-vault-foia-2017-00045", "locator": "PDF p. 6 cover", "stance": "supports", "note": "NP-33 July 1959; CONFIDENTIAL count 0; stamp OCR garbled."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "foia-1959-cover-image-ocr", "question": "OCR cover stamp image for CONFIDENTIAL?", "basis": "claim-foia-cover-confidential-garbled", "query": "HQ-2017-00045-C cover stamp CONFIDENTIAL OCR", "test": "Image OCR must read CONFIDENTIAL; text layer alone does not."}
+  ]
+}
