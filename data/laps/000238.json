@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-frames-ocr",
+  "summary": "No frame OCR was done. yt-dlp reports storyboards NA for urGYMs0-UcM; video file download returned 403. No building number or timestamp was OCR'd.",
+  "searches": [
+    {"query": "urGYMs0-UcM frames OCR building number label", "outcome": "OpenCode websearch: packgoats link only; no OCR."},
+    {"query": "\"urGYMs0-UcM\" frames OCR building", "outcome": "OpenCode websearch: packgoats link only; no OCR."},
+    {"query": "urGYMs0-UcM frames building number OCR", "outcome": "OpenCode websearch: OCR guides only; no frame."},
+    {"query": "urGYMs0-UcM storyboard frames building number", "outcome": "OpenCode websearch: storyboard guides only; no frame."},
+    {"query": "python -m yt_dlp --print storyboards urGYMs0-UcM", "outcome": "Shell Python: storyboards NA; video format 18 download HTTP 403."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-frames-ocr-not-done",
+      "kind": "claim",
+      "title": "67567 frame OCR not done",
+      "date": "2026-12-31",
+      "detail": "No frame was extracted or OCR'd. yt-dlp storyboards NA; video download returned 403. No building number or timestamp was shown.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp check; frames not extracted.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp storyboards NA", "stance": "supports", "note": "Storyboards NA; video format 18 HTTP 403."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-ytdlp-240p", "question": "Download 240p format and OCR frames?", "basis": "claim-67567-frames-ocr-not-done", "query": "yt-dlp urGYMs0-UcM 240p format download", "test": "240p download must return 200; storyboard NA alone does not."}
+  ]
+}
