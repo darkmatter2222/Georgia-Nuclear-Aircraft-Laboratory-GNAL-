@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-iic-32-1970-lockheed",
+  "summary": "ORNL-IIC-32 (FY 1970, OSTI 4054165, 37 pages) grepped: Lockheed-Georgia Co., Dawsonville, GA entry 134 lists FPSS and 85Kr only, no cesium-137. Cesium-137 appears 3 times in the report, none for Lockheed-Georgia. No Lockheed-Georgia cesium-137 amount was shown.",
+  "searches": [
+    {"query": "ORNL-IIC-32 FY 1970 Lockheed-Georgia cesium-137", "outcome": "OpenCode websearch: ORNL-IIC-32 cited as FY 1970 only; no Lockheed cesium."},
+    {"query": "\"ORNL-IIC-32\" Lockheed cesium", "outcome": "OpenCode websearch: ORNL-IIC-38 (FY 1971) only; no Lockheed cesium."},
+    {"query": "site:osti.gov \"ORNL-IIC-32\"", "outcome": "OpenCode websearch: ORNL-IIC-38 only; no 32 record shown."},
+    {"query": "ORNL-IIC-32 FY 1970 cesium shipments Lockheed", "outcome": "OpenCode websearch: ORNL-IIC-32 cited in later lists only; no Lockheed cesium."},
+    {"query": "https://www.osti.gov/servlets/purl/4054165", "outcome": "Shell Python pypdf: 37 pages, entry 134 Lockheed-Georgia Dawsonville FPSS and 85Kr only, no cesium-137."}
+  ],
+  "sources": [
+    {"id": "src-ornl-iic-32", "search": 5, "title": "List of AEC Radioisotope Customers with Summary of Radioisotope Shipments, FY 1970 (ORNL-IIC-32)", "url": "https://www.osti.gov/servlets/purl/4054165", "publisher": "Oak Ridge National Laboratory", "published": "1971-01-01", "family": "ornl-iic-32", "type": "primary customer list"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-iic-32-no-lockheed-cesium",
+      "kind": "claim",
+      "title": "ORNL-IIC-32 lists no Lockheed-Georgia cesium-137",
+      "date": "1970",
+      "detail": "ORNL-IIC-32 entry 134 (Lockheed-Georgia Co., Dawsonville, GA 30534) lists FPSS and 85Kr only. No cesium-137 for Lockheed-Georgia and no amount was shown.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full 37-page PDF; OCR garbles some isotope symbols.",
+      "evidence": [
+        {"source": "src-ornl-iic-32", "locator": "p. 14, entry 134", "stance": "supports", "note": "Lockheed-Georgia, Dawsonville: FPSS, 85Kr only; no cesium-137."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-iic-38-lockheed-cesium", "question": "Does ORNL-IIC-38 (FY 1971) list Lockheed-Georgia cesium-137?", "basis": "claim-ornl-iic-32-no-lockheed-cesium", "query": "ORNL-IIC-38 FY 1971 Lockheed-Georgia Dawsonville cesium-137", "test": "IIC-38 must list Lockheed-Georgia with cesium-137 and amount; IIC-32 alone does not."}
+  ]
+}
