@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-ch2-body",
+  "summary": "No Chapter 2 body text naming cesium at GNAL was found. Searches returned only the footnotes PDF (cesium only in later chapters), Bookey and Perlego summaries and tables of contents, and secondary Dawson Forest accounts. The chapter body itself was not retrieved.",
+  "searches": [
+    {"query": "\"Atomic Adventures\" Chapter 2 Dawson Forest cesium text", "outcome": "OpenCode websearch: footnotes PDF only; cesium mentions in later chapters, none in Chapter 2 footnotes."},
+    {"query": "\"AFP-67 in the Dawson Forest\" cesium body text", "outcome": "OpenCode websearch: footnotes PDF only; no Chapter 2 body text."},
+    {"query": "Mahaffey Atomic Adventures Chapter 2 Dawson Forest cesium-137", "outcome": "OpenCode websearch: summaries and TOC only; no cesium in Chapter 2."},
+    {"query": "\"Atomic Adventures\" \"Dawson Forest\" cesium chapter", "outcome": "OpenCode websearch: Bookey summary only; Chapter 2 summary names no cesium."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ch2-body-no-cesium-found",
+      "kind": "claim",
+      "title": "Chapter 2 body cesium mention not found",
+      "date": "2017-04-07",
+      "detail": "No Chapter 2 body text naming cesium at GNAL was found. The footnotes PDF shows cesium only in later chapters; summaries and the table of contents name no cesium for Chapter 2. The chapter body itself was not inspected.",
+      "status": "tentative",
+      "rationale": "Negative search result; body text not retrieved.",
+      "evidence": [
+        {"source": "src-mahaffey-footnotes", "locator": "Chapter 2 footnotes section", "stance": "supports", "note": "Zero cesium in Chapter 2 footnotes; six cesium mentions in later chapters."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-ch2-perlego-body", "question": "Fetch the Perlego Chapter 2 body and grep for cesium?", "basis": "claim-ch2-body-no-cesium-found", "query": "Perlego Atomic Adventures Chapter 2 AFP-67 body cesium grep", "test": "Perlego body text must name cesium in Chapter 2; TOC and summaries do not."}
+  ]
+}
