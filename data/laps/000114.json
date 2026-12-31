@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-1970-cesium-shipment",
+  "summary": "No 1970 ORNL shipment list naming Lockheed-Georgia cesium-137 was found. The only shipment is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137, billed in previous fiscal year. No 1970 amount, date or customer list naming Lockheed-Georgia was shown.",
+  "searches": [
+    {"query": "ORNL 1970 \"Lockheed-Georgia\" cesium shipment", "outcome": "OpenCode websearch: ORNL-TM-2807 Oct-Nov 1969 only; no 1970."},
+    {"query": "ORNL 1970 Lockheed-Georgia cesium-137 shipment amount", "outcome": "OpenCode websearch: ORNL-TM-2807 11,500 Ci only."},
+    {"query": "\"Lockheed-Georgia Nuclear Laboratory\" cesium-137 1970 ORNL", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 1970."},
+    {"query": "ORNL Radioisotope Program 1970 shipment Lockheed cesium", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 1970 shipment list."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ornl-1970-no-lockheed-cesium",
+      "kind": "claim",
+      "title": "No 1970 ORNL Lockheed-Georgia cesium shipment",
+      "date": "2026-12-31",
+      "detail": "No 1970 ORNL shipment list naming Lockheed-Georgia and a cesium-137 amount was found. The only shipment is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci Cs-137, billed in previous fiscal year.",
+      "status": "tentative",
+      "rationale": "Negative search result; ORNL-TM-2828+ not grepped.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory; no 1970 amount."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-iic-32-1970-lockheed", "question": "Does ORNL-IIC-32 (FY 1970) list Lockheed-Georgia cesium?", "basis": "claim-ornl-1970-no-lockheed-cesium", "query": "ORNL-IIC-32 FY 1970 Lockheed-Georgia cesium-137", "test": "ORNL-IIC-32 must name Lockheed-Georgia and amount; 2807 alone does not."}
+  ]
+}
