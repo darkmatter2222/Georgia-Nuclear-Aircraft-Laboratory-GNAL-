@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-50-172-incident-grep",
+  "summary": "No ADAMS ML number naming a 1960-1962 incident under Docket 50-172 was found. Searches returned only ACRS 1964 liquid-hydrogen letters (LGD 173219, 182962) and ADAMS shell; no incident ML, date or title.",
+  "searches": [
+    {"query": "ADAMS 50-172 incident accident ML 1960 1961 1962", "outcome": "OpenCode websearch: aircraft accident pages only; no ML incident."},
+    {"query": "ADAMS 50-172 incident ML 1960", "outcome": "OpenCode websearch: aircraft accident pages only; no ML incident."},
+    {"query": "ADAMS 50-172 accident ML 1961 1962", "outcome": "OpenCode websearch: aircraft accident pages only; no ML incident."},
+    {"query": "\"50-172\" incident accident ML Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 LGD letters only; no incident ML."},
+    {"query": "adams-search.nrc.gov/results docketNumber Docket No. 50-172", "outcome": "OpenCode webfetch: ADAMS Public Search shell only; no ML list."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-adams-50-172-incident-not-found",
+      "kind": "claim",
+      "title": "No ADAMS ML incident for Docket 50-172, 1960-1962",
+      "date": "2026-12-31",
+      "detail": "No ADAMS ML number naming a 1960, 1961 or 1962 incident under Docket 50-172 was found. ACRS 1964 cites only liquid-hydrogen irradiations (LGD 173219, 182962); ADAMS docket list was not rendered.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS Public Search JS shell not rendered.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; liquid-hydrogen irradiations only, no incident."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-50-172-api", "question": "Query ADAMS API for Docket 50-172?", "basis": "claim-adams-50-172-incident-not-found", "query": "ADAMS API Docket 50-172 incident ML", "test": "API must return ML number and date; shell alone does not."}
+  ]
+}
