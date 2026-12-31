@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-viewer",
+  "summary": "The IIIF manifest for ajc:5404 gives only a 2649x2167 image and metadata (AJCN045-064f, 23 June 1960, envelope inscription 'Dawsonville reactor plant life, atomic reactor'). No landmark is named in metadata, and the image pixels were not viewed in this harness, so the landmark remains unidentified.",
+  "searches": [
+    {"query": "\"ajc:5404\" IIIF full", "outcome": "OpenCode websearch: DLG record only; manifest gives image dimensions, no landmark."},
+    {"query": "gsu_ajc_5404 IIIF landmark Dawsonville", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no landmark."},
+    {"query": "\"5404\" AJCN045 IIIF full landmark", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "ajc:5404 full/full default.jpg landmark", "outcome": "OpenCode websearch: manifest image URL only; pixels not viewed."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-landmark-still-unidentified",
+      "kind": "claim",
+      "title": "AJC 5404 landmark still unidentified",
+      "date": "1960-06-23",
+      "detail": "The IIIF manifest for ajc:5404 (AJCN045-064f, 2649x2167) names no landmark; metadata gives only the envelope inscription 'Dawsonville reactor plant life, atomic reactor'. The image pixels were not viewed, so no landmark is recorded.",
+      "status": "tentative",
+      "rationale": "Manifest metadata only; human image view not done.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-manifest", "locator": "Manifest metadata and canvas", "stance": "supports", "note": "AJCN045-064f, 2649x2167, envelope inscription; no landmark."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-human-view-2", "question": "View the full IIIF image and name the landmark?", "basis": "claim-ajc-5404-landmark-still-unidentified", "query": "ajc:5404 full image landmark human view", "test": "A human viewer must name the landmark; manifest alone does not."}
+  ]
+}
