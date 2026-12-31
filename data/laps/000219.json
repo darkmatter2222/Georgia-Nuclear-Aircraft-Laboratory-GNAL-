@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-ch2-cef-grep",
+  "summary": "No Chapter 2 body grep was done. Internet Archive djvu.txt for atomicadventures0000maha returned HTTP 401 (borrow-only); websearches returned only summaries, no CEF transfer date.",
+  "searches": [
+    {"query": "Atomic Adventures Chapter 2 CEF Georgia Tech transfer date grep", "outcome": "OpenCode websearch: Bookey summary only; no date."},
+    {"query": "\"Atomic Adventures\" Chapter 2 CEF Georgia Tech date", "outcome": "OpenCode websearch: Bookey/Perlego TOC only; no date."},
+    {"query": "archive.org atomicadventures0000maha Chapter 2 Georgia Tech", "outcome": "OpenCode websearch: IA borrow record only; no body text."},
+    {"query": "\"AFP-67 in the Dawson Forest\" CEF Georgia Tech transfer", "outcome": "OpenCode websearch: Vanguard only; no date."},
+    {"query": "https://archive.org/download/atomicadventures0000maha/atomicadventures0000maha_djvu.txt", "outcome": "Shell Python: HTTP 401 Unauthorized; body not grepped."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ch2-cef-grep-not-done",
+      "kind": "claim",
+      "title": "Chapter 2 CEF grep not done; no transfer date",
+      "date": "2026-12-31",
+      "detail": "No CEF transfer date in Atomic Adventures Chapter 2 was found. The IA full text returned HTTP 401; summaries give no date.",
+      "status": "tentative",
+      "rationale": "Negative result; Chapter 2 body text not inspected.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Mahaffey paragraph", "stance": "supports", "note": "Reactor later sent to Georgia Tech; no date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-ch2-google-books", "question": "Does Google Books preview Chapter 2 CEF text?", "basis": "claim-ch2-cef-grep-not-done", "query": "Google Books Atomic Adventures Chapter 2 CEF Georgia Tech", "test": "Preview must state a CEF transfer date; TOC does not."}
+  ]
+}
