@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-eua179-folder13",
+  "summary": "One companion item shares EUA 179, Box 10 Folder 13: 552w3r22zm-cor (dams:22991), a text/document titled 'Information about radiation experiments at Emory and the Georgia Nuclear Laboratories', dated between 1950 and 1970. No other GNAL photograph sharing the folder was found; the companion is a document, not a photograph.",
+  "searches": [
+    {"query": "\"EUA 179\" \"Box 10\" Emory Georgia Nuclear", "outcome": "OpenCode websearch: DLG records for 849t1g1kj4-cor and 552w3r22zm-cor only."},
+    {"query": "\"EUA 179\" Emory \"Folder 13\"", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "Emory EUA 179 Box 10 Folder 13 Lullwater", "outcome": "OpenCode websearch: Lullwater Preserve pages only; no folder listing."},
+    {"query": "\"552w3r22zm\" Emory Lullwater", "outcome": "OpenCode websearch: Lullwater Preserve pages only; purl fetched directly."}
+  ],
+  "sources": [
+    {"id": "src-emory-purl-552w3r22zm", "search": 1, "title": "Lullwater Radiation Center - Information about radiation experiments (Emory Digital Collections)", "url": "https://digital.library.emory.edu/purl/552w3r22zm-cor", "publisher": "Emory University Libraries", "published": "unknown", "family": "emory-digital-collections", "type": "primary archival record"}
+  ],
+  "records": [
+    {
+      "id": "claim-eua179-folder13-companion",
+      "kind": "claim",
+      "title": "552w3r22zm-cor shares EUA 179 Box 10 Folder 13",
+      "date": "unknown",
+      "detail": "The Emory purl for 552w3r22zm-cor (dams:22991) gives Call Number EUA 179, Sublocation Box 10 Folder 13, Date Created between 1950 and 1970, Format Text / Genre documents, and title 'Information about radiation experiments at Emory and the Georgia Nuclear Laboratories (Air Force Plant 67)'. It is a document, not a photograph, and is the only companion found.",
+      "status": "tentative",
+      "rationale": "Single Emory family (purl); no folder listing was inspected to prove completeness.",
+      "evidence": [
+        {"source": "src-emory-purl-552w3r22zm", "locator": "Find This Item / About This Item", "stance": "supports", "note": "dams:22991, EUA 179, Box 10 Folder 13, 1950-1970, Text/documents."},
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "849t1g1kj4-cor: dams:22907, EUA 179, Box 10 Folder 13, still image."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "eua179-folder13-complete", "question": "Does the Rose Library finding aid list every item in EUA 179 Box 10 Folder 13?", "basis": "claim-eua179-folder13-companion", "query": "Emory Rose Library EUA 179 finding aid Box 10 Folder 13", "test": "A finding aid must enumerate the folder; two purls alone do not prove completeness."}
+  ]
+}
