@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "cotter-mcginnis-1965-original",
+  "summary": "Cotter and McGinnis (1965) was identified as Health Phys. 11:1663-1673, 'Recovery of Hardwood Stands 3-5 Years Following Acute Irradiation', but no abstract or full text stating planned July 1959 irradiation was retrieved.",
+  "searches": [
+    {"query": "Cotter McGinnis 1965 Dawson Forest irradiation planned July 1959", "outcome": "OpenCode websearch: citation only; no planned statement."},
+    {"query": "Cotter McGinnis 1965 Dawson Forest irradiation", "outcome": "OpenCode websearch: citation only; no planned statement."},
+    {"query": "\"Cotter\" \"McGinnis\" 1965 Georgia Nuclear irradiation", "outcome": "OpenCode websearch: citation only; no planned statement."},
+    {"query": "Cotter McGinnis Dawson Forest July 1959 planned", "outcome": "OpenCode websearch: citation only; no planned statement."},
+    {"query": "\"Recovery of Hardwood Stands 3-5 Years Following Acute Irradiation\" abstract", "outcome": "OpenCode websearch: citation Health Phys. 11:1663-1673 only; no abstract."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cotter-1965-planned-not-found",
+      "kind": "claim",
+      "title": "Cotter and McGinnis 1965 planned statement not found",
+      "date": "1965",
+      "detail": "Cotter and McGinnis (1965) was identified as Health Phys. 11:1663-1673, 'Recovery of Hardwood Stands 3-5 Years Following Acute Irradiation', but no abstract or full text stating planned July 1959 irradiation was retrieved. PRNC 103 summary alone remains.",
+      "status": "tentative",
+      "rationale": "Negative search result; paper text not inspected.",
+      "evidence": [
+        {"source": "src-lter-prnc103", "locator": "Vegetative Sprouting, Georgia reactor paragraph", "stance": "supports", "note": "High-level operation July 1959 and August 1960 via Cotter and McGinnis 1965."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cotter-1965-abstract", "question": "Fetch the Health Phys. abstract for Cotter 1965?", "basis": "claim-cotter-1965-planned-not-found", "query": "Cotter McGinnis Health Physics 11 1663 abstract Dawson", "test": "Abstract must state planned irradiation; citation alone does not."}
+  ]
+}
