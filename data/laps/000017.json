@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "lead": "hot-cell-building-id",
+  "summary": "No building number or ID for the GNAL hot cell building was found. Five searches identified it only by function (hot cell, Radiation Effects Laboratory, NSF bunker) and by the cobalt-60 reuse from 1967. The only numbered hot-cell building found, No. 4475, is at Marshall Space Flight Center.",
+  "searches": [
+    {"query": "\"hot cell building\" \"Georgia Nuclear Laboratories\" LAC building", "outcome": "OpenCode websearch: hot-cell histories by function only; no LAC building number."},
+    {"query": "\"hot cell\" Dawsonville \"Building\" Lockheed number", "outcome": "OpenCode websearch: Building No. 4475 is MSFC; GNAL hot cell has no number."},
+    {"query": "\"hot-cell building\" \"Air Force Plant 67\" building", "outcome": "OpenCode websearch: no GNAL number; AFP 67 is the plant number."},
+    {"query": "site:osti.gov \"Georgia Nuclear Laboratories\" \"hot cell\"", "outcome": "OpenCode websearch: OSTI abstracts name hot cells by function, no numbers."},
+    {"query": "\"Radiation Effects Laboratory\" \"hot cell\" Dawsonville building", "outcome": "OpenCode websearch: Radiation Effects Laboratory listed as a work unit containing hot cells, no building number."}
+  ],
+  "sources": [
+    {"id": "src-black-vault-gnl-proposal", "search": 2, "title": "Lockheed Nuclear Products proposal, Georgia Nuclear Laboratories (DOE HQ-2017-00045)", "url": "https://documents.theblackvault.com/documents/doe/HQ-2017-00045-CResponsiveDocument.pdf", "publisher": "The Black Vault (DOE FOIA)", "published": "1959-06-19", "family": "black-vault-gnl-1959", "type": "primary Lockheed proposal"}
+  ],
+  "records": [
+    {
+      "id": "claim-hot-cell-id-not-found",
+      "kind": "claim",
+      "title": "No building number or ID for the GNAL hot cell building",
+      "date": "2026-12-30",
+      "detail": "In five searches, no dated primary inventory or plan assigned a number or ID to the GNAL hot cell building. Sources identify it as the hot cell / hot cells within the Radiation Effects Laboratory, or as a concrete bunker in the Nuclear Support Facility.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-black-vault-gnl-proposal", "locator": "Laboratory facilities section", "stance": "supports", "note": "Radiation Effects Laboratory composed of work units including hot-cell mock-up, hot cells and warm laboratories; no building number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "hot-cell-id-lac147", "question": "Does LAC-147 number the hot cell building?", "basis": "claim-hot-cell-id-not-found", "query": "\"LAC-147\" \"hot cell\" building number", "test": "The LAC-147 full text must assign a number; the abstract alone does not."},
+    {"id": "hot-cell-id-nrc-r86", "question": "Does NRC License R-86 number the hot cell building?", "basis": "claim-hot-cell-id-not-found", "query": "\"R-86\" Radiation Effects Reactor hot cell building", "test": "Technical specifications must assign a number; Appendix A headings alone do not."},
+    {"id": "hot-cell-id-1959-film", "question": "Does NARA film 67567 label the hot cell building with a number?", "basis": "claim-hot-cell-id-not-found", "query": "\"67567\" Georgia Nuclear Laboratory hot cell building", "test": "A film timestamp must show a numbered label; a summary alone does not."}
+  ]
+}
