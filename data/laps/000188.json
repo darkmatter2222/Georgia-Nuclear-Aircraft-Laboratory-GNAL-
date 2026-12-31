@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-4219253-request-submit",
+  "summary": "No OSTI paper/microfiche request for 4219253 was submitted and no full text was returned. The OSTI biblio page (31 Oct 1960, LAC-147) states OSTI does not have a digital full text copy available and links only to generic document availability, WorldCat and Google Scholar. The API record has no availability field and only a citation link. Per the trust boundary, no form was submitted.",
+  "searches": [
+    {"query": "OSTI request 4219253 paper microfiche submit", "outcome": "OpenCode websearch: OSTI FAQ availability only; paper/microfiche archive, contact OSTI."},
+    {"query": "\"4219253\" OSTI request paper microfiche order", "outcome": "OpenCode websearch: OSTI FAQs only; no order form for 4219253."},
+    {"query": "OSTI 4219253 LAC-147 \"Request\" full text", "outcome": "OpenCode websearch: OSTI API docs only; no request result."},
+    {"query": "site:osti.gov/biblio/4219253 request", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://www.osti.gov/biblio/4219253", "outcome": "OpenCode webfetch: no digital full text copy; generic availability/WorldCat/Scholar links only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-osti-4219253-no-request-submitted",
+      "kind": "claim",
+      "title": "No OSTI request submitted for 4219253",
+      "date": "2026-12-31",
+      "detail": "No OSTI paper/microfiche request for OSTI 4219253 (LAC-147) was submitted and no full text was returned. The biblio page states OSTI does not have a digital full text copy available; the API record has no availability field.",
+      "status": "tentative",
+      "rationale": "Negative result; request requires submitting a form, excluded by the trust boundary.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Availability notice under abstract", "stance": "supports", "note": "OSTI does not have a digital full text copy available; links to availability, WorldCat, Google Scholar only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-4219253-worldcat-holding", "question": "Does WorldCat list a holding for LAC-147?", "basis": "claim-osti-4219253-no-request-submitted", "query": "WorldCat RADIATION EFFECTS REACTOR SAFEGUARDS LAC-147 holding", "test": "WorldCat must name a holding library; OSTI link alone does not."}
+  ]
+}
