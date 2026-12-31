@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-570-operator-mirror",
+  "summary": "A mirror names 570 operator: Reactor Atlas (IAEA RRDB data, updated 10 Nov 2026) lists Operator: Georgia Nuclear Aircraft Laboratory, 80 W, Dawsonville. RRDB list endpoint itself has no operator field.",
+  "searches": [
+    {"query": "Lockheed Critical Experiment Reactor operator GNAL mirror", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL; 80 W."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" operator", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL."},
+    {"query": "US0179 operator Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL."},
+    {"query": "RRDB 570 operator mirror US0179", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-570-operator-gnal-mirror",
+      "kind": "claim",
+      "title": "Mirror names 570 operator GNAL",
+      "date": "2026-11-10",
+      "detail": "Reactor Atlas (data: IAEA RRDB) lists Operator: Georgia Nuclear Aircraft Laboratory for Lockheed Critical Experiment Reactor, 80 W, Dawsonville, first critical 1958.",
+      "status": "tentative",
+      "rationale": "Mirror of RRDB; RRDB list endpoint has no operator field.",
+      "evidence": [
+        {"source": "src-reactoratlas-cer", "locator": "Operator field", "stance": "supports", "note": "Operator Georgia Nuclear Aircraft Laboratory; 80 W; Data: IAEA RRDB."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-operator-lockheed", "question": "Does a source name Lockheed as operator?", "basis": "claim-570-operator-gnal-mirror", "query": "Lockheed Critical Experiment Reactor operator Lockheed Aircraft", "test": "Source must name Lockheed operator; GNAL alone does not."}
+  ]
+}
