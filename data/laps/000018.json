@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "lead": "cooling-off-drum-date",
+  "summary": "No dated primary record was found for the cooling-off cobalt-60 drum leak. The only account, Facing South (1979), explicitly states the date and details are uncertain and offers two theories: rusted drums spreading waste by groundwater, or tornado-velocity winds cracking drums. A 2026 synthesis repeats that the date and cause are uncertain.",
+  "searches": [
+    {"query": "\"cooling-off\" Dawsonville drums cobalt-60 date", "outcome": "OpenCode websearch: Facing South 1979 and Unread Signal 2026 only; no date or primary record."},
+    {"query": "\"cooling-off area\" Dawson Forest \"55-gallon\" cobalt", "outcome": "OpenCode websearch: Facing South 1979 only for the 55-gallon drums."},
+    {"query": "\"cooling-off spot\" Georgia Nuclear Laboratory drums tornado", "outcome": "OpenCode websearch: Facing South 1979 only; tornado theory is stated as a claim, not a dated event."},
+    {"query": "\"cooling-off area\" GNAL 8760 drums", "outcome": "OpenCode websearch: 1976 survey figure only; no drum date."},
+    {"query": "\"Georgia Nuclear Laboratory\" drums Barnwell cobalt-60", "outcome": "OpenCode websearch: Facing South 1979 only; shipment to Barnwell is stated without a date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-drum-leak-date-unknown",
+      "kind": "claim",
+      "title": "Cooling-off drum leak date and cause remain unknown",
+      "date": "unknown",
+      "detail": "The 1979 account states the date and details of the second radioactive-material accident are uncertain. Theories given are rusted 55-gallon drums spreading cobalt-60 waste by groundwater, or tornado-velocity winds throwing drums around and cracking a few. No dated primary record was found.",
+      "status": "tentative",
+      "rationale": "Single 1979 family, explicitly uncertain; the 2026 synthesis repeats the uncertainty.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Date and details uncertain; 55-gallon drums leaked cobalt-60 waste; rust and tornado theories."},
+        {"source": "src-unread-signal-hot-cell", "locator": "The 1967 Hot Cell Accident and Cobalt-60", "stance": "supports", "note": "The date and cause of the drum leak at the cooling-off area are uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "drum-leak-phillips-1976", "question": "Does the Phillips 1976 report date the drum leak or name its cause?", "basis": "claim-drum-leak-date-unknown", "query": "\"Phillips\" 1976 Dawson Forest drum cobalt-60", "test": "The original Phillips report must give a date and cause; Facing South alone does not."},
+    {"id": "drum-leak-1972-clearance", "question": "Did the 1972 state clearance mention the drum leak?", "basis": "claim-drum-leak-date-unknown", "query": "\"Georgia Nuclear Laboratory\" 1972 drum cobalt-60 clearance", "test": "A 1972 record must name the drums; a 1979 recollection alone leaves the date unknown."},
+    {"id": "drum-leak-tornado-date", "question": "Is there a tornado date for the cooling-off area in state records?", "basis": "claim-drum-leak-date-unknown", "query": "Dawson Forest cooling-off tornado drum state radiation report", "test": "A state report must date the tornado; 'believed to be due to a tornado' alone is not a date."}
+  ]
+}
