@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-appendix-a-adams-query",
+  "summary": "APS POST /api/search for Docket 05000172 + Appendix A returned 27 records, all FOIA App A lists and license amendments; no technical specifications Appendix A or dated site plan. LicenseNumber filter R-086/R-86 returned 0.",
+  "searches": [
+    {"query": "ADAMS Public Search license R-86 Appendix A", "outcome": "OpenCode websearch: APS guides only; no R-86 Appendix A ML."},
+    {"query": "adams-search.nrc.gov \"R-086\" \"Appendix A\"", "outcome": "OpenCode websearch: APS adv-search shell only."},
+    {"query": "ADAMS \"License R-86\" \"Appendix A\" ML", "outcome": "OpenCode websearch: APS guides only; no ML."},
+    {"query": "site:adams-search.nrc.gov R-86 Appendix A Radiation Effects", "outcome": "OpenCode websearch: APS homepage only."},
+    {"query": "https://adams-search.nrc.gov/api/search", "outcome": "Shell Python POST: Docket 05000172 + Appendix A count 27, all FOIA App A/amendments; LicenseNumber R-086/R-86 count 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-appendix-a-no-tech-specs",
+      "kind": "claim",
+      "title": "APS Appendix A query shows no R-86 tech specs",
+      "date": "2026-12-31",
+      "detail": "APS POST /api/search for Docket 05000172 + Appendix A returned 27 records (FOIA App A lists, license amendments), no technical specifications Appendix A or dated site plan. LicenseNumber R-086/R-86 returned 0.",
+      "status": "tentative",
+      "rationale": "Direct APS API query; Appendix A tech specs may be filed under another docket.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; no site plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aps-appendix-a-content-search", "question": "Search APS content for Appendix A hot cell in 05000172?", "basis": "claim-aps-appendix-a-no-tech-specs", "query": "APS API content search Appendix A hot cell 05000172", "test": "Content search must return an Appendix A hot cell ML; title search does not."}
+  ]
+}
