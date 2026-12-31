@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiamaps-account-track",
+  "summary": "No logged-in RadiaMaps track list naming Dawson Forest was found. The login page shows only the public shell (Hex ID blank, data current 2 June 2025); no credentials were available and no form was submitted.",
+  "searches": [
+    {"query": "RadiaMaps account Dawson Forest track date logged in", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."},
+    {"query": "\"RadiaMaps\" Dawson Forest track date", "outcome": "OpenCode websearch: RadiaMaps homepage only; no track."},
+    {"query": "RadiaMaps Dawson Forest track RadiaCode date", "outcome": "OpenCode websearch: RadiaMaps homepage only; no track."},
+    {"query": "site:radiamaps.com Dawson Forest track", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."},
+    {"query": "https://radiamaps.com/login", "outcome": "OpenCode webfetch: login shell only; Hex ID blank, data current 2 June 2025; no credentials."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-account-no-dawson-track",
+      "kind": "claim",
+      "title": "No logged-in RadiaMaps Dawson Forest track",
+      "date": "2026-12-31",
+      "detail": "No logged-in RadiaMaps track list naming Dawson Forest and a date was found. The login page shows only the public shell; no credentials were available.",
+      "status": "tentative",
+      "rationale": "Negative result; login requires credentials, excluded by trust boundary.",
+      "evidence": [
+        {"source": "src-radiamaps", "locator": "Homepage / Hexagon Details", "stance": "supports", "note": "Hex ID blank; data current as of 2 June 2025; no Dawson Forest track."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-api-hexagon", "question": "Does a RadiaMaps API give a Dawson Forest hexagon?", "basis": "claim-radiamaps-account-no-dawson-track", "query": "RadiaMaps API hexagon Dawson Forest dose", "test": "API must give H3 cell and dose; homepage alone does not."}
+  ]
+}
