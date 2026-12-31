@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-appendix-a-hot-cell-ml",
+  "summary": "No ML number assigning an R-86 Appendix A hot cell building number was found. ML20127F049 (Insp Rept 50-172/71-02) and Title List 6505200080 (1984 FOIA, 1967 hot-cell accident, App A documents) name R-86/50-172 but no Appendix A hot cell number.",
+  "searches": [
+    {"query": "ML R-86 Appendix A hot cell building number Lockheed", "outcome": "OpenCode websearch: ML20127F049 Insp Rept 50-172/71-02 only; no Appendix A number."},
+    {"query": "\"ML\" \"R-86\" \"Appendix A\" hot cell", "outcome": "OpenCode websearch: R-103/R-125 Appendix A only; no R-86 hot cell."},
+    {"query": "ML R-86 hot cell building number Radiation Effects Reactor", "outcome": "OpenCode websearch: Title List 6505200080 (1984 FOIA, 1967 hot cell) only; no number."},
+    {"query": "site:nrc.gov/docs/ML R-86 Appendix A hot cell Lockheed", "outcome": "OpenCode websearch: no results."}
+  ],
+  "sources": [
+    {"id": "src-ml20127f049", "search": 1, "title": "Forwards Insp Rept 50-172/71-02 on 710714", "url": "https://www.nrc.gov/docs/ML2012/ML20127F049.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "unknown", "family": "ml20127f049", "type": "primary NRC ML record"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml-r86-appendix-a-no-hot-cell-number",
+      "kind": "claim",
+      "title": "No ML Appendix A hot cell number for R-86",
+      "date": "2026-12-31",
+      "detail": "No ML record assigning an R-86 Appendix A hot cell building number was found. ML20127F049 and Title List 6505200080 name R-86/50-172 and the 1967 hot cell but no number.",
+      "status": "tentative",
+      "rationale": "Negative search result; R-86 Appendix A not retrieved.",
+      "evidence": [
+        {"source": "src-ml20127f049", "locator": "Insp Rept 50-172/71-02", "stance": "supports", "note": "License R-86; no Appendix A hot cell number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ml6505200080-app-a", "question": "Does Title List 6505200080 App A list a hot cell document?", "basis": "claim-ml-r86-appendix-a-no-hot-cell-number", "query": "6505200080 App A 1967 hot cell Georgia Nuclear documents", "test": "App A must list a hot cell document and number; title alone does not."}
+  ]
+}
