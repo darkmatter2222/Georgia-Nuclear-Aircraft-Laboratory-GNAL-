@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "clearance-1972-original",
+  "summary": "No original 1972 state clearance report naming the drums was found. Searches returned only Facing South 1991 (22 June 1972 fit-for-any-use ruling) and Unread Signal 2026 walk-over criteria; no report text grepped for drum.",
+  "searches": [
+    {"query": "1972 Georgia state health department Dawson Forest clearance report drum", "outcome": "OpenCode websearch: Facing South only; no original report text."},
+    {"query": "1972 Georgia state health department Dawson Forest clearance report", "outcome": "OpenCode websearch: Facing South only; no original report."},
+    {"query": "\"1972\" Georgia health department Dawson Forest clearance drum cobalt", "outcome": "OpenCode websearch: Facing South only; no drum in 1972 report."},
+    {"query": "Georgia state health department 1972 Dawson Forest report drum leak", "outcome": "OpenCode websearch: Facing South only; drum leak dated only as uncertain."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-clearance-1972-original-not-found",
+      "kind": "claim",
+      "title": "Original 1972 clearance report not retrieved",
+      "date": "2026-12-31",
+      "detail": "No original 1972 state clearance report grepped for drum was found. The 22 June 1972 fit-for-any-use ruling appears only via Facing South 1991 paraphrase; no report text naming 55-gallon drums was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; original report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "22 June 1972 ruling paragraph", "stance": "supports", "note": "State health department ruled Dawson Forest fit for any use; no drum mention."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "clearance-1972-dlg", "question": "Does DLG hold the 1972 clearance report?", "basis": "claim-clearance-1972-original-not-found", "query": "DLG 1972 Georgia health department Dawson Forest clearance drum", "test": "DLG record must give report text naming drums; paraphrase does not."}
+  ]
+}
