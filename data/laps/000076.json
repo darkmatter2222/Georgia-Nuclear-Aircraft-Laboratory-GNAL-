@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiaverse-hexagon-api",
+  "summary": "No Radiaverse hexagon API endpoint or H3 cell value for 34.3507, -84.1424 was found. The radiaverse-explore skill gives no API URL; hexagon data is read only via WebMCP get_dose_rate_at in a browser, and the map page is WebGL with no text H3 ID, median or date. No Dawson Forest hexagon/track was returned.",
+  "searches": [
+    {"query": "Radiaverse API hexagon dose rate point", "outcome": "OpenCode websearch: Radiaverse map and skill only; no API endpoint."},
+    {"query": "Radiaverse hexagon API 34.3507 -84.1424", "outcome": "OpenCode websearch: Radiaverse map only; no H3 cell value."},
+    {"query": "radiaverse.com hexagon dose rate Dawson Forest", "outcome": "OpenCode websearch: Radiaverse map only; no Dawson Forest hexagon."},
+    {"query": "Radiaverse H3 cell dose rate API endpoint", "outcome": "OpenCode websearch: skill gives WebMCP get_dose_rate_at only; no API endpoint."}
+  ],
+  "sources": [
+    {"id": "src-radiaverse-skill", "search": 1, "title": "Explore Radiaverse (agent skill)", "url": "https://radiaverse.com/.well-known/agent-skills/radiaverse-explore/SKILL.md", "publisher": "Radiaverse", "published": "unknown", "family": "radiaverse", "type": "primary service documentation"}
+  ],
+  "records": [
+    {
+      "id": "claim-radiaverse-hexagon-api-not-found",
+      "kind": "claim",
+      "title": "No Radiaverse hexagon API/H3 value for Dawson Forest point",
+      "date": "2026-12-31",
+      "detail": "No H3 cell ID, median dose rate or date for 34.3507, -84.1424 was returned. The hexagon layer is described as median dose rate per H3 cell, but the skill exposes it only via WebMCP get_dose_rate_at in a browser; no REST API endpoint was found.",
+      "status": "tentative",
+      "rationale": "Skill and map page inspected; WebMCP browser tool not run.",
+      "evidence": [
+        {"source": "src-radiaverse-skill", "locator": "Hexagon layer / WebMCP tools", "stance": "supports", "note": "Hexagon = median dose rate per H3 cell; get_dose_rate_at via WebMCP only, no API URL."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-webmcp-point", "question": "Run WebMCP get_dose_rate_at at 34.3507, -84.1424?", "basis": "claim-radiaverse-hexagon-api-not-found", "query": "Radiaverse get_dose_rate_at 34.3507 -84.1424", "test": "WebMCP must return an H3 median and date; skill text alone does not."}
+  ]
+}
