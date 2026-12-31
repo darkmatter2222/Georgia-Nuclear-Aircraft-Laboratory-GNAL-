@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "lead": "cesium-137-dawson-section-i",
+  "summary": "Section I of the Georgia DNR 2000-2002 report mentions Cs-137 only as fallout-related: as a table column in soil, vegetation and water samples, and as the only man-made activity (other than fallout-related Cs-137) detectable outside the hot cell building. No GNAL cesium production, source or elevated Cs-137 is stated; the site-related nuclides named are Co-60 and Eu-152.",
+  "searches": [
+    {"query": "\"Dawson Forest\" \"Cs-137\" GNAL soil", "outcome": "OpenCode websearch: no Dawson Forest Cs-137 production result; only general histories."},
+    {"query": "\"Dawson Forest\" Cs-137 fallout GNAL 2000", "outcome": "OpenCode websearch: no GNAL Cs-137 result."},
+    {"query": "Georgia DNR Section I Dawson Forest Cs-137 fallout-related", "outcome": "OpenCode websearch: 1997-1999 report tables show Cs-137 <5 pCi/L in Dawson Forest river water; 2000-2002 Section I was grepped directly."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-cs137-fallout-only",
+      "kind": "claim",
+      "title": "Section I Cs-137 is fallout-related only",
+      "date": "2004-03",
+      "detail": "In Section I (Dawson Forest, 2000-2002), Cs-137 appears only as a table column in soil, vegetation and surface-water samples and in the statement that no man-made activity (other than fallout-related Cs-137) is detectable outside the hot cell building. No elevated, site-related or production Cs-137 is stated; Co-60 and Eu-152 are the site-related nuclides.",
+      "status": "tentative",
+      "rationale": "Single primary state report, grepped in full text; OCR tables may drop values, so a printed copy would confirm the column values.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Section I, Tables I-2 to I-4 and text", "stance": "supports", "note": "Cs-137 appears as a column; text states only fallout-related Cs-137 detectable outside the hot cell building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "section-i-cs137-values", "question": "What were the Section I Cs-137 column values in pCi/Kg and pCi/L?", "basis": "claim-section-i-cs137-fallout-only", "query": "\"Table I-2\" Dawson Forest Cs-137 Co-60 Eu-152", "test": "The printed tables must give values; OCR may drop them."},
+    {"id": "section-i-co60-eu152", "question": "Were Co-60 and Eu-152 in Section I attributed to GNAL or to fallout?", "basis": "claim-section-i-cs137-fallout-only", "query": "\"Eu-152\" Dawson Forest neutron activation GNAL", "test": "The report must attribute Co-60/Eu-152 to GNAL neutron activation; Cs-137 fallout alone does not reopen cesium production."}
+  ]
+}
