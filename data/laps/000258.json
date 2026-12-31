@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-4219253-worldcat-holding",
+  "summary": "No WorldCat holding library was named for LAC-147. The OSTI 4219253 page links only to a WorldCat title search (ti:RADIATION EFFECTS REACTOR SAFEGUARDS). The WorldCat search shell returns 200 but embeds no results; its /api/search returns 403 Turnstile-required (after 429 rate limiting), and websearch finds no WorldCat title page for the report.",
+  "searches": [
+    {"query": "WorldCat RADIATION EFFECTS REACTOR SAFEGUARDS LAC-147 holding", "outcome": "OpenCode websearch: OSTI biblio only; no WorldCat title page or holding library."},
+    {"query": "site:search.worldcat.org \"LAC-147\"", "outcome": "OpenCode websearch: no LAC-147 WorldCat record."},
+    {"query": "WorldCat \"Radiation effects reactor safeguards\" Lockheed", "outcome": "OpenCode websearch: OSTI biblio and a 1958 Lockheed list only; no WorldCat holding."},
+    {"query": "https://www.osti.gov/biblio/4219253 WorldCat link ti RADIATION EFFECTS", "outcome": "OpenCode webfetch: WorldCat link is http://www.worldcat.org/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS&fq=mt%3Adeg only; no holding named on OSTI page."},
+    {"query": "https://search.worldcat.org/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS", "outcome": "Shell Python: 200, 263,471 bytes; __NEXT_DATA__ has no result entries (client-side load)."},
+    {"query": "https://search.worldcat.org/api/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS&limit=10&offset=1&orderBy=mostWidelyHeld", "outcome": "Shell Python: 429 rate-limited, then 403 Turnstile-required (site_key 0x4AAAAAACjYQdVfkXLPY8wE); no result JSON."}
+  ],
+  "sources": [
+    {"id": "src-worldcat-search-lac147", "search": 5, "title": "WorldCat search: RADIATION EFFECTS REACTOR SAFEGUARDS", "url": "https://search.worldcat.org/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS", "publisher": "OCLC WorldCat", "published": "unknown", "family": "worldcat", "type": "primary catalogue search"}
+  ],
+  "records": [
+    {
+      "id": "claim-worldcat-no-lac147-holding",
+      "kind": "claim",
+      "title": "WorldCat names no holding library for LAC-147",
+      "date": "2026-12-31",
+      "detail": "OSTI 4219253 links to a WorldCat title search only. The WorldCat search shell (200) embeds no results and /api/search returns 403 Turnstile-required; no WorldCat title page or holding library for RADIATION EFFECTS REACTOR SAFEGUARDS (LAC-147) was found.",
+      "status": "tentative",
+      "rationale": "Direct OSTI and WorldCat fetches; API result requires Turnstile verification, so a holding behind the API cannot be excluded.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Availability alert, WorldCat link", "stance": "supports", "note": "WorldCat link is a title search only; no holding named."},
+        {"source": "src-worldcat-search-lac147", "locator": "__NEXT_DATA__ and /api/search", "stance": "supports", "note": "Shell 200 with no embedded results; /api/search 403 Turnstile-required."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-osti-4219253-no-request-submitted"}]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-api-turnstile-lac147", "question": "Does /api/search return a result after Turnstile?", "basis": "claim-worldcat-no-lac147-holding", "query": "WorldCat API search ti RADIATION EFFECTS REACTOR SAFEGUARDS Turnstile resultCount", "test": "API JSON must give resultCount and a holding library; 403 alone does not."},
+    {"id": "oclc-sru-lac147", "question": "Does OCLC SRU list a LAC-147 record?", "basis": "claim-worldcat-no-lac147-holding", "query": "OCLC SRU bath.title Radiation effects reactor safeguards LAC-147", "test": "SRU must return numberOfRecords > 0 and a holding; WorldCat shell alone does not."},
+    {"id": "worldcat-lac147-identifier", "question": "Does WorldCat index LAC-147 by report number?", "basis": "claim-worldcat-no-lac147-holding", "query": "WorldCat LAC-147 report number 4219253", "test": "WorldCat must return a record with LAC-147; title search alone does not."}
+  ]
+}
