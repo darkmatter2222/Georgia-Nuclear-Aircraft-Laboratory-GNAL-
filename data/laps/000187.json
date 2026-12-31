@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-original-recipient-nrdc",
+  "summary": "No original Phillips 1976 report naming the Natural Resources Defense Council as recipient was found. Searches returned only generic NRDC history and an unrelated Robert V. Phillips 1976 water-supply paper; the only Dawson Forest link remains Facing South (1991), which says an NRDC representative asked questions in 1976 and the EPD survey followed, not that the report was sent to NRDC.",
+  "searches": [
+    {"query": "Phillips report 1976 recipient Natural Resources Defense Council", "outcome": "OpenCode websearch: generic NRDC history only; no Phillips report."},
+    {"query": "\"Phillips\" 1976 \"Natural Resources Defense Council\" Dawson Forest report recipient", "outcome": "OpenCode websearch: no Dawson Forest Phillips/NRDC recipient statement."},
+    {"query": "\"T. Roland Phillips\" report NRDC Dawson", "outcome": "OpenCode websearch: no T. Roland Phillips/NRDC record."},
+    {"query": "Phillips 1976 Dawson Forest survey \"Natural Resources Defense Council\" sent", "outcome": "OpenCode websearch: Dawson Forest Wikipedia only; no sent-to-NRDC statement."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-original-nrdc-not-found",
+      "kind": "claim",
+      "title": "Original Phillips report does not name NRDC recipient",
+      "date": "2026-12-31",
+      "detail": "No original Phillips 1976 report naming the Natural Resources Defense Council as recipient was found. Facing South (1991) says an NRDC representative asked questions in 1976 and the EPD survey followed, but does not state the report was sent to NRDC.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "NRDC representative asked questions in 1976; EPD survey followed; no NRDC recipient named."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-original-nrdc-yale", "question": "Does the Yale NRDC container list name a Phillips/Dawson report?", "basis": "claim-phillips-original-nrdc-not-found", "query": "Yale NRDC records container list Phillips Dawson Forest 1976", "test": "Container list must name Phillips or Dawson; scope note alone does not."}
+  ]
+}
