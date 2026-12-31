@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "incident-1959-1960-planned",
+  "summary": "No contemporaneous report stating the June/July 1959 and August 1960 forest irradiations were planned was found. A 1965-cited study (Cotter and McGinnis, via Jordan PRNC 103) gives high-level operation in July 1959 and August 1960, intermittent for 2 years; a 2010 blog gives June 1959 and August 1960, weeks at a time. The June versus July 1959 month conflicts.",
+  "searches": [
+    {"query": "Dawson Forest reactor forest irradiation June 1959 August 1960 planned", "outcome": "OpenCode websearch: PRNC 103 July 1959/August 1960 high-level operation; blog June 1959/August 1960."},
+    {"query": "Dawson Forest June 1959 forest irradiation reactor", "outcome": "OpenCode websearch: blog only for June 1959; PRNC 103 says July 1959."},
+    {"query": "Dawson Forest August 1960 forest irradiation reactor", "outcome": "OpenCode websearch: PRNC 103 and blog agree August 1960; no contemporaneous report."},
+    {"query": "Georgia Nuclear Laboratory forest irradiation 1959 1960 experiment", "outcome": "OpenCode websearch: Facing South and blog only; no planned-experiment report."}
+  ],
+  "sources": [
+    {"id": "src-lter-prnc103", "search": 1, "title": "PRNC 103 - Vegetative Sprouting Following Irradiation (Jordan)", "url": "https://desadmin.lter.network/sites/default/files/publications/PRNC103text.pdf", "publisher": "LTER Network", "published": "unknown", "family": "lter-prnc103", "type": "secondary ecological report"},
+    {"id": "src-ng-mountain-ramblings", "search": 1, "title": "Dawson Forest Wildlife Management Area", "url": "https://northgeorgiamountainramblings.wordpress.com/tag/dawson-forest-wildlife-management-area", "publisher": "North Georgia Mountain Ramblings", "published": "unknown", "family": "ng-mountain-ramblings", "type": "secondary blog"}
+  ],
+  "records": [
+    {
+      "id": "claim-forest-irradiation-planned-not-proved",
+      "kind": "claim",
+      "title": "1959-1960 forest irradiations not shown planned by contemporaneous report",
+      "date": "1960-08",
+      "detail": "No contemporaneous report stating the 1959 and 1960 forest irradiations were planned experiments was found. PRNC 103 (citing Cotter and McGinnis 1965) gives high-level operation in July 1959 and August 1960, intermittent for 2 years; the blog gives June 1959 and August 1960, weeks at a time. The June versus July 1959 month is unresolved.",
+      "status": "tentative",
+      "rationale": "Secondary sources only; contemporaneous Lockheed/AEC report not inspected.",
+      "evidence": [
+        {"source": "src-lter-prnc103", "locator": "Vegetative Sprouting, Georgia reactor paragraph", "stance": "supports", "note": "High-level operation July 1959 and August 1960, intermittent for 2 years."},
+        {"source": "src-ng-mountain-ramblings", "locator": "June 1959 and August 1960 paragraph", "stance": "supports", "note": "June 1959 and August 1960, lethal doses for weeks at a time."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cotter-mcginnis-1965-original", "question": "Does Cotter and McGinnis (1965) state the irradiations were planned?", "basis": "claim-forest-irradiation-planned-not-proved", "query": "Cotter McGinnis 1965 Dawson Forest irradiation planned July 1959", "test": "The 1965 paper must state planned irradiation; PRNC summary alone does not."}
+  ]
+}
