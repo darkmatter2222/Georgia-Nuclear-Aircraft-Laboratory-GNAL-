@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "mrem-year-conversion",
+  "summary": "No method note was found. The 1976 annual figures (850, 2,278, 8,760 mrem/year) are exactly hourly readings multiplied by 8,760 hours (0.097, 0.26 and 1.0 mrem/h respectively), but the 1979 hourly spots of 50 and 100 mrem/h would be 438,000 and 876,000 mrem/year, so the two sets are separate measurements, not conversions of one another.",
+  "searches": [
+    {"query": "\"8,760 millirems\" Dawson Forest conversion hourly", "outcome": "OpenCode websearch: Facing South 1991 annual figures only; no method note."},
+    {"query": "\"8,760\" \"millirems per year\" Dawson", "outcome": "OpenCode websearch: Facing South 1991 only."},
+    {"query": "Dawson Forest 1976 \"50 millirems an hour\" \"100 millirems\"", "outcome": "OpenCode websearch: Facing South 1979 hourly spots only; no conversion stated."},
+    {"query": "Phillips 1976 Dawson Forest mrem per hour annual conversion", "outcome": "OpenCode websearch: no method note found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mrem-year-method-not-found",
+      "kind": "claim",
+      "title": "No method note for the 1976 mrem/year conversion",
+      "date": "2026-12-31",
+      "detail": "The 1976 annual figures (850, 2,278, 8,760 mrem/year) divide by 8,760 hours to 0.097, 0.26 and 1.0 mrem/h, but no Phillips report or method note stating the occupancy or integration assumption was found. The 1979 hourly spots (50 and 100 mrem/h) are separate measurements, not conversions of the annual figures.",
+      "status": "tentative",
+      "rationale": "Arithmetic check only; the original Phillips report was not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Annual figures 850, 2,278 and 8,760 mrem/year; no method note."},
+        {"source": "src-facing-south-leavings", "locator": "1976 investigation paragraph", "stance": "supports", "note": "Cooling-off spots rated at 50 and 100 mrem per hour."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "mrem-year-phillips-report", "question": "Does the Phillips report state the occupancy assumption?", "basis": "claim-mrem-year-method-not-found", "query": "\"Phillips\" 1976 Dawson Forest mrem year occupancy", "test": "The original report must state the assumption; arithmetic alone does not."}
+  ]
+}
