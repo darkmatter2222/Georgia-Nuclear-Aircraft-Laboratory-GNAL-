@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "rg326-catalog-gnal-search",
+  "summary": "Catalog proxy v3 recordGroupNumber=326 + q=Georgia Nuclear returns 1 hit: Official Files (NAID 734531, series, RG 326), no GNAL title or scope. No GNAL series was named.",
+  "searches": [
+    {"query": "catalog.archives.gov recordGroupNumber 326 Georgia Nuclear", "outcome": "OpenCode websearch: RG 326 discovery page only; no GNAL series."},
+    {"query": "catalog.archives.gov \"Georgia Nuclear\" 326", "outcome": "OpenCode websearch: provider error."},
+    {"query": "catalog.archives.gov RG 326 Georgia Nuclear Aircraft", "outcome": "OpenCode websearch: provider error."},
+    {"query": "site:catalog.archives.gov Georgia Nuclear 326", "outcome": "OpenCode websearch: provider error."},
+    {"query": "https://catalog.archives.gov/proxy/v3/records/search?recordGroupNumber=326&q=Georgia+Nuclear", "outcome": "Shell Python: total 1, Official Files NAID 734531, no GNAL scope."}
+  ],
+  "sources": [
+    {"id": "src-nara-734531", "search": 5, "title": "NARA Catalog proxy v3 record 734531, Official Files", "url": "https://catalog.archives.gov/proxy/v3/records/search?recordGroupNumber=326&q=Georgia+Nuclear", "publisher": "National Archives", "published": "2026-12-31", "family": "nara-rg326", "type": "primary catalog API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-rg326-catalog-no-gnal-series",
+      "kind": "claim",
+      "title": "Catalog RG 326 Georgia Nuclear hit names no GNAL series",
+      "date": "2026-12-31",
+      "detail": "Proxy v3 recordGroupNumber=326 + Georgia Nuclear returns 1 hit, Official Files (NAID 734531), with no GNAL title or scope. No GNAL series was named.",
+      "status": "tentative",
+      "rationale": "Direct proxy v3 JSON; catalog q may match metadata not scope text.",
+      "evidence": [
+        {"source": "src-nara-734531", "locator": "record title / ancestors", "stance": "supports", "note": "Official Files, RG 326, no GNAL scope."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg326-catalog-dawsonville", "question": "Does RG 326 Dawsonville search hit GNAL?", "basis": "claim-rg326-catalog-no-gnal-series", "query": "catalog.archives.gov proxy v3 recordGroupNumber 326 Dawsonville", "test": "Catalog hit must name GNAL; Official Files alone does not."}
+  ]
+}
