@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-30",
+  "lead": "aec-1967-receipt",
+  "summary": "No dated AEC or Lockheed document naming a recipient, date or report number for the 1967 hot-cell accident was found. The only statement inspected is Facing South (1979): after decontamination Lockheed reported to the AEC that the accident had been corrected. The claim-lockheed-reported-aec-1967 record therefore remains tentative, and the concrete air duct found still contaminated in 1972 shows the correction claim was incomplete.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratories\" AEC 1967 Lockheed reported corrected", "outcome": "OpenCode websearch: Facing South 1979 only; no dated AEC or Lockheed document."},
+    {"query": "\"reported to the AEC\" \"Georgia Nuclear\" 1967", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "Lockheed AEC letter 1967 hot cell Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: no letter; AEC Major Activities 1967-1968 mention cobalt-60 generally, not GNAL."},
+    {"query": "\"Georgia Nuclear Laboratories\" 1967 \"AEC\" cobalt", "outcome": "OpenCode websearch: Facing South 1979 and OSTI AEC annual reports; no GNAL-specific AEC record."},
+    {"query": "\"hot cell\" Dawsonville AEC 1967 decontamination", "outcome": "OpenCode websearch: Facing South 1979, 1991 and Unread Signal 2026; no AEC decontamination record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-receipt-not-found",
+      "kind": "claim",
+      "title": "No AEC recipient, date or report number for the 1967 report was found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no document names when Lockheed reported the 1967 hot-cell accident to the AEC, who received it, or what report number it carried. The sole statement is that Lockheed reported the accident had been corrected after decontamination.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to the AEC that the accident had been corrected; no recipient, date or report number given."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-corrected-claim-incomplete",
+      "kind": "claim",
+      "title": "The 1967 correction claim was incomplete: air duct still contaminated in 1972",
+      "date": "1972",
+      "detail": "When Atcor dismantled the hot cell in 1972, an inspection disclosed a concrete air duct below the hot-cell floor, contaminated with cobalt-60 from the 1967 accident, that the earlier decontamination had missed or ignored.",
+      "status": "confirmed",
+      "rationale": "Two Facing South accounts (1979 and 1991) agree the 1972 dismantling found the 1967 air-duct contamination.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Dismantling paragraphs", "stance": "supports", "note": "Inspection disclosed the air duct contaminated in the 1967 accident; work late March to late June 1972."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, hot-cell building paragraph", "stance": "supports", "note": "Hot-cell building used later to manufacture radioactive substances; 1972 cleanup found cobalt-60 coated walls."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-public-document-room-1967", "question": "Is a 1967 Lockheed report in the AEC/NRC Public Document Room under Docket 50-172?", "basis": "claim-aec-receipt-not-found", "query": "\"Docket 50-172\" Lockheed 1967 hot cell", "test": "An NRC ML number must name the report and date; the 1979 sentence alone leaves the receipt tentative."},
+    {"id": "atcor-1972-air-duct-report", "question": "What did Atcor's 1972 inspection report say about the hot-cell air duct?", "basis": "claim-corrected-claim-incomplete", "query": "Atcor 1972 Georgia Nuclear Laboratory hot cell air duct inspection", "test": "A dated Atcor or state report must give the duct finding; a 1979 recollection alone leaves it secondary."},
+    {"id": "aec-1967-radiation-incidents", "question": "Does the AEC 1967 Radiation Incidents list name the Georgia Nuclear Laboratory?", "basis": "claim-aec-receipt-not-found", "query": "\"Georgia Nuclear Laboratory\" \"Radiation Incidents\" 1967 AEC", "test": "The AEC annual list must name the facility and date; absence there weakens but does not refute the accident."}
+  ]
+}
