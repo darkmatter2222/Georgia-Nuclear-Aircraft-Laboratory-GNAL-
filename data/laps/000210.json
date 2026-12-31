@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-jp2-jp2h",
+  "summary": "jp2h dump: ihdr (2649x2167, 1 component, 8-bit, compression 7), colr enumerated 17 (greyscale), and res containing only resc. No bpcc, pclr, cmap, cdef or resd sub-boxes.",
+  "searches": [
+    {"query": "5403.jp2 jp2h ihdr colr box", "outcome": "OpenCode websearch: JP2 format docs only; no 5403.jp2 dump."},
+    {"query": "\"5403.jp2\" jp2h colr ihdr", "outcome": "OpenCode websearch: JP2 format docs only; no dump."},
+    {"query": "5403.jp2 jp2h sub-boxes uuid", "outcome": "OpenCode websearch: jpylyzer manual only; no dump."},
+    {"query": "JP2 jp2h ihdr colr res box structure", "outcome": "OpenCode websearch: JP2 format docs only."},
+    {"query": "https://cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5404/filename/5403.jp2", "outcome": "Shell Python box parse: jp2h sub-boxes ihdr, colr (enum 17), res/resc only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-jp2h-subboxes",
+      "kind": "claim",
+      "title": "jp2h has ihdr, colr greyscale, res/resc only",
+      "date": "2013-07-18",
+      "detail": "5403.jp2 jp2h sub-boxes: ihdr 2649x2167, 1 component, 8-bit; colr enumerated 17 (greyscale); res with resc only. No bpcc, pclr, cmap, cdef or resd.",
+      "status": "tentative",
+      "rationale": "Direct Python box parse of downloaded JP2.",
+      "evidence": [
+        {"source": "src-ajc-5403-jp2", "locator": "jp2h sub-boxes", "stance": "supports", "note": "ihdr 2649x2167 1 comp 8-bit; colr enum 17 greyscale; res/resc only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-jp2-resc-values", "question": "What are the resc resolution values?", "basis": "claim-ajc-5404-jp2h-subboxes", "query": "5403.jp2 resc resolution values dpi", "test": "resc dump must give numerator/denominator/exponent; sub-box list alone does not."}
+  ]
+}
