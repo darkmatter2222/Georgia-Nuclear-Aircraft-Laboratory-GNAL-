@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "lead": "lac147-fulltext",
+  "summary": "The full text of LAC-147 was still not found. ACRS citations show LAC-147 was the Hazards Summary Report of 15 January 1958, while OSTI's record (OSTI ID 4219253) is dated 31 October 1960 and remains citation-only with no digital full text. No building numbers, construction dates or supporting-facility list were extracted; the report number appears to have been reused for a later revision.",
+  "searches": [
+    {"query": "\"LAC-147\" \"Radiation Effects Reactor Safeguards\" pdf buildings", "outcome": "OpenCode websearch: search provider error (no results returned)."},
+    {"query": "LAC-147 Radiation Effects Reactor Safeguards pdf", "outcome": "OpenCode websearch: NRC ACRS compilation cites LAC-147 as Hazards Summary Report, 15 Jan 1958; no LAC-147 PDF found."},
+    {"query": "LAC 147 Hazards Summary Report 15 January 1958 Lockheed", "outcome": "OpenCode websearch: mostly unrelated aircraft/hazards hits; ACRS references only."},
+    {"query": "WorldCat LAC-147 Radiation Effects Reactor Safeguards Lockheed", "outcome": "OpenCode websearch: no WorldCat record found; ACRS compilation and OSTI 4219253 only."},
+    {"query": "OSTI 4219253 LAC-147 full text availability", "outcome": "OpenCode websearch: OSTI FAQs confirm citation-only records have no full text; OSTI 4219253 was already fetched in lap 000001 and states OSTI has no digital full-text copy."}
+  ],
+  "sources": [
+    {"id": "src-nrc-acrs-1125", "search": 2, "title": "NUREG-1125, A Compilation of Reports of the Advisory Committee on Reactor Safeguards 1957-1984", "url": "https://www.nrc.gov/docs/ML2517/ML25174A111.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1985-04-11", "family": "nrc-acrs-1125", "type": "primary compilation (search snippets; direct PDF URL returned 404 on fetch)"}
+  ],
+  "records": [
+    {
+      "id": "claim-lac147-1958-hazards",
+      "kind": "claim",
+      "title": "LAC-147 was the Hazards Summary Report of 15 January 1958",
+      "date": "1958-01-15",
+      "detail": "ACRS letters of 1958 and 1959 cite LAC-147 as 'Radiation Effects Reactor Safeguards (Hazards Summary Report, 15 January 1958)'. The ACRS 5 Aug 1958 letter also states the RER was proposed for Air Force Plant No. 67 near Gainesville, Georgia, a 10 MW water-moderated reactor in an unshielded position, lowered into a pool when not in operation.",
+      "status": "tentative",
+      "rationale": "Single ACRS compilation family, inspected via search snippets; the NRC PDF URL returned 404 on direct fetch.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS letter, 5 Aug 1958, References 1)", "stance": "supports", "note": "LAC 147 — Radiation Effects Reactor Safeguards (Hazards Summary Report, 15 January 1958)."},
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS letter, 5 Aug 1958, body p. 1349-1350", "stance": "supports", "note": "10 MW RER at Air Force Plant No. 67, unshielded position, lowered into pool when not in operation."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-lac147-fulltext-not-found",
+      "kind": "claim",
+      "title": "LAC-147 full text not found; OSTI record is citation-only",
+      "date": "2026-12-30",
+      "detail": "No LAC-147 PDF or building list was found in five searches. OSTI ID 4219253 (31 Oct 1960) states OSTI does not have a digital full-text copy; OSTI's own availability guidance explains citation-only records have no resource linked.",
+      "status": "tentative",
+      "rationale": "Negative search result plus OSTI's own statement; a paper/microfiche copy may exist in the DOE archive.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract and Details", "stance": "supports", "note": "OSTI does not have a digital full text copy available; Report Number LAC-147, 31 Oct 1960."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-ntis", "question": "Is LAC-147 available from the National Technical Reports Library / DOE paper archive?", "basis": "claim-lac147-fulltext-not-found", "query": "National Technical Reports Library LAC-147 Radiation Effects Reactor", "test": "An NTIS accession must give a retrievable copy; OSTI citation-only status alone does not prove the report is lost."},
+    {"id": "acrs-1959-lac147", "question": "Did ACRS cite any building list from LAC-147 in its 1959 RER report?", "basis": "claim-lac147-1958-hazards", "query": "\"LAC 147\" ACRS 1959 Radiation Effects Reactor buildings", "test": "A dated ACRS report must name a building or number from LAC-147; a generic citation does not."}
+  ]
+}
