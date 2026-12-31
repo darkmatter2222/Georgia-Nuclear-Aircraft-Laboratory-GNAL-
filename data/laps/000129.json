@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-full-text-hot-cell",
+  "summary": "LAC-147 full text was not retrieved, so no hot cell building or number was found. Searches returned only unrelated hot-cell reports (ITER, Oak Ridge, Los Alamos) and the OSTI abstract for 4219253; no LAC-147 hot cell or number was shown.",
+  "searches": [
+    {"query": "LAC-147 full text hot cell building number paper", "outcome": "OpenCode websearch: unrelated hot-cell reports only; no LAC-147 full text."},
+    {"query": "LAC-147 full text hot cell building paper microfiche", "outcome": "OpenCode websearch: unrelated hot-cell reports only; no LAC-147 full text."},
+    {"query": "\"LAC-147\" \"hot cell\" full text", "outcome": "OpenCode websearch: unrelated hot-cell reports only; no LAC-147 full text."},
+    {"query": "OSTI 4219253 hot cell building number LAC-147", "outcome": "OpenCode websearch: OSTI abstract only; no hot cell or number."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-full-text-hot-cell-not-found",
+      "kind": "claim",
+      "title": "LAC-147 full text hot cell not found",
+      "date": "2026-12-31",
+      "detail": "No LAC-147 full text naming a hot cell building or number was found. The OSTI abstract names buildings by function only and mentions no hot cell; the full text was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; full text not inspected.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract and Details", "stance": "supports", "note": "Buildings named by function; no hot cell, no numbers; no digital full text."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-hot-cell-osti-request", "question": "Submit OSTI request for 4219253 and grep hot cell?", "basis": "claim-lac147-full-text-hot-cell-not-found", "query": "OSTI request 4219253 hot cell building number", "test": "Retrieved full text must name the hot cell and number; abstract does not."}
+  ]
+}
