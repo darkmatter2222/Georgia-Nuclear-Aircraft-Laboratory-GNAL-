@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "foia-2026-000231-response",
+  "summary": "No FOIA-2026-000231 response listing documents was found. NRC February 2026 recent-requests page shows only the 20 Feb 2026 Watson request for the complete Docket 50-172 / License R-86 file; the FY 2026 closed-requests page showed no 000231 entry in the fetched text. No response date, document list or ML number was shown.",
+  "searches": [
+    {"query": "FOIA-2026-000231 response Docket 50-172", "outcome": "OpenCode websearch (retried after initial error): generic FOIA results only; no response or document list."},
+    {"query": "\"FOIA-2026-000231\" documents released", "outcome": "OpenCode websearch: NRC February 2026 recent-requests page, request only; no release."},
+    {"query": "\"FOIA-2026-000231\" Watson NRC response", "outcome": "OpenCode websearch: NRC February 2026 recent-requests page, request only, 20 Feb 2026."},
+    {"query": "site:nrc.gov \"FOIA-2026-000231\"", "outcome": "OpenCode websearch: NRC February 2026 recent-requests page only; no response."},
+    {"query": "https://www.nrc.gov/reading-rm/foia/closed2026", "outcome": "OpenCode webfetch: FY 2026 closed-requests page fetched; no FOIA-2026-000231 entry shown in text."}
+  ],
+  "sources": [
+    {"id": "src-nrc-foia-feb-2026", "search": 2, "title": "Recent FOIA Requests - February 2026", "url": "https://www.nrc.gov/reading-rm/foia/recent-requests/2026/foia-february", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2026-02-04", "family": "nrc-foia-2026", "type": "primary NRC FOIA record"}
+  ],
+  "records": [
+    {
+      "id": "claim-foia-2026-000231-response-not-found",
+      "kind": "claim",
+      "title": "No FOIA-2026-000231 response found",
+      "date": "2026-12-31",
+      "detail": "No FOIA-2026-000231 response listing documents returned was found. Only the request is shown: Devin Watson, 20 February 2026, complete docket file, Docket 50-172, License R-86. No response date, document list or ML number was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; closed-2026 table is JS-rendered and may hide entries.",
+      "evidence": [
+        {"source": "src-nrc-foia-feb-2026", "locator": "FOIA-2026-000231 row", "stance": "supports", "note": "Request only: Watson, 20 Feb 2026, complete docket file, Docket 50-172, License R-86."},
+        {"source": "src-nrc-secy-26-0026", "locator": "Enclosure B, FOIA-2026-000231", "stance": "supports", "note": "Request only; no response list."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "foia-2026-000231-adams-ml", "question": "Query ADAMS Case Reference FOIA-2026-000231 for ML numbers?", "basis": "claim-foia-2026-000231-response-not-found", "query": "ADAMS Case Reference FOIA-2026-000231 ML", "test": "ADAMS must return ML numbers tied to FOIA-2026-000231; web snippets do not."}
+  ]
+}
