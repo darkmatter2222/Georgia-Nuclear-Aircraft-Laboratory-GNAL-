@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-1976-dlg-text",
+  "summary": "No DLG Phillips 1976 report text was found. DLG API Phillips+1976+Dawson returns only unrelated 1976 publications; no drum date or cause. Only Facing South quotes Phillips' report.",
+  "searches": [
+    {"query": "DLG Phillips 1976 Dawson Forest EPD report text", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips text."},
+    {"query": "site:dlg.usg.edu Phillips 1976 Dawson Forest EPD", "outcome": "OpenCode websearch: DLG 1997-1999 only."},
+    {"query": "site:dlg.usg.edu \"Phillips\" 1976 Dawson Forest drum", "outcome": "OpenCode websearch: DLG 1997-1999 only; no drum date."},
+    {"query": "DLG \"T. Roland Phillips\" 1976 Dawson Forest report", "outcome": "OpenCode websearch: Facing South only; no DLG Phillips record."},
+    {"query": "https://dlg.usg.edu/records.json?q=Phillips+1976+Dawson+Forest", "outcome": "Shell Python DLG API: 10 unrelated 1976 docs; no Phillips report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-1976-not-found",
+      "kind": "claim",
+      "title": "DLG holds no Phillips 1976 report text",
+      "date": "2026-12-31",
+      "detail": "No DLG record giving Phillips 1976 report text, drum date or cause was found. DLG API returns only unrelated 1976 publications.",
+      "status": "tentative",
+      "rationale": "Negative search result; DLG API title search may miss a report under another title.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Why the 1972 and 1976 Surveys Disagreed", "stance": "supports", "note": "1976 survey documented in a report by T. Roland Phillips; drum-leak date and cause uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-author-api", "question": "Search DLG API by author Phillips, T. Roland?", "basis": "claim-dlg-phillips-1976-not-found", "query": "DLG API author Phillips T Roland 1976", "test": "API must return a Phillips record; keyword search does not."}
+  ]
+}
