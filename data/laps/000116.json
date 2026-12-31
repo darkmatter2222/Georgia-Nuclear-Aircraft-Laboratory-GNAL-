@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "atcor-report-state",
+  "summary": "No state Radiological Health Service Atcor inspection report was found. Facing South (1979) says only that state people checked Atcor competency, an inspection disclosed the air duct, and RHS supervisors noticed dust, with no report title, number or date.",
+  "searches": [
+    {"query": "Radiological Health Service Atcor Georgia Nuclear Laboratory 1972", "outcome": "OpenCode websearch: Facing South only; state people checked competency, no report."},
+    {"query": "Radiological Health Service Atcor inspection report Georgia Nuclear", "outcome": "OpenCode websearch: Facing South only; inspection disclosed duct, no report."},
+    {"query": "State Radiological Health Service Atcor duct 1972", "outcome": "OpenCode websearch: Facing South only; no state report."},
+    {"query": "Atcor inspection Radiological Health Service Dawson Forest duct", "outcome": "OpenCode websearch: Facing South only; no state report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-atcor-state-report-not-found",
+      "kind": "claim",
+      "title": "No state Atcor inspection report",
+      "date": "2026-12-31",
+      "detail": "No state Radiological Health Service Atcor inspection report naming the duct and a date was found. Facing South (1979) gives only that state people checked Atcor competency, an inspection disclosed the air duct contaminated in 1967, and RHS supervisors noticed dust.",
+      "status": "tentative",
+      "rationale": "Negative search result; original state report not found.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Atcor paragraph", "stance": "supports", "note": "State people checked competency; inspection disclosed duct; RHS supervisors noticed dust; no report title or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rhs-atcor-state-archive", "question": "Is the RHS Atcor report in Georgia Archives RG 88?", "basis": "claim-atcor-state-report-not-found", "query": "Georgia Archives RG 88 Atcor Radiological Health Service 1972", "test": "A finding aid must name the report; Facing South alone does not."}
+  ]
+}
