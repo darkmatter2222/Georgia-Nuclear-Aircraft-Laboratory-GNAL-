@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1968-pdf-grep-georgia",
+  "summary": "Full AEC 1968 PDF (362 pages, OSTI 1364404) grepped with pypdf: Georgia 12 (University of Georgia, Hatch plant, Georgia Power, Marietta Lockheed, state lists), Dawsonville 0, Dawson 2 (surnames Frank G. Dawson and J. M. Dawson), GNAL 0, hot cell 1 (generic 28-rem incident). Lockheed hits are Marietta/Sunnyvale only. No GNAL, Dawsonville or hot-cell entry.",
+  "searches": [
+    {"query": "AEC 1968 PDF Georgia Dawsonville hot cell", "outcome": "OpenCode websearch: OSTI 1364404 Radiation Incidents 17, no GNAL."},
+    {"query": "\"Annual Report to Congress\" 1968 AEC \"Georgia\" Dawsonville", "outcome": "OpenCode websearch: OSTI 1364404 only; no Dawsonville."},
+    {"query": "OSTI 1364404 AEC 1968 Georgia Radiation Incidents", "outcome": "OpenCode websearch: OSTI 1364404 Radiation Incidents prose; no GNAL."},
+    {"query": "AEC 1968 annual report \"hot cell\" Georgia Nuclear", "outcome": "OpenCode websearch: OSTI 1364404 hot-cell gamma irradiators; no GNAL."},
+    {"query": "https://www.osti.gov/servlets/purl/1364404", "outcome": "Shell Python pypdf: 362 pages, Georgia 12, Dawsonville 0, Dawson 2 surnames, GNAL 0, hot cell 1 generic."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1968-grep-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1968 full PDF has no GNAL entry",
+      "date": "1968",
+      "detail": "Full-text grep of AEC 1968 (362 pages): Georgia 12, all unrelated; Dawsonville 0; Dawson 2 surnames; GNAL 0; hot cell 1 generic incident. No GNAL, Dawsonville or hot-cell entry.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full PDF; OCR may miss hyphenated forms.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Full PDF grep", "stance": "supports", "note": "Georgia 12 unrelated, Dawsonville 0, Dawson 2 surnames, GNAL 0, hot cell 1 generic."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-hotcell-table4", "question": "Does Table 4 p. 135 list a GNAL hot-cell irradiator?", "basis": "claim-aec-1968-grep-no-gnal", "query": "AEC 1968 Table 4 hot-cell irradiation facilities Lockheed", "test": "Table 4 must list GNAL or not; grep alone does not."}
+  ]
+}
