@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-appendix-a-fetch",
+  "summary": "No R-86 Appendix A site plan was found. Searches returned only Appendix A documents for other licenses (NPF-86, R-95, R-106) and ADAMS guides; no R-86 technical specifications PDF or dated plan was retrieved.",
+  "searches": [
+    {"query": "ADAMS R-86 technical specifications Appendix A site plan", "outcome": "OpenCode websearch: NPF-86 and R-106 Appendix A only; no R-86 plan."},
+    {"query": "ADAMS R-86 technical specifications Appendix A", "outcome": "OpenCode websearch: other R-number tech specs only; no R-86 PDF."},
+    {"query": "\"R-86\" technical specifications Appendix A site plan ADAMS", "outcome": "OpenCode websearch: ADAMS guides only; no R-86 Appendix A."},
+    {"query": "site:nrc.gov/docs R-86 technical specifications Appendix A site plan", "outcome": "OpenCode websearch: other licenses only; no R-86 plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-appendix-a-fetch-not-found",
+      "kind": "claim",
+      "title": "R-86 Appendix A site plan not retrieved",
+      "date": "2026-12-31",
+      "detail": "No R-86 technical specifications PDF and no Appendix A dated site plan were found. ACRS 1964 cites License R-86 and Docket 50-172 but names no plan; Appendix A was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS Public Search not queried directly by license.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; no site plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "r86-appendix-a-adams-query", "question": "Query ADAMS Public Search by license R-86?", "basis": "claim-r86-appendix-a-fetch-not-found", "query": "ADAMS Public Search license R-86 Appendix A", "test": "Direct ADAMS query must return an ML number and plan; web snippets do not."}
+  ]
+}
