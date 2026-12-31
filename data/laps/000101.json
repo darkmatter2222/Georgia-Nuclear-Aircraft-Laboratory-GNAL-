@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1968-incident-list",
+  "summary": "The AEC 1968 Radiation Incidents section reports 17 incidents, 8 radiographic, with no GNAL, Georgia or Dawsonville entry in the text inspected. It is summary prose, not a facility table.",
+  "searches": [
+    {"query": "\"Georgia Nuclear\" \"Radiation Incidents\" 1968 AEC", "outcome": "OpenCode websearch: AEC 1968 17 incidents prose only; no GNAL."},
+    {"query": "AEC 1968 Radiation Incidents Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: AEC 1968 17 incidents, 8 radiographic; no GNAL."},
+    {"query": "Atomic Energy Commission 1968 Radiation Incidents list GNAL", "outcome": "OpenCode websearch: AEC 1968 prose only; no GNAL."},
+    {"query": "AEC annual report 1968 Radiation Incidents 17 Georgia", "outcome": "OpenCode websearch: AEC 1968 17 incidents prose; no Georgia entry."}
+  ],
+  "sources": [
+    {"id": "src-aec-1968", "search": 1, "title": "Annual Report to Congress of the Atomic Energy Commission for 1968", "url": "https://www.osti.gov/servlets/purl/1364404", "publisher": "U.S. Atomic Energy Commission", "published": "1969-01-31", "family": "aec-annual-1968", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1968-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1968 Radiation Incidents has no GNAL entry",
+      "date": "1968",
+      "detail": "The AEC 1968 Radiation Incidents section reports 17 incidents, 8 during radiographic operations, in summary prose. No GNAL, Georgia Nuclear, Dawsonville or hot-cell entry was found.",
+      "status": "tentative",
+      "rationale": "Summary prose inspected; full PDF not grepped.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Radiation Incidents", "stance": "supports", "note": "17 incidents, 8 radiographic; no GNAL or Georgia entry."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-pdf-grep-georgia", "question": "Grep the full AEC 1968 PDF for Georgia?", "basis": "claim-aec-1968-no-gnal", "query": "AEC 1968 PDF Georgia Dawsonville hot cell", "test": "Full PDF grep must show zero Georgia; prose alone does not."}
+  ]
+}
