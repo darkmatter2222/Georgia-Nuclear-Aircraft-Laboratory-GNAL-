@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-30",
+  "lead": "archive",
+  "summary": "Three reconstructable archives were found, none sufficient alone. A dated 1960 Atlanta Journal-Constitution photograph (AJCN045-064f, Charles Bennett) is the best single dated image; Emory's Lullwater Radiation Center set gives aerial train-yard views but is undated (1950/1970) with an erroneous Atlanta location in metadata; and a 1959 NARA film (NARA ID 67567) covers construction and first hot tests of 15 Dec 1958. No independently archived drawing or site plan with an accession number was found.",
+  "searches": [
+    {"query": "\"Dawsonville\" Lockheed photographic collection Georgia archives", "outcome": "OpenCode websearch: DLG Emory Lullwater set and AJC 1960 photograph; no Lockheed photographic collection found."},
+    {"query": "\"Georgia Nuclear Laboratories\" Emory Lullwater accession photograph", "outcome": "OpenCode websearch: Emory DLG records, date 1950/1970, Stuart A. Rose Library; no accession number in the record inspected."},
+    {"query": "\"Georgia Nuclear Laboratory\" film 1959 reactor pool construction", "outcome": "OpenCode websearch (after three failed queries): NARA ID 67567, Progress Report No. 1, first quarter 1959, 11 min, first hot tests 15 Dec 1958."},
+    {"query": "site:dlg.usg.edu \"Georgia Nuclear Laboratories\" photograph", "outcome": "OpenCode websearch: search provider error (no results returned)."},
+    {"query": "\"Georgia Nuclear Laboratory\" progress report 1959 film construction reactor pool", "outcome": "OpenCode websearch: search provider error (no results returned)."},
+    {"query": "\"Air Force Plant 67\" drawing map Lockheed archive", "outcome": "OpenCode websearch: search provider error (no results returned)."}
+  ],
+  "sources": [
+    {"id": "src-dlg-ajc-5404", "search": 1, "title": "Georgia Nuclear Aircraft Laboratory, Dawsonville, June 23, 1960", "url": "https://dlg.usg.edu/record/gsu_ajc_5404", "publisher": "Digital Library of Georgia / Georgia State University", "published": "1960-06-23", "family": "dlg-ajc", "type": "primary photograph record"},
+    {"id": "src-dlg-emory-train-yard", "search": 1, "title": "Lullwater Radiation Center — Arial view of train yard at the Georgia Nuclear Laboratories", "url": "https://dlg.usg.edu/record/geusc_170msbcck2-cor_849t1g1kj4-cor", "publisher": "Digital Library of Georgia / Emory University", "published": "unknown", "family": "dlg-emory-lullwater", "type": "primary photograph record"},
+    {"id": "src-nara-film-67567", "search": 3, "title": "Georgia Nuclear Laboratory, Progress Report No. 1, (First Quarter 1959)", "url": "http://whatisnuclear.com/old-videos.html", "publisher": "National Archives (NARA ID 67567), via Historical Nuclear Energy Films", "published": "1959", "family": "nara-67567", "type": "primary film record"}
+  ],
+  "records": [
+    {
+      "id": "photo-ajc-1960",
+      "kind": "photo",
+      "title": "AJC photograph of GNAL, Dawsonville, 23 June 1960",
+      "date": "1960-06-23",
+      "detail": "Black-and-white negative inscribed 'Dawsonville reactor plant life, atomic reactor', photographed by Charles Bennett for the Atlanta Journal-Constitution. Citation AJCN045-064f, Atlanta Journal-Constitution Photographic Archives, Georgia State University. Link-only citation; no image file was imported, so rights were not cleared for republication beyond educational use.",
+      "status": "tentative",
+      "rationale": "Single DLG record; the photograph itself was not opened at full resolution, and its subject is not described beyond the envelope inscription.",
+      "credit": "Charles Bennett, Atlanta Journal-Constitution",
+      "rights": "In Copyright — Educational Use Permitted (DLG Rights Statement InC-EDU/1.0). Link only; obtain permission for republication.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5404", "locator": "Metadata: Date of Original, Contributor, Bibliographic Citation", "stance": "supports", "note": "1960-06-23, Bennett, AJCN045-064f, black-and-white negative."}
+      ],
+      "links": []
+    },
+    {
+      "id": "photo-emory-train-yard",
+      "kind": "photo",
+      "title": "Emory Lullwater aerial view of GNAL train yard",
+      "date": "unknown",
+      "detail": "Emory University Office of Alumni Publications Photographs record titled 'Arial view of train yard at the Georgia Nuclear Laboratories (Air Force Plant 67)', dated 1950/1970. The DLG location metadata (Atlanta, 33.8498, 84.4383) is inconsistent with Dawsonville and was not used as a position. Copyright is undetermined and Emory does not control copyright.",
+      "status": "tentative",
+      "rationale": "Single DLG record, undated within a 20-year range; title spelling 'Arial' is preserved from the record.",
+      "credit": "Emory University Office of Alumni Publications Photographs",
+      "rights": "Copyright Undetermined (Rights Statement UND/1.0). Link only; investigate copyright before republication.",
+      "evidence": [
+        {"source": "src-dlg-emory-train-yard", "locator": "Metadata: Title, Date of Original, Rights", "stance": "supports", "note": "Train yard view, Air Force Plant 67, Dawson Forest; date 1950/1970; Copyright Undetermined."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-nara-film-1959",
+      "kind": "claim",
+      "title": "NARA film 67567 covers construction and first hot tests, 15 Dec 1958",
+      "date": "1959",
+      "detail": "Progress Report No. 1 (first quarter 1959), 11 minutes, NARA ID 67567, shows construction and assembly of the Reactor Pool, Primary Equipment pit, seepage pit, water system, filter plant, Maintenance Building, Critical Experiment Facility building, Weather Station, instrumentation lab, Audio Tower, argon towers, Radiation Effects Laboratory, hot-cell mockup work, and first hot tests conducted 15 December 1958.",
+      "status": "tentative",
+      "rationale": "Single film summary (via Historical Nuclear Energy Films); the film itself was not watched in this lap.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary under NARA ID 67567", "stance": "supports", "note": "Lists the buildings and systems above and first hot tests 15 December 1958."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-full-res", "question": "What does the full-resolution AJC 1960 negative show, and what is its exact subject?", "basis": "photo-ajc-1960", "query": "\"AJCN045-064f\" Dawsonville reactor", "test": "Open the JP2 at full resolution and record the landmark; a caption alone does not identify the building."},
+    {"id": "emory-lullwater-accession", "question": "What are the accession numbers and exact dates of the Emory Lullwater GNAL photographs?", "basis": "photo-emory-train-yard", "query": "\"Lullwater Radiation Center\" Emory accession GNAL photograph", "test": "The Emory purl/manifest must give accession and date; the 1950/1970 range is not a date."},
+    {"id": "nara-67567-film", "question": "Does NARA film 67567 show building numbers or a dated site plan?", "basis": "claim-nara-film-1959", "query": "\"67567\" Georgia Nuclear Laboratory film reactor pool", "test": "Watch the film and log timestamps for building labels; a summary alone cannot assign numbers."}
+  ]
+}
