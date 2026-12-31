@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac-cerf-osti",
+  "summary": "No OSTI LAC-1xx CERF report naming power and date together was found. OSTI TID-8200 rows give CERF 1958, Lockheed, RER core configurations, with no power column; other OSTI hits are unrelated CERF datasets. No LAC-1xx report number was shown.",
+  "searches": [
+    {"query": "site:osti.gov LAC CERF Lockheed Nuclear Products", "outcome": "OpenCode websearch: TID-8200 Part V CERF 1958 Lockheed; no LAC-1xx report."},
+    {"query": "OSTI LAC CERF Lockheed Nuclear Products power", "outcome": "OpenCode websearch: TID-8200 Part V only; no power."},
+    {"query": "OSTI \"LAC-\" CERF Lockheed", "outcome": "OpenCode websearch: TID-8200 Part V only; no LAC-1xx."},
+    {"query": "OSTI CERF Critical Experiment Facility Lockheed report power date", "outcome": "OpenCode websearch: unrelated CERF datasets; no Lockheed CERF report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac-cerf-osti-not-found",
+      "kind": "claim",
+      "title": "No OSTI LAC-1xx CERF report",
+      "date": "2026-12-31",
+      "detail": "No OSTI record under LAC-1xx naming CERF, power and date together was found. TID-8200 Part V gives CERF 1958, Lockheed, RER core configurations, with no power column and no LAC report number.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI search not run by report number.",
+      "evidence": [
+        {"source": "src-tid-8200-22nd", "locator": "Part V, CERF row", "stance": "supports", "note": "CERF 1958, Lockheed, RER core configurations; no power, no LAC number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-search-lac-cerf-number", "question": "Search OSTI by LAC report number for CERF?", "basis": "claim-lac-cerf-osti-not-found", "query": "OSTI LAC CERF report number Lockheed Nuclear Products", "test": "OSTI must list LAC-1xx, CERF, power and date; TID-8200 alone does not."}
+  ]
+}
