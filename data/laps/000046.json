@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1967-radiation-incidents",
+  "summary": "The AEC 1967 Radiation Incidents section (p. 145) does not name Georgia Nuclear Laboratory, Dawsonville or a hot-cell incident. It reports 18 incidents among about 7,000 AEC materials licensees in the year ending 30 November 1967; the section text contains zero occurrences of 'Georgia'. The GNAL accident may have been reported under Air Force/Lockheed, not AEC materials licensing.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratory\" \"Radiation Incidents\" 1967 AEC", "outcome": "OpenCode websearch: AEC 1967 annual report, 18 incidents, no GNAL entry."},
+    {"query": "\"Radiation Incidents\" 1967 AEC \"Georgia Nuclear\" hot cell", "outcome": "OpenCode websearch: AEC 1967 annual report only."},
+    {"query": "AEC 1967 eighteen radiation incidents list licensees 7000", "outcome": "OpenCode websearch: search provider error."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-no-gnal-2",
+      "kind": "claim",
+      "title": "AEC 1967 Radiation Incidents section has zero 'Georgia' mentions",
+      "date": "1967",
+      "detail": "The Radiation Incidents section (p. 145) reports 18 incidents among about 7,000 AEC materials licensees in the year ending 30 November 1967. A full-text grep of the section found zero occurrences of 'Georgia'; no GNAL, Dawsonville or hot-cell incident is named.",
+      "status": "tentative",
+      "rationale": "Single primary AEC annual report, grepped in full text; the list is summary prose, not a facility table.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Radiation Incidents, p. 145", "stance": "supports", "note": "18 incidents, 14 involving exposures to 22 persons; zero 'Georgia' in the section."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-public-document-room", "question": "Does the AEC Public Document Room list a GNAL incident for 1967?", "basis": "claim-aec-1967-no-gnal-2", "query": "AEC Public Document Room 1967 Georgia Nuclear Laboratory incident", "test": "A PDR filing must name the facility and date; the annual summary alone does not."}
+  ]
+}
