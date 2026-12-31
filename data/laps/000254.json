@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "cerf-1994-comment",
+  "summary": "Printed p. 48 (PDF page 67) Part V CERF row has a blank Comment cell. Position extraction shows no Comment text on the CERF row (y=93.6); the two 'Critical-configuration safety tests.' entries at y=74.9 and y=56.4 belong to the two Rocky Flats RFP-NSF rows below it. The comment therefore names no power.",
+  "searches": [
+    {"query": "1994 CERF comment power Dawsonville", "outcome": "OpenCode websearch: 1994 PDF only; Comment snippets for other reactors, no CERF power."},
+    {"query": "\"Water Reflector Tank\" CERF Dawsonville comment power", "outcome": "OpenCode websearch: 1994 PDF only; no CERF comment power."},
+    {"query": "\"Nuclear Reactors Built\" 1994 CERF \"Water Reflector Tank\"", "outcome": "OpenCode websearch: 1994 PDF index lists Water Reflector Tank, 48; no power."},
+    {"query": "digital.library.unt.edu/ark:/67531/metadc794755/m2/1/high_res_d/97110.pdf CERF page", "outcome": "Shell Python pypdf: PDF page index 66 (printed p. 48) CERF row Lockheed, Dawsonville, 58 00, shutdown 60 09; Comment column present for other rows."},
+    {"query": "97110.pdf page 66 visitor position CERF Comment", "outcome": "Shell Python pypdf visitor: CERF row y=93.6 has no Comment text; 'Critical-configuration safety tests.' at y=74.9 (RFP-NSF Vertical/Split Table) and y=56.4 (RFP-NSF Water Reflector Tank) only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cerf-1994-comment-blank-no-power",
+      "kind": "claim",
+      "title": "1994 p. 48 CERF Comment is blank and names no power",
+      "date": "1994-12-31",
+      "detail": "Part V, printed p. 48, CERF row (Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA, initial criticality 58 00, shutdown 60 09) has a blank Comment cell. The nearest Comment texts, 'Critical-configuration safety tests.', belong to the two Rocky Flats RFP-NSF rows below, not CERF. No power value appears in the CERF comment.",
+      "status": "tentative",
+      "rationale": "Direct pypdf text plus visitor position extraction on PDF page index 66; single family.",
+      "evidence": [
+        {"source": "src-nuclear-reactors-1994", "locator": "Part V, printed p. 48, CERF row, Comment column", "stance": "supports", "note": "CERF row y=93.6, no Comment text; 'Critical-configuration safety tests.' belongs to RFP-NSF rows at y=74.9 and y=56.4."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-cerf-1994-p48-row"}]
+    }
+  ],
+  "next": [
+    {"id": "cerf-1993-comment-power", "question": "Does the 1993 edition CERF comment name power?", "basis": "claim-cerf-1994-comment-blank-no-power", "query": "Nuclear Reactors Built 1993 CERF Dawsonville comment power", "test": "1993 CERF Comment must state a power value; 1994 blank comment alone does not."},
+    {"id": "cerf-1994-part4-rer-power", "question": "Does a Part IV reactor table list RER power?", "basis": "claim-cerf-1994-comment-blank-no-power", "query": "Nuclear Reactors Built 1994 Radiation Effects Reactor power megawatt", "test": "A Part IV row must give RER power; blank Part V comment alone does not."},
+    {"id": "cerf-1995-comment-power", "question": "Does the 1995 edition CERF comment name power?", "basis": "claim-cerf-1994-comment-blank-no-power", "query": "Nuclear Reactors Built 1995 CERF Dawsonville comment", "test": "1995 CERF Comment must state power; 1994 blank comment alone does not."}
+  ]
+}
