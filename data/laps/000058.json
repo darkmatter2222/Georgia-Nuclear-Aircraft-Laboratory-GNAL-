@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "savannah-80w-site",
+  "summary": "No Savannah site, name or date for the 80 W unit was found. The only Savannah statement is Jim Johnson via Vanguard (2023): the 80-watt reactor was later moved to Savannah before the 1996 Atlanta Olympics. No Savannah address, institution or name for the unit was given; Reactor Atlas still lists the 80 W unit at Dawsonville.",
+  "searches": [
+    {"query": "\"80-watt\" reactor Savannah Georgia Lockheed", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville 80 W only; no Savannah site."},
+    {"query": "\"80 watt\" reactor Savannah Dawsonville", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville only; no Savannah placement."},
+    {"query": "Critical Experiment Facility Savannah Georgia 80 watts", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville only; Savannah River Site unrelated."},
+    {"query": "Jim Johnson Dawson Forest reactor Savannah 1996", "outcome": "OpenCode websearch: Vanguard 2023 only - moved to Savannah before the 1996 Olympics, no site or name."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-savannah-80w-site-not-found",
+      "kind": "claim",
+      "title": "No Savannah site or name for the 80 W unit",
+      "date": "2026-12-31",
+      "detail": "No Savannah site, institution, address, name or date for the 80 W Critical Experiment Facility was found. The only statement is Johnson via Vanguard (2023) that it was later moved to Savannah before the 1996 Atlanta Olympics. Facing South (1991) instead says the large RER went to Savannah River Plant in 1971 and the second reactor was removed as waste in 1971.",
+      "status": "tentative",
+      "rationale": "Single 2023 student journalism citing oral history; no Savannah record found.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Johnson paragraph", "stance": "supports", "note": "80-watt reactor later moved to Savannah before the 1996 Olympics; no site, name or date."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "Second reactor paragraph", "stance": "contradicts", "note": "Second reactor removed as waste material in 1971; large reactor to Savannah River Plant in 1971."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "savannah-80w-johnson-interview", "question": "Does a Johnson interview name the Savannah site?", "basis": "claim-savannah-80w-site-not-found", "query": "Jim Johnson Dawson Forest Savannah reactor interview site", "test": "An interview must name the Savannah site; Vanguard paraphrase alone does not."}
+  ]
+}
