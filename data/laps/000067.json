@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "goolrick-1978-original",
+  "summary": "No Goolrick 14 May 1978 front-page story was found. Goolrick was a Constitution reporter 1977-1981, and the Atlanta Constitution Historical Archive covers 1868-1984, but no Dawson Forest story, figures or recipients were retrieved. The 1978 front-page claim remains only via Facing South and Unread Signal.",
+  "searches": [
+    {"query": "Chester Goolrick Atlanta Constitution May 14 1978 Dawson Forest", "outcome": "OpenCode websearch: Goolrick obituary only; Constitution reporter 1977-1981, no Dawson Forest story."},
+    {"query": "Goolrick May 14 1978 Dawson Forest front page", "outcome": "OpenCode websearch: Dawson Forest pages only; no Goolrick story."},
+    {"query": "Chester Goolrick Dawson Forest 1978 Atlanta Constitution", "outcome": "OpenCode websearch: Goolrick obituary and StoryCorps only; no Dawson Forest story."},
+    {"query": "\"May 14, 1978\" Dawson Forest Goolrick", "outcome": "OpenCode websearch: Dawson Forest pages only; no 1978 story."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-goolrick-1978-original-not-found",
+      "kind": "claim",
+      "title": "Goolrick 14 May 1978 story not retrieved",
+      "date": "2026-12-31",
+      "detail": "No Chester Goolrick 14 May 1978 front-page Atlanta Constitution story on Dawson Forest was found, with no figures or recipients. Goolrick joined the Constitution in 1977 and reported there 1977-1981; the Constitution Historical Archive covers 1868-1984 but the story text was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; newspaper archive itself not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "1978 publication paragraph", "stance": "supports", "note": "Front-page story dated 14 May 1978 via secondary citation; figures and recipients not in the original."},
+        {"source": "src-unread-signal-hot-cell", "locator": "What the Georgia Nuclear Laboratory Left Behind", "stance": "supports", "note": "Atlanta Constitution front page 14 May 1978; no figures or recipients given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "goolrick-ach-1978", "question": "Does the Atlanta Constitution Historical Archive hold the 14 May 1978 issue?", "basis": "claim-goolrick-1978-original-not-found", "query": "Atlanta Constitution Historical Archive May 14 1978 front page", "test": "The scanned issue must show Goolrick's story; secondary citations alone do not."}
+  ]
+}
