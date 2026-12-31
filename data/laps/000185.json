@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-tm-2828-lockheed",
+  "summary": "No ORNL-TM-2828 Lockheed cesium delivery was found. The DOE finding aid lists ORNL/TM 2828 first in the Radioisotope Program Progress Monthly Reports series (1969-1982, ORNL Building 4500N vault) but gives no title, date or contents. OSTI API search for ORNL-TM-2828 returned only ORNL-TM-2910 (February 1970), no 2828 record. No Lockheed or amount was shown.",
+  "searches": [
+    {"query": "ORNL-TM-2828 Lockheed cesium-137", "outcome": "OpenCode websearch: finding aid lists ORNL/TM 2828 only; no Lockheed or amount."},
+    {"query": "\"ORNL/TM-2828\" Radioisotope Program Progress", "outcome": "OpenCode websearch: finding aid series list only; no title or date."},
+    {"query": "\"ORNL-TM-2828\" shipments cesium", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 2828 shipments."},
+    {"query": "site:osti.gov \"ORNL-TM-2828\"", "outcome": "OpenCode websearch: no OSTI 2828 record."},
+    {"query": "https://www.osti.gov/api/v1/records?search=ORNL-TM-2828&size=20", "outcome": "Shell Python OSTI API v1: only ORNL-TM-2910 (February 1970); no 2828 record."}
+  ],
+  "sources": [
+    {"id": "src-doe-ornl-findingaid-2828", "search": 1, "title": "Radioisotope Program Progress Monthly Reports, 1969-1982 (finding aid)", "url": "https://ehss.energy.gov/OHRE/new/findingaids/epidemiologic/oakridge3/operations/14.html", "publisher": "U.S. Department of Energy", "published": "unknown", "family": "doe-ornl-findingaid", "type": "primary finding aid"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2828-no-lockheed",
+      "kind": "claim",
+      "title": "ORNL-TM-2828 shows no Lockheed cesium delivery",
+      "date": "2026-12-31",
+      "detail": "ORNL/TM 2828 is listed first in the Radioisotope Program Progress Monthly Reports series, held in the ORNL Building 4500N vault, but no title, date, Lockheed name or cesium amount was found. OSTI API search returned only ORNL-TM-2910.",
+      "status": "tentative",
+      "rationale": "Negative search result; 2828 paper report not inspected.",
+      "evidence": [
+        {"source": "src-doe-ornl-findingaid-2828", "locator": "Accession or Other ID Number", "stance": "supports", "note": "ORNL/TM 2828 listed first; no title, date, Lockheed or amount."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-title", "question": "What is the title/date of ORNL-TM-2828?", "basis": "claim-ornl-tm-2828-no-lockheed", "query": "ORNL-TM-2828 December 1969 progress report title", "test": "A catalog record must give title and date; finding aid list alone does not."}
+  ]
+}
