@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "cotter-1965-abstract",
+  "summary": "Ovid abstract for Cotter and McGinnis, Health Phys. 11(12):1663-1673, December 1965, states two acute exposures in the summers of 1959 and 1960 at 13,000-47,000 rad from an unshielded Lockheed reactor in north Georgia. It gives no month, no Dawson Forest name and no word planned.",
+  "searches": [
+    {"query": "Cotter McGinnis Health Physics 11 1663 abstract Dawson", "outcome": "OpenCode websearch: Ovid abstract hit; Health Physics 11(12) December 1965."},
+    {"query": "\"Recovery of Hardwood Stands\" Cotter McGinnis abstract", "outcome": "OpenCode websearch: LWW PDF link and Ovid abstract link; no abstract text in snippet."},
+    {"query": "Health Physics 11 1663 1673 1965 Cotter", "outcome": "OpenCode websearch: HPS Volume 11 Issue 4 April 1965 only; no Cotter."},
+    {"query": "\"Cotter and McGinnis\" 1663 irradiation hardwood abstract", "outcome": "OpenCode websearch: Ovid abstract link only; no abstract text in snippet."},
+    {"query": "https://www.ovid.com/jnls/health-physics/abstract/00004032-196512000-00045~recovery-of-hardwood-stands-3-5-years-following-acute", "outcome": "OpenCode webfetch: full Abstract text; summers 1959 and 1960, 13,000-47,000 rad, Lockheed, north Georgia; no month, no Dawson, no planned."}
+  ],
+  "sources": [
+    {"id": "src-ovid-cotter-1965", "search": 5, "title": "Cotter and McGinnis, Recovery of Hardwood Stands 3-5 Years Following Acute Irradiation, Health Physics 11(12):1663-1673", "url": "https://www.ovid.com/jnls/health-physics/abstract/00004032-196512000-00045~recovery-of-hardwood-stands-3-5-years-following-acute", "publisher": "Wolters Kluwer / Ovid", "published": "1965-12", "family": "cotter-mcginnis-1965", "type": "primary abstract"}
+  ],
+  "records": [
+    {
+      "id": "claim-cotter-abstract-summers",
+      "kind": "claim",
+      "title": "Cotter abstract: summers 1959 and 1960, no month or planned",
+      "date": "1965-12",
+      "detail": "The abstract says stem growth was measured in August 1963 following two acute exposures in the summers of 1959 and 1960, 13,000-47,000 rad, unshielded nuclear reactor in north Georgia operated by Lockheed Aircraft Corporation. It does not state a month, Dawson Forest, or that irradiation was planned.",
+      "status": "tentative",
+      "rationale": "Direct Ovid abstract fetched 2026-12-31; single family.",
+      "evidence": [
+        {"source": "src-ovid-cotter-1965", "locator": "Abstract", "stance": "supports", "note": "Summers of 1959 and 1960; 13,000-47,000 rad; north Georgia; Lockheed; no month, Dawson or planned."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cotter-1965-full-text-month", "question": "Does Cotter full text name a month for 1959 irradiation?", "basis": "claim-cotter-abstract-summers", "query": "Cotter McGinnis 1965 full text July 1959 irradiation month", "test": "Full text must name a month; abstract summers only does not."}
+  ]
+}
