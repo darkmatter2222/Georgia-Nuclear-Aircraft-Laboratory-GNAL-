@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiamaps-login-track-list",
+  "summary": "No logged-in RadiaMaps track list naming Dawson Forest was found. Searches returned only the public RadiaMaps homepage (data current 2 June 2025, Hex ID blank) and login/profile shells; no Dawson Forest track or date.",
+  "searches": [
+    {"query": "RadiaMaps login track Dawson Forest RadiaCode", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."},
+    {"query": "RadiaMaps login track Dawson Forest", "outcome": "OpenCode websearch: RadiaMaps homepage only; no track list."},
+    {"query": "RadiaMaps Dawson Forest RadiaCode track list", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."},
+    {"query": "radiamaps.com login Dawson Forest track RadiaCode", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-login-not-found",
+      "kind": "claim",
+      "title": "No logged-in RadiaMaps Dawson Forest track list",
+      "date": "2026-12-31",
+      "detail": "No logged-in RadiaMaps track list naming Dawson Forest and a date was found. The public homepage shows Hex ID blank and data current as of 2 June 2025, with no Dawson Forest entry.",
+      "status": "tentative",
+      "rationale": "Negative search result; no RadiaMaps account was used.",
+      "evidence": [
+        {"source": "src-radiamaps", "locator": "Homepage / Hexagon Details", "stance": "supports", "note": "Hex ID blank; data current as of 2 June 2025; no Dawson Forest track."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-account-track", "question": "Log in to RadiaMaps and list tracks?", "basis": "claim-radiamaps-login-not-found", "query": "RadiaMaps account Dawson Forest track date logged in", "test": "Logged-in list must name Dawson Forest and a date; homepage does not."}
+  ]
+}
