@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "incident-1958-1966-nrc",
+  "summary": "No NRC ML number naming a 1958-1966 incident under Docket 50-172 was found. Searches found only ACRS 1964 citing License R-86/Docket 50-172 for liquid-hydrogen irradiations (1963-1964) and SECY-26-0026 FOIA for the complete docket file. No incident, date or ML number was shown.",
+  "searches": [
+    {"query": "\"Docket 50-172\" accident 1960 OR 1961 OR 1962", "outcome": "OpenCode websearch: ACRS 1964 and SECY-26-0026 only; no incident ML."},
+    {"query": "\"50-172\" incident Radiation Effects Reactor 1961", "outcome": "OpenCode websearch: ACRS 1964 only; no incident."},
+    {"query": "NRC ML \"50-172\" accident Lockheed 1963 OR 1964 OR 1965", "outcome": "OpenCode websearch: ACRS 1964 LGD letters only; no incident ML."},
+    {"query": "\"Docket 50-172\" 1958 incident Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1958 and SECY-26-0026 only; no incident."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-docket-50-172-no-incident-1958-1966",
+      "kind": "claim",
+      "title": "No Docket 50-172 incident ML for 1958-1966",
+      "date": "2026-12-31",
+      "detail": "No NRC ML number naming a 1958-1966 incident under Docket 50-172 was found. ACRS 1964 cites License R-86/Docket 50-172 only for liquid-hydrogen irradiations; SECY-26-0026 (2026) sought the complete docket file but no incident ML was returned in these searches.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS docket file itself not grepped.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; liquid-hydrogen irradiations only, no incident."},
+        {"source": "src-nrc-secy-26-0026", "locator": "Enclosure B, FOIA request", "stance": "supports", "note": "Complete docket file, Docket 50-172, License R-86; no incident ML listed."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-50-172-incident-grep", "question": "Grep ADAMS Docket 50-172 for incident or accident?", "basis": "claim-docket-50-172-no-incident-1958-1966", "query": "ADAMS 50-172 incident accident ML 1960 1961 1962", "test": "An ML number must name incident and date; ACRS letters alone do not."}
+  ]
+}
