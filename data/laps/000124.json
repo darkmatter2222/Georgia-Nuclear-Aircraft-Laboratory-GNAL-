@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "mrem-year-phillips-report",
+  "summary": "No Phillips occupancy assumption was found. Searches returned only Facing South annual figures (850, 2,278 and 8,760 mrem/year) and secondary accounts; no original Phillips report, occupancy or integration assumption was shown.",
+  "searches": [
+    {"query": "\"Phillips\" 1976 Dawson Forest mrem year occupancy", "outcome": "OpenCode websearch: Facing South only; annual figures, no occupancy assumption."},
+    {"query": "\"T. Roland Phillips\" Dawson Forest occupancy 8760", "outcome": "OpenCode websearch: no Phillips report; 8,760 appears only as a Facing South figure."},
+    {"query": "Phillips 1976 Dawson Forest \"mrem/year\" assumption", "outcome": "OpenCode websearch: Facing South and Explore Helen only; no assumption stated."},
+    {"query": "Dawson Forest 1976 survey occupancy assumption millirems", "outcome": "OpenCode websearch: Facing South only; no occupancy or integration assumption."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-occupancy-not-found",
+      "kind": "claim",
+      "title": "Phillips occupancy assumption not found",
+      "date": "2026-12-31",
+      "detail": "No Phillips report stating an occupancy or integration assumption for the 1976 mrem/year figures was found. The figures 850, 2,278 and 8,760 mrem/year appear only via Facing South 1991 paraphrase; the original report was not inspected.",
+      "status": "tentative",
+      "rationale": "Negative search result; arithmetic alone does not prove the assumption.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Annual figures 850, 2,278 and 8,760 mrem/year; no occupancy assumption stated."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-occupancy-original", "question": "Retrieve the Phillips report methods page?", "basis": "claim-phillips-occupancy-not-found", "query": "Phillips 1976 Dawson Forest report methods occupancy hours", "test": "Methods page must state occupancy hours; paraphrase alone does not."}
+  ]
+}
