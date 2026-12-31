@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-human-watch-number",
+  "summary": "No numbered building label was logged. Caption cues name buildings only by function (reactor building 00:01:02, 00:08:12); the only numbers are grid references in narration at 00:09:36-00:09:53 (17 in R7, 22 in P7, 23 in M5, 29 in R5, 33 in R3). The video was not watched by eye and its file download returned 403.",
+  "searches": [
+    {"query": "Watch urGYMs0-UcM numbered building label timestamp", "outcome": "OpenCode websearch: packgoats link only; no numbered label."},
+    {"query": "\"urGYMs0-UcM\" \"building\" number timestamp", "outcome": "OpenCode websearch: packgoats link only; no number."},
+    {"query": "urGYMs0-UcM storyboard thumbnails building", "outcome": "OpenCode websearch: storyboard guides only; no frame."},
+    {"query": "urGYMs0-UcM chapters numbered label", "outcome": "OpenCode websearch: packgoats link only; no chapter."},
+    {"query": "C:/Users/ryans/AppData/Local/Temp/opencode/urGYMs0-UcM.en-orig.vtt", "outcome": "Shell Python grep: building cues by function only; numbers are grid references 00:09:36-00:09:53."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-no-numbered-label-captions",
+      "kind": "claim",
+      "title": "67567 captions show no numbered building label",
+      "date": "2026-12-31",
+      "detail": "Caption cues name the reactor building by function only. Numbers at 00:09:36-00:09:53 are grid references (R7, P7, M5, R5, R3), not building numbers. Video file download returned 403, so on-screen labels were not inspected.",
+      "status": "tentative",
+      "rationale": "Caption track grepped; frames not inspected.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "en-orig VTT cues 00:01:02, 00:09:36-00:09:53", "stance": "supports", "note": "Reactor building by function; numbers are grid references only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-storyboard-frames", "question": "Download YouTube storyboard tiles and OCR labels?", "basis": "claim-67567-no-numbered-label-captions", "query": "urGYMs0-UcM storyboard tiles OCR building number", "test": "Storyboard tile must show a building number and interval; captions alone do not."}
+  ]
+}
