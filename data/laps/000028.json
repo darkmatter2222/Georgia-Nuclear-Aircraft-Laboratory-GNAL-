@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "lead": "nara-67567-film",
+  "summary": "The NARA film summary lists buildings by name (Reactor Pool, Primary Equipment pit, seepage pit, water system, filter plant, Maintenance Building, Critical Experiment Facility, Weather Station, instrumentation Lab, Audio Tower, argon towers, Radiation Effects Laboratory, Analytical Lab) but no building number or dated site plan. The film itself (11 min, 144p, YouTube urGYMs0-UcM) was not watched in this harness, so no timestamp log is asserted.",
+  "searches": [
+    {"query": "\"67567\" Georgia Nuclear Laboratory film reactor pool", "outcome": "OpenCode websearch: whatisnuclear summary only; buildings named, no numbers."},
+    {"query": "NARA 67567 Georgia Nuclear Laboratory Progress Report YouTube", "outcome": "OpenCode websearch: YouTube urGYMs0-UcM linked; no timestamp log found."},
+    {"query": "\"Georgia Nuclear Laboratory, Progress Report No. 1\" 1959", "outcome": "OpenCode websearch: no other catalogue entry found; whatisnuclear summary only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-no-numbers",
+      "kind": "claim",
+      "title": "Film 67567 summary gives building names, no numbers or site plan",
+      "date": "1959",
+      "detail": "The catalogue summary lists the Reactor Pool, Primary Equipment pit, seepage pit, water system, filter plant, Maintenance Building, Critical Experiment Facility building, Weather Station, instrumentation Lab, Audio Tower, argon towers, Radiation Effects Laboratory, hot-cell mockup work and Analytical Lab, with first hot tests on 15 December 1958. No building number or dated site plan is shown in the summary.",
+      "status": "tentative",
+      "rationale": "Single catalogue family; the film was not watched, so on-screen labels remain unlogged.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "NARA ID 67567 summary", "stance": "supports", "note": "Film shows the buildings listed above; first hot tests 15 December 1958; 11 mins, 144p."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-timestamps", "question": "What timestamps show building numbers or a site plan in film 67567?", "basis": "claim-film-67567-no-numbers", "query": "\"urGYMs0-UcM\" Georgia Nuclear Laboratory timestamp", "test": "A human viewer must log timestamps; the catalogue summary alone does not."},
+    {"id": "film-67567-nara-catalog", "question": "Does the NARA catalog record for 67567 give a reel number or building list?", "basis": "src-nara-film-67567", "query": "catalog.archives.gov 67567 Georgia Nuclear Laboratory", "test": "The NARA record must name a reel or list; whatisnuclear alone does not."}
+  ]
+}
