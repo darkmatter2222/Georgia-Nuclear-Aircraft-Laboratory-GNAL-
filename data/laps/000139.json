@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-full-text-plan",
+  "summary": "No dated site plan in LAC-147 full text was found. Searches returned only unrelated site plans and the OSTI abstract for 4219253; the full text was not retrieved, so no figure, date or revision block was shown.",
+  "searches": [
+    {"query": "LAC-147 full text site plan figure revision", "outcome": "OpenCode websearch: unrelated site plans only; no LAC-147 full text."},
+    {"query": "LAC-147 full text site plan figure", "outcome": "OpenCode websearch: unrelated site plans only; no LAC-147 full text."},
+    {"query": "\"LAC-147\" \"site plan\" full text", "outcome": "OpenCode websearch: unrelated LAC-147 collection only; no LAC-147 plan."},
+    {"query": "OSTI 4219253 site plan figure revision", "outcome": "OpenCode websearch: OSTI abstract only; no plan or revision."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-full-text-plan-not-found",
+      "kind": "claim",
+      "title": "No dated site plan in LAC-147 full text",
+      "date": "2026-12-31",
+      "detail": "No dated site plan, figure or revision block in LAC-147 full text was found. The OSTI abstract describes site features in prose only; the full text was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; full text not inspected.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "Site features described in prose; no plan or revision block."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-plan-osti-request", "question": "Submit OSTI request for 4219253 and grep plan?", "basis": "claim-lac147-full-text-plan-not-found", "query": "OSTI request 4219253 site plan figure", "test": "Retrieved full text must show a dated plan; abstract does not."}
+  ]
+}
