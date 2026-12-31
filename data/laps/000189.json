@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "nara-67567-digital-objects",
+  "summary": "The proxy v3 JSON for NAID 67567 (GEORGIA NUCLEAR LABORATORY, PROGRESS REPORT NO. 1, FIRST QUARTER 1959) has no digitalObjects key, no medialz URL and no availableOnline field. Adding includeDigitalObjects=true still shows no digitalObjects key; availableOnline=true returns 0 hits. The record is not yet available online in this JSON.",
+  "searches": [
+    {"query": "catalog.archives.gov proxy v3 67567 digital objects", "outcome": "OpenCode websearch: NARA API docs only; no 67567 digital object."},
+    {"query": "\"67567\" NARA \"digitalObjects\" 342-USAF-27180", "outcome": "OpenCode websearch: no digitalObjects hit."},
+    {"query": "catalog.archives.gov/proxy/v3/records/67567 digital objects", "outcome": "OpenCode websearch: API docs only."},
+    {"query": "\"342-USAF-27180\" digital object URL", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=67567", "outcome": "Shell Python: record keys have no digitalObjects, medialz 0; includeDigitalObjects=true still no key; availableOnline=true returns 0 hits."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nara-67567-no-digital-objects",
+      "kind": "claim",
+      "title": "Proxy JSON for 67567 lists no digital objects",
+      "date": "2026-12-31",
+      "detail": "The proxy v3 record for NAID 67567 has no digitalObjects key, no medialz URL and no availableOnline field. availableOnline=true returns 0 hits for 67567.",
+      "status": "tentative",
+      "rationale": "Direct proxy v3 JSON parsed; digital objects may be attached under a different endpoint.",
+      "evidence": [
+        {"source": "src-nara-proxy-67567", "locator": "record keys / digitalObjects", "stance": "supports", "note": "No digitalObjects key, medialz 0, availableOnline=true returns 0 hits."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "nara-67567-medialz-guess", "question": "Does https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180.mp4 exist?", "basis": "claim-nara-67567-no-digital-objects", "query": "342-usaf-27180.mp4 medialz mopix", "test": "HEAD request must return 200 and size; pattern alone does not."}
+  ]
+}
