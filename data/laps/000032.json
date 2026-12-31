@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "aec-1967-incident-list",
+  "summary": "The AEC 1967 Radiation Incidents section does not name Georgia Nuclear Laboratory or Dawsonville. It lists 18 incidents among about 7,000 AEC materials licensees in the year ending 30 November 1967, none of which is the GNAL hot-cell accident in the text inspected. Absence weakens but does not refute a 1967 accident, which may have been reported under Air Force/Lockheed rather than AEC materials licensing.",
+  "searches": [
+    {"query": "\"Georgia Nuclear\" \"Radiation Incidents\" 1967 AEC hot cell", "outcome": "OpenCode websearch: Facing South 1979 only; AEC 1967 list names no GNAL facility."},
+    {"query": "\"Radiation Incidents\" 1967 AEC \"Georgia Nuclear\"", "outcome": "OpenCode websearch: AEC 1967 annual report, 18 incidents, no Georgia Nuclear Laboratory."},
+    {"query": "AEC 1967 eighteen radiation incidents list licensees", "outcome": "OpenCode websearch: search provider error."}
+  ],
+  "sources": [
+    {"id": "src-aec-1967", "search": 1, "title": "The Atomic Energy Program in 1967 (AEC annual report)", "url": "https://www.osti.gov/servlets/purl/1364395", "publisher": "U.S. Atomic Energy Commission", "published": "1967-12-31", "family": "aec-1967-annual", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1967-list-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1967 Radiation Incidents list does not name GNAL",
+      "date": "1967",
+      "detail": "The AEC 1967 Radiation Incidents section reports 18 incidents among about 7,000 AEC materials licensees in the year ending 30 November 1967. A full-text grep found no 'Georgia Nuclear', 'Dawsonville' or GNAL hot-cell entry; 'Dawson' and 'Lockheed' occur only for unrelated persons and Lockheed Missiles and Space Co.",
+      "status": "tentative",
+      "rationale": "Single primary AEC report, grepped in full text; the list is summary prose, not a facility-by-facility table.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Radiation Incidents section", "stance": "supports", "note": "18 incidents, 14 involving exposures to 22 persons; no Georgia Nuclear Laboratory entry."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-incident-table", "question": "Does the AEC 1967 Radiation Incidents table name a facility and date for GNAL?", "basis": "claim-aec-1967-list-no-gnal", "query": "\"Georgia Nuclear Laboratory\" AEC 1967 incident table", "test": "The annual table must name the facility; summary prose alone does not."},
+    {"id": "aec-1968-incident-list", "question": "Does the AEC 1968 Radiation Incidents list name GNAL?", "basis": "claim-aec-1967-list-no-gnal", "query": "\"Georgia Nuclear\" \"Radiation Incidents\" 1968 AEC", "test": "The 1968 list must name GNAL; absence in 1967 alone does not refute the accident."}
+  ]
+}
