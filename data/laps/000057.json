@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "gnl-building-number-1959-film",
+  "summary": "No building number was found in the 1959 film 67567 summary. The whatisnuclear/NARA summary names buildings by function only - Reactor Pool, Primary Equipment pit, seepage pit, water system, filter plant, Maintenance Bldg, Critical Experiment Facility building, Weather Station, instrumentation Lab, Audio Tower, argon towers, Radiation Effects Laboratory, Analytical Lab - with no numbers and no site plan. The film itself was not watched, so on-screen labels remain unlogged.",
+  "searches": [
+    {"query": "\"67567\" Georgia Nuclear Laboratory building number", "outcome": "OpenCode websearch: whatisnuclear and GitHub videos.yml only; buildings named, no numbers."},
+    {"query": "NARA film 67567 Georgia Nuclear Laboratory building", "outcome": "OpenCode websearch: whatisnuclear summary only; no building number."},
+    {"query": "\"67567\" \"Georgia Nuclear\" film building", "outcome": "OpenCode websearch: whatisnuclear and Buyout Footage only; no building number."},
+    {"query": "\"Progress Report No. 1\" 67567 building number", "outcome": "OpenCode websearch: whatisnuclear summary only; no building number."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-building-number-not-found",
+      "kind": "claim",
+      "title": "No building number in film 67567 summary",
+      "date": "2026-12-31",
+      "detail": "The 1959 film 67567 (Progress Report No. 1, first quarter 1959, 11 min) summary names 13 buildings or structures by function only, with no building number and no site plan. The film itself was not watched in this lap, so numbered on-screen labels are not excluded.",
+      "status": "tentative",
+      "rationale": "Single catalogue family; film not watched, so on-screen labels remain unlogged.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Buildings named by function; no numbers, no site plan; first hot tests 15 December 1958."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-watch-timestamps", "question": "Watch film 67567 and log timestamps of any numbered building label?", "basis": "claim-film-67567-building-number-not-found", "query": "urGYMs0-UcM timestamp numbered building label", "test": "A timestamped frame must show a number; the summary alone does not."}
+  ]
+}
