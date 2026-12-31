@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "lead": "cer-unit-moved",
+  "summary": "No dated transfer record was found. The only source for a move is UNG Vanguard (2023), citing Mahaffey for 'later sent to Georgia Tech' and Jim Johnson (DNR Wildlife Technician) for 'later moved to Savannah before the Olympics were held in Atlanta in 1996'. Georgia Tech's own history shows a separate 5 MW reactor built 1960-1964, not the 80 W unit, and Facing South (1991) says the large RER, not the 80 W unit, went to Savannah River Plant in 1971. The move claim remains tentative oral history.",
+  "searches": [
+    {"query": "\"Critical Experiment Facility\" Georgia Tech Savannah reactor moved", "outcome": "OpenCode websearch: Vanguard 2023 only for the move; Georgia Tech history shows a separate 5 MW reactor, critical 1964."},
+    {"query": "\"Critical Experiment Facility\" \"Georgia Tech\" 80-watt", "outcome": "OpenCode websearch: no 80 W transfer record; Georgia Tech critical experiment was for its own HEU core, 1974."},
+    {"query": "\"staging reactor\" Dawsonville Georgia Tech", "outcome": "OpenCode websearch: Vanguard 2023 only."},
+    {"query": "\"80-watt\" reactor Dawsonville Savannah", "outcome": "OpenCode websearch: Vanguard 2023 only; Facing South 1991 says the large RER went to Savannah River Plant in 1971."},
+    {"query": "Jim Johnson Dawsonville second reactor Savannah 1996", "outcome": "OpenCode websearch: Vanguard 2023 only; Johnson is a recently retired DNR Wildlife Technician, no date for the move given."}
+  ],
+  "sources": [
+    {"id": "src-gatech-reactor-history", "search": 1, "title": "History of GIT Reactor", "url": "https://me.gatech.edu/history-git-reactor", "publisher": "Georgia Tech, George W. Woodruff School of Mechanical Engineering", "published": "unknown", "family": "gatech-reactor-history", "type": "primary institutional history"}
+  ],
+  "records": [
+    {
+      "id": "claim-80w-moved-georgia-tech-savannah",
+      "kind": "claim",
+      "title": "80 W unit later sent to Georgia Tech, then Savannah (oral history)",
+      "date": "1996",
+      "detail": "Mahaffey (via Vanguard) says the 80-watt Critical Experiment Facility / staging reactor was later sent to Georgia Tech; Jim Johnson says it was later moved to Savannah before the 1996 Atlanta Olympics. No transfer date, document or identifier for the Georgia Tech or Savannah phase was given.",
+      "status": "tentative",
+      "rationale": "Single 2023 student-journalism family, oral history only; no dated transfer record was found.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Mahaffey and Johnson paragraphs", "stance": "supports", "note": "Second reactor restricted to 80 watts, later sent to Georgia Tech; Johnson: later moved to Savannah before the 1996 Olympics."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-gatech-reactor-separate",
+      "kind": "claim",
+      "title": "Georgia Tech reactor was a separate 5 MW unit, critical 1964",
+      "date": "1964-12-31",
+      "detail": "Georgia Tech's own history states designs for its reactor were completed 1958-1960, construction began late 1960, facilities were occupied late 1963, and initial criticality was achieved 31 December 1964, with scheduled operation at 1 MW beginning in 1965. This is a different reactor from the 80 W Dawsonville critical assembly.",
+      "status": "tentative",
+      "rationale": "Single institutional history, but its dates and power are internally consistent and distinct from the 80 W unit.",
+      "evidence": [
+        {"source": "src-gatech-reactor-history", "locator": "History of GIT Reactor, opening paragraphs", "stance": "supports", "note": "Initial criticality 31 Dec 1964; scheduled operation at 1 MW began 1965."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cer-transfer-date", "question": "What date and document record the 80 W unit's transfer from Dawsonville?", "basis": "claim-80w-moved-georgia-tech-savannah", "query": "\"Critical Experiment Facility\" Dawsonville transfer 1971 OR 1972", "test": "A dated Lockheed, AEC or Georgia Tech transfer record must name the 80 W unit."},
+    {"id": "savannah-80w-site", "question": "Where in Savannah was the 80 W unit placed, and under what name?", "basis": "claim-80w-moved-georgia-tech-savannah", "query": "\"80-watt\" reactor Savannah Georgia Lockheed", "test": "A Savannah site record must name the unit and date; Johnson's recollection alone leaves it tentative."},
+    {"id": "mahaffey-atomic-awakening-chapter", "question": "Does Mahaffey's Atomic Awakening (not Atomic Adventures) give a transfer date?", "basis": "src-ung-vanguard", "query": "\"Atomic Awakening\" Mahaffey \"Critical Experiment\" Georgia Tech", "test": "The book chapter must state a date; Vanguard's paraphrase alone does not."}
+  ]
+}
