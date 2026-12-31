@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "cer-waste-1971-lac-number",
+  "summary": "No LAC-1xx report naming the 1971 second-reactor waste removal was found. OSTI API LAC+Lockheed+1971 returned only modern LA/SAND reports; websearches returned only Facing South (second reactor removed as waste 1971, Lockheed reports show) and Vanguard oral history. No LAC number, title or destination was shown.",
+  "searches": [
+    {"query": "LAC Lockheed 1971 second reactor waste Dawsonville report number", "outcome": "OpenCode websearch: Facing South only; no LAC number."},
+    {"query": "\"LAC-\" Lockheed 1971 second reactor waste Dawsonville", "outcome": "OpenCode websearch: Facing South only; no LAC-1xx."},
+    {"query": "site:osti.gov LAC Lockheed 1971 second reactor waste", "outcome": "OpenCode websearch: OSTI reactor lists only; no LAC-1xx."},
+    {"query": "OSTI LAC-1xx 1971 Lockheed second reactor Dawsonville", "outcome": "OpenCode websearch: Facing South only; no LAC-1xx."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC+Lockheed+1971&size=10", "outcome": "Shell Python OSTI API v1: 20 modern LA/SAND reports; no LAC-1xx."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac-1xx-no-1971-waste",
+      "kind": "claim",
+      "title": "No LAC-1xx 1971 waste-removal report",
+      "date": "2026-12-31",
+      "detail": "No LAC-1xx record naming the second reactor and a waste destination for the 1971 removal was found. Facing South alone states removal as waste in 1971, citing Lockheed reports without number or title.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI API search may rank modern reports first.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Second reactor paragraph", "stance": "supports", "note": "Second reactor removed as waste material in 1971, Lockheed reports show; no report number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac-1xx-1971-api-date-filter", "question": "Filter OSTI API LAC by 1971 publication date?", "basis": "claim-lac-1xx-no-1971-waste", "query": "OSTI API LAC Lockheed publication_date 1971 size 20", "test": "API must return a 1971 LAC-1xx record; unfiltered search does not."}
+  ]
+}
