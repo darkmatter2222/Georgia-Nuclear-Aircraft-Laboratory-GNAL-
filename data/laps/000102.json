@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "secy-26-0026-outcome",
+  "summary": "No SECY-26-0026 FOIA response listing documents was found. SECY-26-0026 (25 Feb 2026) records only the request: FOIA-2026-000231, Devin Watson, 20 Feb 2026, complete docket file Docket 50-172 / License R-86. No response, document list or ML number was shown.",
+  "searches": [
+    {"query": "SECY-26-0026 FOIA Docket 50-172 response", "outcome": "OpenCode websearch: SECY-26-0026 request only; FOIA-2026-000231, Watson, 20 Feb 2026."},
+    {"query": "\"SECY-26-0026\" Docket 50-172 documents returned", "outcome": "OpenCode websearch: SECY-26-0026 request only; no response list."},
+    {"query": "SECY-26-0026 FOIA response Radiation Effects Reactor", "outcome": "OpenCode websearch: SECY-26-0026 request only; no response."},
+    {"query": "\"SECY-26-0026\" Georgia Nuclear Aircraft Laboratory FOIA", "outcome": "OpenCode websearch: SECY-26-0026 request only; FOIA-2026-000231."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-secy-26-0026-response-not-found",
+      "kind": "claim",
+      "title": "No SECY-26-0026 FOIA response found",
+      "date": "2026-12-31",
+      "detail": "No FOIA response listing documents returned for SECY-26-0026 was found. The paper records only the request: FOIA-2026-000231, Devin Watson, 20 February 2026, for the complete Docket 50-172 / License R-86 file. No response date, document list or ML number was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; FOIA-2026-000231 response not yet published in these searches.",
+      "evidence": [
+        {"source": "src-nrc-secy-26-0026", "locator": "Enclosure B, FOIA-2026-000231", "stance": "supports", "note": "Request only: complete docket file, Docket 50-172, License R-86, 20 Feb 2026."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "foia-2026-000231-response", "question": "Does FOIA-2026-000231 have a response listing documents?", "basis": "claim-secy-26-0026-response-not-found", "query": "FOIA-2026-000231 response Docket 50-172", "test": "A response must list documents and dates; request alone does not."}
+  ]
+}
