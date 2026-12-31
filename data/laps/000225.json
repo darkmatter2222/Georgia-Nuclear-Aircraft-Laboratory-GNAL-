@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "clearance-1972-dlg",
+  "summary": "No DLG 1972 clearance report naming drums was found. DLG API returns only unrelated 1972 publications; no report text, drum mention or 22 June 1972 ruling.",
+  "searches": [
+    {"query": "DLG 1972 Georgia health department Dawson Forest clearance drum", "outcome": "OpenCode websearch: Facing South only; no DLG report."},
+    {"query": "site:dlg.usg.edu 1972 Georgia health department Dawson Forest clearance", "outcome": "OpenCode websearch: DLG 1997-1999 only; no clearance report."},
+    {"query": "site:dlg.usg.edu 1972 Dawson Forest drum clearance report", "outcome": "OpenCode websearch: DLG 1997-1999 only."},
+    {"query": "DLG 1972 Dawson Forest clearance drum cobalt", "outcome": "OpenCode websearch: Facing South only; no DLG report."},
+    {"query": "https://dlg.usg.edu/records.json?q=1972+Dawson+Forest+clearance+drum", "outcome": "Shell Python DLG API: 10 unrelated 1972 docs; no clearance report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-no-1972-clearance",
+      "kind": "claim",
+      "title": "DLG holds no 1972 clearance report",
+      "date": "2026-12-31",
+      "detail": "No DLG record giving 1972 clearance report text naming drums was found. The 22 June 1972 ruling appears only via Facing South 1991 paraphrase.",
+      "status": "tentative",
+      "rationale": "Negative search result; DLG API title search may miss a report under another title.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "22 June 1972 ruling paragraph", "stance": "supports", "note": "State health department ruled Dawson Forest fit for any use; no drum mention."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-clearance-fulltext", "question": "Search DLG fulltext for clearance drum?", "basis": "claim-dlg-no-1972-clearance", "query": "DLG fulltext Dawson Forest clearance drum 1972", "test": "Fulltext search must return a clearance record; title search does not."}
+  ]
+}
