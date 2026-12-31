@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "site-plan-nrc-r86",
+  "summary": "No R-86 Appendix A site plan was found. Four searches found only ACRS 1964 citing License R-86/Docket 50-172, Federal Register license amendments describing a 10,000-acre site in prose, and other R-number tech specs. The R-86 technical specifications and Appendix A were not retrieved.",
+  "searches": [
+    {"query": "\"R-86\" Radiation Effects Reactor site plan Appendix A", "outcome": "OpenCode websearch: ACRS 1964 and NUREG Appendix A only; no R-86 plan."},
+    {"query": "R-86 Appendix A site plan Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 only; no Appendix A plan."},
+    {"query": "License R-86 technical specifications site plan", "outcome": "OpenCode websearch: other R-number tech specs only; no R-86 plan."},
+    {"query": "\"Docket 50-172\" site plan Radiation Effects Reactor", "outcome": "OpenCode websearch: Federal Register 10,000-acre site in prose; no plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-appendix-a-plan-not-found",
+      "kind": "claim",
+      "title": "No R-86 Appendix A site plan",
+      "date": "2026-12-31",
+      "detail": "No site plan, date or revision in R-86 Appendix A was found. Federal Register amendments describe the RER as located on a 10,000-acre site in Dawson County, but give no plan. The R-86 technical specifications Appendix A was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; R-86 technical specifications not inspected.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; no site plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "r86-appendix-a-fetch", "question": "Fetch R-86 technical specifications via ADAMS and read Appendix A?", "basis": "claim-r86-appendix-a-plan-not-found", "query": "ADAMS R-86 technical specifications Appendix A site plan", "test": "Appendix A must show a dated plan; ACRS letters alone do not."}
+  ]
+}
