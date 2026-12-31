@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-watch-timestamp-log",
+  "summary": "No timestamp log for film 67567 was found. Searches returned only the NARA summary naming buildings by function and a YouTube link; no timestamp, number or plan was logged. The film was not watched in this lap.",
+  "searches": [
+    {"query": "urGYMs0-UcM watch timestamp log building number plan", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "urGYMs0-UcM timestamp log plan building", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "Georgia Nuclear Laboratory film 67567 timestamp log", "outcome": "OpenCode websearch: NARA summary only; buildings by function, no timestamp."},
+    {"query": "urGYMs0-UcM chapters timestamps", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "YouTube urGYMs0-UcM Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: packgoats link only; no timestamp log."},
+    {"query": "67567 Georgia Nuclear Laboratory film timestamp", "outcome": "OpenCode websearch: NARA summary only; no timestamp, number or plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-timestamp-log-not-found",
+      "kind": "claim",
+      "title": "No timestamp log for film 67567",
+      "date": "2026-12-31",
+      "detail": "No published timestamp log showing a building number or site plan in film 67567 (urGYMs0-UcM) was found. The film was not watched in this lap, so no on-screen label is asserted.",
+      "status": "tentative",
+      "rationale": "Negative search result; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Film 11 min, 144p, YouTube urGYMs0-UcM; summary names buildings by function only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-human-watch", "question": "Watch urGYMs0-UcM and log timestamps?", "basis": "claim-film-67567-timestamp-log-not-found", "query": "Watch urGYMs0-UcM log timestamps building number", "test": "A human viewer must log timestamps; search snippets do not."}
+  ]
+}
