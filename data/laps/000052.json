@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "hot-cell-id-lac147",
+  "summary": "No LAC-147 hot cell building number was found. The OSTI abstract for LAC-147 (31 Oct 1960, OSTI ID 4219253) lists buildings housing the RER, the RER operations building, the Critical Experiment Facility and supporting facilities by function only, with no hot cell mentioned and no numbers. OSTI has no digital full text copy, and ACRS cites LAC 147 only as the Hazards Summary Report of 15 January 1958.",
+  "searches": [
+    {"query": "\"LAC-147\" \"hot cell\" building number", "outcome": "OpenCode websearch: unrelated ITER, Argonne and Oak Ridge hot cell buildings only; no LAC-147 hot cell number."},
+    {"query": "\"LAC 147\" hot cell Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 and 1958 reports only; no hot cell number."},
+    {"query": "LAC-147 Hazards Summary hot cell number", "outcome": "OpenCode websearch: ACRS 1958 report citing LAC 147; no hot cell number."},
+    {"query": "OSTI 4219253 LAC-147 abstract buildings hot cell", "outcome": "OpenCode websearch: OSTI abstract lists RER, operations building, CER and supporting facilities by function; no hot cell or numbers."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-hot-cell-number-not-found",
+      "kind": "claim",
+      "title": "No hot cell building number in LAC-147",
+      "date": "2026-12-31",
+      "detail": "No building number for a hot cell was found in LAC-147. The OSTI abstract names buildings by function only and does not mention a hot cell; OSTI holds no digital full text copy, so the full text was not inspected.",
+      "status": "tentative",
+      "rationale": "Negative search result based on abstract and ACRS citation only; LAC-147 full text not retrieved.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract and Details", "stance": "supports", "note": "Buildings named by function; no hot cell, no numbers; OSTI has no digital full text copy."},
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 5 Aug 1958 letter, References", "stance": "supports", "note": "LAC 147 cited as Radiation Effects Reactor Safeguards (Hazards Summary Report, 15 Jan 1958); no hot cell number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-full-text-hot-cell", "question": "Does the LAC-147 full text name a hot cell building or number?", "basis": "claim-lac147-hot-cell-number-not-found", "query": "LAC-147 full text hot cell building number paper", "test": "The full text must name the hot cell and assign a number; the abstract alone does not."}
+  ]
+}
