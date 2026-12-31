@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "warren-jo-calibration",
+  "summary": "No calibration certificate or date for Warren Jo's S2m was found. The manufacturer gives only a generic estimated dose-rate uncertainty of plus/minus 30% for the S2 (over all energy, direction and temperature ranges; manual: plus/minus 30% for energies above 100 keV). The 2025 Facebook post names the S2m but gives no calibration date or uncertainty.",
+  "searches": [
+    {"query": "\"Better Geiger\" S2m calibration microSv", "outcome": "OpenCode websearch: Better Geiger product page - estimated uncertainty plus/minus 30%; no certificate or date."},
+    {"query": "Better Geiger S2m calibration certificate uncertainty", "outcome": "OpenCode websearch: S2 manual plus/minus 30% above 100 keV; no S2m certificate."},
+    {"query": "Better Geiger S2m accuracy calibration dose rate", "outcome": "OpenCode websearch: S2 specs plus/minus 30%; no individual calibration."},
+    {"query": "Warren Jo Better Geiger S2m Dawson Forest calibration", "outcome": "OpenCode websearch: Facebook post only - S2m named, no calibration date or uncertainty."}
+  ],
+  "sources": [
+    {"id": "src-bettergeiger-s2", "search": 1, "title": "Better Geiger Counter Radiation Detector - Product details", "url": "https://www.bettergeiger.com/thedetector", "publisher": "Better Geiger", "published": "unknown", "family": "better-geiger-s2", "type": "primary manufacturer specification"}
+  ],
+  "records": [
+    {
+      "id": "claim-s2m-calibration-not-found",
+      "kind": "claim",
+      "title": "No S2m calibration certificate or date for the 2025 peak",
+      "date": "2026-12-31",
+      "detail": "No calibration certificate, date or individual uncertainty for Warren Jo's S2m was found. The manufacturer states an estimated dose-rate uncertainty of plus/minus 30% for the S2, but the Facebook post gives no calibration date for the 0.350 microSv/h peak on 6 July 2025.",
+      "status": "tentative",
+      "rationale": "Generic manufacturer spec only; individual unit calibration not shown.",
+      "evidence": [
+        {"source": "src-bettergeiger-s2", "locator": "Specifications", "stance": "supports", "note": "Estimated dose rate uncertainty plus/minus 30% over all energy, direction and temperature ranges."},
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Device Better Geiger S2m, peak 0.350 microSv/h, 7/6/2025; no calibration date or uncertainty."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "s2m-serial-calibration", "question": "Does Jo's post or a reply give an S2m serial number or calibration lab?", "basis": "claim-s2m-calibration-not-found", "query": "Warren Jo Dawson Forest S2m serial calibration lab", "test": "A serial number and lab must be named; manufacturer specs alone do not calibrate the unit."}
+  ]
+}
