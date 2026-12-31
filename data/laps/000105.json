@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-back-canvas-view",
+  "summary": "No Back canvas inscription was transcribed. The IIIF image (3de61341..., 5046x3901) fetched as JPEG but pixels were not viewed in this harness; no inscription, date or label was recorded. Two searches hit provider errors.",
+  "searches": [
+    {"query": "\"3de61341ea44684dfb0b021314e79bed72944df8\" Emory Back", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "873pvmcw3w-cor Emory Back inscription", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "849t1g1kj4-cor Back canvas inscription Emory", "outcome": "OpenCode websearch: DLG record only; no inscription."},
+    {"query": "Emory Back canvas 5046x3901 inscription", "outcome": "OpenCode websearch: DLG record only; image pixels not viewed."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-emory-back-inscription-not-transcribed",
+      "kind": "claim",
+      "title": "Back canvas inscription not transcribed",
+      "date": "2026-12-31",
+      "detail": "No inscription, date or label on the Back canvas (873pvmcw3w-cor, image hash 3de61341ea44684dfb0b021314e79bed72944df8) was transcribed. The IIIF image was fetched as JPEG but pixels were not viewed in this harness.",
+      "status": "tentative",
+      "rationale": "Negative search result; human image view not done.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "Manifest, Back canvas 873pvmcw3w-cor", "stance": "supports", "note": "Back canvas 5046x3901, image hash 3de61341...; no caption or inscription in metadata."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "emory-back-human-transcribe", "question": "Transcribe the Back canvas pixels by eye?", "basis": "claim-emory-back-inscription-not-transcribed", "query": "Emory Back canvas human transcribe inscription", "test": "A human viewer must transcribe text; metadata alone does not."}
+  ]
+}
