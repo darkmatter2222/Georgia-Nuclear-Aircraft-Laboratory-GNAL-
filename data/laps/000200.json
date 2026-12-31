@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-pdr-index-1967",
+  "summary": "No PDR index entry naming GNAL or a 1967 filing number was found. NRC PDR retrospective indexes include Power Reactor Docket Information (Docket 50, 1967-mid-1978) and Chronological Sheets (to 1977), but no GNAL, Dawsonville or 50-172 entry was shown in searches.",
+  "searches": [
+    {"query": "AEC Public Document Room index 1967 Lockheed Georgia filing", "outcome": "OpenCode websearch: RG 326 master list only; no GNAL filing."},
+    {"query": "AEC Public Document Room index 1967 \"Georgia Nuclear\"", "outcome": "OpenCode websearch: ACRS 1964 only; no PDR index entry."},
+    {"query": "AEC PDR index 1967 \"Dawsonville\" filing number", "outcome": "OpenCode websearch: NRC PDR index list only; no Dawsonville."},
+    {"query": "AEC Public Document Room index 1967 Lockheed \"50-172\"", "outcome": "OpenCode websearch: AEC guides only; no 50-172 PDR entry."}
+  ],
+  "sources": [
+    {"id": "src-nrc-pdr-ref-materials", "search": 3, "title": "Reference Materials in the PDR", "url": "https://www.nrc.gov/reading-rm/pdr/ref-materials", "publisher": "U.S. Nuclear Regulatory Commission", "published": "unknown", "family": "nrc-pdr", "type": "primary PDR index guide"}
+  ],
+  "records": [
+    {
+      "id": "claim-pdr-index-no-gnal-1967",
+      "kind": "claim",
+      "title": "PDR index shows no 1967 GNAL filing",
+      "date": "2026-12-31",
+      "detail": "No PDR index entry naming Georgia Nuclear Laboratory, Dawsonville or a 1967 filing number was found. PRDI covers Docket 50 materials 1967-mid-1978, but no 50-172 GNAL entry was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; PRDI sheets themselves not consulted.",
+      "evidence": [
+        {"source": "src-nrc-pdr-ref-materials", "locator": "Retrospective indexes list", "stance": "supports", "note": "PRDI Docket 50 1967-mid-1978; no GNAL entry shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "pdr-prdi-50-172-sheets", "question": "Do PRDI Chronological Sheets list 50-172 in 1967?", "basis": "claim-pdr-index-no-gnal-1967", "query": "PRDI Chronological Sheets Docket 50-172 1967 Lockheed", "test": "Sheet must list 50-172 1967 filing; index list alone does not."}
+  ]
+}
