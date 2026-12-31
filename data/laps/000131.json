@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "epd-2023-2025-surveillance",
+  "summary": "No EPD surveillance report covering 2003-2025 was found in DLG. The latest DLG reports are 2000-2002 (published March 2004, Section I Dawson Forest) and 1997-mid 1999; no later coverage dates or Dawson Forest section were shown.",
+  "searches": [
+    {"query": "DLG Environmental Radiation Surveillance Report 2003 2025 Georgia EPD", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-1999 reports only; no 2003-2025 report."},
+    {"query": "DLG Environmental Radiation Surveillance Report 2003 Georgia EPD Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 report only; no 2003 report."},
+    {"query": "site:dlg.usg.edu Environmental Radiation Surveillance Report 2003 2025", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-1999 reports only."},
+    {"query": "Georgia EPD Environmental Radiation Surveillance Report 2003-2025 Dawson Forest section", "outcome": "OpenCode websearch: DLG 2000-2002 Section I only; no 2003-2025 section."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-epd-2003-2025-not-found",
+      "kind": "claim",
+      "title": "No EPD surveillance report covering 2003-2025 in DLG",
+      "date": "2026-12-31",
+      "detail": "No DLG Environmental Radiation Surveillance Report covering 2003-2025 with a Dawson Forest section was found. The latest DLG report found covers 2000-2002 (published March 2004); the prior report covers 1997 to mid-1999.",
+      "status": "tentative",
+      "rationale": "Negative search result; DLG catalogue was searched by title, not browsed exhaustively.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Section I Dawson Forest Wildlife Management Area (2000-2002)", "stance": "supports", "note": "Latest DLG report found: 2000-2002, published March 2004."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "epd-2003-2005-dlg", "question": "Does a DLG 2003-2005 surveillance report exist?", "basis": "claim-epd-2003-2025-not-found", "query": "DLG Environmental Radiation Surveillance Report 2003 2005 Georgia", "test": "A DLG record must give 2003-2005 coverage and a Dawson Forest section; 2000-2002 alone does not."}
+  ]
+}
