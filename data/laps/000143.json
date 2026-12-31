@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-hot-cell-timestamp",
+  "summary": "No timestamped hot cell number in film 67567 was found. Searches returned only the NARA summary naming a hot cell mockup and Hot Cell partition by function; no timestamp or number was logged. The film was not watched in this lap.",
+  "searches": [
+    {"query": "urGYMs0-UcM hot cell timestamp number", "outcome": "OpenCode websearch: unrelated hot cell pages only; no timestamp."},
+    {"query": "urGYMs0-UcM hot cell timestamp", "outcome": "OpenCode websearch: unrelated hot cell pages only; no timestamp."},
+    {"query": "Georgia Nuclear Laboratory film 67567 hot cell timestamp number", "outcome": "OpenCode websearch: NARA summary only; no number."},
+    {"query": "urGYMs0-UcM hot cell number timestamp", "outcome": "OpenCode websearch: YouTube link only; no timestamp."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-hot-cell-timestamp-not-found",
+      "kind": "claim",
+      "title": "No timestamped hot cell number in film 67567",
+      "date": "2026-12-31",
+      "detail": "No timestamp showing a hot cell number in film 67567 (urGYMs0-UcM) was found. The film was not watched in this lap, so no on-screen label is asserted.",
+      "status": "tentative",
+      "rationale": "Negative search result; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Hot cell mockup and Hot Cell partition named; no number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-hot-cell-human-watch", "question": "Watch urGYMs0-UcM and log a hot cell number?", "basis": "claim-film-67567-hot-cell-timestamp-not-found", "query": "Watch urGYMs0-UcM hot cell number timestamp", "test": "A human viewer must log a timestamp and number; search snippets do not."}
+  ]
+}
