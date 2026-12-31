@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-search-lac-cerf-number",
+  "summary": "OSTI API search by report number found only LAC-147 (OSTI 4219253, RADIATION EFFECTS REACTOR SAFEGUARDS, Lockheed Nuclear Products, publication date 1960-10-31). Its abstract names the Critical Experiment Facility and a 10 Mw RER, but gives no CERF designation or CERF power. CERF searches returned only modern Capacity Expansion Regional Feasibility datasets. No LAC-1xx CERF report with power and date was found.",
+  "searches": [
+    {"query": "OSTI LAC CERF report number Lockheed Nuclear Products", "outcome": "OpenCode websearch: TID-8200 CERF 1958 only; no LAC-1xx report."},
+    {"query": "site:osti.gov \"LAC-\" \"Critical Experiment\" Lockheed", "outcome": "OpenCode websearch: Lockheed NP-8286/NR-78 only; no LAC-1xx CERF."},
+    {"query": "\"LAC-1\" Lockheed Nuclear Products report", "outcome": "OpenCode websearch: NASA LAC ER-8207/8231/8372/8538 only; no LAC-1xx CERF."},
+    {"query": "OSTI \"LAC-147\" Lockheed Nuclear Products", "outcome": "OpenCode websearch: OSTI 4219253 RADIATION EFFECTS REACTOR SAFEGUARDS only."},
+    {"query": "https://www.osti.gov/api/v1/records/4219253", "outcome": "Shell Python OSTI API v1: report_number LAC-147, publication_date 1960-10-31, abstract names Critical Experiment Facility and 10 Mw RER, no CERF designation or power."}
+  ],
+  "sources": [
+    {"id": "src-osti-4219253-api", "search": 5, "title": "OSTI API v1 record 4219253, RADIATION EFFECTS REACTOR SAFEGUARDS (LAC-147)", "url": "https://www.osti.gov/api/v1/records/4219253", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1960-10-31", "family": "osti-4219253", "type": "primary OSTI API record"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-api-lac147-only",
+      "kind": "claim",
+      "title": "OSTI API: only LAC-147, no CERF power",
+      "date": "1960-10-31",
+      "detail": "OSTI API record 4219253 is LAC-147, RADIATION EFFECTS REACTOR SAFEGUARDS, Lockheed Nuclear Products, dated 1960-10-31. Its abstract describes the Critical Experiment Facility and a 10 Mw RER but gives no CERF designation or CERF power. CERF API searches returned only modern CERF-model datasets.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API v1 query; API search may rank CERF model datasets above older records.",
+      "evidence": [
+        {"source": "src-osti-4219253-api", "locator": "report_number, publication_date, description", "stance": "supports", "note": "LAC-147, 1960-10-31, Critical Experiment Facility and 10 Mw RER; no CERF designation or power."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-date-discrepancy", "question": "Why does OSTI date LAC-147 1960-10-31 while ACRS cites 15 Jan 1958?", "basis": "claim-osti-api-lac147-only", "query": "LAC-147 15 January 1958 31 October 1960 Radiation Effects Reactor Safeguards", "test": "A primary record must explain the two dates; abstract alone does not."}
+  ]
+}
