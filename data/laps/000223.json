@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-plan-human-watch",
+  "summary": "No dated site plan frame was logged. Caption cues mention plan/map/drawing 0 times; only access road, treatment plant and plant protection. Video not watched by eye; file download returned 403.",
+  "searches": [
+    {"query": "Watch urGYMs0-UcM site plan frame timestamp", "outcome": "OpenCode websearch: packgoats link only; no plan."},
+    {"query": "\"urGYMs0-UcM\" site plan frame", "outcome": "OpenCode websearch: packgoats link only; no plan."},
+    {"query": "urGYMs0-UcM site plan timestamp plan", "outcome": "OpenCode websearch: frame-extractor guides only; no plan."},
+    {"query": "urGYMs0-UcM dated site plan frame", "outcome": "OpenCode websearch: packgoats link only; no dated plan."},
+    {"query": "urGYMs0-UcM.en-orig.vtt plan map drawing grep", "outcome": "Shell Python grep: plan/map/drawing cues 0; access road, treatment plant, plant protection only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-no-plan-frame-captions",
+      "kind": "claim",
+      "title": "67567 captions show no site plan frame",
+      "date": "2026-12-31",
+      "detail": "Caption cues mention plan, map or drawing 0 times. No dated site plan frame was logged. Video file download returned 403, so on-screen frames were not inspected.",
+      "status": "tentative",
+      "rationale": "Caption track grepped; frames not inspected.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "en-orig VTT plan/map/drawing grep", "stance": "supports", "note": "Plan, map, drawing cues 0; no dated plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-plan-storyboard", "question": "Download YouTube storyboard tiles for a plan frame?", "basis": "claim-67567-no-plan-frame-captions", "query": "urGYMs0-UcM storyboard plan tile OCR", "test": "Storyboard tile must show a dated plan and interval; captions alone do not."}
+  ]
+}
