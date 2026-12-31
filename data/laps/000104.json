@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1959-body-building",
+  "summary": "The 25 July 1959 ACRS letter body names no building. It discusses the reactor, operating area, controls and instrumentation, and power limits (1 MW, then 3 MW thermal), but no building name or number. LAC 147 appears only in References.",
+  "searches": [
+    {"query": "\"Radiation Effects Reactor\" ACRS July 25 1959 building", "outcome": "OpenCode websearch: ACRS 25 July 1959 body only reactor/operating area; no building."},
+    {"query": "ACRS 25 July 1959 Radiation Effects Reactor letter building", "outcome": "OpenCode websearch: ACRS body only reactor, controls, power; no building."},
+    {"query": "\"July 25, 1959\" ACRS Radiation Effects Reactor building", "outcome": "OpenCode websearch: ACRS body only; LAC 147 in References."},
+    {"query": "ACRS July 1959 Lockheed Radiation Effects Reactor operations building", "outcome": "OpenCode websearch: ACRS body only; no operations building."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-acrs-1959-body-no-building",
+      "kind": "claim",
+      "title": "ACRS 25 July 1959 body names no building",
+      "date": "1959-07-25",
+      "detail": "The ACRS 25 July 1959 letter body discusses the Radiation Effects Reactor, operating area, controls/instrumentation and power limits (1 MW, then 3 MW thermal), but names no building, operations building or number. LAC 147 appears only in References.",
+      "status": "tentative",
+      "rationale": "Letter body inspected in NUREG-1125 snippets; full PDF not grepped.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 25 July 1959 letter body", "stance": "supports", "note": "Reactor, operating area, controls; power 1 MW then 3 MW thermal; no building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "acrs-1959-pdf-grep-building", "question": "Grep the full ACRS 25 July 1959 PDF for building?", "basis": "claim-acrs-1959-body-no-building", "query": "ACRS 25 July 1959 PDF building operations", "test": "Full PDF grep must show zero building; snippets alone do not."}
+  ]
+}
