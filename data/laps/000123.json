@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1967-public-document-room",
+  "summary": "No AEC Public Document Room filing naming GNAL, Dawsonville or a 1967 hot-cell incident was found. The 1967 AEC annual report only states generically that licensee incident reports are filed in the PDR at 1717 H Street NW; the GNAL statement remains Facing South 1979 only.",
+  "searches": [
+    {"query": "AEC Public Document Room 1967 Georgia Nuclear Laboratory incident", "outcome": "OpenCode websearch: Facing South and AEC 1967 annual report only; no GNAL PDR filing."},
+    {"query": "AEC Public Document Room 1967 \"Georgia Nuclear\" hot cell", "outcome": "OpenCode websearch: Facing South only; no PDR filing."},
+    {"query": "AEC Public Document Room 1967 Dawsonville incident filing", "outcome": "OpenCode websearch: AEC 1967 annual report only; generic PDR note, no GNAL entry."},
+    {"query": "Public Document Room AEC 1967 \"50-172\" incident", "outcome": "OpenCode websearch: AEC 1967 annual report only; no 50-172 GNAL filing."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-pdr-no-gnal",
+      "kind": "claim",
+      "title": "No AEC PDR filing naming GNAL for 1967 found",
+      "date": "2026-12-31",
+      "detail": "No AEC Public Document Room filing naming Georgia Nuclear Laboratory, Dawsonville or a 1967 hot-cell incident was found. The AEC 1967 annual report states only that licensee incident reports are filed in the PDR at 1717 H Street NW, Washington, D.C.",
+      "status": "tentative",
+      "rationale": "Negative search result; the PDR index itself was not consulted.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Radiation Incidents, p. 145 footnote", "stance": "supports", "note": "Licensee reports filed in AEC Public Document Room, 1717 H Street NW; no GNAL entry named."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-pdr-index-1967", "question": "Does a PDR index list a 1967 GNAL filing?", "basis": "claim-aec-1967-pdr-no-gnal", "query": "AEC Public Document Room index 1967 Lockheed Georgia filing", "test": "A PDR index entry must name GNAL and a filing number; the annual summary does not."}
+  ]
+}
