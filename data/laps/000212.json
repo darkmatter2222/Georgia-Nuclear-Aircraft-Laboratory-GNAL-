@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "savannah-80w-primary-record",
+  "summary": "No primary record names a Savannah site for the 80 W unit. Primary records name Georgia Tech's 5 MW reactor (fuel shipped to Savannah River Site 13 Feb 1996) and the 80 W unit only via Vanguard oral history (Georgia Tech, then Savannah before 1996). No site, institution or date for the 80 W unit was shown.",
+  "searches": [
+    {"query": "80 watt reactor Savannah Georgia Tech 1996 primary record", "outcome": "OpenCode websearch: Georgia Tech 5 MW fuel to Savannah River Site only; no 80 W site."},
+    {"query": "\"80-watt reactor\" Savannah Georgia Tech primary", "outcome": "OpenCode websearch: Vanguard only; no primary site."},
+    {"query": "80 watt reactor Savannah 1996 site Georgia Tech record", "outcome": "OpenCode websearch: Georgia Tech 5 MW records only."},
+    {"query": "\"80 watt\" reactor Savannah Georgia Tech Dawson Forest", "outcome": "OpenCode websearch: Vanguard only; no primary record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-savannah-80w-primary-not-found",
+      "kind": "claim",
+      "title": "No primary Savannah site for 80 W unit",
+      "date": "2026-12-31",
+      "detail": "No primary record names a Savannah site, institution or date for the 80 W unit. Georgia Tech primary history names the 5 MW reactor and fuel shipped to Savannah River Site 13 Feb 1996, not the 80 W unit.",
+      "status": "tentative",
+      "rationale": "Negative search result; Vanguard is single 2023 student journalism.",
+      "evidence": [
+        {"source": "src-gatech-reactor-history", "locator": "1994-1996 relicensing and defueling", "stance": "supports", "note": "5 MW reactor fuel shipped to Savannah River Site 13 Feb 1996; no 80 W unit."},
+        {"source": "src-ung-vanguard", "locator": "Backstory, Johnson paragraph", "stance": "supports", "note": "80-watt reactor moved to Savannah before 1996 Olympics; no site or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "savannah-80w-srs-record", "question": "Does an SRS record name the 80 W unit?", "basis": "claim-savannah-80w-primary-not-found", "query": "Savannah River Site 80 watt reactor Lockheed Critical Experiment", "test": "SRS record must name the 80 W unit and date; Georgia Tech fuel shipment alone does not."}
+  ]
+}
