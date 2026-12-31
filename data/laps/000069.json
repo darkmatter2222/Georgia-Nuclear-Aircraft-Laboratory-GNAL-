@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "site-plan-lac147",
+  "summary": "No LAC-147 site plan or revision block was found. The OSTI abstract describes site features in prose only, and ACRS cites LAC 147 only as the Hazards Summary Report of 15 January 1958. The LAC-147 full text was not retrieved, so a plan inside it is not excluded.",
+  "searches": [
+    {"query": "\"LAC-147\" site plan revision Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 and 1958 reports only; no plan or revision block."},
+    {"query": "LAC-147 site plan figure Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: ACRS reports only; no figure or plan."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" site plan map", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "LAC 147 plan revision block Lockheed Nuclear Products", "outcome": "OpenCode websearch: ACRS 1958 report citing LAC 147; no plan or revision block."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-site-plan-not-found",
+      "kind": "claim",
+      "title": "No LAC-147 site plan or revision block found",
+      "date": "2026-12-31",
+      "detail": "No site plan or revision block in LAC-147 was found. The OSTI abstract gives site features in prose (population, meteorology, geology, hydrology, seismology) with no plan; ACRS cites LAC 147 only as the Hazards Summary Report of 15 January 1958. The full text was not inspected.",
+      "status": "tentative",
+      "rationale": "Negative search result based on abstract and ACRS citation only.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "Site features described in prose; no plan or revision block."},
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 5 Aug 1958 letter, References", "stance": "supports", "note": "LAC 147 cited as Hazards Summary Report, 15 Jan 1958; no plan."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-full-text-plan", "question": "Does the LAC-147 full text contain a dated site plan?", "basis": "claim-lac147-site-plan-not-found", "query": "LAC-147 full text site plan figure revision", "test": "The full text must show a dated plan; the abstract alone does not."}
+  ]
+}
