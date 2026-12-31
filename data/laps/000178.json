@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-50-172-cesium-grep",
+  "summary": "No ADAMS ML number naming cesium-137 under Docket 50-172 was found. Searches returned only ACRS 1964 LGD letters (1963-1964) and ADAMS guides; no ML cesium number or date.",
+  "searches": [
+    {"query": "ADAMS 50-172 cesium-137 ML", "outcome": "OpenCode websearch: ADAMS guides only; no ML cesium."},
+    {"query": "ADAMS 50-172 cesium-137", "outcome": "OpenCode websearch: ADAMS guides only; no ML cesium."},
+    {"query": "site:nrc.gov/docs/ML \"50-172\" cesium-137", "outcome": "OpenCode websearch: no results."},
+    {"query": "ML \"50-172\" cesium-137 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 LGD letters only; no cesium ML."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-adams-50-172-cesium-not-found",
+      "kind": "claim",
+      "title": "No ADAMS ML cesium-137 for Docket 50-172",
+      "date": "2026-12-31",
+      "detail": "No ADAMS ML number naming cesium-137 under Docket 50-172 was found. ACRS 1964 cites only LGD liquid-hydrogen letters (1963-1964); no cesium ML, date or report.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS docket file not grepped directly.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "Docket 50-172, License R-86; liquid-hydrogen only, no cesium."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-50-172-api-cesium", "question": "Query ADAMS API for 50-172 cesium?", "basis": "claim-adams-50-172-cesium-not-found", "query": "ADAMS API Docket 50-172 cesium-137 ML", "test": "API must return ML number and date; web snippets do not."}
+  ]
+}
