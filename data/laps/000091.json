@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-sibling-5400",
+  "summary": "AJC 5400 shows scientists entering the wildlife area to monitor reactor effects. DLG title: 'Georgia Nuclear Aircraft Laboratory's wildlife area: scientists entering the to monitor the effects of the reactor, Dawsonville, June 23, 1960', Bennett, AJCN045-064d, with the same envelope inscription as 5404 plus Air Force Plant 67 note.",
+  "searches": [
+    {"query": "\"gsu_ajc_5400\" Dawsonville", "outcome": "OpenCode websearch: DLG record only; wildlife area, scientists entering."},
+    {"query": "AJC 5400 wildlife area Dawsonville June 23 1960", "outcome": "OpenCode websearch: DLG record only; scientists entering to monitor effects."},
+    {"query": "\"gsu_ajc_5400\" wildlife area subject", "outcome": "OpenCode websearch: DLG record only; Nuclear energy/Research/Nuclear aircraft subjects."},
+    {"query": "AJCN045-064d Dawsonville", "outcome": "OpenCode websearch: DLG record only; AJCN045-064d, 23 June 1960."}
+  ],
+  "sources": [
+    {"id": "src-dlg-ajc-5400", "search": 1, "title": "Georgia Nuclear Aircraft Laboratory's wildlife area, Dawsonville, June 23, 1960 (Digital Library of Georgia)", "url": "https://dlg.usg.edu/record/gsu_ajc_5400", "publisher": "Digital Library of Georgia", "published": "1960-06-23", "family": "dlg-ajc-5400", "type": "primary photograph record"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5400-subject",
+      "kind": "claim",
+      "title": "AJC 5400: scientists entering wildlife area to monitor reactor",
+      "date": "1960-06-23",
+      "detail": "DLG gives AJC 5400 (AJCN045-064d, Bennett, 23 June 1960) as 'Georgia Nuclear Aircraft Laboratory's wildlife area: scientists entering the to monitor the effects of the reactor'. Description adds Air Force Plant 67 and closure 1971. It is a sibling of 5404 (AJCN045-064f) with the same envelope inscription.",
+      "status": "tentative",
+      "rationale": "Single DLG record; image pixels not viewed.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5400", "locator": "Title and Description", "stance": "supports", "note": "Scientists entering wildlife area to monitor reactor effects; AJCN045-064d, 23 June 1960."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-human-view", "question": "View AJC 5400 image and name the landmark?", "basis": "claim-ajc-5400-subject", "query": "ajc:5400 full image landmark human view", "test": "A human viewer must name the landmark; DLG title alone does not."}
+  ]
+}
