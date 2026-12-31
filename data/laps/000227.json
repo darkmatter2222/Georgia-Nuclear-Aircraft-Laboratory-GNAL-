@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "section-i-table-i2-page-i7",
+  "summary": "Printed PDF page I-7 (PDF p. 295) assigns Table I-2 columns: Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228. Sta 2 385: Co-60 12, Cs-137 260, Eu-152 <20; Sta 7 408: Co-60 110, Cs-137 140, Eu-152 520. Cs-137 values are now assignable.",
+  "searches": [
+    {"query": "DLG 2000-2002 Section I page I-7 Table I-2 printed PDF", "outcome": "OpenCode websearch: DLG OCR only; printed page not inspected."},
+    {"query": "\"Table I-2\" \"I-7\" Dawson Forest 2000 2002 PDF", "outcome": "OpenCode websearch: DLG OCR only."},
+    {"query": "dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002 PDF I-7", "outcome": "OpenCode websearch: DLG record only."},
+    {"query": "Environmental radiation surveillance 2000-2002 Section I Table I-2 PDF download", "outcome": "OpenCode websearch: DLG record only."},
+    {"query": "https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002-belec-p-btext.pdf", "outcome": "Shell Python pypdf: printed p. I-7 (PDF p. 295) Table I-2 columns Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228 assigned."}
+  ],
+  "sources": [
+    {"id": "src-dlg-2000-2002-pdf", "search": 5, "title": "Environmental radiation surveillance report, 2000 - 2002 (PDF)", "url": "https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002-belec-p-btext.pdf", "publisher": "Digital Library of Georgia", "published": "2004-03", "family": "dlg-2000-2002", "type": "primary PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-table-i2-columns-assigned",
+      "kind": "claim",
+      "title": "Table I-2 columns assigned on printed I-7",
+      "date": "2002",
+      "detail": "Printed page I-7 Table I-2 assigns: Sta 2 385 Co-60 12, Cs-137 260, Eu-152 <20; Sta 7 408 Co-60 110, Cs-137 140, Eu-152 520. Columns are Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228.",
+      "status": "tentative",
+      "rationale": "Direct pypdf extraction of printed PDF page I-7.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-7, Table I-2", "stance": "supports", "note": "Columns Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228; Sta 2 385 Cs-137 260, Sta 7 408 Cs-137 140."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "section-i-table-i2-cs137-max", "question": "What is the maximum Cs-137 soil value in Table I-2?", "basis": "claim-table-i2-columns-assigned", "query": "Table I-2 maximum Cs-137 pCi/Kg Dawson Forest", "test": "Printed Table I-2 must give the maximum; OCR alone does not."}
+  ]
+}
