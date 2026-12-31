@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "radiamaps-dawson-export",
+  "summary": "No Dawson Forest hexagon, track or area was found on radiamaps.com or its successor Radiaverse. The US country page (228 areas, 29,545 mapped cells) lists no Dawson Forest area, and site searches for Dawsonville returned nothing. The owner's radiamaps.com attribution therefore remains unverified; the platform is now radiamaps.com / radiaverse.com and its data are crowdsourced consumer-detector readings, not official monitoring.",
+  "searches": [
+    {"query": "radiamaps Dawsonville Georgia hexagon dose", "outcome": "OpenCode websearch: Radiaverse map (WebGL, not text) and RadiaMaps home only; no Dawsonville hexagon."},
+    {"query": "site:radiaverse.com Dawson Forest", "outcome": "OpenCode websearch: no results."},
+    {"query": "site:radiamaps.com Dawsonville", "outcome": "OpenCode websearch: no results."}
+  ],
+  "sources": [
+    {"id": "src-radiaverse-us", "search": 1, "title": "United States radiation statistics | Radiaverse", "url": "https://radiaverse.com/country/us.md", "publisher": "Radiaverse", "published": "unknown", "family": "radiaverse", "type": "crowdsourced map statistics"}
+  ],
+  "records": [
+    {
+      "id": "claim-radiaverse-no-dawson-area",
+      "kind": "claim",
+      "title": "No Dawson Forest area or hexagon found on Radiaverse",
+      "date": "2026-12-30",
+      "detail": "The Radiaverse US page lists 228 areas and 29,545 mapped cells with no Dawson Forest area; site searches returned nothing. The map is WebGL, so a hexagon at 34.3507, -84.1424 could exist without a text index, but no Hex ID, dose, date, instrument or calibration was found.",
+      "status": "tentative",
+      "rationale": "Negative search result; the WebGL hexagon layer was not read directly in this lap.",
+      "evidence": [
+        {"source": "src-radiaverse-us", "locator": "United States radiation statistics", "stance": "supports", "note": "228 areas, 29,545 mapped cells, median 0.047 microSv/h; no Dawson Forest area listed."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-hexagon-api", "question": "What does the Radiaverse hexagon API return at 34.3507, -84.1424?", "basis": "claim-radiaverse-no-dawson-area", "query": "Radiaverse API hexagon dose rate point", "test": "An H3 cell ID with median dose and date is required; a country page alone does not."},
+    {"id": "radiamaps-owner-track", "question": "Did the owner upload a Dawson Forest track to radiamaps.com, and what is its export?", "basis": "claim-radiaverse-no-dawson-area", "query": "radiamaps Dawson Forest track export", "test": "A named track export with date, instrument and calibration is required before linking."}
+  ]
+}
