@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-watch-timestamps",
+  "summary": "No timestamped numbered building label in film 67567 was found. Searches returned only the NARA summary naming buildings by function and a YouTube link; no timestamp or number was logged. The film was not watched in this lap.",
+  "searches": [
+    {"query": "urGYMs0-UcM timestamp numbered building label", "outcome": "OpenCode websearch: packgoats link only; no timestamp."},
+    {"query": "urGYMs0-UcM numbered building label timestamp", "outcome": "OpenCode websearch: packgoats link only; no timestamp."},
+    {"query": "Georgia Nuclear Laboratory film 67567 numbered building label", "outcome": "OpenCode websearch: NARA summary only; buildings by function, no number."},
+    {"query": "urGYMs0-UcM building number timestamp", "outcome": "OpenCode websearch: packgoats link only; no timestamp."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-timestamp-number-not-found",
+      "kind": "claim",
+      "title": "No timestamped numbered building label in film 67567",
+      "date": "2026-12-31",
+      "detail": "No timestamp showing a numbered building label in film 67567 (urGYMs0-UcM) was found. The film was not watched in this lap, so no on-screen label is asserted.",
+      "status": "tentative",
+      "rationale": "Negative search result; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Film 11 min, 144p, YouTube urGYMs0-UcM; summary names buildings by function only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-human-watch-number", "question": "Watch urGYMs0-UcM and log a numbered label?", "basis": "claim-film-67567-timestamp-number-not-found", "query": "Watch urGYMs0-UcM numbered building label timestamp", "test": "A human viewer must log a timestamp and number; search snippets do not."}
+  ]
+}
