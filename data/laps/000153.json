@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-plan-frame",
+  "summary": "No dated site plan frame in film 67567 was found. Searches returned only the NARA summary (pan shots, construction only) and a YouTube link; no timestamp, plan or date was logged. The film was not watched in this lap.",
+  "searches": [
+    {"query": "urGYMs0-UcM site plan frame timestamp", "outcome": "OpenCode websearch: packgoats link only; no timestamp or plan."},
+    {"query": "urGYMs0-UcM site plan frame", "outcome": "OpenCode websearch: packgoats link only; no plan."},
+    {"query": "Georgia Nuclear Laboratory film 67567 site plan frame", "outcome": "OpenCode websearch: NARA summary only; no plan."},
+    {"query": "urGYMs0-UcM dated site plan", "outcome": "OpenCode websearch: NARA summary only; no dated plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-plan-frame-not-found",
+      "kind": "claim",
+      "title": "No dated site plan frame in film 67567",
+      "date": "2026-12-31",
+      "detail": "No timestamped frame showing a dated site plan in film 67567 (urGYMs0-UcM) was found. The film was not watched in this lap, so no plan frame is asserted.",
+      "status": "tentative",
+      "rationale": "Negative search result; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Pan shots and building construction only; no site plan or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-plan-human-watch", "question": "Watch urGYMs0-UcM for a site plan frame?", "basis": "claim-film-67567-plan-frame-not-found", "query": "Watch urGYMs0-UcM site plan frame timestamp", "test": "A human viewer must log a timestamp and dated plan; search snippets do not."}
+  ]
+}
