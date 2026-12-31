@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiaverse-webmcp-point",
+  "summary": "No WebMCP get_dose_rate_at result for 34.3507, -84.1424 was returned. The skill exposes get_dose_rate_at only in a browser tab via WebMCP; no H3 cell, median or date was shown.",
+  "searches": [
+    {"query": "Radiaverse get_dose_rate_at 34.3507 -84.1424", "outcome": "OpenCode websearch: Radiaverse skill/map only; no H3 value."},
+    {"query": "Radiaverse get_dose_rate_at Dawson Forest", "outcome": "OpenCode websearch: Radiaverse skill/map only; no value."},
+    {"query": "\"get_dose_rate_at\" 34.3507", "outcome": "OpenCode websearch: unrelated dose-rate pages only; no Radiaverse value."},
+    {"query": "Radiaverse WebMCP get_dose_rate_at 34.3507 -84.1424 H3", "outcome": "OpenCode websearch: WebMCP guide only; no H3 median or date."},
+    {"query": "radiaverse.com/.well-known/agent-skills/radiaverse-explore/SKILL.md", "outcome": "OpenCode webfetch: get_dose_rate_at via browser WebMCP only; no REST endpoint."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiaverse-webmcp-point-not-run",
+      "kind": "claim",
+      "title": "Radiaverse WebMCP point not run",
+      "date": "2026-12-31",
+      "detail": "No H3 cell ID, median dose rate or date for 34.3507, -84.1424 was returned. get_dose_rate_at is registered only in a browser tab via WebMCP; no browser run was done in this lap.",
+      "status": "tentative",
+      "rationale": "Skill inspected; WebMCP browser tool not run.",
+      "evidence": [
+        {"source": "src-radiaverse-skill", "locator": "In the browser / get_dose_rate_at", "stance": "supports", "note": "get_dose_rate_at via WebMCP only; no API URL."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-webmcp-browser-run", "question": "Run WebMCP in a browser tab at the point?", "basis": "claim-radiaverse-webmcp-point-not-run", "query": "Radiaverse WebMCP get_dose_rate_at browser 34.3507", "test": "Browser run must return H3 median and date; skill text does not."}
+  ]
+}
