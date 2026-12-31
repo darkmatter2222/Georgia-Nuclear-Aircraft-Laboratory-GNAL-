@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "mahaffey-atomic-awakening-chapter",
+  "summary": "No transfer date was found in Atomic Awakening. Mills' 2024 notes on Atomic Awakening (2009) describe the Critical Experiment Facility as a low-power staging reactor in the Epilogue but give no Georgia Tech transfer date. Vanguard's 'later sent to Georgia Tech' is undated, and Vanguard misdates the GNAL book as Atomic Awakenings (2017) when the 2017 GNAL book is Atomic Adventures.",
+  "searches": [
+    {"query": "\"Atomic Awakening\" Mahaffey \"Critical Experiment\" Georgia Tech", "outcome": "OpenCode websearch: Vanguard 2023 only; undated 'later sent to Georgia Tech'."},
+    {"query": "Mahaffey Atomic Awakenings Critical Experiment Facility transfer date", "outcome": "OpenCode websearch: Vanguard 2023 only; no date."},
+    {"query": "\"Atomic Awakenings\" Mahaffey 80 watts Georgia Tech", "outcome": "OpenCode websearch: Vanguard 2023 only; no date."},
+    {"query": "Mahaffey Atomic Awakening Dawson Forest second reactor Georgia Tech", "outcome": "OpenCode websearch: Mills notes describe CEF as staging reactor; no transfer date."}
+  ],
+  "sources": [
+    {"id": "src-mills-atomic-awakening-notes", "search": 4, "title": "Notes on Atomic Awakening: A New Look at the History and Future of Nuclear Power", "url": "https://christianjmills.com/posts/atomic-awakening-book-notes", "publisher": "Christian Mills", "published": "2024-09-03", "family": "mills-atomic-awakening-notes", "type": "secondary book notes"}
+  ],
+  "records": [
+    {
+      "id": "claim-atomic-awakening-no-transfer-date",
+      "kind": "claim",
+      "title": "Atomic Awakening gives no CEF transfer date",
+      "date": "2026-12-31",
+      "detail": "No transfer date for the Critical Experiment Facility to Georgia Tech was found in Atomic Awakening (2009). Mills' notes describe it only as a low-power staging reactor for fuel and moderator experiments. Vanguard's undated 'later sent to Georgia Tech' remains the only transfer statement, and Vanguard calls the 2017 GNAL book Atomic Awakenings when publisher records give Atomic Adventures (2017).",
+      "status": "tentative",
+      "rationale": "Book text not inspected directly; Mills notes and Vanguard paraphrase only.",
+      "evidence": [
+        {"source": "src-mills-atomic-awakening-notes", "locator": "Epilogue: The Georgia Nuclear Aircraft Laboratory", "stance": "supports", "note": "CEF described as low-power staging reactor; no transfer date."},
+        {"source": "src-ung-vanguard", "locator": "Backstory, Mahaffey paragraph", "stance": "supports", "note": "Reactor later sent to Georgia Tech; no date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-cef-transfer", "question": "Does Atomic Adventures (2017) give a CEF transfer date?", "basis": "claim-atomic-awakening-no-transfer-date", "query": "\"Atomic Adventures\" Mahaffey Critical Experiment Facility Georgia Tech date", "test": "The 2017 chapter must state a date; Atomic Awakening notes alone do not."}
+  ]
+}
