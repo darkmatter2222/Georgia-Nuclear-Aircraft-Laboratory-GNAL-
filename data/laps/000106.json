@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1960-lac147",
+  "summary": "The ACRS 10 Dec 1960 letter does not cite a building list from LAC-147. Its body discusses operating performance, lease/commercial operation and instrumentation, with References starting NR 103 (High Power Test Program). No building, number or LAC-147 building list was shown.",
+  "searches": [
+    {"query": "\"LAC 147\" ACRS December 1960 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 10 Dec 1960 body only; References NR 103, no LAC 147 building list."},
+    {"query": "ACRS 10 December 1960 Radiation Effects Reactor building list", "outcome": "OpenCode websearch: ACRS 10 Dec 1960 body only; no building list."},
+    {"query": "\"December 10, 1960\" ACRS Radiation Effects Reactor LAC 147", "outcome": "OpenCode websearch: ACRS 10 Dec 1960 body only; no building."},
+    {"query": "ACRS December 1960 LAC 147 building number", "outcome": "OpenCode websearch: ACRS 10 Dec 1960 only; no building number."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-acrs-1960-no-lac147-building-list",
+      "kind": "claim",
+      "title": "ACRS 10 Dec 1960 cites no LAC-147 building list",
+      "date": "1960-12-10",
+      "detail": "The ACRS 10 December 1960 letter discusses operating performance, Lockheed leasing RER from the Air Force and commercial operation, with References starting NR 103. No building, number or LAC-147 building list was shown in the text inspected.",
+      "status": "tentative",
+      "rationale": "Letter snippets only; full References list not grepped.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 10 Dec 1960 letter, References", "stance": "supports", "note": "References start NR 103 High Power Test Program; no LAC-147 building list."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "acrs-1960-pdf-grep-lac147", "question": "Grep the full ACRS 10 Dec 1960 PDF for LAC 147?", "basis": "claim-acrs-1960-no-lac147-building-list", "query": "ACRS 10 Dec 1960 PDF LAC 147 building", "test": "Full PDF grep must show LAC 147 or zero; snippets alone do not."}
+  ]
+}
