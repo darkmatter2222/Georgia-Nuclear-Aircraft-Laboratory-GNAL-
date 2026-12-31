@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "dlg-search-phillips-fulltext",
+  "summary": "DLG API fulltext search for \"T. Roland Phillips\" returns total_count 0. \"Roland Phillips\" returns 6, all Farmers and consumers market bulletins, none a 1976 Phillips report. Generic Phillips fulltext returns 14,480.",
+  "searches": [
+    {"query": "dlg.usg.edu records.json Phillips fulltext Dawson", "outcome": "OpenCode websearch: DLG API guide only; no Phillips record."},
+    {"query": "dlg.usg.edu Phillips 1976 Dawson Forest fulltext", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "site:dlg.usg.edu \"Phillips\" Dawson Forest", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "\"Phillips\" \"Dawson Forest\" dlg.usg.edu records.json", "outcome": "OpenCode websearch: DLG API guide only."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22&search_field=fulltext&api_version=2", "outcome": "Shell Python: total_count 0; Roland Phillips total_count 6, market bulletins only."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-troland", "search": 5, "title": "DLG API fulltext search: T. Roland Phillips", "url": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22&search_field=fulltext&api_version=2", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-troland-zero",
+      "kind": "claim",
+      "title": "DLG fulltext T. Roland Phillips returns 0",
+      "date": "2026-12-31",
+      "detail": "DLG API fulltext search for \"T. Roland Phillips\" returns total_count 0. \"Roland Phillips\" returns 6 records, all Farmers and consumers market bulletins, none a Phillips 1976 report.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-dlg-fulltext-troland", "locator": "response.pages.total_count", "stance": "supports", "note": "T. Roland Phillips total_count 0; Roland Phillips 6, market bulletins only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-phillips-1976-year", "question": "Does DLG fulltext Phillips 1976 year filter return a report?", "basis": "claim-dlg-fulltext-troland-zero", "query": "DLG fulltext Phillips 1976 year facet Dawson", "test": "API must return a 1976 Phillips report; phrase 0 alone does not."}
+  ]
+}
