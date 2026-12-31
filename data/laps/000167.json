@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "worldcat-org-title-search",
+  "summary": "No WorldCat.org record or holding for LAC-147 was found. The title search returned a JS shell (no results text) and the API returned 403; no OCLC number, library or copy was shown.",
+  "searches": [
+    {"query": "WorldCat.org title Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: ACRS citations only; no WorldCat record."},
+    {"query": "WorldCat.org \"Radiation Effects Reactor Safeguards\"", "outcome": "OpenCode websearch: ACRS citations only; no record."},
+    {"query": "search.worldcat.org \"Radiation Effects Reactor Safeguards\"", "outcome": "OpenCode websearch: ACRS citations only; no record."},
+    {"query": "WorldCat title \"Radiation Effects Reactor Safeguards\" LAC-147", "outcome": "OpenCode websearch: ACRS citations only; no holding."},
+    {"query": "search.worldcat.org/search?q=ti:\"Radiation Effects Reactor Safeguards\"", "outcome": "OpenCode webfetch: JS shell only, no results text; API 403."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-org-title-not-found",
+      "kind": "claim",
+      "title": "No WorldCat.org record for LAC-147 title",
+      "date": "2026-12-31",
+      "detail": "No WorldCat.org record, OCLC number, library or holding for 'Radiation Effects Reactor Safeguards' (LAC-147) was found. The title search returned a JS shell; the API returned 403.",
+      "status": "tentative",
+      "rationale": "Negative search result; WorldCat.org JS shell not rendered.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Details", "stance": "supports", "note": "OSTI ID 4219253, Report Number LAC-147; no WorldCat holding shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "worldcat-api-title", "question": "Query WorldCat API by title?", "basis": "claim-worldcat-org-title-not-found", "query": "WorldCat API title Radiation Effects Reactor Safeguards OCLC", "test": "API must return OCLC number and holdings; shell alone does not."}
+  ]
+}
