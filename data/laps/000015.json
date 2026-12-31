@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "lead": "gnl-building-numbers",
+  "summary": "No GNAL building number was found. Five searches returned only named facilities (REF, NSF, SDF, hot cell, operations building) and one unrelated Building No. 4475 at Marshall Space Flight Center. GNAL buildings were identified by function and acronym in the sources inspected, not by number.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratories\" \"Building No.\" Dawsonville Lockheed", "outcome": "OpenCode websearch: no GNAL Building No.; hits were general GNAL histories."},
+    {"query": "\"AFP 67\" \"Building\" Lockheed Dawsonville number", "outcome": "OpenCode websearch: no GNAL building number; AFP 67 is the plant number only."},
+    {"query": "\"Georgia Nuclear Laboratories\" \"Building 4475\" OR \"Building No\" hot cell", "outcome": "OpenCode websearch: Building No. 4475 is at Marshall Space Flight Center (NASA), tested by GNAL personnel; not a GNAL building."},
+    {"query": "site:osti.gov \"Georgia Nuclear Laboratories\" building", "outcome": "OpenCode websearch: OSTI abstracts name facilities by function (reactor, hot cell), no numbers."},
+    {"query": "\"Radiation Effects Laboratory\" GNAL building number", "outcome": "OpenCode websearch: no GNAL number; Boeing/Goddard radiation-effects labs only."}
+  ],
+  "sources": [
+    {"id": "src-nasa-hot-cell-1966", "search": 3, "title": "Hot Cell Radiation Testing and Inspection", "url": "https://ntrs.nasa.gov/api/citations/19660017531/downloads/19660017531.pdf", "publisher": "NASA Marshall Space Flight Center", "published": "1966", "family": "nasa-msfc-1966", "type": "primary NASA report"}
+  ],
+  "records": [
+    {
+      "id": "claim-gnal-building-numbers-not-found",
+      "kind": "claim",
+      "title": "No GNAL building number found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no dated primary inventory or plan assigned a number to any GNAL building. Buildings were named by function or acronym (RER, REF, NSF, SDF, hot cell, operations building, Critical Experiment Facility).",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "LAC-147 abstract names buildings by function (RER, RER operations building, Critical Experiment Facility), no numbers."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-building-4475-is-msfc",
+      "kind": "claim",
+      "title": "Building No. 4475 is Marshall Space Flight Center, not GNAL",
+      "date": "1966",
+      "detail": "The two hot cells in Building No. 4475 were at Marshall Space Flight Center; testing was performed by personnel from the Georgia Nuclear Laboratories, Dawsonville. The number therefore does not identify a GNAL building.",
+      "status": "tentative",
+      "rationale": "Single NASA report, inspected in search excerpts.",
+      "evidence": [
+        {"source": "src-nasa-hot-cell-1966", "locator": "Foreword", "stance": "supports", "note": "Two hot cells located in Building No. 4475 of MSFC; testing performed by Georgia Nuclear Laboratories personnel."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "gnl-building-number-lac147", "question": "Does the full LAC-147 text number any building?", "basis": "claim-gnal-building-numbers-not-found", "query": "\"LAC-147\" building number Radiation Effects Reactor", "test": "The LAC-147 full text must assign a number; the abstract alone does not."},
+    {"id": "gnl-building-number-nrc-r86", "question": "Does NRC License R-86 (1958) number the reactor or operations building?", "basis": "claim-gnal-building-numbers-not-found", "query": "\"License R-86\" Radiation Effects Reactor building number", "test": "The technical specifications must assign a number; Appendix A headings alone do not."},
+    {"id": "gnl-building-number-1959-film", "question": "Does NARA film 67567 label any building with a number?", "basis": "claim-gnal-building-numbers-not-found", "query": "\"67567\" Georgia Nuclear Laboratory building number", "test": "A film timestamp must show a numbered label; a summary alone does not."}
+  ]
+}
