@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "cerf-1994-power",
+  "summary": "The 1994 Nuclear Reactors Built index lists CERF (Critical Experiments Research Facility, Lockheed Aircraft), p. 48, and Part V lists Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA. No power was shown in the snippets; Part V critical assemblies are listed by type/location, not power.",
+  "searches": [
+    {"query": "\"CERF\" \"Critical Experiments Research Facility\" Lockheed power", "outcome": "OpenCode websearch: 1994 index CERF p. 48 only; no power."},
+    {"query": "Nuclear Reactors Built 1994 CERF Lockheed power", "outcome": "OpenCode websearch: 1994 index CERF p. 48; no power."},
+    {"query": "\"CERF (Critical Experiments Research Facility, Lockheed Aircraft)\" 48", "outcome": "OpenCode websearch: 1994 index only; no power."},
+    {"query": "CERF Lockheed Aircraft 1994 Nuclear Reactors Built index", "outcome": "OpenCode websearch: 1994 Part V Lockheed Critical Facility for RER, Dawsonville; no power."}
+  ],
+  "sources": [
+    {"id": "src-nuclear-reactors-1994", "search": 1, "title": "Nuclear Reactors Built, Being Built, or Planned 1994 (DOE/OSTI-8200-R58)", "url": "https://digital.library.unt.edu/ark:/67531/metadc794755/m2/1/high_res_d/97110.pdf", "publisher": "U.S. Department of Energy", "published": "1995-08", "family": "nuclear-reactors-1994", "type": "primary DOE compilation"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-1994-no-power",
+      "kind": "claim",
+      "title": "1994 Nuclear Reactors Built gives no CERF power",
+      "date": "1994-12-31",
+      "detail": "The 1994 index lists CERF (Critical Experiments Research Facility, Lockheed Aircraft), p. 48, and Part V lists Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA. No power was shown; Part V critical assemblies are listed by type and location, not power.",
+      "status": "tentative",
+      "rationale": "Index and Part V snippets only; full p. 48 row not grepped.",
+      "evidence": [
+        {"source": "src-nuclear-reactors-1994", "locator": "Index and Part V, CERF / Lockheed Critical Facility", "stance": "supports", "note": "CERF p. 48, Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA; no power."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cerf-1994-p48-row", "question": "Read full p. 48 CERF row in 1994 compilation?", "basis": "claim-cerf-1994-no-power", "query": "Nuclear Reactors Built 1994 page 48 CERF power", "test": "Full row must show power or its absence; index alone does not."}
+  ]
+}
