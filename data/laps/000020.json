@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "lead": "dnr-2025-followup",
+  "summary": "No DNR follow-up survey was found. The only source remains Warren Jo's 7 July 2025 Facebook post to Georgia DNR Wildlife Resources Division, reporting a single 0.350 microSv/h peak on 6 July 2025 with a Better Geiger S2m, requesting acknowledgment and a follow-up. No calibrated survey, reply, signage change or second reading was found in five searches.",
+  "searches": [
+    {"query": "Georgia DNR Dawson Forest 0.350 microSievert 2025 follow-up survey", "outcome": "OpenCode websearch: only the original Facebook post; no follow-up survey."},
+    {"query": "\"0.350\" microSievert Dawson Forest", "outcome": "OpenCode websearch: Facebook post only."},
+    {"query": "\"Warren Jo\" Dawson Forest radiation", "outcome": "OpenCode websearch: Facebook post only."},
+    {"query": "Dawson Forest GNAL radiation survey 2025 2026 EPD", "outcome": "OpenCode websearch: no 2025-2026 EPD survey; last state report found was 2000-2002."},
+    {"query": "\"Better Geiger\" Dawson Forest GNAL", "outcome": "OpenCode websearch: Facebook post only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dnr-followup-not-found",
+      "kind": "claim",
+      "title": "No DNR follow-up to the 2025 0.350 microSv/h peak found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no calibrated follow-up survey, DNR reply, signage change or second reading at the main lab complex was found. The peak remains a single Facebook post, with calibration status, duration and uncertainty unstated.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "Field Observation — Dawson Forest (Former GNAL Site)", "stance": "supports", "note": "Peak 0.350 microSv/h, Better Geiger S2m, 7/6/2025; post requests a follow-up survey."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dnr-followup-epd-report", "question": "Does a Georgia EPD environmental radiation report after 2025 mention Dawson Forest?", "basis": "claim-dnr-followup-not-found", "query": "Georgia EPD environmental radiation surveillance Dawson Forest 2025 2026", "test": "A dated EPD report must give a Dawson Forest reading; a Facebook post alone does not."},
+    {"id": "warren-jo-calibration", "question": "Was the Better Geiger S2m calibrated, and what was its uncertainty?", "basis": "reading-2025-dnr-peak-0350", "query": "\"Better Geiger\" S2m calibration microSv", "test": "A calibration certificate must state date and uncertainty; the post alone does not."},
+    {"id": "main-lab-complex-restricted", "question": "Is the 2025 peak location inside a current restricted zone?", "basis": "reading-2025-dnr-peak-0350", "query": "Dawson Forest main lab complex restricted zone 34.3507 -84.1424", "test": "A current DNR map must name the zone; the post alone says no signage was observed."}
+  ]
+}
