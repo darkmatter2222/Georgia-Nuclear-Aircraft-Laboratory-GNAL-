@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "hot-cell-id-1959-film",
+  "summary": "No numbered hot cell building label was found in film 67567. The summary names a hot cell mockup and Hot Cell partition by function only, with no number. No timestamped frame showing a number was logged; the film itself was not watched.",
+  "searches": [
+    {"query": "\"67567\" Georgia Nuclear Laboratory hot cell building", "outcome": "OpenCode websearch: whatisnuclear summary only; Hot Cell named, no number."},
+    {"query": "67567 hot cell building number Georgia Nuclear Laboratory film", "outcome": "OpenCode websearch: whatisnuclear summary only; no number."},
+    {"query": "\"Progress Report No. 1\" 67567 hot cell", "outcome": "OpenCode websearch: whatisnuclear summary only; hot cell mockup and partition, no number."},
+    {"query": "urGYMs0-UcM hot cell building number", "outcome": "OpenCode websearch: no timestamped numbered label found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-hot-cell-number-not-found",
+      "kind": "claim",
+      "title": "No hot cell building number in film 67567 summary",
+      "date": "2026-12-31",
+      "detail": "The 1959 film 67567 summary lists a hot cell mockup and installation of a partition in the Hot Cell by function only, with no building number. No timestamped frame showing a numbered label was logged; the film was not watched in this lap.",
+      "status": "tentative",
+      "rationale": "Single catalogue family; film not watched, so on-screen labels remain unlogged.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Hot cell mockup and Hot Cell partition named; no number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-hot-cell-timestamp", "question": "Watch film 67567 and log the timestamp of any hot cell number?", "basis": "claim-film-67567-hot-cell-number-not-found", "query": "urGYMs0-UcM hot cell timestamp number", "test": "A timestamped frame must show a number; the summary alone does not."}
+  ]
+}
