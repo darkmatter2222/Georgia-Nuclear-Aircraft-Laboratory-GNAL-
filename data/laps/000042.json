@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "lead": "ajc-5404-exif-strip",
+  "summary": "The JP2 carries no EXIF or camera field in the sources inspected. The ContentDM API gives filename 5403.jp2, identifier AJCN045-064f, date 1960-06-23, Bennett, and the envelope inscription only; the IIIF info.json gives dimensions and profile only. The negative number beyond AJCN045-064f remains unknown.",
+  "searches": [
+    {"query": "Georgia State University AJC 5404 JP2 EXIF", "outcome": "OpenCode websearch: DLG record only; no EXIF stated."},
+    {"query": "\"5403.jp2\" AJC", "outcome": "OpenCode websearch: no record found."},
+    {"query": "\"AJCN045-064f\" EXIF", "outcome": "OpenCode websearch: DLG record only; no EXIF."}
+  ],
+  "sources": [
+    {"id": "src-gsu-ajc-5404-api", "search": 1, "title": "ContentDM API: AJC 5404", "url": "https://digitalcollections.library.gsu.edu/digital/api/singleitem/collection/ajc/id/5404", "publisher": "Georgia State University Library Digital Collections", "published": "1960-06-23", "family": "gsu-ajc-api", "type": "primary API record"},
+    {"id": "src-gsu-ajc-5404-info", "search": 1, "title": "IIIF info.json: ajc:5404", "url": "https://cdm16905.contentdm.oclc.org/iiif/2/ajc:5404/info.json", "publisher": "Georgia State University Library Digital Collections", "published": "unknown", "family": "gsu-ajc-iiif", "type": "primary IIIF info"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5404-no-exif",
+      "kind": "claim",
+      "title": "AJC 5404 JP2: no EXIF or camera field found",
+      "date": "1960-06-23",
+      "detail": "The ContentDM API record gives filename 5403.jp2, identifier AJCN045-064f, date 1960-06-23, Bennett, and the envelope inscription, with no EXIF, camera or negative number beyond AJCN045-064f. The IIIF info.json gives 2649 x 2167 and profile only.",
+      "status": "tentative",
+      "rationale": "Two primary metadata families agree on the identifier and date; neither carries EXIF.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-api", "locator": "API fields", "stance": "supports", "note": "Filename 5403.jp2, AJCN045-064f, Bennett, 1960-06-23; no EXIF field."},
+        {"source": "src-gsu-ajc-5404-info", "locator": "info.json", "stance": "supports", "note": "2649 x 2167, level2 profile; no metadata."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-jp2-boxes", "question": "Does the JP2 file carry a ULD box or XMP beyond the IIIF service?", "basis": "src-gsu-ajc-5404-info", "query": "\"5403.jp2\" AJCN045 XMP", "test": "A JP2 box dump must name a tag; info.json alone does not."}
+  ]
+}
