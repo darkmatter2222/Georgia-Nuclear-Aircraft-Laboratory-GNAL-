@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-1976-original-text",
+  "summary": "No Phillips 1976 report text was retrieved. Searches returned only secondary accounts and unrelated EPD pages; no drum-leak section, date or cause in Phillips text was shown.",
+  "searches": [
+    {"query": "\"T. Roland Phillips\" 1976 EPD Dawson Forest report text", "outcome": "OpenCode websearch: unrelated UK forest research and Dawson pages only; no Phillips report text."},
+    {"query": "\"T. Roland Phillips\" 1976 Dawson Forest report drum", "outcome": "OpenCode websearch: unrelated forest research only; no Phillips report text."},
+    {"query": "Phillips 1976 EPD Dawson Forest report text drum leak", "outcome": "OpenCode websearch: EPA Dawson Forest Drums 2010 only; no Phillips text."},
+    {"query": "site:epd.georgia.gov Phillips 1976 Dawson Forest report", "outcome": "OpenCode websearch: EPD permit pages only; no Phillips report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-original-text-not-retrieved",
+      "kind": "claim",
+      "title": "Phillips 1976 report text not retrieved",
+      "date": "2026-12-31",
+      "detail": "No Phillips 1976 report text was retrieved, so no drum-leak date or cause from Phillips was shown. The report is identified only via secondary accounts attributing the 1976 survey to T. Roland Phillips.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Why the 1972 and 1976 Surveys Disagreed", "stance": "supports", "note": "1976 survey documented in a report by T. Roland Phillips; drum-leak date and cause uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-1976-dlg-text", "question": "Does DLG hold Phillips 1976 report text?", "basis": "claim-phillips-original-text-not-retrieved", "query": "DLG Phillips 1976 Dawson Forest EPD report text", "test": "DLG record must give report text and drum date; secondary accounts do not."}
+  ]
+}
