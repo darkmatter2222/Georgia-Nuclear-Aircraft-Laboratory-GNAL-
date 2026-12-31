@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-30",
+  "lead": "aec-public-document-room-1967",
+  "summary": "No 1967 Lockheed hot-cell report under Docket 50-172 was found. Docket 50-172 is confirmed as the RER / License R-86 docket (ACRS letters 1958-1964), and a 2026 NRC FOIA request sought the complete docket file, but no ML number naming a 1967 hot-cell report surfaced in four searches.",
+  "searches": [
+    {"query": "\"Docket 50-172\" Lockheed 1967 hot cell", "outcome": "OpenCode websearch: ACRS 1964 RER letter (Docket 50-172) only; no 1967 hot-cell report."},
+    {"query": "site:nrc.gov \"50-172\" Lockheed 1967", "outcome": "OpenCode websearch: ACRS 1964 and SECY-26-0026 FOIA request for Docket 50-172 / R-86; no 1967 hot-cell ML number."},
+    {"query": "\"Docket No. 50-172\" 1967", "outcome": "OpenCode websearch: no 1967 Docket 50-172 document found."},
+    {"query": "NRC ML Lockheed Radiation Effects Reactor 1967", "outcome": "OpenCode websearch: ACRS 1959-1964 RER letters only."}
+  ],
+  "sources": [
+    {"id": "src-nrc-secy-26-0026", "search": 2, "title": "SECY-26-0026: Weekly Information Report, Week Ending 20 Feb 2026", "url": "https://www.nrc.gov/docs/ML2605/ML26055A417.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2026-02-25", "family": "nrc-secy-2026", "type": "primary NRC FOIA record"}
+  ],
+  "records": [
+    {
+      "id": "claim-50-172-is-rer-docket",
+      "kind": "claim",
+      "title": "Docket 50-172 is the RER / License R-86 docket",
+      "date": "1964-07-15",
+      "detail": "ACRS's 15 July 1964 RER report cites LGD letters under Docket No. 50-172 for License R-86. A 2026 NRC FOIA request (SECY-26-0026) sought the complete docket file for the Radiation Effects Reactor and Critical Experiment Reactor at GNAL under Docket 50-172, License R-86.",
+      "status": "tentative",
+      "rationale": "Single ACRS family plus one NRC FOIA record; the FOIA outcome was not inspected.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References 1-5", "stance": "supports", "note": "LGD letters, Docket No. 50-172, License R-86."},
+        {"source": "src-nrc-secy-26-0026", "locator": "Enclosure B, FOIA request", "stance": "supports", "note": "Complete docket file, Docket 50-172, License R-86, Lockheed-Georgia."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-1967-docket-report-not-found",
+      "kind": "claim",
+      "title": "No 1967 Docket 50-172 hot-cell report found",
+      "date": "2026-12-30",
+      "detail": "In four searches, no NRC ML number naming a 1967 Lockheed hot-cell report under Docket 50-172 was found.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 1959-1964 letters", "stance": "supports", "note": "Docket 50-172 documents found are dated 1963-1964, not 1967."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "docket-50-172-1967-ml", "question": "What ML numbers are filed under Docket 50-172 in 1967?", "basis": "claim-1967-docket-report-not-found", "query": "NRC ML 1967 \"50-172\" Lockheed", "test": "An NRC ML number must name a 1967 report and date."},
+    {"id": "secy-26-0026-outcome", "question": "What did the SECY-26-0026 FOIA request return for Docket 50-172?", "basis": "src-nrc-secy-26-0026", "query": "SECY-26-0026 FOIA Docket 50-172 response", "test": "The FOIA response must list documents; the request alone does not."}
+  ]
+}
