@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "drum-leak-1972-clearance",
+  "summary": "No 1972 record naming the drum leak was found. The 1972 clearance is described only as walk-over readings (0.2 mrem/h above background, no spot above 1 mrem/h) and a 22 June 1972 ruling fit for any use, via Facing South 1991 and Unread Signal 2026. The drum leak itself is dated only as uncertain in Facing South 1979.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratory\" 1972 drum cobalt-60 clearance", "outcome": "OpenCode websearch: Unread Signal 2026 and Facing South 1991 only; no 1972 drum mention."},
+    {"query": "1972 state clearance Dawson Forest drums cobalt-60", "outcome": "OpenCode websearch: Unread Signal 2026 criteria only; no drum mention."},
+    {"query": "Georgia Nuclear Laboratory 1972 clearance cooling-off drums", "outcome": "OpenCode websearch: Facing South 1979 drum leak only; no 1972 drum mention."},
+    {"query": "\"June 22 1972\" Dawson Forest drum", "outcome": "OpenCode websearch: Facing South 1991 ruling fit for any use; no drum mention."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-1972-clearance-no-drum",
+      "kind": "claim",
+      "title": "1972 clearance not shown to mention the drum leak",
+      "date": "2026-12-31",
+      "detail": "No 1972 state clearance text naming the 55-gallon cobalt-60 drums or the cooling-off leak was found. The 1972 clearance is described only by its walk-over criteria and the 22 June 1972 fit-for-any-use ruling; the drum leak date and details are stated as uncertain in Facing South 1979.",
+      "status": "tentative",
+      "rationale": "Negative search result; original 1972 clearance report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Drum leak date and details uncertain; 55-gallon drums leaked cobalt-60 waste."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "22 June 1972 ruling paragraph", "stance": "supports", "note": "State health department ruled Dawson Forest fit for any use; no drum mention."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "clearance-1972-original", "question": "Retrieve the original 1972 state clearance report and grep it for drum?", "basis": "claim-1972-clearance-no-drum", "query": "1972 Georgia state health department Dawson Forest clearance report drum", "test": "The original report must name the drums; secondary summaries do not."}
+  ]
+}
