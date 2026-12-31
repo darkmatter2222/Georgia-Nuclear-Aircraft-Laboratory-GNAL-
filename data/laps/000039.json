@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "mark-ham-interview",
+  "summary": "No primary Mark Ham interview was found. The only evidence is Facing South (1991) paraphrasing him: fans in the pressurized hot-cell building reversed, drawing radioactive particles into the lab. A 2026 synthesis repeats that, citing the 1991 article. Damper versus fans therefore remains disputed.",
+  "searches": [
+    {"query": "\"Mark Ham\" Georgia Nuclear Laboratory health physicist hot cell", "outcome": "OpenCode websearch: Unread Signal 2026 only, citing Facing South 1991; no interview."},
+    {"query": "\"Mark Ham\" \"Georgia Nuclear\" fan", "outcome": "OpenCode websearch: no primary interview."},
+    {"query": "\"Mark Ham\" Dawsonville health physicist", "outcome": "OpenCode websearch: no GNAL health physicist found."},
+    {"query": "\"Mark Ham\" hot cell 1967 fans", "outcome": "OpenCode websearch: Unread Signal 2026 only, citing Facing South 1991."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mark-ham-no-interview",
+      "kind": "claim",
+      "title": "No primary Mark Ham interview found",
+      "date": "2026-12-30",
+      "detail": "In four searches, no dated interview, obituary or report by or with Mark Ham was found. The fan-reversal mechanism is known only through Facing South (1991) paraphrase, repeated by Unread Signal (2026).",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, lab building paragraph", "stance": "supports", "note": "Fans reversed, drawing radioactive particles into the lab, said former lab health physicist Mark Ham."},
+        {"source": "src-unread-signal-hot-cell", "locator": "The 1967 Hot Cell Accident and Cobalt-60", "stance": "supports", "note": "Mark Ham described the event as fans reversing, citing Facing South 1991."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "mark-ham-gainesville-times", "question": "Did the Gainesville Times 1991 investigation interview Mark Ham?", "basis": "claim-mark-ham-no-interview", "query": "Gainesville Times 1991 Mark Ham Georgia Nuclear Laboratory", "test": "The original Times article must quote Ham; Facing South alone does not."},
+    {"id": "mark-ham-obituary", "question": "Is there a Mark Ham obituary naming GNAL?", "basis": "claim-mark-ham-no-interview", "query": "\"Mark Ham\" obituary Georgia Nuclear Laboratory", "test": "An obituary must name GNAL and health physics; a name alone does not."}
+  ]
+}
