@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5400-human-view-2",
+  "summary": "AJC 5400 landmark remains unidentified. The v2 IIIF manifest (2152x2635) and a 1200px JPEG were downloaded, but the read tool returned Permission denied for image viewing. DLG metadata gives only scientists entering the wildlife area, AJCN045-064d, 23 June 1960.",
+  "searches": [
+    {"query": "ajc:5400 IIIF image eye landmark Dawsonville wildlife", "outcome": "OpenCode websearch: DLG record only; title, no landmark."},
+    {"query": "\"AJCN045-064d\" IIIF", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "gsu_ajc_5400 IIIF manifest canvas", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "DLG ajc 5400 image scientists entering wildlife area", "outcome": "OpenCode websearch: provider error."},
+    {"query": "https://digitalcollections.library.gsu.edu/iiif/2/ajc:5400/manifest.json", "outcome": "Shell Python: v2 manifest canvas 2152x2635; 1200px JPEG downloaded (358,883 bytes); read tool Permission denied."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5400-landmark-unidentified-2",
+      "kind": "claim",
+      "title": "AJC 5400 landmark still unidentified",
+      "date": "1960-06-23",
+      "detail": "No landmark name for AJC 5400 (AJCN045-064d) was found. The image was downloaded but not viewed by eye in this harness (read tool Permission denied).",
+      "status": "tentative",
+      "rationale": "Image downloaded; human image view not done.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5400", "locator": "Title and Description", "stance": "supports", "note": "Scientists entering wildlife area; AJCN045-064d, 23 June 1960; no landmark."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-caption-transcription", "question": "Does a caption file name the landmark?", "basis": "claim-ajc-5400-landmark-unidentified-2", "query": "AJCN045-064d caption Dawsonville wildlife area", "test": "Caption must name the landmark; title alone does not."}
+  ]
+}
