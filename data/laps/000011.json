@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "lead": "aec-1967-hot-cell-report",
+  "summary": "Still no contemporaneous AEC or Lockheed report was found for the 1967 hot-cell accident. Five searches returned only the 1979 and 1991 Facing South accounts and a 2026 synthesis repeating them. The mechanism, extent and date remain given only as year 1967, damper versus fans, with no month or day in any primary source inspected; a 2026 decay-clock date of 1 July 1967 is an invention with no citation.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratory\" 1967 AEC report cobalt-60 damper", "outcome": "OpenCode websearch: Facing South 1979 and Unread Signal 2026 only; no AEC or Lockheed 1967 report."},
+    {"query": "\"hot cell\" \"Georgia Nuclear\" 1967 \"Mark Ham\" damper", "outcome": "OpenCode websearch: Facing South 1991 (fans reversing, Mark Ham) and Unread Signal 2026 (damper); no primary report."},
+    {"query": "\"Georgia Nuclear Laboratory\" \"cobalt-60\" 1967 accident report", "outcome": "OpenCode websearch: Facing South 1979 only for the accident; OSTI AEC incident lists were for other sites."},
+    {"query": "\"AFP 67\" 1967 cobalt-60 hot cell", "outcome": "OpenCode websearch: no AFP 67 1967 report; only retrospective accounts."},
+    {"query": "site:osti.gov \"Georgia Nuclear Laboratory\" 1967 cobalt", "outcome": "OpenCode websearch: OSTI AEC Major Activities 1967-1968 mention cobalt-60 generally, not a GNAL hot-cell accident."}
+  ],
+  "sources": [
+    {"id": "src-explore-helen-monster", "search": 1, "title": "Georgia Nuclear Aircraft Laboratory: The Monster in the Woods", "url": "https://explorehelen.com/detour/georgia-nuclear-aircraft-laboratory", "publisher": "Explore Helen Editorial Team", "published": "2026-11-05", "family": "explore-helen-2026", "type": "secondary synthesis"}
+  ],
+  "records": [
+    {
+      "id": "claim-no-1967-primary-report-found",
+      "kind": "claim",
+      "title": "No contemporaneous AEC or Lockheed 1967 hot-cell report found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no 1967-dated AEC, Lockheed or NRC report on the hot-cell damper/fan failure, its date, mechanism or extent was found. The earliest account inspected remains Facing South (1979).",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Published 1979-03-01 describing a 1967 accident — retrospective by 12 years."},
+        {"source": "src-unread-signal-hot-cell", "locator": "About the sources", "stance": "supports", "note": "2026 synthesis draws on the two Southern Exposure articles (1979 and 1991), not on primary documents reviewed directly."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-july-1-1967-date-invention",
+      "kind": "claim",
+      "title": "1 July 1967 date for the accident is uncited",
+      "date": "1967-07-01",
+      "detail": "The Unread Signal (2026) uses 1 July 1967 as the cobalt-60 spread date for its decay clock. Neither Facing South account gives a month or day; the 1979 account says only 'one day in 1967'.",
+      "status": "tentative",
+      "rationale": "Single 2026 family for the day; the 1979 account explicitly gives no day.",
+      "evidence": [
+        {"source": "src-unread-signal-hot-cell", "locator": "Decay Clock", "stance": "supports", "note": "Cobalt-60 spread across the site, July 1, 1967."},
+        {"source": "src-facing-south-leavings", "locator": "Damper paragraph", "stance": "supports", "note": "One day in 1967 — no month or day stated."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-incident-list", "question": "Does the AEC 1967 Radiation Incidents list name a Georgia Nuclear Laboratory hot-cell incident?", "basis": "claim-no-1967-primary-report-found", "query": "\"Georgia Nuclear\" \"Radiation Incidents\" 1967 AEC hot cell", "test": "The AEC annual list must name the facility, date and exposure; absence there weakens but does not refute a 1967 accident."},
+    {"id": "mark-ham-interview", "question": "What did Mark Ham, former health physicist, say about the fan reversal in a primary interview?", "basis": "claim-damper-vs-fans-disputed", "query": "\"Mark Ham\" Georgia Nuclear Laboratory health physicist hot cell", "test": "A dated interview must name the mechanism; a 1991 paraphrase alone leaves damper versus fans disputed."},
+    {"id": "lockheed-1967-aec-letter", "question": "Is there a Lockheed letter to the AEC reporting the 1967 accident as corrected?", "basis": "claim-lockheed-reported-aec-1967", "query": "\"Lockheed\" AEC \"Georgia Nuclear Laboratory\" 1967 corrected accident", "test": "A dated letter must name the recipient and date; the 1979 recollection alone leaves it tentative."}
+  ]
+}
