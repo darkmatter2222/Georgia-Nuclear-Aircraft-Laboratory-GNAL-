@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-tables-grep-1962-1966",
+  "summary": "Full-text grep of AEC annual reports 1962, 1963, 1964 and 1966 (OSTI pypdf) found no GNAL Radiation Incidents entry. Dawsonville appears only as CER permit (1962) and RER power increase (1963); 1964 Dawson is a surname; 1966 Radiation Incidents lists 20 incidents, none GNAL.",
+  "searches": [
+    {"query": "AEC Radiation Incidents Table Georgia Dawsonville 1964", "outcome": "OpenCode websearch: AEC 1965 and TID-5360 only; no GNAL entry."},
+    {"query": "AEC Radiation Incidents Table Georgia Dawsonville 1962", "outcome": "OpenCode websearch: AEC 1962 Table 12 only; no GNAL entry."},
+    {"query": "AEC Radiation Incidents Table Georgia Dawsonville 1966", "outcome": "OpenCode websearch: AEC 1966 Radiation Incidents only; no GNAL entry."},
+    {"query": "\"Radiation Incidents\" AEC 1964 Georgia Nuclear Laboratory Table", "outcome": "OpenCode websearch: AEC 1964 and 1965 reports only; no GNAL entry."},
+    {"query": "OSTI purl 1364343, 1364358, 1364367, 1364385 full-text grep", "outcome": "Shell Python pypdf: 1962 Dawsonville=CER permit; 1963 Dawson County=RER power; 1964 Dawson=surname; 1966 Radiation Incidents 20 incidents, none GNAL."}
+  ],
+  "sources": [
+    {"id": "src-aec-1962", "search": 5, "title": "Annual Report to Congress for 1962 (OSTI 1364343)", "url": "https://www.osti.gov/servlets/purl/1364343", "publisher": "U.S. Atomic Energy Commission", "published": "1963-01-31", "family": "aec-annual-1962", "type": "primary AEC annual report"},
+    {"id": "src-aec-1963", "search": 5, "title": "Annual Report to Congress for 1963 (OSTI 1364358)", "url": "https://www.osti.gov/servlets/purl/1364358", "publisher": "U.S. Atomic Energy Commission", "published": "1964-01-30", "family": "aec-annual-1963", "type": "primary AEC annual report"},
+    {"id": "src-aec-1964", "search": 5, "title": "Annual Report to Congress for 1964 (OSTI 1364367)", "url": "https://www.osti.gov/servlets/purl/1364367", "publisher": "U.S. Atomic Energy Commission", "published": "1965", "family": "aec-annual-1964", "type": "primary AEC annual report"},
+    {"id": "src-aec-1966", "search": 5, "title": "Annual Report to Congress for 1966 (OSTI 1364385)", "url": "https://www.osti.gov/servlets/purl/1364385", "publisher": "U.S. Atomic Energy Commission", "published": "1967", "family": "aec-annual-1966", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1962-1966-grep-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1962-1966 full-text grep: no GNAL incident",
+      "date": "2026-12-31",
+      "detail": "Full-text grep of AEC annual reports 1962, 1963, 1964 and 1966 found no GNAL Radiation Incidents entry. Dawsonville appears only as CER permit (1962) and RER power increase (1963); 1964 Dawson is a surname; 1966 Radiation Incidents lists 20 incidents, none GNAL.",
+      "status": "tentative",
+      "rationale": "Direct pypdf full-text grep; scanned OCR may miss a table entry.",
+      "evidence": [
+        {"source": "src-aec-1966", "locator": "Radiation Incidents, p. 75", "stance": "supports", "note": "20 incidents, 12-month period ending Nov 30; none GNAL. Dawsonville only RER transfer."},
+        {"source": "src-aec-1963", "locator": "Radiation Effects Reactor, Dawson County", "stance": "supports", "note": "Dawson County only RER power increase 1 to 3 Mwt; no incident."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1959-1961-full-grep", "question": "Grep AEC 1959-1961 full text for Dawsonville?", "basis": "claim-aec-1962-1966-grep-no-gnal", "query": "OSTI AEC 1959 1960 1961 full text Dawsonville grep", "test": "Full text must show zero Dawsonville incident; snippets do not."}
+  ]
+}
