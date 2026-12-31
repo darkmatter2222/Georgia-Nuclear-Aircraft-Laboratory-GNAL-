@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "tid-8200-part-v-cerf-row",
+  "summary": "Part V CERF row read: Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, Ga. Part V headers are Operator, No. of cells, No. of control panels only - no power column. Cell/panel numbers are OCR-jumbled in the pypdf text.",
+  "searches": [
+    {"query": "TID-8200 22nd Rev Part V CERF row cells panels", "outcome": "OpenCode websearch: TID-8200 22nd Rev Part V pp 29-32; no power."},
+    {"query": "TID-8200 22nd Rev Part V CERF cells", "outcome": "OpenCode websearch: TID-8200 22nd Rev only; no power."},
+    {"query": "\"Part V\" CERF TID-8200 22nd Rev", "outcome": "OpenCode websearch: TID-8200 22nd Rev only; no power."},
+    {"query": "TID-8200 22nd Rev CERF row", "outcome": "OpenCode websearch: TID-8200 22nd Rev only; no power."},
+    {"query": "osti.gov/servlets/purl/4115425 Part V CERF", "outcome": "OpenCode webfetch: Part V headers Operator, No. of cells, No. of control panels; CERF row Lockheed, Dawsonville; no power column."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-tid-8200-part-v-cerf-row",
+      "kind": "claim",
+      "title": "TID-8200 Part V CERF row has no power",
+      "date": "1970-06-30",
+      "detail": "Part V (pp 29-32) CERF row gives Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, Ga., with headers Operator, No. of cells, No. of control panels only. No power column exists in Part V; cell/panel numbers are OCR-jumbled.",
+      "status": "tentative",
+      "rationale": "Full PDF text fetched; OCR column alignment for cells/panels is jumbled.",
+      "evidence": [
+        {"source": "src-tid-8200-22nd", "locator": "Part V, Identification of Facilities, CERF row", "stance": "supports", "note": "Headers Operator, No. of cells, No. of control panels; no power column."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "tid-8200-cerf-cells-panels", "question": "Assign CERF cells/panels numbers?", "basis": "claim-tid-8200-part-v-cerf-row", "query": "TID-8200 Part V CERF cells control panels number", "test": "Printed row must assign numbers; OCR jumble does not."}
+  ]
+}
