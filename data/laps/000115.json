@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "mark-ham-obituary",
+  "summary": "No Mark Ham obituary naming GNAL or health physics was found. Obituaries found are for Mark Mitchell Ham V (1984-2017, Gainesville), Mark Steven Ham (1967-2015, Marine), and Mark P. Ham (1961-2024, Duluth) - none mentions GNAL or health physics.",
+  "searches": [
+    {"query": "\"Mark Ham\" obituary Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: Facing South only; no obituary naming GNAL."},
+    {"query": "Mark Ham obituary health physicist Dawsonville", "outcome": "OpenCode websearch: Mark Mitchell Ham V 1984-2017 only; no health physics/GNAL."},
+    {"query": "\"Mark Ham\" health physicist obituary GNAL", "outcome": "OpenCode websearch: Mark P. Ham Duluth only; no GNAL."},
+    {"query": "Mark Ham obituary Georgia Nuclear Aircraft Laboratory", "outcome": "OpenCode websearch: Facing South only; no obituary."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mark-ham-obituary-not-found",
+      "kind": "claim",
+      "title": "No Mark Ham obituary naming GNAL",
+      "date": "2026-12-31",
+      "detail": "No obituary naming GNAL or health physics for Mark Ham was found. Obituaries found are Mark Mitchell Ham V (1984-2017, Gainesville), Mark Steven Ham (1967-2015, Marine) and Mark P. Ham (1961-2024, Duluth), none mentioning GNAL or health physics.",
+      "status": "tentative",
+      "rationale": "Negative search result; full name and dates unknown.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "1967 accident paragraph", "stance": "supports", "note": "Mark Ham, former lab health physicist; no full name, dates or obituary."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "mark-ham-full-name", "question": "What was Mark Ham's full name and dates?", "basis": "claim-mark-ham-obituary-not-found", "query": "\"Mark Ham\" health physicist Lockheed Georgia full name", "test": "A primary record must give full name and dates; Facing South alone does not."}
+  ]
+}
