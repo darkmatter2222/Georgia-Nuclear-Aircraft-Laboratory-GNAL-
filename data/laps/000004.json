@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "lead": "incident",
+  "summary": "Yes — but only retrospectively. A 1967 hot-cell accident (damper/fans, cobalt-60 into the laboratory air system) is confirmed by two Facing South accounts, yet no contemporaneous 1967 incident report, operational log or AEC report was found in five searches; the earliest account inspected is from 1979. A second, undated cobalt-60 drum leak at the cooling-off area remains tentative, with no date or cause established.",
+  "searches": [
+    {"query": "\"Dawsonville\" Lockheed incident report radiation site:gov", "outcome": "OpenCode websearch: Georgia DNR surveillance reports and Facing South only; no site:gov incident report for Dawsonville."},
+    {"query": "\"Georgia Nuclear Laboratory\" accident 1967 damper hot cell cobalt", "outcome": "OpenCode websearch: Facing South 1979 gives damper failure; 1991 gives fans reversing; Unread Signal (2026) repeats both, citing the two Southern Exposure articles."},
+    {"query": "\"Georgia Nuclear Laboratories\" incident 1967 report AEC", "outcome": "OpenCode websearch: no AEC 1967 incident report found; OSTI AEC incident lists were for other licensees/sites."},
+    {"query": "\"AFP 67\" accident radiation 1960 1961 1962 Lockheed", "outcome": "OpenCode websearch: no AFP 67 accident dated 1960-1962 found; the only dated accident was 1967."},
+    {"query": "\"Dawsonville\" \"hot cell\" accident damper 1967", "outcome": "OpenCode websearch: only the 1967 hot-cell accident; no reactor accident, criticality or exposure incident found."}
+  ],
+  "sources": [
+    {"id": "src-unread-signal-hot-cell", "search": 2, "title": "Visitors Picnicked on Slabs From a Georgia Reactor's Hot Cell", "url": "https://theunreadsignal.com/the-nuclear-files/georgia-nuclear-laboratory-hot-cell", "publisher": "The Unread Signal", "published": "2026-10-29", "family": "unread-signal-2026", "type": "secondary synthesis"}
+  ],
+  "records": [
+    {
+      "id": "evt-1967-hot-cell-accident",
+      "kind": "event",
+      "title": "1967 hot-cell accident spread cobalt-60 into laboratory air system",
+      "date": "1967",
+      "detail": "In 1967, during cobalt-60 encapsulation work in the hot cell, a mechanical failure caused air flow to reverse and microscopic cobalt-60 particles to enter the laboratory building's air-conditioning system, contaminating most of the laboratory building. No month or day was given in the accounts inspected.",
+      "status": "confirmed",
+      "rationale": "Two independent Facing South accounts (1979 and 1991, different authors) agree on a 1967 hot-cell cobalt-60 accident and contamination of the laboratory.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 / damper paragraphs", "stance": "supports", "note": "Mechanical failure prevented the damper from opening; air flow reversed and cobalt-60 entered the laboratory air-conditioning system; most of the laboratory building was contaminated."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, lab building paragraph", "stance": "supports", "note": "Part of the lab building was contaminated following a 1967 accident when fans in the pressurized hot-cell building reversed, drawing radioactive particles into the lab (Mark Ham)."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-damper-vs-fans-disputed",
+      "kind": "claim",
+      "title": "Cause described as damper failure vs fan reversal",
+      "date": "1967",
+      "detail": "The 1979 account attributes the reversal to a mechanical failure preventing the damper from opening; the 1991 account attributes it to fans reversing in the pressurized hot-cell building. Both agree on the year, isotope and contamination, but not on the immediate mechanism.",
+      "status": "disputed",
+      "rationale": "Two families support different mechanisms for the same 1967 event.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Damper paragraph", "stance": "supports", "note": "A mechanical failure prevented the damper from opening, causing pressure to rise and air flow to reverse."},
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath paragraph", "stance": "contradicts", "note": "Fans in the pressurized hot-cell building reversed, drawing radioactive particles into the lab — a different immediate mechanism from the damper account."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-no-contemporaneous-report-found",
+      "kind": "claim",
+      "title": "No contemporaneous 1967 incident report found",
+      "date": "unknown",
+      "detail": "In five searches, no 1967 operational log, AEC incident report or Lockheed report was found for the hot-cell accident; the earliest dated account inspected is the 1979 Southern Exposure article. This is a search result, not proof that no contemporaneous report exists.",
+      "status": "tentative",
+      "rationale": "Negative result from the searches logged in this lap; all supporting accounts are retrospective (1979, 1991, 2026).",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Publication date / accident paragraphs", "stance": "supports", "note": "Published 1979-03-01, describing a 1967 accident — retrospective by 12 years."},
+        {"source": "src-unread-signal-hot-cell", "locator": "About the sources", "stance": "supports", "note": "2026 synthesis draws on the two Southern Exposure articles (1979 and 1991), which rely on Lockheed and state records."}
+      ],
+      "links": []
+    },
+    {
+      "id": "evt-cooling-off-drum-leak",
+      "kind": "event",
+      "title": "Undated cobalt-60 drum leak at cooling-off storage area",
+      "date": "unknown",
+      "detail": "A second radioactive-material accident at the cooling-off storage area across the Etowah River involved 55-gallon drums of high-level cobalt-60 waste leaking into the environment. The 1979 account states the date and details are uncertain and offers only theories: rusted drums spreading waste by groundwater, or tornado-velocity winds cracking drums.",
+      "status": "tentative",
+      "rationale": "Single 1979 family, explicitly uncertain on date and details; no second account was found.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Date and details uncertain; 55-gallon drums leaked cobalt-60 waste; rust and tornado-wind theories given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-hot-cell-report", "question": "What did a contemporaneous AEC or Lockheed report say about the 1967 hot-cell damper/fan failure?", "basis": "evt-1967-hot-cell-accident", "query": "\"Georgia Nuclear Laboratory\" 1967 AEC report cobalt-60 damper", "test": "A 1967-dated report must give the mechanism, date and extent; a later account repeating 1979 wording does not count."},
+    {"id": "cooling-off-drum-date", "question": "When and how did the cooling-off cobalt-60 drums leak?", "basis": "evt-cooling-off-drum-leak", "query": "\"cooling-off\" Dawsonville drums cobalt-60 date", "test": "A dated primary record must name a date and a cause; competing theories without a date leave the claim tentative."},
+    {"id": "incident-1958-1966", "question": "Was there any unplanned incident at GNAL between 1958 and 1966?", "basis": "gap", "query": "\"Georgia Nuclear Laboratories\" accident 1959 OR 1960 OR 1961 OR 1962 OR 1963 OR 1964 OR 1965", "test": "A dated contemporaneous report or independent account is required; the 1967 and undated drum events do not answer this."}
+  ]
+}
