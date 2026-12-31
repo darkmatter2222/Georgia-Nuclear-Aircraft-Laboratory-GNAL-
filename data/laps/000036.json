@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "lead": "acrs-1959-lac147",
+  "summary": "ACRS cited LAC 147 only generically in its 1959 RER letters (18 May and 25 July 1959). No building list, building number or building name from LAC-147 was reproduced in the ACRS letters inspected; the citation is to the Hazards Summary Report of 15 January 1958 only.",
+  "searches": [
+    {"query": "\"LAC 147\" ACRS 1959 Radiation Effects Reactor buildings", "outcome": "OpenCode websearch: ACRS 1959 letters cite LAC 147 generically; no building list."},
+    {"query": "\"LAC 147\" ACRS May 18 1959 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 18 May 1959 letter cites LAC 147 (Hazards Summary, 15 Jan 1958) only."},
+    {"query": "\"LAC 147\" ACRS July 25 1959 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 25 July 1959 letter cites LAC 147 generically; no building list."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-acrs-1959-lac147-generic",
+      "kind": "claim",
+      "title": "ACRS 1959 cited LAC 147 only generically",
+      "date": "1959-07-25",
+      "detail": "ACRS letters of 18 May 1959 and 25 July 1959 cite LAC 147 as Radiation Effects Reactor Safeguards (Hazards Summary Report, 15 January 1958) in their References, with no building list, building number or building name reproduced from it.",
+      "status": "tentative",
+      "rationale": "Single ACRS compilation family, inspected via search snippets; the NRC PDF URLs returned 404/403 on direct fetch.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS letters 18 May and 25 July 1959, References", "stance": "supports", "note": "LAC 147 cited as Hazards Summary Report, 15 January 1958; no building list."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "acrs-1959-body-building", "question": "Does the body of the 25 July 1959 ACRS letter name a building?", "basis": "claim-acrs-1959-lac147-generic", "query": "\"Radiation Effects Reactor\" ACRS July 25 1959 building", "test": "The letter body must name a building; the References list alone does not."},
+    {"id": "acrs-1960-lac147", "question": "Does ACRS 10 Dec 1960 cite a building list from LAC-147?", "basis": "claim-acrs-1959-lac147-generic", "query": "\"LAC 147\" ACRS December 1960 Radiation Effects Reactor", "test": "A dated ACRS report must name a building or number."}
+  ]
+}
