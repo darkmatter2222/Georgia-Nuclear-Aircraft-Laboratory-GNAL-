@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1960-pdf-grep-lac147",
+  "summary": "The full 10 Dec 1960 ACRS RER letter was not grepped from its PDF: direct NRC downloads of ML25161A106 and ML25174A111 returned HTTP 403. Indexed full-text snippets show the complete References list: 1) NR 103, 2) Application for Facility License, 20 Sept 1960, 3) Addendum, 25 Nov 1960. No LAC 147, building or number appears in the letter text or References shown.",
+  "searches": [
+    {"query": "ACRS 10 Dec 1960 PDF LAC 147 building", "outcome": "OpenCode websearch: NUREG-1125 Vol. 3 snippet shows References 1-3, no LAC 147 or building."},
+    {"query": "\"December 10, 1960\" ACRS \"LAC 147\"", "outcome": "OpenCode websearch: letter body and References NR 103 only; no LAC 147."},
+    {"query": "NUREG-1125 December 1960 Radiation Effects Reactor references", "outcome": "OpenCode websearch: References 1) NR 103, 2) Application 20 Sept 1960, 3) Addendum 25 Nov 1960; no LAC 147."},
+    {"query": "\"10 Dec 1960\" ACRS Radiation Effects Reactor NR 103", "outcome": "OpenCode websearch: letter pp. 1355-1356; no LAC 147 or building."},
+    {"query": "https://www.nrc.gov/docs/ML2516/ML25161A106.pdf", "outcome": "Shell curl: HTTP 403, 402 bytes; PDF not retrieved. ML25174A111.pdf also 403."}
+  ],
+  "sources": [
+    {"id": "src-acrs-1960-rer", "search": 1, "title": "Report on Radiation Effects Reactor (RER), 10 Dec 1960", "url": "https://www.nrc.gov/docs/ML2516/ML25161A106.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1960-12-10", "family": "acrs-1960-rer", "type": "primary ACRS letter (indexed snippet; direct PDF 403)"}
+  ],
+  "records": [
+    {
+      "id": "claim-acrs-1960-references-no-lac147",
+      "kind": "claim",
+      "title": "ACRS 10 Dec 1960 References have no LAC 147",
+      "date": "1960-12-10",
+      "detail": "The 10 Dec 1960 ACRS RER letter References are NR 103 (Sept 1960), the Application for Facility License (20 Sept 1960) and its Addendum (25 Nov 1960). No LAC 147, building or number appears in the letter text or References shown in indexed snippets.",
+      "status": "tentative",
+      "rationale": "Indexed full-text snippets show the complete References list; direct PDF download was blocked by NRC 403.",
+      "evidence": [
+        {"source": "src-acrs-1960-rer", "locator": "Letter pp. 1355-1356, References 1-3", "stance": "supports", "note": "NR 103, Application 20 Sept 1960, Addendum 25 Nov 1960; no LAC 147."},
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 10 Dec 1960 letter, References", "stance": "supports", "note": "References start NR 103 High Power Test Program."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "acrs-1960-ml25161a106-download", "question": "Download ML25161A106 via a non-403 route and grep LAC?", "basis": "claim-acrs-1960-references-no-lac147", "query": "ML25161A106 PDF download LAC 147 grep", "test": "Full PDF grep must give LAC and building counts; snippets do not."}
+  ]
+}
