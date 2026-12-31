@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "geos-portal-post-dawson",
+  "summary": "ASP.NET POST to PublicApplicationList.aspx with Facility Name 'Dawson Forest' returns exactly 1 submittal on page 1: 1004924, Dawson Forest WRF - Phase 1 - Upgrade and Expansion to 1.25 MGD, Stormwater Construction General Permit, submitted 06/01/2026. No GNAL, Phillips or radiation submittal appears. 'Dawsonville' returns 3 modern UST/stormwater rows; 'Dawson' in Dawson County returns 15 modern rows.",
+  "searches": [
+    {"query": "GEOS PublicApplicationList POST Dawson Forest facility name search", "outcome": "OpenCode websearch: GEOS portal and Dawson Forest water reclamation facility only; no GNAL/Phillips."},
+    {"query": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationList.aspx Facility Name Dawson", "outcome": "Shell Python GET+POST (fresh __VIEWSTATE, __EVENTTARGET btnSearch): page 1 returns 15 submittal numbers, all modern Dawson-named stormwater/UST/solid-waste rows; no Forest, GNAL or Phillips."},
+    {"query": "GEOS PublicApplicationList POST Facility Name Dawson Forest", "outcome": "Shell Python POST: 1 submittal, 1004924 Dawson Forest WRF - Phase 1, Stormwater Construction General Permit, submitted 06/01/2026; GNAL 0, Phillips 0."},
+    {"query": "GEOS PublicApplicationList POST Facility Name Dawsonville", "outcome": "Shell Python POST: 3 submittals (1048510, 1038254, 1036400), UST/stormwater only; Forest 0."},
+    {"query": "GEOS PublicApplicationList POST Facility Name Dawson County 42", "outcome": "Shell Python POST (ddlSiteCounty=42): 15 submittals on page 1, modern Dawson County rows; Forest 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-geos-dawson-forest-post-wrf-only",
+      "kind": "claim",
+      "title": "GEOS Dawson Forest POST returns only the modern WRF submittal",
+      "date": "2026-06-01",
+      "detail": "GEOS PublicApplicationList POST with Facility Name 'Dawson Forest' returns 1 submittal: 1004924, Dawson Forest WRF - Phase 1 - Upgrade and Expansion to 1.25 MGD, Stormwater Construction General Permit, submitted 06/01/2026. No GNAL, Phillips or radiation submittal appears in the result. 'Dawson' (Dawson County) returns 15 modern rows on page 1, none Dawson Forest.",
+      "status": "tentative",
+      "rationale": "Direct ASP.NET POST with fresh ViewState; page 1 only, later pages not inspected.",
+      "evidence": [
+        {"source": "src-geos-public-portal", "locator": "POST Facility Name 'Dawson Forest', page 1", "stance": "supports", "note": "1 submittal 1004924, Dawson Forest WRF Phase 1, submitted 06/01/2026; GNAL 0, Phillips 0."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-geos-portal-no-phillips-field"}]
+    }
+  ],
+  "next": [
+    {"id": "geos-1004924-review-status", "question": "What is the review status of submittal 1004924?", "basis": "claim-geos-dawson-forest-post-wrf-only", "query": "GEOS submittal 1004924 Dawson Forest WRF review status", "test": "Detail page must state review status; list row alone does not."},
+    {"id": "geos-phillips-facility-name-post", "question": "Does POST Facility Name Phillips return any submittal?", "basis": "claim-geos-dawson-forest-post-wrf-only", "query": "GEOS PublicApplicationList POST Facility Name Phillips", "test": "POST must return a Phillips submittal or zero rows; Dawson Forest result alone does not."},
+    {"id": "geos-dawson-county-page2", "question": "Does Dawson County page 2 list a Dawson Forest/GNAL row?", "basis": "claim-geos-dawson-forest-post-wrf-only", "query": "GEOS PublicApplicationList Dawson County page 2 Dawson Forest", "test": "Page 2 must list a Dawson Forest/GNAL submittal; page 1 alone does not."}
+  ]
+}
