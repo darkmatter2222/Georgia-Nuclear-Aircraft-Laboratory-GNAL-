@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "nasa-ntrs-lac-er-cerf",
+  "summary": "No NTRS LAC ER report naming CERF, power or date was found. NTRS hits are LAC ER-8207, ER-8231, ER-8372 and ER-8538 (cryogenic/Plum Brook) and ER 8623 (gamma irradiation), plus CERN CERF. The NTRS API search timed out (WinError 10060) on all three queries.",
+  "searches": [
+    {"query": "NTRS LAC ER CERF Lockheed Nuclear Products", "outcome": "OpenCode websearch: LAC ER-8231 cryogenic only; no CERF."},
+    {"query": "site:ntrs.nasa.gov \"LAC ER\" CERF Lockheed", "outcome": "OpenCode websearch: LAC ER-8207 Plum Brook only; no CERF."},
+    {"query": "NTRS \"Critical Experiment\" Lockheed Nuclear Products LAC", "outcome": "OpenCode websearch: LAC ER-8372/8538 cryogenic only; no CERF."},
+    {"query": "ntrs.nasa.gov LAC ER-8538 CERF power", "outcome": "OpenCode websearch: LAC ER-8538 cryogenic only; no CERF or power."},
+    {"query": "https://ntrs.nasa.gov/api/citations/search?q=LAC+ER+CERF", "outcome": "Shell Python: WinError 10060 timeout; no JSON."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrs-lac-er-no-cerf",
+      "kind": "claim",
+      "title": "NTRS LAC ER reports show no CERF",
+      "date": "2026-12-31",
+      "detail": "No NTRS LAC ER report naming CERF, power or date was found. LAC ER hits are cryogenic/Plum Brook reports (ER-8207, ER-8231, ER-8372, ER-8538) and ER 8623 gamma irradiation; CERF hits are CERN reference field only.",
+      "status": "tentative",
+      "rationale": "Negative search result; NTRS API timed out.",
+      "evidence": [
+        {"source": "src-tid-8200-22nd", "locator": "Part V, CERF row", "stance": "supports", "note": "CERF 1958, Lockheed, RER core configurations; no power, no NASA LAC ER report."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ntrs-lac-er-cerf-api-retry", "question": "Retry NTRS API with longer timeout for CERF?", "basis": "claim-ntrs-lac-er-no-cerf", "query": "NTRS API citations search CERF Lockheed Nuclear Products size 5", "test": "API JSON must list a CERF LAC ER record; timeout does not."}
+  ]
+}
