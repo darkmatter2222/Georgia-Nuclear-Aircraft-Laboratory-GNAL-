@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-rer-original",
+  "summary": "The RRDB API gives the RER as rreactorId 439, IAEA code US0178, 3,000 kW steady-state thermal power, POOL, DECOMMISSIONED, Dawsonville, GA, with critDate 1958-01-01 and shutDate null. The 3 MW figure is the API steady-state value; the 10 MW design figure remains from ACRS/LAC-147, and 1958-01-01 looks like a year-only placeholder, not a proved first-criticality day.",
+  "searches": [
+    {"query": "IAEA RRDB API Radiation Effects Reactor Dawsonville", "outcome": "OpenCode websearch: RRDB API lists RER US0178, 3000 kW, critDate 1958-01-01."},
+    {"query": "IAEA RRDB Radiation Effects Reactor US power first criticality", "outcome": "OpenCode websearch: RRDB API 3000 kW, critDate 1958-01-01."},
+    {"query": "RRDB API Radiation Effects Reactor 10 MW", "outcome": "OpenCode websearch: RRDB API 3000 kW, not 10,000 kW."},
+    {"query": "US0178 RER Radiation Effects Reactor RRDB", "outcome": "OpenCode websearch: RRDB API rreactorId 439, US0178, POOL, DECOMMISSIONED."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-rer-api-439",
+      "kind": "claim",
+      "title": "RRDB API RER: US0178, 3,000 kW, critDate 1958-01-01",
+      "date": "1958-01-01",
+      "detail": "The RRDB API getreactorlistdetails returns rreactorId 439, facName RER Radiation Effects Reactor, iaeaCode US0178, therPowSte 3000.0000 kW, type POOL, status DECOMMISSIONED, closestCity Dawsonville, GA, critDate 1958-01-01T00:00:00, constDate and shutDate null. The 1 January date is likely a year-only placeholder; the API gives no operator field in this endpoint.",
+      "status": "tentative",
+      "rationale": "Single primary API family; critDate day may be placeholder and operator not shown.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 439 / US0178", "stance": "supports", "note": "3000 kW, critDate 1958-01-01, POOL, DECOMMISSIONED, shutDate null."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-rer-critdate-day", "question": "Does a second RRDB endpoint give a non-January first-criticality day?", "basis": "claim-rrdb-rer-api-439", "query": "RRDB US0178 critDate June 1958 Radiation Effects Reactor", "test": "A precise day must be given; 1958-01-01 alone is a placeholder."}
+  ]
+}
