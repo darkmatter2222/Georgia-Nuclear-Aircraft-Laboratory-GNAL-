@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "atcor-report-1972",
+  "summary": "No Atcor report number or date was found. Facing South (1979) gives only that Georgia hired Atcor (Elmwood, NY), work lasted late March to late June 1972, and an inspection disclosed the air duct contaminated in 1967. No report title, number or date was shown.",
+  "searches": [
+    {"query": "Atcor report Georgia Nuclear Laboratory 1972 air duct", "outcome": "OpenCode websearch: Facing South 1979 only; late March-late June 1972, no report number."},
+    {"query": "Atcor Georgia Nuclear Laboratory 1972 report number", "outcome": "OpenCode websearch: Facing South only; no number."},
+    {"query": "\"Atcor\" Dawson Forest 1972 air duct report", "outcome": "OpenCode websearch: Facing South only; no report number."},
+    {"query": "Atcor Elmwood New York Georgia Nuclear Laboratory 1972 date", "outcome": "OpenCode websearch: Facing South only; Elmwood, NY, no date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-atcor-report-number-not-found",
+      "kind": "claim",
+      "title": "No Atcor report number or date",
+      "date": "2026-12-31",
+      "detail": "No Atcor report number, title or date for the 1972 hot-cell air duct finding was found. Facing South (1979) gives only Atcor (Elmwood, NY), work late March to late June 1972, and an inspection disclosing the air duct contaminated in 1967.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Atcor report not found.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Atcor paragraph", "stance": "supports", "note": "Atcor Elmwood, NY; inspection disclosed air duct contaminated in 1967; work late March to late June 1972; no report number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atcor-osti-report", "question": "Does OSTI list an Atcor 1972 GNAL report?", "basis": "claim-atcor-report-number-not-found", "query": "OSTI Atcor Georgia Nuclear Laboratory 1972", "test": "OSTI must give report number and date; Facing South alone does not."}
+  ]
+}
