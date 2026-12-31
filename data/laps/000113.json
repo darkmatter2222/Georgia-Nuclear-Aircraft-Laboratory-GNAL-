@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac-cerf-nasa",
+  "summary": "No NASA LAC ER report naming CERF was found. Three searches hit provider errors; the retry returned only NASA ER-2/LAC cosmic-dust pages and CERN CERF, with no Lockheed CERF, power or date.",
+  "searches": [
+    {"query": "NASA LAC ER CERF Lockheed", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "NASA LAC ER CERF Lockheed Nuclear Products", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "NTRS LAC ER CERF Lockheed", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "NASA LAC ER CERF Lockheed Nuclear Products power", "outcome": "OpenCode websearch: NASA ER-2/LAC cosmic dust and CERN CERF only; no Lockheed CERF."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nasa-lac-er-cerf-not-found",
+      "kind": "claim",
+      "title": "No NASA LAC ER CERF report",
+      "date": "2026-12-31",
+      "detail": "No NASA LAC ER report naming CERF, power or date was found. The retry returned only NASA ER-2/LAC cosmic-dust pages and CERN CERF, with no Lockheed CERF.",
+      "status": "tentative",
+      "rationale": "Negative search result; three provider errors reduce coverage.",
+      "evidence": [
+        {"source": "src-tid-8200-22nd", "locator": "Part V, CERF row", "stance": "supports", "note": "CERF 1958, Lockheed, RER core configurations; no power, no NASA LAC ER report."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "nasa-ntrs-lac-er-cerf", "question": "Search NTRS directly for LAC ER CERF?", "basis": "claim-nasa-lac-er-cerf-not-found", "query": "NTRS LAC ER CERF Lockheed Nuclear Products", "test": "NTRS must list LAC ER, CERF and power; web search alone does not."}
+  ]
+}
