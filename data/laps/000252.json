@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-caption-transcription",
+  "summary": "No caption file names a landmark for AJC 5404 (AJCN045-064f). The DLG record, ContentDM API, IIIF v2 manifest, OAI QDC/DC records and the JP2 xml box all give only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The API's only extra text, cdmalt, describes 'tower and cooling pipes' but gives no proper name. IIIF v3 returns 404.",
+  "searches": [
+    {"query": "AJCN045-064f caption Dawsonville reactor plant life", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no caption or landmark."},
+    {"query": "\"AJCN045-064f\" caption", "outcome": "OpenCode websearch: no caption file; only DLG/GSU record."},
+    {"query": "\"Dawsonville reactor plant life, atomic reactor\" caption", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no landmark."},
+    {"query": "site:dlg.usg.edu \"AJCN045-064f\"", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 only; description is envelope inscription."},
+    {"query": "https://digitalcollections.library.gsu.edu/digital/api/singleitem/collection/ajc/id/5404", "outcome": "Shell Python: 19 fields, text=null, hasPrintPDF=false; only Description is envelope inscription; cdmalt='tower and cooling pipes', no proper name."},
+    {"query": "https://dlg.usg.edu/record/gsu_ajc_5404.xml and OAI QDC/DC and JP2 xml box", "outcome": "Shell Python: DLG XML and OAI QDC/DC give same envelope inscription only; JP2 xml box (1646 bytes) is technical only (dimensions, wavelet, 2013-07-18 change history); IIIF v3 manifest 404."}
+  ],
+  "sources": [
+    {"id": "src-gsu-ajc-5404-oai-qdc", "search": 6, "title": "OAI QDC record: ajc/5404", "url": "https://cdm16905.contentdm.oclc.org/oai/oai.php?verb=GetRecord&identifier=oai:cdm16905.contentdm.oclc.org:ajc/5404&metadataPrefix=oai_qdc", "publisher": "Georgia State University Library Digital Collections", "published": "1960-06-23", "family": "gsu-ajc-oai", "type": "primary OAI record"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5404-caption-no-landmark",
+      "kind": "claim",
+      "title": "No caption file names the AJC 5404 landmark",
+      "date": "1960-06-23",
+      "detail": "DLG, ContentDM API, IIIF v2 manifest, OAI QDC/DC and the JP2 xml box give only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The API cdmalt field says 'tower and cooling pipes' but names no building or landmark. No separate caption file was found.",
+      "status": "tentative",
+      "rationale": "Five inspected families agree on envelope inscription only; cdmalt is generic. Single-lap inspection, pixels not viewed by eye.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5404", "locator": "Description field", "stance": "supports", "note": "Envelope inscription only; no landmark."},
+        {"source": "src-gsu-ajc-5404-api", "locator": "fields descri and cdmalt", "stance": "supports", "note": "descri=envelope inscription; cdmalt='tower and cooling pipes', no proper name; text=null."},
+        {"source": "src-gsu-ajc-5404-manifest", "locator": "metadata Description", "stance": "supports", "note": "Envelope inscription only."},
+        {"source": "src-gsu-ajc-5404-oai-qdc", "locator": "dc:description", "stance": "supports", "note": "Envelope inscription only."},
+        {"source": "src-ajc-5403-jp2", "locator": "xml box, 1646 bytes", "stance": "supports", "note": "Technical dimensions/software only; no caption."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ajc-5404-landmark-unidentified-3"}]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-cdmalt-tower-pipes", "question": "Does cdmalt 'tower and cooling pipes' identify a specific structure?", "basis": "claim-ajc-5404-caption-no-landmark", "query": "AJC 5404 cdmalt tower cooling pipes GNAL structure name", "test": "A source must map tower/cooling pipes to a named building; cdmalt alone does not."},
+    {"id": "ajc-5404-dlg-coverage-which-point", "question": "Which DLG coverage point, if either, is the landmark?", "basis": "claim-ajc-5404-caption-no-landmark", "query": "gsu_ajc_5404 coverage 34.42121 -84.11908 Dawsonville", "test": "A source must tie one coverage coordinate to the pictured structure; both points alone do not."},
+    {"id": "ajc-5404-printed-caption-finding-aid", "question": "Does a GSU finding aid give a printed caption for AJCN045-064f?", "basis": "claim-ajc-5404-caption-no-landmark", "query": "GSU AJCN045-064f finding aid caption negative envelope", "test": "Finding aid must transcribe a caption naming the landmark; DLG metadata alone does not."}
+  ]
+}
