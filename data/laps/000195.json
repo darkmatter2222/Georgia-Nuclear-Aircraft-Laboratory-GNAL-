@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-tech-specs-adams-query",
+  "summary": "No R-86 technical specifications ML number or Appendix A was returned. An ADAMS Public Search results URL for License Number R-086/R-86 was built and fetched, but it returns only the 10,064-byte Angular SPA shell (0 ML hits); results load by JavaScript. Websearches returned only ACRS 1964 R-86 correspondence and other R-number tech specs.",
+  "searches": [
+    {"query": "ADAMS Public Search license R-86 technical specifications", "outcome": "OpenCode websearch: ADAMS homepage/FAQ only; no R-86 tech specs ML."},
+    {"query": "adams-search.nrc.gov \"R-86\" technical specifications", "outcome": "OpenCode websearch: ADAMS adv-search shell only; no ML."},
+    {"query": "ADAMS \"License R-86\" technical specifications ML", "outcome": "OpenCode websearch: ACRS 1964 only; no tech specs ML."},
+    {"query": "site:adams-search.nrc.gov R-86 Radiation Effects Reactor", "outcome": "OpenCode websearch: APS results shell only; no R-86 ML."},
+    {"query": "https://adams-search.nrc.gov/results/%7B%22all%22%3A%20%5B%7B%22keywords%22%3A%20%22R-086%22%7D%5D%7D", "outcome": "Shell Python fetch: 10,064-byte SPA shell, 0 ML hits; JS loads results."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-aps-spa-no-ml",
+      "kind": "claim",
+      "title": "APS R-86 query returns SPA shell only",
+      "date": "2026-12-31",
+      "detail": "No R-86 technical specifications ML number or Appendix A was returned. The APS License Number R-086/R-86 results URL returns only the Angular SPA shell (0 ML hits); results require JavaScript.",
+      "status": "tentative",
+      "rationale": "Direct APS URL fetch; APS API needs a subscription key.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter", "stance": "supports", "note": "Cites License R-86, Docket 50-172; no building number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "r86-aps-api-key", "question": "Register APS API key and query License R-86?", "basis": "claim-r86-aps-spa-no-ml", "query": "ADAMS Public Search API License Number R-86 subscription key", "test": "API JSON must return ML numbers; SPA shell does not."}
+  ]
+}
