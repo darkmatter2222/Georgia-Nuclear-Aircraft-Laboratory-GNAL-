@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "lead": "lockheed-lac-cerf-report",
+  "summary": "No Lockheed LAC report naming CERF with power and first criticality together was found. The only primary sources remain TID-8200 (CERF, RER core configurations, 1958, no power) and IAEA RRDB 570 (0.08 kW, first critical 1958-06-09). Lockheed LAC numbers found (LAC-147, LAC ER-8231, LAC ER-8538) concern the RER and cryogenic work, not CERF.",
+  "searches": [
+    {"query": "\"LAC\" \"CERF\" Lockheed report Dawsonville", "outcome": "OpenCode websearch: NASA LAC ER reports on cryogenic work; no CERF LAC report."},
+    {"query": "\"CERF\" \"RER core configurations\" Lockheed report number", "outcome": "OpenCode websearch: TID-8200 only; no Lockheed report number."},
+    {"query": "site:osti.gov \"CERF\" Lockheed Dawsonville", "outcome": "OpenCode websearch: TID-8200 only."},
+    {"query": "\"Critical Experiment Reactor\" Lockheed report power", "outcome": "OpenCode websearch: Reactor Atlas 80 W (IAEA RRDB) only."},
+    {"query": "LAC report CERF 1958 Lockheed Nuclear Products", "outcome": "OpenCode websearch: no LAC CERF report; LAC-147 is RER safeguards."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac-cerf-report-not-found",
+      "kind": "claim",
+      "title": "No Lockheed LAC report joins CERF, power and first criticality",
+      "date": "2026-12-30",
+      "detail": "In five searches, no Lockheed report number stated CERF designation, power and first criticality together. TID-8200 gives designation and 1958 but no power; IAEA RRDB 570 gives 0.08 kW and 1958-06-09 but is not a Lockheed LAC report.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-tid-8200-1959", "locator": "Part F.2, LAC row", "stance": "supports", "note": "LAC, RER core configurations, CERF, 1958; no power."},
+        {"source": "src-iaea-rrdb-api-570", "locator": "JSON record rreactorId 570", "stance": "supports", "note": "0.08 kW, critDate 1958-06-09; IAEA database, not a Lockheed report."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac-cerf-osti", "question": "Does OSTI hold a Lockheed CERF report under LAC-1xx?", "basis": "claim-lac-cerf-report-not-found", "query": "site:osti.gov LAC CERF Lockheed Nuclear Products", "test": "An OSTI record must name CERF, power and date together."},
+    {"id": "lac-cerf-nasa", "question": "Does a NASA LAC ER report name CERF?", "basis": "claim-lac-cerf-report-not-found", "query": "NASA LAC ER CERF Lockheed", "test": "A NASA LAC ER report must name CERF and power."}
+  ]
+}
