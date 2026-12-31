@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "section-i-table-i2-pdf",
+  "summary": "Printed Table I-2 PDF was not inspected. DLG OCR still scrambles columns: header order Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228, but row numbers (0.69, 0.85, 0.72, 0.77) appear as single values and later rows list up to 6 numbers out of order, so Cs-137 soil values cannot be assigned.",
+  "searches": [
+    {"query": "DLG 2000-2002 Table I-2 PDF Dawson Forest Cs-137", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "DLG 2000-2002 Table I-2 Dawson Forest Cs-137 soil", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "\"Table I-2\" Dawson Forest Cs-137 PDF", "outcome": "OpenCode websearch: unrelated Cs-137 forest papers only; no printed Table I-2."},
+    {"query": "Environmental radiation surveillance 2000-2002 Table I-2 Cs-137 pCi/Kg", "outcome": "OpenCode websearch: DLG OCR only; columns scrambled."},
+    {"query": "dlg.usg.edu/record/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002-belec-p-btext", "outcome": "OpenCode webfetch: DLG full text Table I-2 OCR; numbers out of column order, printed PDF not inspected."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-table-i2-pdf-not-inspected",
+      "kind": "claim",
+      "title": "Printed Table I-2 not inspected",
+      "date": "2002",
+      "detail": "Printed Table I-2 PDF was not inspected. DLG OCR lists header Co-60, Cs-137, Eu-152, K-40, Ra-226, Ra-228, but row numbers appear as single values (0.69, 0.85, 0.72, 0.77) and later rows list up to 6 numbers out of order, so Cs-137 soil values cannot be assigned reliably.",
+      "status": "tentative",
+      "rationale": "OCR only; printed PDF page I-7 not viewed.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table I-2, Soil Sample Results (pCi/Kg)", "stance": "supports", "note": "OCR column order scrambled; Cs-137 values not reliably assignable."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "section-i-table-i2-page-i7", "question": "View printed PDF page I-7 Table I-2?", "basis": "claim-section-i-table-i2-pdf-not-inspected", "query": "DLG 2000-2002 Section I page I-7 Table I-2 printed PDF", "test": "Printed page must assign each number to a column; OCR does not."}
+  ]
+}
