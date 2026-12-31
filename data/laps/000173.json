@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "dlg-search-phillips-author",
+  "summary": "DLG API creator search for 'Phillips, T. Roland' returned 0 docs. No DLG Phillips record was shown.",
+  "searches": [
+    {"query": "dlg.usg.edu records Phillips Roland author", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "dlg.usg.edu records \"T. Roland Phillips\" author", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "dlg.usg.edu Phillips Roland Dawson Forest", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "site:dlg.usg.edu records Phillips Roland", "outcome": "OpenCode websearch: DLG portal only; no Phillips record."},
+    {"query": "dlg.usg.edu/records.json?q=\"Phillips, T. Roland\"&search_field=creator&api_version=2", "outcome": "OpenCode webfetch: total_count 0, docs []."}
+  ],
+  "sources": [
+    {"id": "src-dlg-api-phillips-roland", "search": 5, "title": "DLG API creator search: Phillips, T. Roland", "url": "https://dlg.usg.edu/records.json?q=%22Phillips%2C+T.+Roland%22&search_field=creator&api_version=2", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-author-zero",
+      "kind": "claim",
+      "title": "DLG creator search Phillips, T. Roland returns 0",
+      "date": "2026-12-31",
+      "detail": "DLG API creator search for 'Phillips, T. Roland' returned total_count 0, docs []. No DLG Phillips record was shown.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-dlg-api-phillips-roland", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "total_count 0, docs []."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-search-phillips-fulltext", "question": "Search DLG fulltext for Phillips?", "basis": "claim-dlg-phillips-author-zero", "query": "dlg.usg.edu records.json Phillips fulltext Dawson", "test": "Fulltext search must return a Phillips record; creator 0 alone does not."}
+  ]
+}
