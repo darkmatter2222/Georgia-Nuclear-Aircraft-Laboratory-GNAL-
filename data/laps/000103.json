@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-epd-geos",
+  "summary": "No GEOS record naming the Phillips 1976 report was found. GEOS (introduced December 2014) covers Land Protection, Watershed and Air permits; no 1976 Phillips, Dawson Forest radiation record was shown. Facing South attributes the survey to T. Roland Phillips only.",
+  "searches": [
+    {"query": "EPD GEOS Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: GEOS portal only; no Phillips record."},
+    {"query": "Georgia EPD GEOS Phillips 1976 Dawson", "outcome": "OpenCode websearch: GEOS portal only; no Phillips."},
+    {"query": "\"T. Roland Phillips\" GEOS EPD", "outcome": "OpenCode websearch: GEOS portal only; no Phillips."},
+    {"query": "EPD GEOS Dawson Forest Phillips report", "outcome": "OpenCode websearch: GEOS portal only; no Phillips report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-geos-not-found",
+      "kind": "claim",
+      "title": "No Phillips 1976 report in EPD GEOS",
+      "date": "2026-12-31",
+      "detail": "No GEOS record naming the Phillips 1976 Dawson Forest report was found. GEOS was introduced in December 2014 for Land Protection, Watershed and Air permits, so a 1976 report would not be a GEOS submittal; no GEOS record was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; GEOS Public Inquiry Portal not queried by facility.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Survey headed by T. Roland Phillips paragraph", "stance": "supports", "note": "Survey headed by T. Roland Phillips; no GEOS record given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "geos-public-inquiry-phillips", "question": "Query GEOS Public Inquiry Portal for Phillips/Dawson Forest?", "basis": "claim-phillips-geos-not-found", "query": "GEOS Public Inquiry Portal Phillips Dawson Forest", "test": "Portal must return a Phillips record; homepage alone does not."}
+  ]
+}
