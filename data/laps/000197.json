@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "mark-ham-full-name",
+  "summary": "No primary record gives Mark Ham's full name or dates. The only health-physicist Mark Ham is Facing South/Unread Signal's former lab health physicist (fans reversed, 1967). Other Mark Hams are Mark Mitchell Ham V (1984-2017), Mark P. Ham (1961-2024) and a Cagle's CEO, none health physicist.",
+  "searches": [
+    {"query": "\"Mark Ham\" health physicist Lockheed Georgia full name", "outcome": "OpenCode websearch: LinkedIn Cagle's Mark Ham only; no health physicist full name."},
+    {"query": "\"Mark Ham\" \"health physicist\" Lockheed-Georgia", "outcome": "OpenCode websearch: NIOSH Lockheed-Georgia reports only; no Mark Ham."},
+    {"query": "\"Mark Ham\" Georgia Nuclear health physicist 1967 full name", "outcome": "OpenCode websearch: Unread Signal only; no full name or dates."},
+    {"query": "Mark Ham health physicist Dawsonville dates born died", "outcome": "OpenCode websearch: Mark P. Ham Duluth 1961-2024 only; no GNAL dates."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mark-ham-full-name-not-found",
+      "kind": "claim",
+      "title": "Mark Ham full name and dates not found",
+      "date": "2026-12-31",
+      "detail": "No primary record gives Mark Ham's full name or dates. Facing South (1991) gives only Mark Ham, former lab health physicist, fans reversed.",
+      "status": "tentative",
+      "rationale": "Negative search result; Facing South alone.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "1967 accident paragraph", "stance": "supports", "note": "Mark Ham, former lab health physicist; no full name or dates."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "mark-ham-facingsouth-1991-quote", "question": "Does Facing South 1991 give Ham a middle name?", "basis": "claim-mark-ham-full-name-not-found", "query": "Facing South Nuclear Forest Mark Ham middle name", "test": "Facing South text must give a middle name; paraphrase alone does not."}
+  ]
+}
