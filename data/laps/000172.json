@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-ml1967-50-172",
+  "summary": "No ML1967 number naming a 1967 report under Docket 50-172 was found. Searches returned only ACRS 1964 LGD letters (1963-1964) and ADAMS guides; no ML1967, date or 1967 report.",
+  "searches": [
+    {"query": "ADAMS ML1967 50-172 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 only; no ML1967."},
+    {"query": "ADAMS ML1967 50-172", "outcome": "OpenCode websearch: ADAMS guides only; no ML1967."},
+    {"query": "nrc.gov/docs/ML1967 \"50-172\" Radiation Effects", "outcome": "OpenCode websearch: no results."},
+    {"query": "ML1967 \"50-172\" Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 only; no ML1967."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-adams-ml1967-not-found",
+      "kind": "claim",
+      "title": "No ML1967 number for Docket 50-172",
+      "date": "2026-12-31",
+      "detail": "No ML1967 number naming a 1967 report under Docket 50-172 was found. ACRS 1964 cites only LGD letters dated 1963-1964; no 1967 ML report was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS ML1967 series not grepped directly.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "License R-86, Docket 50-172; LGD letters 1963-1964 only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-ml1967-api", "question": "Query ADAMS API for ML1967 50-172?", "basis": "claim-adams-ml1967-not-found", "query": "ADAMS API ML1967 Docket 50-172", "test": "API must return ML1967 number and date; web snippets do not."}
+  ]
+}
