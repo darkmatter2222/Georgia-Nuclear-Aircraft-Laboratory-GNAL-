@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "lead": "gnl-building-number-lac147",
+  "summary": "No building number in LAC-147 was found because the full text was not retrieved. OSTI ID 4219253 remains citation-only (31 Oct 1960), ACRS cites LAC 147 only as the Hazards Summary Report of 15 January 1958, and no NTRL accession was found. The abstract names buildings by function only.",
+  "searches": [
+    {"query": "\"LAC-147\" building number Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS and Reactor Atlas only; no LAC-147 building number."},
+    {"query": "\"LAC-147\" \"building\" Lockheed", "outcome": "OpenCode websearch: unrelated Lockheed Martin buildings only; no LAC-147 building number."},
+    {"query": "LAC 147 Radiation Effects Reactor Safeguards building", "outcome": "OpenCode websearch: ACRS letter cites LAC 147 as Hazards Summary; no building number."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-building-number-not-found",
+      "kind": "claim",
+      "title": "No LAC-147 building number found",
+      "date": "2026-12-31",
+      "detail": "No building number in LAC-147 was found because the full text was not retrieved. The OSTI abstract names the RER, RER operations building, Critical Experiment Facility and supporting facilities by function only.",
+      "status": "tentative",
+      "rationale": "Negative search result; LAC-147 full text was not inspected.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "Buildings named by function; no numbers."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-full-text", "question": "Retrieve the LAC-147 full text from OSTI paper/microfiche?", "basis": "claim-lac147-building-number-not-found", "query": "OSTI 4219253 LAC-147 paper microfiche request", "test": "The full text must assign a number; the abstract alone does not."}
+  ]
+}
