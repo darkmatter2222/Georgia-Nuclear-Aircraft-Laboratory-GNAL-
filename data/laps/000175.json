@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "dams-22907-api-endpoint",
+  "summary": "Direct Blacklight JSON:API for 849t1g1kj4-cor gives dams:22907, EUA 179, Box 10 Folder 13, date between 1950 and 1970, but no creator/photographer field. No narrower date or photographer was shown.",
+  "searches": [
+    {"query": "Emory DAMS API endpoint dams:22907 JSON", "outcome": "OpenCode websearch: DAMS manual only; no 22907 JSON."},
+    {"query": "Emory DAMS API endpoint dams:22907", "outcome": "OpenCode websearch: DAMS manual only; no 22907 JSON."},
+    {"query": "\"dams:22907\" Emory DAMS API JSON", "outcome": "OpenCode websearch: DAMS manual only; no JSON."},
+    {"query": "Emory DAMS API endpoint 22907 JSON", "outcome": "OpenCode websearch: DAMS manual only; no JSON."},
+    {"query": "digital.library.emory.edu/catalog/849t1g1kj4-cor.json", "outcome": "OpenCode webfetch: dams:22907, EUA 179, Box 10 Folder 13, date 1950-1970, no creator."}
+  ],
+  "sources": [
+    {"id": "src-emory-blacklight-849t1g1kj4", "search": 5, "title": "Emory Digital Library Program Blacklight JSON:API record 849t1g1kj4-cor", "url": "https://digital.library.emory.edu/catalog/849t1g1kj4-cor.json", "publisher": "Emory University Libraries", "published": "2026-12-31", "family": "emory-blacklight", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dams-22907-blacklight-no-creator",
+      "kind": "claim",
+      "title": "Blacklight API 849t1g1kj4-cor has no creator",
+      "date": "2026-12-31",
+      "detail": "Blacklight JSON:API for 849t1g1kj4-cor gives dams:22907, EUA 179, Box 10 Folder 13, date between 1950 and 1970, but no creator/photographer field. No narrower date or photographer was shown.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-emory-blacklight-849t1g1kj4", "locator": "attributes, all fields", "stance": "supports", "note": "dams:22907, EUA 179, Box 10 Folder 13, date 1950-1970, no creator."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dams-22907-manifest-creator", "question": "Does the IIIF manifest name a creator?", "basis": "claim-dams-22907-blacklight-no-creator", "query": "Emory IIIF manifest 849t1g1kj4-cor creator", "test": "Manifest must name creator; Blacklight alone does not."}
+  ]
+}
