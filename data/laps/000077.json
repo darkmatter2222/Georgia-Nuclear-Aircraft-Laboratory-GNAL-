@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-nara-catalog",
+  "summary": "No reel number or building list beyond the summary was found. The Archive Project lists 67567 as Part 1 of 3, 3:51, date 1959-01-01, with Local ID behind subscription, and repeats the same building-by-function summary. The NARA catalog API returned HTML, not JSON.",
+  "searches": [
+    {"query": "catalog.archives.gov 67567 Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: whatisnuclear/GitHub only; catalog fetch returned no text."},
+    {"query": "NARA catalog 67567 reel Georgia Nuclear Laboratory Progress Report", "outcome": "OpenCode websearch: Archive Project Part 1, 3:51; Local ID subscription only."},
+    {"query": "67567 NARA ID reel number Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: Archive Project only; no reel number."},
+    {"query": "catalog.archives.gov/api/v2/records 67567", "outcome": "OpenCode websearch: API returned HTML shell, not JSON record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nara-67567-reel-not-found",
+      "kind": "claim",
+      "title": "No reel number or building list for 67567 beyond summary",
+      "date": "2026-12-31",
+      "detail": "The NARA catalog record for 67567 was not retrieved as JSON. The Archive Project gives Part 1 of 3, TRT 3:51, date 1959-01-01, Local ID behind subscription, and repeats the building-by-function summary with no reel number or numbered building list.",
+      "status": "tentative",
+      "rationale": "Catalog API returned HTML; Archive Project Local ID hidden.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "11 min, 144p, buildings by function only; first hot tests 15 December 1958."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "nara-67567-api-json", "question": "Fetch catalog.archives.gov API JSON for 67567 with Accept header?", "basis": "claim-nara-67567-reel-not-found", "query": "catalog.archives.gov API records 67567 JSON", "test": "API JSON must give a reel or Local ID; HTML shell alone does not."}
+  ]
+}
