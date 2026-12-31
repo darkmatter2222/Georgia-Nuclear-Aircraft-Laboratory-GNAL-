@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-shutdown",
+  "summary": "RRDB 570 shutDate is null. The API gives status DECOMMISSIONED, constDate 1958-04-09, critDate 1958-06-09, therPowSte 0.08 kW, but shutDate null. Decommissioning is undated in RRDB; status alone does not give a shutdown date.",
+  "searches": [
+    {"query": "IAEA RRDB 570 shutDate Lockheed", "outcome": "OpenCode websearch: RRDB API shutDate null for 570."},
+    {"query": "RRDB 570 shutDate US0179 decommissioned", "outcome": "OpenCode websearch: RRDB API shutDate null, DECOMMISSIONED."},
+    {"query": "US0179 shutDate Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: RRDB API shutDate null."},
+    {"query": "RRDB API 570 shutDate null US0179", "outcome": "OpenCode websearch: API JSON shutDate null, critDate 1958-06-09."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-570-shutdate-null",
+      "kind": "claim",
+      "title": "RRDB 570 shutDate is null",
+      "date": "unknown",
+      "detail": "The RRDB API record for 570 (US0179) gives status DECOMMISSIONED but shutDate null, with constDate 1958-04-09 and critDate 1958-06-09. No shutdown or decommissioning date is set in RRDB.",
+      "status": "tentative",
+      "rationale": "Direct API JSON; detail endpoint may add a date.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570 / US0179", "stance": "supports", "note": "shutDate null, DECOMMISSIONED, critDate 1958-06-09, 0.08 kW."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-detail-shutdate", "question": "Does the RRDB detail endpoint for 570 set shutDate?", "basis": "claim-rrdb-570-shutdate-null", "query": "RRDB detail 570 shutDate US0179", "test": "Detail record must set shutDate; list null alone does not."}
+  ]
+}
