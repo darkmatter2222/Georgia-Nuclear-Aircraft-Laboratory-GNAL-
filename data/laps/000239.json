@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1959-1961-full-grep",
+  "summary": "Full-text grep of AEC annual reports 1959 (OSTI 1364332, 639 pp), 1960 (1364334, 558 pp) and 1961 (1364338, 553 pp): 1959 Dawsonville 0, Radiation Incidents 0; 1960 Dawsonville 2 (permits/reactor only); 1961 Dawsonville 3 (permits/reactor only). No GNAL Radiation Incidents entry.",
+  "searches": [
+    {"query": "OSTI AEC 1959 1960 1961 full text Dawsonville grep", "outcome": "OpenCode websearch: AEC annual reports only; no GNAL incident."},
+    {"query": "OSTI Annual Report AEC 1959 Dawsonville", "outcome": "OpenCode websearch: AEC 1959 index only; no Dawsonville incident."},
+    {"query": "OSTI Annual Report AEC 1960 Dawsonville Radiation Incidents", "outcome": "OpenCode websearch: AEC 1960 Radiation Incidents Tables 2-3 only; no GNAL."},
+    {"query": "OSTI Annual Report AEC 1961 Dawsonville Radiation Incidents", "outcome": "OpenCode websearch: AEC 1961 Radiation Incidents Table 1 only; no GNAL."},
+    {"query": "https://www.osti.gov/servlets/purl/1364332", "outcome": "Shell Python pypdf: 1959 Dawsonville 0, Radiation Incidents 0; 1960 Dawsonville 2 permits; 1961 Dawsonville 3 permits."}
+  ],
+  "sources": [
+    {"id": "src-aec-1959", "search": 5, "title": "Annual Report to Congress for 1959 (OSTI 1364332)", "url": "https://www.osti.gov/servlets/purl/1364332", "publisher": "U.S. Atomic Energy Commission", "published": "1960", "family": "aec-annual-1959", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1959-1961-grep-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1959-1961 grep: no GNAL incident",
+      "date": "2026-12-31",
+      "detail": "Full-text grep of AEC 1959, 1960 and 1961 found no GNAL Radiation Incidents entry. 1959 Dawsonville 0; 1960/1961 Dawsonville only permits/reactor.",
+      "status": "tentative",
+      "rationale": "Direct pypdf full-text grep; OCR may miss a table entry.",
+      "evidence": [
+        {"source": "src-aec-1959", "locator": "Full PDF grep", "stance": "supports", "note": "Dawsonville 0, Radiation Incidents 0."},
+        {"source": "src-aec-1960", "locator": "Full PDF grep", "stance": "supports", "note": "Dawsonville 2 permits/reactor only."},
+        {"source": "src-aec-1961", "locator": "Full PDF grep", "stance": "supports", "note": "Dawsonville 3 permits/reactor only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-1969-full-grep", "question": "Grep AEC 1967-1969 full text for Dawsonville incident?", "basis": "claim-aec-1959-1961-grep-no-gnal", "query": "OSTI AEC 1967 1968 1969 full text Dawsonville incident grep", "test": "Full text must show zero GNAL incident; snippets do not."}
+  ]
+}
