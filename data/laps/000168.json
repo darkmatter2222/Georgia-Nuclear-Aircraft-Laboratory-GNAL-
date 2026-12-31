@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "archivespace-eua179-box10",
+  "summary": "No ArchivesSpace EUA 179 Box 10 enumeration was found. Searches returned only the ArchivesSpace portal shell; direct fetch hit an expired SSL certificate. No Box 10 Folder 13 list was shown.",
+  "searches": [
+    {"query": "ArchivesSpace EUA 179 Box 10 Emory", "outcome": "OpenCode websearch: ArchivesSpace portal only; no Box 10 list."},
+    {"query": "ArchivesSpace EUA 179 Box 10 Folder 13 Emory", "outcome": "OpenCode websearch: ArchivesSpace portal only; no Folder 13 list."},
+    {"query": "\"EUA 179\" Box 10 ArchivesSpace Emory", "outcome": "OpenCode websearch: ArchivesSpace portal only; no Box 10."},
+    {"query": "Emory ArchivesSpace EUA 179 Box 10 Folder 13", "outcome": "OpenCode websearch: ArchivesSpace portal only; no enumeration."},
+    {"query": "archives.libraries.emory.edu/search?q=EUA+179", "outcome": "Shell Python: SSL certificate expired; no enumeration."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-archivesspace-eua179-box10-not-found",
+      "kind": "claim",
+      "title": "No ArchivesSpace EUA 179 Box 10 enumeration",
+      "date": "2026-12-31",
+      "detail": "No ArchivesSpace enumeration of EUA 179 Box 10 Folder 13 was found. Only the ArchivesSpace portal shell was returned; direct fetch hit an expired SSL certificate.",
+      "status": "tentative",
+      "rationale": "Negative search result; ArchivesSpace search not rendered.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179, Box 10 Folder 13, dams:22907."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "archivesspace-eua179-api", "question": "Query ArchivesSpace API for EUA 179?", "basis": "claim-archivesspace-eua179-box10-not-found", "query": "ArchivesSpace API EUA 179 Emory Box 10", "test": "API must enumerate Box 10 Folder 13; portal shell does not."}
+  ]
+}
