@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "foia-1959-proposal-markings",
+  "summary": "The July 1959 proposal itself carries (U) Unclassified: the FOIA index title is (U) Proposal Nuclear Radiation Effects on Materials at Cryogenic Temperatures, NP-33 July 1959, Copy 1 of 80. No SECRET or CONFIDENTIAL marking was shown in the PDF snippets; the Espionage-laws notice is the only classification-style legend quoted.",
+  "searches": [
+    {"query": "\"HQ-2017-00045-C\" classified markings Lockheed proposal", "outcome": "OpenCode websearch: FOIA PDF title (U), NP-33 July 1959; no SECRET/CONFIDENTIAL marking in snippets."},
+    {"query": "HQ-2017-00045-C July 1959 Lockheed proposal classified", "outcome": "OpenCode websearch: (U) title, NP-33 July 1959, Copy 1 of 80."},
+    {"query": "Black Vault HQ-2017-00045-C Georgia Nuclear Laboratories proposal 1959", "outcome": "OpenCode websearch: (U) title; Espionage laws notice only."},
+    {"query": "NP-33 July 1959 Lockheed Nuclear Products marking", "outcome": "OpenCode websearch: NP-33 July 1959; no SECRET/CONFIDENTIAL marking in snippets."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-foia-1959-marking-unclassified",
+      "kind": "claim",
+      "title": "July 1959 proposal marked (U) Unclassified",
+      "date": "1959-07",
+      "detail": "The FOIA index title is (U) Proposal Nuclear Radiation Effects on Materials at Cryogenic Temperatures, NP-33, July 1959, Copy 1 of 80. No SECRET or CONFIDENTIAL marking was shown in the PDF snippets; the cover carries an Espionage-laws notice (18 U.S.C. 793, 794).",
+      "status": "tentative",
+      "rationale": "PDF snippets only; full 279-page PDF not grepped for SECRET/CONFIDENTIAL.",
+      "evidence": [
+        {"source": "src-black-vault-foia-2017-00045", "locator": "FOIA index and proposal cover, NP-33 July 1959", "stance": "supports", "note": "(U) title, NP-33 July 1959, Copy 1 of 80; Espionage-laws notice."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "foia-1959-pdf-grep-secret", "question": "Grep the full 279-page PDF for SECRET or CONFIDENTIAL?", "basis": "claim-foia-1959-marking-unclassified", "query": "HQ-2017-00045-C PDF SECRET CONFIDENTIAL", "test": "Full PDF grep must show zero SECRET/CONFIDENTIAL; snippets alone do not."}
+  ]
+}
