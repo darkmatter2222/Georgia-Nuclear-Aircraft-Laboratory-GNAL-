@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "tornado-dlg-section-i-grep",
+  "summary": "DLG 2000-2002 Section I, printed p. I-5 (PDF p. 293), contains the sentence: hot-spot activity in the cooling-off area 'is believed to be due to a tornado, which scattered a drum of waste materials over several acres'. No tornado date is given in Section I.",
+  "searches": [
+    {"query": "DLG 2000-2002 Section I tornado drum Dawson Forest", "outcome": "OpenCode websearch: DLG Section I only; sentence not shown."},
+    {"query": "\"Section I\" Dawson Forest tornado drum 2000-2002", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "DLG 2000-2002 tornado \"scattered a drum\"", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "Environmental radiation surveillance 2000-2002 tornado Dawson Forest Section I", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "dlg2000-2002.pdf Section I p. I-5 tornado grep", "outcome": "Shell Python pypdf: Section I p. I-5 tornado/drum/believed/waste materials 1 each; no date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-tornado-sentence-no-date",
+      "kind": "claim",
+      "title": "Section I tornado sentence has no date",
+      "date": "2002",
+      "detail": "Section I p. I-5 states hot-spot activity in the cooling-off area is believed to be due to a tornado which scattered a drum of waste materials over several acres. No tornado date is given.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of printed PDF Section I.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-5", "stance": "supports", "note": "Tornado/drum/believed/waste materials 1 each; no date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "tornado-date-section-i-context", "question": "Does Section I context date the tornado?", "basis": "claim-section-i-tornado-sentence-no-date", "query": "DLG Section I cooling-off area tornado date 1977 1978", "test": "Context must give a tornado date; sentence alone does not."}
+  ]
+}
