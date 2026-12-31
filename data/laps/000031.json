@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "lead": "cesium-source-use",
+  "summary": "No Lockheed or AEC record naming the use or building for the 11,500 Ci cesium-137 sources shipped in October-November 1969 was found. ORNL-TM-2807 states only that the material was in source form, activity billed in a previous fiscal year. The shipment alone does not prove irradiation, storage or production at GNAL.",
+  "searches": [
+    {"query": "\"Lockheed-Georgia\" cesium-137 source irradiator 1969", "outcome": "OpenCode websearch: ORNL-TM-2807 shipment only; no use or building."},
+    {"query": "\"Lockheed-Georgia Nuclear Laboratory\" cesium-137 sources", "outcome": "OpenCode websearch: ORNL-TM-2807 only."},
+    {"query": "\"11,500 Ci\" cesium Lockheed", "outcome": "OpenCode websearch: ORNL-TM-2807 only."},
+    {"query": "ORNL-TM-2807 Lockheed cesium 11,500", "outcome": "OpenCode websearch: ORNL-TM-2807 p. 35 only."},
+    {"query": "\"Lockheed-Georgia\" \"cesium-137\" irradiator Dawsonville", "outcome": "OpenCode websearch: no irradiator or building found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cesium-use-not-found",
+      "kind": "claim",
+      "title": "Use and building for the 1969 cesium-137 shipment not found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no Lockheed or AEC record named the use, building or irradiator for the 11,500 Ci cesium-137 shipped to Lockheed-Georgia Nuclear Laboratory in October-November 1969. ORNL-TM-2807 states only that the material was in source form.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "p. 35, Shipments made during October and November", "stance": "supports", "note": "11,500 Ci cesium-137 to Lockheed-Georgia Nuclear Laboratory, in the form of sources; no use or building stated."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cesium-use-ornl-1970", "question": "Does the next ORNL Radioisotope Program report name a Lockheed cesium use?", "basis": "claim-cesium-use-not-found", "query": "ORNL Radioisotope Program 1970 Lockheed-Georgia cesium-137", "test": "A later ORNL report must name the use; the 1969 shipment alone does not."},
+    {"id": "cesium-use-lockheed-1969", "question": "Does a Lockheed 1969 report name a cesium irradiator at Dawsonville?", "basis": "claim-cesium-use-not-found", "query": "Lockheed 1969 cesium irradiator Dawsonville report", "test": "A Lockheed report must name the irradiator and building."},
+    {"id": "cesium-use-nrc-license", "question": "Does NRC Docket 50-172 name a cesium-137 source at GNAL?", "basis": "claim-cesium-use-not-found", "query": "\"Docket 50-172\" cesium-137 Lockheed", "test": "An NRC ML number must name the source and date."}
+  ]
+}
