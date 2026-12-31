@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "afp67-afr-87-5-1956",
+  "summary": "AFR 87-5 (23 Sep 1955) does not list AFP 67. The 6-page scanned PDF has no text layer (67, Dawsonville, Georgia, AFP, Air Force Plant all 0); it is a generic regulation, not a plant list.",
+  "searches": [
+    {"query": "AFR 87-5 1955 AFP 67 Dawsonville", "outcome": "OpenCode websearch: AFR 87-5 1955 only; no AFP 67."},
+    {"query": "\"AFR 87-5\" 1955 \"Air Force Plant 67\"", "outcome": "OpenCode websearch: AFR 87-5 1955 only; no AFP 67."},
+    {"query": "\"AFR 87-5\" AFP 67", "outcome": "OpenCode websearch: AFR 87-5 1955 only."},
+    {"query": "Air Force Regulation 87-5 1955 Air Force Plant 67 Dawsonville", "outcome": "OpenCode websearch: AFR 87-5 1955 only."},
+    {"query": "https://airforcebase.net/uploads/real/AFR_87-5_Assignment_Activation_Designation_Classification_Transfer_AF_Installations_19550923-AUL.pdf", "outcome": "Shell Python pypdf: 6 pages scanned image; 67, Dawsonville, Georgia, AFP, Air Force Plant all 0."}
+  ],
+  "sources": [
+    {"id": "src-afr-87-5-1955", "search": 5, "title": "AFR 87-5, Assignment, Activation, Designation, Classification and Transfer of Air Force Installations, 23 Sep 1955", "url": "https://airforcebase.net/uploads/real/AFR_87-5_Assignment_Activation_Designation_Classification_Transfer_AF_Installations_19550923-AUL.pdf", "publisher": "Department of the Air Force", "published": "1955-09-23", "family": "afr-87-5", "type": "primary Air Force regulation"}
+  ],
+  "records": [
+    {
+      "id": "claim-afr-87-5-no-afp67",
+      "kind": "claim",
+      "title": "AFR 87-5 (1955) lists no AFP 67",
+      "date": "1955-09-23",
+      "detail": "AFR 87-5 (23 Sep 1955) is a generic regulation; its scanned PDF has no text layer and no AFP 67, Dawsonville or Georgia entry.",
+      "status": "tentative",
+      "rationale": "Direct PDF grep; scanned image may hide a list.",
+      "evidence": [
+        {"source": "src-afr-87-5-1955", "locator": "Full PDF grep", "stance": "supports", "note": "67, Dawsonville, Georgia, AFP, Air Force Plant all 0."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "afr-87-5-1957-afp67", "question": "Does AFR 87-5 (1957) list AFP 67?", "basis": "claim-afr-87-5-no-afp67", "query": "AFR 87-5 1957 AFP 67 Dawsonville", "test": "1957 AFR must list AFP 67; 1955 alone does not."}
+  ]
+}
