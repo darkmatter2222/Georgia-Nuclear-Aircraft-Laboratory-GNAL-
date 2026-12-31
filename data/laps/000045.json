@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-1967-aec-letter",
+  "summary": "No dated Lockheed letter to the AEC reporting the 1967 accident as corrected was found. The only statement remains Facing South (1979): when decontamination was finished, the company reported to the AEC that the accident had been corrected. No recipient, date or letter number was given.",
+  "searches": [
+    {"query": "\"Lockheed\" AEC \"Georgia Nuclear Laboratory\" 1967 corrected accident", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "\"Lockheed\" AEC \"Georgia Nuclear\" 1967 letter", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "\"reported to the AEC\" \"Georgia Nuclear\" 1967 corrected", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "Lockheed AEC 1967 hot cell Dawsonville letter", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "\"Georgia Nuclear Laboratory\" AEC 1967 Lockheed letter", "outcome": "OpenCode websearch: Facing South 1979 only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lockheed-aec-letter-not-found",
+      "kind": "claim",
+      "title": "No dated Lockheed AEC letter for the 1967 accident found",
+      "date": "2026-12-31",
+      "detail": "In five searches, no dated Lockheed letter to the AEC reporting the 1967 hot-cell accident as corrected was found. Facing South (1979) alone states the company reported to the AEC after decontamination; no recipient, date or letter number was given.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to the AEC that the accident had been corrected; no recipient, date or letter number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lockheed-aec-letter-ml", "question": "Is the letter in NRC ML under Docket 50-172?", "basis": "claim-lockheed-aec-letter-not-found", "query": "NRC ML Lockheed AEC 1967 \"50-172\" corrected", "test": "An ML number must name the letter and date."},
+    {"id": "lockheed-aec-letter-osti", "question": "Is the letter in OSTI under LAC?", "basis": "claim-lockheed-aec-letter-not-found", "query": "site:osti.gov LAC Lockheed AEC 1967 corrected", "test": "An OSTI record must name the letter and date."}
+  ]
+}
