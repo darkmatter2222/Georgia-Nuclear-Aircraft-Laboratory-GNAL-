@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-30",
+  "lead": "survey",
+  "summary": "Historical and modern readings cannot yet be compared like-for-like. The 1976 EPD survey found hot spots up to 8,760 mrem/year at a cooling-off spot, but the 1972 walk-over clearance (0.2 mrem/h above background, no spot above 1 mrem/h) missed them; Georgia DNR's 2000-2002 report found man-made direct radiation under 10 mrem/year for continuous exposure near the reactor site, with Co-60/Eu-152 in soil. A 2025 Facebook post by a Georgia DNR staffer reported a single peak of 0.350 µSv/h with a Better Geiger S2m — no uncertainty, calibration or duration given. No radiamaps.com track or export for Dawson Forest was found, so no crowdsourced track is linked.",
+  "searches": [
+    {"query": "\"Dawson Forest\" radiological survey site:georgia.gov", "outcome": "OpenCode websearch: no Georgia.gov radiological survey found; hits were wastewater permits and an Etowah benthic study."},
+    {"query": "Dawson Forest GNAL radiomaps.com radiation track", "outcome": "OpenCode websearch: RadiaMaps home page only; no Dawson Forest track, hexagon or export found. Spelling note: the site is radiamaps.com, not radiomaps.com."},
+    {"query": "\"Dawson Forest\" Geiger counter reading GNAL hot cell microSv", "outcome": "OpenCode websearch: a Georgia DNR Facebook post reported a 2025-07-06 peak of 0.350 µSv/h near the main lab complex; no other modern dose-rate reading found."},
+    {"query": "Georgia DNR Dawson Forest 1976 survey Phillips millirem hot cell seepage pit", "outcome": "OpenCode websearch: Facing South 1991 — 1976 EPD survey: up to 850 mrem/year (reactor seepage pit), 2,278 mrem/year (hot-cell seepage pit), 8,760 mrem/year (cooling-off spot)."},
+    {"query": "site:radiomaps.com Dawson Forest Georgia", "outcome": "OpenCode websearch: no results — the domain is radiamaps.com (one 'a'), and its map is JavaScript-rendered with no text export for Dawson Forest."}
+  ],
+  "sources": [
+    {"id": "src-gadnr-facebook-2025", "search": 3, "title": "Warren Jo — While hiking and surveying within the Dawson Forest City of Atlanta Tract", "url": "https://www.facebook.com/WildlifeResourcesDivisionGADNR/posts/while-hiking-and-surveying-within-the-dawson-forest-city-of-atlanta-tract-specif/1148411380654392", "publisher": "Georgia DNR Wildlife Resources Division (Facebook)", "published": "2025-07-06", "family": "gadnr-facebook-2025", "type": "primary field post"},
+    {"id": "src-radiamaps", "search": 2, "title": "RadiaMaps — Crowdsourced Radiation Map", "url": "https://radiamaps.com/", "publisher": "RadiaMaps", "published": "2025-06-02", "family": "radiamaps", "type": "crowdsourced map platform"}
+  ],
+  "records": [
+    {
+      "id": "reading-1976-cooling-off-8760",
+      "kind": "reading",
+      "title": "1976 cooling-off spot: up to 8,760 mrem/year",
+      "date": "1976",
+      "detail": "The 1976 state EPD survey reported hot particles in soil at one cooling-off-area spot at up to 8,760 mrem per year, against a cited federal standard of 100 mrem per year for nuclear power plants. Instrument, height, duration and uncertainty were not given in the account inspected.",
+      "status": "tentative",
+      "rationale": "Single 1991 secondary account of the 1976 survey; method details not yet inspected in the original Phillips report.",
+      "value": 8760,
+      "unit": "mrem/year",
+      "instrument": "unknown",
+      "uncertainty": "unknown",
+      "context": "Cooling-off area, Dawson Forest; annual figure from the 1976 survey as reported in 1991. Not directly comparable to a modern µSv/h dose-rate reading without method details.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "One cooling-off spot measured 8,760 millirems per year; current federal standard cited as 100 millirems per year."}
+      ],
+      "links": []
+    },
+    {
+      "id": "reading-2025-dnr-peak-0350",
+      "kind": "reading",
+      "title": "2025 peak ambient reading 0.350 µSv/h, main lab complex",
+      "date": "2025-07-06",
+      "detail": "A Georgia DNR Wildlife Resources Division post reported a peak ambient radiation level of 0.350 µSv/h at ground level near the former GNAL main lab complex (approx. 34°21'2.62\"N, 84°8'32.65\"W), with a Better Geiger Counter Model S2m. Calibration status, duration, uncertainty and background control were not stated; the post compared it to 0.10-0.15 µSv/h typical outdoor background in Georgia.",
+      "status": "tentative",
+      "rationale": "Single primary field post; no calibration, duration or uncertainty was stated, so it is a peak only, not a survey.",
+      "value": 0.35,
+      "unit": "µSv/h",
+      "instrument": "Better Geiger Counter Model S2m",
+      "uncertainty": "unknown",
+      "context": "Single peak reading, ground level, main lab complex area; localized near old structural foundations, nearby areas returned to background. No isotope is inferred from this spike.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "Field Observation — Dawson Forest (Former GNAL Site)", "stance": "supports", "note": "Peak 0.350 µSv/h at ground level, Better Geiger Counter Model S2m, 7/6/2025, main lab complex."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-dnr-2000-2002-under-10",
+      "kind": "claim",
+      "title": "2000-2002: man-made direct radiation under 10 mrem/year near reactor site",
+      "date": "2004-03",
+      "detail": "Georgia DNR's 2000-2002 report found Co-60 (up to 11X background) and Eu-152 (up to 26X background) in soil next to the GNAL reactor site, with direct radiation from that activity under 10 mrem per year for continuous exposure. The report did not give a hot-cell or cooling-off dose-rate comparable to the 1976 figures.",
+      "status": "tentative",
+      "rationale": "Single primary state report; methods and uncertainty are in the full report, not fully reproduced here.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) row", "stance": "supports", "note": "Co-60 up to 11X Bkg and Eu-152 up to 26X Bkg in soil; direct radiation less than 10 mrem per year for continuous exposure."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-no-radiamaps-track-found",
+      "kind": "claim",
+      "title": "No radiamaps.com track for Dawson Forest found",
+      "date": "2026-12-30",
+      "detail": "No Dawson Forest track, hexagon or export was found on radiamaps.com in the searches inspected. The platform states accuracy depends on user uploads, calibration and density, and that it is a visualization tool, not a substitute for official safety assessments.",
+      "status": "tentative",
+      "rationale": "Negative search result plus the platform's own FAQ; the JavaScript map may hide tracks not indexed by search.",
+      "evidence": [
+        {"source": "src-radiamaps", "locator": "FAQ, accuracy question", "stance": "supports", "note": "Accuracy depends on quality, density and calibration of user uploads; visualization tool, not a substitute for official safety assessments."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-1976-methods", "question": "What instrument, height, duration and uncertainty did the 1976 Phillips survey use?", "basis": "reading-1976-cooling-off-8760", "query": "\"T. Roland Phillips\" Dawson Forest 1976 survey instrument", "test": "The original Phillips report must give method and units; without it the 8,760 mrem/year figure cannot be converted to a modern dose rate."},
+    {"id": "dnr-2025-followup", "question": "Did Georgia DNR follow up the 2025 0.350 µSv/h peak with a calibrated survey?", "basis": "reading-2025-dnr-peak-0350", "query": "Georgia DNR Dawson Forest 0.350 microSievert 2025 follow-up survey", "test": "A dated DNR follow-up with instrument, calibration and background control would confirm or refute the single Facebook peak."},
+    {"id": "radiamaps-dawson-export", "question": "Does radiamaps.com hold any Dawson Forest hexagons or tracks, and what is their export?", "basis": "claim-no-radiamaps-track-found", "query": "radiamaps Dawsonville Georgia hexagon dose", "test": "A named hexagon ID or export with date, instrument and calibration is required before any track is linked."}
+  ]
+}
