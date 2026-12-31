@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "lead": "cesium-order-87000",
+  "summary": "No later ORNL report showing delivery of the -87,000 Ci cesium-137 order to Lockheed-Georgia was found. The only record remains ORNL-TM-2807 (Oct-Nov 1969), which lists it as an outstanding large order. The minus sign is preserved from the OCR; it may be a typesetting dash, not a negative amount.",
+  "searches": [
+    {"query": "\"Lockheed-Georgia\" \"87,000\" cesium-137 ORNL", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no delivery record."},
+    {"query": "ORNL Radioisotope Program 1970 Lockheed-Georgia cesium-137 shipment", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 1970 delivery."},
+    {"query": "\"Lockheed-Georgia Nuclear Laboratory\" cesium-137 87,000", "outcome": "OpenCode websearch: ORNL-TM-2807 only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-87000-order-not-delivered",
+      "kind": "claim",
+      "title": "-87,000 Ci cesium-137 order delivery not found",
+      "date": "2026-12-30",
+      "detail": "In three searches, no later ORNL progress report showed delivery of the -87,000 Ci cesium-137 order for Lockheed-Georgia Nuclear Laboratory. ORNL-TM-2807 (Oct-Nov 1969) lists it only as an outstanding large order.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "p. 35, Outstanding large orders table", "stance": "supports", "note": "Cesium-137 -87,000, Lockheed-Georgia Nuclear Laboratory."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2808", "question": "Does ORNL-TM-2808 or the next Radioisotope Program report show the Lockheed delivery?", "basis": "claim-87000-order-not-delivered", "query": "ORNL-TM-2808 Radioisotope Program Lockheed cesium", "test": "A later ORNL report must show delivery; the 1969 outstanding order alone does not."},
+    {"id": "ornl-1970-cesium-shipment", "question": "Does a 1970 ORNL shipment list include Lockheed-Georgia cesium-137?", "basis": "claim-87000-order-not-delivered", "query": "ORNL 1970 \"Lockheed-Georgia\" cesium shipment", "test": "A 1970 shipment list must name Lockheed-Georgia and an amount."}
+  ]
+}
