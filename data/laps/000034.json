@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "phillips-report-archive",
+  "summary": "No archive filing, instrument, height or uncertainty for the Phillips 1976 report was found. The only filing evidence is Facing South (1979): a survey headed by T. Roland Phillips, quoted on internal-exposure hazard. No Georgia Archives, EPD or DLG series naming the Phillips report surfaced in four searches.",
+  "searches": [
+    {"query": "Georgia EPD Phillips 1976 Dawson Forest report archive Setser Ledbetter", "outcome": "OpenCode websearch: EPD and DLG 1997-1999 reports only; no Phillips filing."},
+    {"query": "\"Phillips\" 1976 Dawson Forest report Georgia Archives", "outcome": "OpenCode websearch: Facing South 1979 only."},
+    {"query": "Georgia Archives EPD 1976 Phillips Dawson", "outcome": "OpenCode websearch: Georgia Archives RG 1 only; no Phillips series."},
+    {"query": "\"T. Roland Phillips\" 1976 report instrument", "outcome": "OpenCode websearch: no instrument found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-archive-not-found",
+      "kind": "claim",
+      "title": "Phillips 1976 report filing and instrument not found",
+      "date": "2026-12-30",
+      "detail": "In four searches, no archive filing, instrument, height, duration or uncertainty for the Phillips 1976 survey was found. Facing South (1979) only states a survey headed by T. Roland Phillips and quotes his report on internal-exposure hazard.",
+      "status": "tentative",
+      "rationale": "Negative search result; the searches are logged in this lap.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "1976 survey / Phillips report paragraphs", "stance": "supports", "note": "Survey headed by T. Roland Phillips; report quoted on internal-exposure hazard; no instrument or filing stated."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-report-vault", "question": "Is the Phillips report in the Georgia Virtual Vault?", "basis": "claim-phillips-archive-not-found", "query": "vault.georgiaarchives.org Phillips Dawson Forest 1976", "test": "A Vault record must name the report and date; search alone does not."},
+    {"id": "phillips-report-dlg", "question": "Is the Phillips report in the Digital Library of Georgia?", "basis": "claim-phillips-archive-not-found", "query": "site:dlg.usg.edu Phillips Dawson Forest 1976", "test": "A DLG record must name the report; a 1997-1999 report alone does not."},
+    {"id": "phillips-report-epd-geos", "question": "Is the Phillips report in EPD GEOS?", "basis": "claim-phillips-archive-not-found", "query": "EPD GEOS Phillips Dawson Forest 1976", "test": "A GEOS record must name the report; EPD Land Branch records alone do not."}
+  ]
+}
