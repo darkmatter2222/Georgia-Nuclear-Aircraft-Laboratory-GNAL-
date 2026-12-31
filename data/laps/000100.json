@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "cesium-use-nrc-license",
+  "summary": "No NRC ML number naming a cesium-137 source at GNAL under Docket 50-172 was found. ACRS 1964 cites Docket 50-172 only for liquid-hydrogen irradiations (1963-1964). The only cesium source remains ORNL-TM-2807 (11,500 Ci shipped Oct-Nov 1969).",
+  "searches": [
+    {"query": "\"Docket 50-172\" cesium-137 Lockheed", "outcome": "OpenCode websearch: ACRS 1964 only; no cesium source."},
+    {"query": "Docket 50-172 cesium-137 GNAL source", "outcome": "OpenCode websearch: ACRS 1964 only; no cesium."},
+    {"query": "NRC ML 50-172 cesium-137 Radiation Effects Reactor", "outcome": "OpenCode websearch: ACRS 1964 only; no cesium ML."},
+    {"query": "\"50-172\" cesium Lockheed Georgia Nuclear", "outcome": "OpenCode websearch: ACRS 1964 only; no cesium."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-docket-50-172-no-cesium",
+      "kind": "claim",
+      "title": "No Docket 50-172 cesium-137 source found",
+      "date": "2026-12-31",
+      "detail": "No NRC ML number naming a cesium-137 source at GNAL under Docket 50-172 was found. ACRS 1964 cites Docket 50-172 only for liquid-hydrogen irradiations; ORNL-TM-2807 records only an 11,500 Ci Cs-137 shipment (Oct-Nov 1969) with no NRC ML.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS docket file not grepped.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter, References", "stance": "supports", "note": "Docket 50-172, License R-86; liquid-hydrogen only, no cesium."},
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia; no NRC ML."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-50-172-cesium-grep", "question": "Grep ADAMS Docket 50-172 for cesium-137?", "basis": "claim-docket-50-172-no-cesium", "query": "ADAMS 50-172 cesium-137 ML", "test": "An ML number must name cesium-137 and date; ACRS letters alone do not."}
+  ]
+}
