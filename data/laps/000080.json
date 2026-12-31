@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "section-i-co60-eu152",
+  "summary": "Section I attributes Co-60 and Eu-152 to GNAL, not fallout. The 2000-2002 report states Co-60 (up to 11X background) and Eu-152 (up to 26X background) in soil next to the GNAL reactor site are neutron activation products created in soil when the reactor was operating (outdoor operation). Cs-137 in the same report is fallout-related only.",
+  "searches": [
+    {"query": "\"Eu-152\" Dawson Forest neutron activation GNAL", "outcome": "OpenCode websearch: DLG 2000-2002 report - Co-60/Eu-152 neutron activation products from GNAL reactor operation."},
+    {"query": "Dawson Forest Co-60 Eu-152 neutron activation products reactor", "outcome": "OpenCode websearch: DLG report Table A-1 - Co-60 up to 11X Bkg, Eu-152 up to 26X Bkg, created when reactor operating."},
+    {"query": "\"Co-60\" \"Eu-152\" Dawson Forest soil neutron activation", "outcome": "OpenCode websearch: DLG report only; neutron activation, not fallout."},
+    {"query": "Section I Dawson Forest Co-60 Eu-152 fallout-related", "outcome": "OpenCode websearch: DLG report - Co-60/Eu-152 GNAL activation; Cs-137 fallout-related."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-co60-eu152-gnal",
+      "kind": "claim",
+      "title": "Co-60/Eu-152 attributed to GNAL neutron activation",
+      "date": "2002",
+      "detail": "Section I of the 2000-2002 EPD report states Co-60 (up to 11X background) and Eu-152 (up to 26X background) in soil next to the GNAL reactor site are neutron activation products created in soil when the reactor was operating (outdoor operation). Cs-137 is fallout-related only; Co-60/Eu-152 are site-related.",
+      "status": "tentative",
+      "rationale": "Single primary EPD report, but statement is explicit in Table A-1 text.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table A-1, Dawson Forest WMA (GNAL) row", "stance": "supports", "note": "Co-60 up to 11X Bkg and Eu-152 up to 26X Bkg; neutron activation products created when reactor operating."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "section-i-co60-eu152-1976", "question": "Did the 1976 Phillips report also attribute Co-60/Eu-152 to activation?", "basis": "claim-section-i-co60-eu152-gnal", "query": "Phillips 1976 Dawson Forest Eu-152 neutron activation", "test": "Phillips report must state activation; 2000-2002 alone does not."}
+  ]
+}
