@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-aec-letter-osti",
+  "summary": "No OSTI record under LAC naming a 1967 Lockheed AEC letter reporting the accident as corrected was found. Searches returned only the AEC 1967 annual report and Facing South 1979; no LAC number, date or letter was shown.",
+  "searches": [
+    {"query": "site:osti.gov LAC Lockheed AEC 1967 corrected", "outcome": "OpenCode websearch: AEC 1967 annual report only; no LAC letter."},
+    {"query": "site:osti.gov Lockheed AEC 1967 \"Georgia Nuclear\" corrected", "outcome": "OpenCode websearch: AEC 1967 annual report only; no LAC letter."},
+    {"query": "OSTI LAC Lockheed 1967 hot cell accident corrected", "outcome": "OpenCode websearch: Facing South only; no OSTI LAC record."},
+    {"query": "site:osti.gov \"Lockheed\" \"Georgia Nuclear\" 1967 letter AEC", "outcome": "OpenCode websearch: AEC 1967 annual report only; no letter."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lockheed-aec-letter-osti-not-found",
+      "kind": "claim",
+      "title": "No OSTI LAC record for 1967 Lockheed AEC letter",
+      "date": "2026-12-31",
+      "detail": "No OSTI record under LAC naming a 1967 Lockheed letter to the AEC reporting the hot-cell accident as corrected was found. The corrected-accident statement remains Facing South 1979 only; no LAC number or date was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; OSTI search was not run by LAC prefix directly.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to the AEC that the accident had been corrected; no recipient, date or letter number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lockheed-aec-letter-osti-lac-prefix", "question": "Search OSTI by LAC-1xx prefix for 1967?", "basis": "claim-lockheed-aec-letter-osti-not-found", "query": "OSTI LAC-1xx Lockheed 1967 AEC letter", "test": "An LAC-1xx record must name the letter and date; annual report alone does not."}
+  ]
+}
