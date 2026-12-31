@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "lead": "cer-power-origin",
+  "summary": "No primary Lockheed or AEC report assigning both a designation and a power to the second unit was found. The only primary inventory (TID-8200, 1959) gives CERF for RER core configurations with start-up 1958 but no power; the 80 W figure comes only from IAEA RRDB mirrors (Reactor Atlas and an IAEA 570 mirror, 0.08 kW), and the 3 MW CER figure only from a 1979 secondary account. CER, CERF and the 80 W assembly therefore remain unjoined by a primary source.",
+  "searches": [
+    {"query": "\"CERF\" \"Dawsonville\" 1958 critical experiment power", "outcome": "OpenCode websearch: TID-8200 (1959) CERF row, no power; Reactor Atlas 80 W; Facing South CER 3 MW. No primary CERF power."},
+    {"query": "\"Critical Experiment Facility\" Lockheed Dawsonville 80 watts primary report", "outcome": "OpenCode websearch: Vanguard/Mahaffey 80 W; Reactor Atlas 80 W; no Lockheed primary report."},
+    {"query": "\"CERF\" \"RER core configurations\" Lockheed", "outcome": "OpenCode websearch: TID-8200 (1959 and 1966) CERF rows only; no power, no Lockheed report."},
+    {"query": "site:osti.gov \"Critical Experiment Facility\" \"Dawsonville\" Lockheed", "outcome": "OpenCode websearch: OSTI TID-8200 inventories and LAC-147 abstract only."},
+    {"query": "\"Critical Experimental Reactor\" Lockheed Georgia 3 megawatts GE", "outcome": "OpenCode websearch (deliberate disproof): only Facing South 1979 gives CER 3 MW and GE; Reactor Atlas gives RER 3 MW."}
+  ],
+  "sources": [
+    {"id": "src-zhuang-iaea-570", "search": 2, "title": "Lockheed Critical Experiment Reactor (IAEA RRDB 570)", "url": "https://users.jyu.fi/~zgexy/facilities/iaea-reactor-570/", "publisher": "Zhuang Ge facility atlas (source: IAEA RRDB)", "published": "2026-10-03", "family": "iaea-rrdb-570-mirror", "type": "secondary database mirror"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-no-power-1959",
+      "kind": "claim",
+      "title": "TID-8200 (1959) gives CERF no power",
+      "date": "1959-12-31",
+      "detail": "In TID-8200 (1st Rev., as of 31 Dec 1959), Part F.2 lists LAC, 'RER core configurations', CERF, start-up 1958, in a table whose power column is not shown for critical-assembly experiments. The primary inventory therefore does not join CERF to 80 W or 3 MW.",
+      "status": "tentative",
+      "rationale": "Single primary-inventory family, inspected in full text.",
+      "evidence": [
+        {"source": "src-tid-8200-1959", "locator": "Part F.2, OPERABLE, LAC row", "stance": "supports", "note": "LAC, RER core configurations, CERF, 1958; no power shown."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-iaea-570-008kw",
+      "kind": "claim",
+      "title": "IAEA RRDB 570 mirror: CRIT ASSEMBLY, 0.08 kW thermal",
+      "date": "2026-10-03",
+      "detail": "A facility-atlas mirror of IAEA RRDB 570 lists the Lockheed Critical Experiment Reactor at Dawsonville, GA, as CRIT ASSEMBLY, 0.08 kW thermal (80 W), source-reported, checked 2026-10-03. It gives no designation CERF/CER and no first-criticality date.",
+      "status": "tentative",
+      "rationale": "Single mirror family; the original IAEA RRDB profile was not opened.",
+      "evidence": [
+        {"source": "src-zhuang-iaea-570", "locator": "Machines and instruments; Sources", "stance": "supports", "note": "CRIT ASSEMBLY · 0.08 kW thermal (source reported); iaea-rrdb:570."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-cer-3mw-no-primary",
+      "kind": "claim",
+      "title": "No primary source joins CER designation to 3 MW",
+      "date": "1979-03-01",
+      "detail": "The only source inspected assigning 3 MW to a smaller companion named Critical Experimental Reactor (CER) is Facing South (1979). The primary 1959 inventory assigns 3 MW to no unit; it gives the RER as 10,000 kw(t).",
+      "status": "tentative",
+      "rationale": "Negative result across five searches; the 1979 account is secondary and 20 years after the fact.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Second paragraph on reactors", "stance": "supports", "note": "Smaller CER shielded in concrete, at its height produced three megawatts; RER yielded 10 megawatts."},
+        {"source": "src-tid-8200-1959", "locator": "Part C.3, Radiation Effects Reactor row", "stance": "supports", "note": "RER, Dawsonville, Tank, 10,000 kw(t), 1958 — no 3 MW CER row."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cerf-power-1966", "question": "Does TID-8200 (1966) Part V give a power for CERF or a second Lockheed critical assembly?", "basis": "claim-cerf-no-power-1959", "query": "\"CERF\" \"RER core configurations\" 1966 TID-8200", "test": "A 1966 table row must assign power and designation to the same unit; a blank power column leaves the 80 W / 3 MW question open."},
+    {"id": "lockheed-lac-cerf-report", "question": "Is there a Lockheed LAC report naming CERF, its power and its first criticality?", "basis": "claim-cerf-no-power-1959", "query": "\"LAC\" \"CERF\" Lockheed report Dawsonville", "test": "A Lockheed report number must state designation, power and date together."},
+    {"id": "iaea-570-original", "question": "What does the original IAEA RRDB 570 profile state for first criticality and power?", "basis": "src-zhuang-iaea-570", "query": "nucleus.iaea.org rrdb 570 Lockheed Critical Experiment Reactor", "test": "Compare the original RRDB fields with the 570 mirror; any difference in power or date changes the tentative status."}
+  ]
+}
