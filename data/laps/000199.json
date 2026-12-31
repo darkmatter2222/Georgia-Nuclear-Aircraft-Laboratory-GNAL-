@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-ch2-perlego-body",
+  "summary": "Perlego Chapter 2 body was not fetched. The Perlego book page (1431123, 464 pages) shows only TOC, about text and paywall; cesium 0 in fetched page. Chapter 2 body naming cesium at GNAL was not inspected.",
+  "searches": [
+    {"query": "Perlego Atomic Adventures Chapter 2 AFP-67 body cesium grep", "outcome": "OpenCode websearch: Perlego TOC only; no Chapter 2 body."},
+    {"query": "Perlego \"Atomic Adventures\" Mahaffey Chapter 2 Dawson Forest", "outcome": "OpenCode websearch: Perlego TOC only; no body."},
+    {"query": "site:app.perlego.com \"Atomic Adventures\" Chapter 2", "outcome": "OpenCode websearch: no results."},
+    {"query": "\"AFP-67 in the Dawson Forest\" cesium Perlego", "outcome": "OpenCode websearch: footnotes PDF only; no Chapter 2 body."},
+    {"query": "https://www.perlego.com/book/1431123/atomic-adventures-pdf", "outcome": "OpenCode webfetch: TOC and about text only; cesium 0; body paywalled."}
+  ],
+  "sources": [
+    {"id": "src-perlego-atomic-adventures", "search": 5, "title": "Atomic Adventures (Perlego book 1431123)", "url": "https://www.perlego.com/book/1431123/atomic-adventures-pdf", "publisher": "Perlego", "published": "2017-06-06", "family": "perlego-atomic-adventures", "type": "primary Perlego book page"}
+  ],
+  "records": [
+    {
+      "id": "claim-perlego-ch2-body-no-cesium",
+      "kind": "claim",
+      "title": "Perlego Chapter 2 body not fetched; no cesium",
+      "date": "2026-12-31",
+      "detail": "The Perlego book page for Atomic Adventures shows only TOC and about text; cesium 0. Chapter 2 body naming cesium at GNAL was not inspected.",
+      "status": "tentative",
+      "rationale": "Negative result; Perlego body requires subscription.",
+      "evidence": [
+        {"source": "src-perlego-atomic-adventures", "locator": "Book page, Table of contents", "stance": "supports", "note": "Chapter 2 listed; no body text, cesium 0."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-archive-fulltext", "question": "Does archive.org full text grep cesium in Chapter 2?", "basis": "claim-perlego-ch2-body-no-cesium", "query": "archive.org atomicadventures0000maha Chapter 2 cesium full text", "test": "Archive full text must name cesium in Chapter 2; TOC does not."}
+  ]
+}
