@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "radiamaps-owner-track",
+  "summary": "No named Dawson Forest track on radiamaps.com was found. Four searches returned only the RadiaMaps homepage (data current 2 June 2025, Hex ID blank) with no Dawson Forest track, date, instrument or calibration. No export was linked.",
+  "searches": [
+    {"query": "radiamaps Dawson Forest track export", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawson Forest track."},
+    {"query": "radiamaps.com Dawson Forest GNAL track", "outcome": "OpenCode websearch: RadiaMaps homepage only; no track."},
+    {"query": "\"RadiaMaps\" Dawsonville Georgia track", "outcome": "OpenCode websearch: RadiaMaps homepage only; no Dawsonville track."},
+    {"query": "radiamaps Dawson Forest export date instrument calibration", "outcome": "OpenCode websearch: RadiaMaps homepage only; no export."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-dawson-track-not-found",
+      "kind": "claim",
+      "title": "No Dawson Forest track on radiamaps.com",
+      "date": "2026-12-31",
+      "detail": "No named Dawson Forest track, export, date, instrument or calibration was found on radiamaps.com. The homepage shows Hex ID blank and data current as of 2 June 2025, with no Dawson Forest entry.",
+      "status": "tentative",
+      "rationale": "Negative search result; logged-in track list not inspected.",
+      "evidence": [
+        {"source": "src-radiamaps", "locator": "Homepage / Hexagon Details", "stance": "supports", "note": "Hex ID blank; data current as of 2 June 2025; no Dawson Forest track."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-login-track-list", "question": "Does a logged-in RadiaMaps track list name Dawson Forest?", "basis": "claim-radiamaps-dawson-track-not-found", "query": "RadiaMaps login track Dawson Forest RadiaCode", "test": "A track list must name Dawson Forest and a date; homepage alone does not."}
+  ]
+}
