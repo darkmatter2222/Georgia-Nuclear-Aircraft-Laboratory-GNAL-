@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "acrs-1959-ml25133-grep",
+  "summary": "Full ML25133A258 PDF downloaded (2 pages, 128792 bytes) via Python urllib after curl hit NRC 403. pypdf grep: building 0, hot cell 0, LAC 4, 147 1. LAC 147 appears only in References; body uses operating area, 1 MW and 0.3 MW limits.",
+  "searches": [
+    {"query": "ML25133A258 building grep", "outcome": "OpenCode websearch: unrelated grep blog; no PDF text."},
+    {"query": "\"ML25133A258\" building", "outcome": "OpenCode websearch: unrelated building permits page."},
+    {"query": "ML25133A258 ACRS 25 July 1959 building", "outcome": "OpenCode websearch: NRC ACRS 1959 index lists ML25133A258 as Radiation Effects Reactor, 07/25/1959."},
+    {"query": "site:nrc.gov/docs/ML2513/ML25133A258.pdf building", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://www.nrc.gov/docs/ML2513/ML25133A258.pdf", "outcome": "Shell Python urllib (retry loop): 128792 bytes, 2 pages; pypdf grep building 0, hot cell 0, LAC 4, 147 1."}
+  ],
+  "sources": [
+    {"id": "src-nrc-ml25133a258", "search": 5, "title": "ACRS letter 25 July 1959, Radiation Effects Reactor, ML25133A258", "url": "https://www.nrc.gov/docs/ML2513/ML25133A258.pdf", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1959-07-25", "family": "nrc-ml25133a258", "type": "primary ACRS letter PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml25133a258-grep",
+      "kind": "claim",
+      "title": "ML25133A258 full PDF grep: no building, LAC 147 in References only",
+      "date": "1959-07-25",
+      "detail": "Full 2-page ML25133A258 text contains zero occurrences of building or hot cell. LAC occurs 4 times and 147 once, all in References (LAC 147, Radiation Effects Reactor Safeguards Hazards Summary Report, 15 January 1958). Body says operating area, 1 MW limit, then 0.3 MW thermal before 10 MW.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full PDF; single family, OCR garbles some words but counts are case-insensitive substring counts.",
+      "evidence": [
+        {"source": "src-nrc-ml25133a258", "locator": "full text, pypdf grep", "stance": "supports", "note": "building 0, hot cell 0, LAC 4, 147 1; LAC 147 only in References."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-acrs-1959-pdf-grep-building"}]
+    }
+  ],
+  "next": [
+    {"id": "acrs-1959-ml25133-hot-cell", "question": "Does ML25133A258 name a hot cell or building number anywhere?", "basis": "claim-ml25133a258-grep", "query": "ML25133A258 hot cell building number grep", "test": "Full PDF grep must show hot cell or a building number; zero building and zero hot cell already found."}
+  ]
+}
