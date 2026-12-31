@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "lead": "cerf-power-1966",
+  "summary": "TID-8200 (15th Rev., as of 31 Dec 1966) Part V still gives CERF for RER core configurations, start-up 1958, with no power column at all. The 1966 inventory therefore does not join CERF to 80 W or 3 MW; the IAEA RRDB 570 record (0.08 kW, first critical 1958-06-09) remains the only power-bearing source.",
+  "searches": [
+    {"query": "\"CERF\" \"RER core configurations\" 1966 TID-8200", "outcome": "OpenCode websearch: TID-8200 (15th Rev., 1966) Part V lists Lockheed RER core configurations, CERF, 1958; no power column."},
+    {"query": "TID-8200 15th Rev Part V Critical Assembly Facilities power", "outcome": "OpenCode websearch: Part V header is Facility, Subject, Designation, Startup, Shutdown — no power."},
+    {"query": "\"CERF\" \"RER core configurations\" Lockheed 1958", "outcome": "OpenCode websearch: 1959 TID-8200 LAC CERF 1958; 1966 Part V repeats it with no power."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cerf-1966-no-power",
+      "kind": "claim",
+      "title": "TID-8200 (1966) Part V: CERF, RER core configurations, 1958, no power",
+      "date": "1966-12-31",
+      "detail": "Part V, Identification of Experiments and Studies, lists Lockheed, RER core configurations, CERF, start-up 1958. The Part V table has no power column, so the 1966 inventory does not assign 80 W or 3 MW to CERF.",
+      "status": "tentative",
+      "rationale": "Single primary inventory, inspected in full text (OCR column alignment imperfect, but the header and CERF row are clear).",
+      "evidence": [
+        {"source": "src-tid-8200", "locator": "Part V, §2 Identification of Experiments and Studies, Lockheed row", "stance": "supports", "note": "Lockheed, RER core configurations, CERF, 1958; table header has no power column."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cerf-1970-power", "question": "Does TID-8200 (22nd Rev., 1970) give a CERF power?", "basis": "claim-cerf-1966-no-power", "query": "\"CERF\" \"RER core configurations\" 1970 TID-8200", "test": "The 1970 Part V row must assign power and designation together."},
+    {"id": "cerf-1994-power", "question": "Does Nuclear Reactors Built 1994 list CERF (Lockheed) with a power?", "basis": "claim-cerf-1966-no-power", "query": "\"CERF\" \"Critical Experiments Research Facility\" Lockheed power", "test": "The 1994 index must give a power for CERF; a name alone does not."}
+  ]
+}
