@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-jp2-dump",
+  "summary": "5403.jp2 box dump (942,231 bytes) shows only jP, ftyp, jp2h, xml and jp2c boxes. The xml box is technical only (2649x2167, 9x7 wavelet, 2013-07-18 ChangeHistory); no uuid box and no XMP UUID be7acfcb-97a9-42e8-9c71-999491e3afac.",
+  "searches": [
+    {"query": "5403.jp2 jpylyzer uuidBox XMP", "outcome": "OpenCode websearch: jpylyzer manual only; no 5403.jp2 dump."},
+    {"query": "5403.jp2 jpylyzer XMP", "outcome": "OpenCode websearch: jpylyzer manual only; no dump."},
+    {"query": "5403.jp2 uuidBox XMP AJCN045", "outcome": "OpenCode websearch: jpylyzer manual only; no dump."},
+    {"query": "5403.jp2 exiftool uuidBox XMP", "outcome": "OpenCode websearch: ExifTool Jpeg2000 docs only; no dump."},
+    {"query": "cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5404/filename/5403.jp2", "outcome": "Shell Python box parse: 942231 bytes; boxes jP, ftyp, jp2h, xml, jp2c only; no uuid, no XMP."}
+  ],
+  "sources": [
+    {"id": "src-ajc-5403-jp2", "search": 5, "title": "AJC 5403.jp2 (AJCN045-064f)", "url": "https://cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5404/filename/5403.jp2", "publisher": "Georgia State University, Special Collections", "published": "2013-07-18", "family": "dlg-ajc-5404", "type": "primary JP2 file"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5404-jp2-no-uuid",
+      "kind": "claim",
+      "title": "5403.jp2 has no uuid or XMP box",
+      "date": "2013-07-18",
+      "detail": "5403.jp2 (942,231 bytes) top-level boxes are jP, ftyp, jp2h, xml and jp2c only. The xml box is technical (2649x2167, 9x7 wavelet, ChangeHistory 2013-07-18); no uuid box and no XMP UUID be7acfcb-97a9-42e8-9c71-999491e3afac.",
+      "status": "tentative",
+      "rationale": "Direct Python box parse of the downloaded JP2.",
+      "evidence": [
+        {"source": "src-ajc-5403-jp2", "locator": "Top-level boxes; xml box", "stance": "supports", "note": "Boxes jP, ftyp, jp2h, xml, jp2c only; xml technical only, no uuid/XMP."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-jp2-jp2h", "question": "Does jp2h name a colour or resolution box?", "basis": "claim-ajc-5404-jp2-no-uuid", "query": "5403.jp2 jp2h ihdr colr box", "test": "jp2h dump must name sub-boxes; top-level dump alone does not."}
+  ]
+}
