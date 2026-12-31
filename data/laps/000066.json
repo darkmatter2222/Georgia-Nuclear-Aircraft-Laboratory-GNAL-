@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "drum-leak-tornado-date",
+  "summary": "No tornado date for the cooling-off area was found. The only tornado attribution is Explore Helen (2026) quoting a state radiation report as 'believed to be due to a tornado, which scattered a drum of waste materials', with no date. Facing South 1979 gives only a tornado-velocity-winds theory, undated.",
+  "searches": [
+    {"query": "Dawson Forest cooling-off tornado drum state radiation report", "outcome": "OpenCode websearch: Facing South 1991 only; no tornado date."},
+    {"query": "Dawson Forest tornado drum cobalt-60 date", "outcome": "OpenCode websearch: Explore Helen 2026 'believed to be due to a tornado'; no date."},
+    {"query": "\"cooling-off area\" tornado Dawson Forest state report", "outcome": "OpenCode websearch: Facing South 1979 tornado-velocity theory only; undated."},
+    {"query": "\"believed to be due to a tornado\" Dawson Forest", "outcome": "OpenCode websearch: Explore Helen 2026 only; state report quoted, no date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-tornado-date-not-found",
+      "kind": "claim",
+      "title": "No tornado date for cooling-off drum scatter",
+      "date": "2026-12-31",
+      "detail": "No state report dating a tornado that scattered a waste drum in the cooling-off area was found. The attribution remains 'believed to be due to a tornado' (state radiation report, quoted by Explore Helen 2026) and a tornado-velocity-winds theory (Facing South 1979), both undated.",
+      "status": "tentative",
+      "rationale": "Negative search result; original state radiation report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Tornado-velocity winds theory; date and details uncertain."},
+        {"source": "src-unread-signal-hot-cell", "locator": "Date and cause of the drum leak", "stance": "supports", "note": "Date and cause of the drum leak at the cooling-off area are uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "tornado-state-report-original", "question": "Which state radiation report contains the 'believed to be due to a tornado' sentence?", "basis": "claim-tornado-date-not-found", "query": "\"scattered a drum of waste materials\" state radiation report", "test": "The report must give a tornado date; Explore Helen alone does not."}
+  ]
+}
