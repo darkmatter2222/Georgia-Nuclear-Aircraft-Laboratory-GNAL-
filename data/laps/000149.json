@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-rer-critdate-day",
+  "summary": "No non-January critDate for RRDB 439 (US0178) was found. The list endpoint and mirrors all give critDate 1958-01-01 and first criticality 1958 only; no June 1958 day was shown.",
+  "searches": [
+    {"query": "RRDB US0178 critDate June 1958 Radiation Effects Reactor", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01; mirrors 1958 only."},
+    {"query": "RRDB US0178 critDate Radiation Effects Reactor", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01."},
+    {"query": "IAEA RRDB 439 critDate Radiation Effects Reactor June 1958", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01."},
+    {"query": "nucleus.iaea.org rrdb 439 critDate US0178", "outcome": "OpenCode websearch: RRDB API critDate 1958-01-01; no June day."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-439-critdate-january",
+      "kind": "claim",
+      "title": "RRDB 439 critDate remains 1958-01-01",
+      "date": "1958-01-01",
+      "detail": "No second RRDB endpoint giving a non-January critDate for 439 (US0178, RER Radiation Effects Reactor) was found. The list endpoint gives critDate 1958-01-01; mirrors give only first criticality 1958.",
+      "status": "tentative",
+      "rationale": "Direct API snippet; detail endpoint not fetched separately.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 439 / US0178", "stance": "supports", "note": "critDate 1958-01-01, 3000 kW, POOL, DECOMMISSIONED."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-439-detail-critdate", "question": "Fetch the RRDB detail endpoint for 439?", "basis": "claim-rrdb-439-critdate-january", "query": "RRDB detail 439 critDate US0179 US0178", "test": "Detail record must set a non-January critDate; list alone does not."}
+  ]
+}
