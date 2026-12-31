@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "cer-waste-1971-lockheed-report",
+  "summary": "No Lockheed report recording the second reactor's 1971 waste removal was found. Searches returned only Facing South 1991 (second reactor removed as waste material in 1971, Lockheed reports show) and Vanguard oral history; no report number, title or waste destination was shown.",
+  "searches": [
+    {"query": "Lockheed report 1971 second reactor waste removal Dawsonville", "outcome": "OpenCode websearch: Facing South only; no report number or destination."},
+    {"query": "Lockheed 1971 \"second reactor\" waste Dawson Forest report", "outcome": "OpenCode websearch: Facing South only; no Lockheed report."},
+    {"query": "site:osti.gov Lockheed 1971 Dawsonville second reactor waste", "outcome": "OpenCode websearch: OSTI reactor lists only; no 1971 waste report."},
+    {"query": "Lockheed report second reactor removed waste 1971 Georgia Nuclear", "outcome": "OpenCode websearch: Facing South only; no report title."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cer-waste-1971-lockheed-report-not-found",
+      "kind": "claim",
+      "title": "No Lockheed report for 1971 second-reactor waste removal",
+      "date": "2026-12-31",
+      "detail": "No Lockheed report naming the second reactor and a waste destination for the 1971 removal was found. Facing South 1991 alone states the second reactor was removed as waste material in 1971, citing Lockheed reports without a number or title.",
+      "status": "tentative",
+      "rationale": "Negative search result; the underlying Lockheed report was not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Second reactor paragraph", "stance": "supports", "note": "Second reactor removed as waste material in 1971, Lockheed reports show; no report number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cer-waste-1971-lac-number", "question": "Does a LAC-1xx report name the 1971 waste removal?", "basis": "claim-cer-waste-1971-lockheed-report-not-found", "query": "LAC Lockheed 1971 second reactor waste Dawsonville report number", "test": "A LAC-1xx record must name the second reactor and destination; Facing South alone does not."}
+  ]
+}
