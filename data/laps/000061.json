@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-archive-2",
+  "summary": "No Georgia Archives EPD series, box or finding aid naming the Phillips 1976 report was found. Georgia Archives RG 88 inventories EPD Director's Office and Air Quality Control series, but no Phillips, Dawson Forest or radiological series entry was shown. Facing South 1979 attributes the survey to T. Roland Phillips only.",
+  "searches": [
+    {"query": "Georgia Archives EPD 1976 Phillips Dawson Forest", "outcome": "OpenCode websearch: RG 88 EPD inventories and Facing South only; no Phillips series or box."},
+    {"query": "Georgia Archives Environmental Protection Division 1976 Phillips", "outcome": "OpenCode websearch: RG 88 Director's Office and Air Quality series only; no Phillips."},
+    {"query": "Georgia Archives RG 88 Phillips 1976 Dawson", "outcome": "OpenCode websearch: RG 88 inventories only; no Phillips Dawson record."},
+    {"query": "\"T. Roland Phillips\" Georgia Archives", "outcome": "OpenCode websearch: RG 001 Phillips name list only; no T. Roland Phillips EPD record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-archive-2-not-found",
+      "kind": "claim",
+      "title": "No Georgia Archives EPD series for Phillips 1976 report",
+      "date": "2026-12-31",
+      "detail": "No finding aid, series or box naming the Phillips 1976 Dawson Forest report in Georgia Archives EPD records (RG 88) was found. The survey is attributed to T. Roland Phillips only via Facing South 1979.",
+      "status": "tentative",
+      "rationale": "Negative search result; RG 88 inventories inspected were Director's Office and Air Quality only.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Survey headed by T. Roland Phillips paragraph", "stance": "supports", "note": "Survey headed by T. Roland Phillips; no series or box given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-rg88-radiological", "question": "Does RG 88 list a radiological or Environmental Radiation series?", "basis": "claim-phillips-archive-2-not-found", "query": "Georgia Archives RG 88 radiological Environmental Radiation series", "test": "A finding aid must name a radiological series and dates; Director's Office files alone do not."}
+  ]
+}
