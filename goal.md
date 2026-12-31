@@ -1,0 +1,17 @@
+# GO · Georgia Nuclear Aircraft Laboratory
+
+Build a continuously revised, public history of GNAL in Dawson Forest, Georgia.
+Each invocation should leave the next investigator a narrower, testable question,
+a reproducible search trail and a better account of what is known or uncertain.
+
+Read AGENTS.md and follow its lap protocol. Start with python tools/gnal.py start.
+Use the existing OpenCode web search and fetch tools. Work through the ranked
+frontier in data/questions.json and data/laps, following citations in both
+directions. Run one complete lap per external GO iteration. In continuous mode
+repeat after each verified push while useful leads remain. Never wait until
+the end of a session to publish. A single-lap request ends after one verified push.
+
+Success is a verifiable chain from every published observation to its exact
+source, including conflicts and corrections. Preserve null results. The seed
+questions come from the repository owner and are not evidence. Never optimize
+for confirming a rumor, dramatic findings, page count or search volume.
