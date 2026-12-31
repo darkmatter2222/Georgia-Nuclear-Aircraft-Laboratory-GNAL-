@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-nrdc",
+  "summary": "No evidence the Phillips report was sent to the NRDC. Facing South (1991) says a representative of the Natural Resources Defense Council began asking questions in 1976, and the EPD survey followed, but no original report naming the NRDC as recipient was found.",
+  "searches": [
+    {"query": "\"Phillips\" \"Natural Resources Defense Council\" Dawson Forest 1976", "outcome": "OpenCode websearch: Facing South only; NRDC representative asked questions, no Phillips recipient."},
+    {"query": "Phillips Natural Resources Defense Council Dawson Forest report", "outcome": "OpenCode websearch: Facing South only; no NRDC recipient."},
+    {"query": "\"T. Roland Phillips\" Natural Resources Defense Council", "outcome": "OpenCode websearch: Facing South only; no NRDC recipient."},
+    {"query": "NRDC Phillips 1976 Dawson Forest survey sent", "outcome": "OpenCode websearch: Facing South only; no sent-to-NRDC statement."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-nrdc-not-found",
+      "kind": "claim",
+      "title": "No evidence Phillips report sent to NRDC",
+      "date": "2026-12-31",
+      "detail": "No original Phillips report naming the Natural Resources Defense Council as recipient was found. Facing South (1991) says a representative of the Natural Resources Defense Council began asking questions in 1976 and the EPD survey followed, but does not state the report was sent to the NRDC.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "NRDC representative asked questions in 1976; EPD survey followed; no NRDC recipient named."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-original-recipient-nrdc", "question": "Does the original Phillips report name NRDC as recipient?", "basis": "claim-phillips-nrdc-not-found", "query": "Phillips report 1976 recipient Natural Resources Defense Council", "test": "Original report must name NRDC; Facing South alone does not."}
+  ]
+}
