@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-human-view-3",
+  "summary": "AJC 5404 landmark remains unidentified. The v2 IIIF manifest (2649x2167) and a 1200px JPEG were downloaded, but the read tool returned Permission denied for image viewing, so pixels were not seen by eye. DLG metadata still gives only envelope inscription 'Dawsonville reactor plant life, atomic reactor' (AJCN045-064f, 23 June 1960).",
+  "searches": [
+    {"query": "ajc:5404 IIIF image eye landmark Dawsonville reactor", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no landmark."},
+    {"query": "\"AJCN045-064f\" IIIF", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "gsu_ajc_5404 IIIF manifest canvas", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "DLG ajc 5404 image landmark reactor plant", "outcome": "OpenCode websearch: DLG record only; no landmark."},
+    {"query": "https://digitalcollections.library.gsu.edu/iiif/2/ajc:5404/manifest.json", "outcome": "Shell Python: v2 manifest canvas 2649x2167; 1200px JPEG downloaded (184,302 bytes); read tool Permission denied."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-landmark-unidentified-3",
+      "kind": "claim",
+      "title": "AJC 5404 landmark still unidentified",
+      "date": "1960-06-23",
+      "detail": "No landmark name for AJC 5404 (AJCN045-064f) was found. The image was downloaded but not viewed by eye in this harness (read tool Permission denied).",
+      "status": "tentative",
+      "rationale": "Image downloaded; human image view not done.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-manifest", "locator": "Canvas 2649x2167, summary", "stance": "supports", "note": "Envelope inscription only; no landmark."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-caption-transcription", "question": "Does a caption file name the landmark?", "basis": "claim-ajc-5404-landmark-unidentified-3", "query": "AJCN045-064f caption Dawsonville reactor plant life", "test": "Caption must name the landmark; envelope inscription alone does not."}
+  ]
+}
