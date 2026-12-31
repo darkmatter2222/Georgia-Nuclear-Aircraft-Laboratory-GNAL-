@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-shutdate",
+  "summary": "RRDB 570 shutDate is still null. The API record gives rreactorId 570, US0179, constDate 1958-04-09 and shutDate null; mirrors give only Decommissioned and first critical 1958. No shutdown date was set.",
+  "searches": [
+    {"query": "IAEA RRDB 570 shutDate Lockheed Critical Experiment", "outcome": "OpenCode websearch: RRDB API snippet shutDate null for 570, US0179."},
+    {"query": "RRDB 570 shutDate US0179 decommissioned date", "outcome": "OpenCode websearch: RRDB API snippet shutDate null; no date."},
+    {"query": "Lockheed Critical Experiment Reactor shutDate 570", "outcome": "OpenCode websearch: mirrors give Decommissioned only, no shutDate."},
+    {"query": "nucleus.iaea.org rrdb 570 shutDate", "outcome": "OpenCode websearch: RRDB API shutDate null; webfetch of getreactorlistdetails confirmed the field."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-iaea-570-shutdate-null-2",
+      "kind": "claim",
+      "title": "RRDB 570 shutDate remains null",
+      "date": "unknown",
+      "detail": "The RRDB API record for 570 (US0179, Lockheed Critical Experiment Reactor) gives constDate 1958-04-09 and shutDate null. No shutdown or decommissioning date is set in RRDB; status alone does not give a date.",
+      "status": "tentative",
+      "rationale": "Direct API JSON snippet and webfetch; mirrors agree on Decommissioned status only.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570 / US0179", "stance": "supports", "note": "shutDate null, constDate 1958-04-09, Dawsonville, GA."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "iaea-570-shutdate-source", "question": "Which source dated the 570 decommissioning?", "basis": "claim-iaea-570-shutdate-null-2", "query": "Lockheed Critical Experiment Reactor decommissioned year Dawsonville", "test": "A dated source must give a year; RRDB status alone does not."}
+  ]
+}
