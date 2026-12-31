@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:">
+<title>GNAL · Dawson Forest research archive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#193c36;font:16px/1.55 system-ui;overflow-wrap:anywhere}
+header{background:#123b34;color:#faf8eb;border-top:5px solid #e7ae52}
+main,header>div{max-width:1140px;margin:auto;padding:30px 5%}
+b,small,summary,button,label{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:.035em}
+header b{color:#f1c680}h1,h2{font:normal clamp(32px,5vw,56px)/1.08 Georgia;margin:22px 0}h2{font-size:32px}
+h3{margin:8px 0;line-height:1.35}p{margin:9px 0}nav,form,footer{display:flex;flex-wrap:wrap;gap:8px}
+button,input,select{border:1px solid #becac0;border-radius:5px;background:white;padding:9px;color:inherit}
+input,select{font:inherit;min-width:0}input{flex:1 1 240px}
+button,summary{cursor:pointer}button:hover,button.active{background:#164c42;color:white}
+form{margin:16px 0 24px}article{padding:20px 23px;background:#fffefa;border:1px solid #d8ded2;border-left:4px solid #8caa9b;margin:14px 0;border-radius:5px}
+article.confirmed{border-left-color:#197959}article.disputed,article.refuted{border-left-color:#af5530}
+small,summary,a{color:#23675f}details{border-top:1px solid #dde3d9;margin-top:14px;padding-top:10px}
+img{max-width:100%;max-height:480px}footer{margin:32px 0;color:#52635c;font-size:14px}
+:target{outline:3px solid #c4892a}code{white-space:pre-wrap}header p{color:#c7dcd3}
+</style>
+<header><div><b>GNAL &nbsp; / &nbsp; DAWSON FOREST, GEORGIA</b>
+<h1>Georgia Nuclear Aircraft Laboratory</h1><p id="stats"></p></div></header>
+<main><nav aria-label="Collections"></nav>
+<form onsubmit="return false"><input type="search" aria-label="Search archive" placeholder="Search names, dates, report numbers…">
+<select aria-label="Evidence status"><option value="">All evidence levels</option><option>confirmed</option><option>tentative</option><option>disputed</option><option>refuted</option></select></form>
+<h2></h2><section aria-live="polite"></section>
+<footer>Historical research only. Coordinates use WGS84. Field observations do not establish exposure, isotope identity or site safety. Open questions are unverified.</footer></main>
+<script>
+const data={"questions": [{"id": "site", "question": "Which facilities operated in Dawson Forest, under what names and on what dates?", "query": "\"Georgia Nuclear Aircraft Laboratory\" site:osti.gov facilities site plan", "test": "Find a dated inventory and compare building numbers with an independently archived map. Separate planned, constructed, operated and demolished."}, {"id": "reactors", "question": "Do records identify a second distinct reactor that operated at GNAL?", "query": "\"Georgia Nuclear Aircraft Laboratory\" reactor inventory critical assembly", "test": "Compare identifiers, dates, commissioning logs and operating descriptions. Rule out alternate names, proposed units, irradiation sources and other sites."}, {"id": "cesium", "question": "Was a containment building reused for a cesium production line?", "query": "\"Dawsonville\" Lockheed cesium irradiation facility contract", "test": "Trace the building ID across reuse records. Distinguish isotope production, source handling and use of a purchased source to irradiate products."}, {"id": "incident", "question": "Do contemporaneous records document an unplanned nuclear or radiological incident?", "query": "\"Dawsonville\" Lockheed incident report radiation site:gov", "test": "Compare dated operational logs, monitoring reports and independent reporting. Distinguish planned experiments, routine releases and accidents."}, {"id": "disclosure", "question": "What evidence supports or contradicts a claim of deliberate concealment?", "query": "\"Georgia Nuclear Aircraft Laboratory\" correspondence notification records archive", "test": "Identify the responsible organization at the time, reporting obligations, recipients and actual disclosures. An incident or a missing file alone cannot establish intent."}, {"id": "survey", "question": "How do historical surveys compare with documented modern field readings?", "query": "\"Dawson Forest\" radiological survey site:georgia.gov", "test": "Find survey methods, dates, units, uncertainty and background controls. Verify the owner's suggested radiomaps.com attribution and original exports before linking any tracks."}, {"id": "archive", "question": "Which photographs, drawings and records can reconstruct the site over time?", "query": "\"Dawsonville\" Lockheed photographic collection Georgia archives", "test": "Reconcile dated captions, accession numbers, authors and map landmarks. Follow named people only through their documented GNAL roles."}], "laps": [], "queue": [{"id": "site", "question": "Which facilities operated in Dawson Forest, under what names and on what dates?", "query": "\"Georgia Nuclear Aircraft Laboratory\" site:osti.gov facilities site plan", "test": "Find a dated inventory and compare building numbers with an independently archived map. Separate planned, constructed, operated and demolished.", "topic": "site", "born": 0}, {"id": "reactors", "question": "Do records identify a second distinct reactor that operated at GNAL?", "query": "\"Georgia Nuclear Aircraft Laboratory\" reactor inventory critical assembly", "test": "Compare identifiers, dates, commissioning logs and operating descriptions. Rule out alternate names, proposed units, irradiation sources and other sites.", "topic": "reactors", "born": 0}, {"id": "cesium", "question": "Was a containment building reused for a cesium production line?", "query": "\"Dawsonville\" Lockheed cesium irradiation facility contract", "test": "Trace the building ID across reuse records. Distinguish isotope production, source handling and use of a purchased source to irradiate products.", "topic": "cesium", "born": 0}, {"id": "incident", "question": "Do contemporaneous records document an unplanned nuclear or radiological incident?", "query": "\"Dawsonville\" Lockheed incident report radiation site:gov", "test": "Compare dated operational logs, monitoring reports and independent reporting. Distinguish planned experiments, routine releases and accidents.", "topic": "incident", "born": 0}, {"id": "disclosure", "question": "What evidence supports or contradicts a claim of deliberate concealment?", "query": "\"Georgia Nuclear Aircraft Laboratory\" correspondence notification records archive", "test": "Identify the responsible organization at the time, reporting obligations, recipients and actual disclosures. An incident or a missing file alone cannot establish intent.", "topic": "disclosure", "born": 0}, {"id": "survey", "question": "How do historical surveys compare with documented modern field readings?", "query": "\"Dawson Forest\" radiological survey site:georgia.gov", "test": "Find survey methods, dates, units, uncertainty and background controls. Verify the owner's suggested radiomaps.com attribution and original exports before linking any tracks.", "topic": "survey", "born": 0}, {"id": "archive", "question": "Which photographs, drawings and records can reconstruct the site over time?", "query": "\"Dawsonville\" Lockheed photographic collection Georgia archives", "test": "Reconcile dated captions, accession numbers, authors and map landmarks. Follow named people only through their documented GNAL roles.", "topic": "archive", "born": 0}]};
+const $=s=>document.querySelector(s), laps=data.laps, all=laps.flatMap(l=>l.records),
+sources=new Map(laps.flatMap(l=>l.sources.map(s=>[s.id,{...s,lap:l.number,date:l.date}]))),
+live=all.filter(r=>!r.replacedBy), byID=new Map(all.map(r=>[r.id,r]));
+function add(parent,tag,value){
+ const el=document.createElement(tag);if(value!==undefined)el.textContent=value;
+ parent.append(el);return el
+}
+const views={'Questions':null,'Timeline':['event'],'Places':['place'],'Readings':['reading'],'Photos':['photo'],'People & artifacts':['person','organization','artifact'],'Findings':[...new Set(all.map(r=>r.kind))],'Sources':null,'Log':null};
+let current=live.length?'Timeline':'Questions';
+if(live.length&&!live.some(r=>r.kind==='event'))current='Findings';
+$('#stats').textContent=laps.length+' laps   ·   '+sources.size+' sources   ·   '+live.filter(r=>r.status==='confirmed').length+' confirmed findings   ·   '+data.queue.length+' open leads';
+for(const name of Object.keys(views)){
+ const b=add($('nav'),'button',name);b.onclick=()=>{current=name;$('input').value='';$('select').value='';render()}
+}
+function source(el,s){
+ const a=add(el,'a',s.title);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';
+ add(el,'p',[s.publisher,s.published,s.type,s.family,'Inspected '+s.date,'Lap '+s.lap,'Search '+s.search].join(' · '))
+}
+function jump(el,id,label){
+ const b=add(el,'button',label+' → '+byID.get(id).title);
+ b.onclick=()=>{current='Findings';$('input').value='';$('select').value='';render();location.hash=id;document.getElementById(id).scrollIntoView()}
+}
+function finding(el,r){
+ el.id=r.id;el.className=r.status;
+ add(el,'small',[r.date,r.kind,r.status,r.replacedBy?'superseded':r.id].join('  /  ').toUpperCase());
+ add(el,'h3',r.title);add(el,'p',r.detail);
+ if(r.lon!==undefined)add(el,'p','X (longitude) '+r.lon+' · Y (latitude) '+r.lat+' · ±'+r.accuracy_m+' m · '+r.method);
+ if(r.kind==='reading')add(el,'p',[r.value+' '+r.unit,r.instrument,r.uncertainty,r.context].join(' · '));
+ if(r.kind==='photo'){
+  if(r.image){const img=add(el,'img');img.src=r.image;img.alt=r.title;img.loading='lazy'}
+  add(el,'p',r.credit+' · '+r.rights)
+ }
+ if(r.supersedes)jump(el,r.supersedes,'Corrects');
+ if(r.replacedBy)jump(el,r.replacedBy,'Updated');
+ for(const k of r.links||[])jump(el,k.target,k.relation);
+ const d=add(el,'details');add(d,'summary','Evidence & assessment ('+r.evidence.length+')');add(d,'p',r.rationale);
+ for(const c of r.evidence){add(d,'b',c.stance+' · '+c.locator+' ');source(d,sources.get(c.source));add(d,'p',c.note)}
+}
+function render(){
+ const box=$('section'), kinds=views[current], q=$('input').value.toLowerCase(), status=$('select').value;
+ $('select').hidden=!kinds;box.replaceChildren();$('h2').textContent=current;
+ for(const b of $('nav').children)b.className=b.textContent===current?'active':'';
+ let rows=kinds?(current==='Findings'?all:live).filter(r=>kinds.includes(r.kind)&&(!status||r.status===status)).sort((a,b)=>a.date.localeCompare(b.date)):
+ current==='Questions'?data.queue:current==='Sources'?[...sources.values()]:[...laps].reverse();
+ for(const r of rows){
+  if(!JSON.stringify([r,...(r.evidence||[]).map(c=>sources.get(c.source))]).toLowerCase().includes(q))continue;
+  const el=add(box,'article');
+  if(kinds)finding(el,r);
+  else if(current==='Questions'){
+   add(el,'small','OPEN  /  '+r.topic.toUpperCase()+'  /  '+r.id);add(el,'h3',r.question);add(el,'p',r.test);
+   const d=add(el,'details');add(d,'summary','Next search');add(d,'code',r.query);if(r.basis)add(d,'p','Based on '+r.basis)
+  }else if(current==='Sources'){add(el,'small',r.id+' · ');source(el,r);for(const f of all)if(f.evidence.some(c=>c.source===r.id))jump(el,f.id,'Cited in')}
+  else{add(el,'small',r.date+' · Lap '+r.number+' · '+r.lead);add(el,'h3',r.question);add(el,'p',r.summary);
+   r.searches.forEach((s,i)=>{add(el,'b',(i+1)+'. '+s.query);add(el,'p',s.outcome)});
+   for(const f of r.records)jump(el,f.id,'Record');
+   for(const n of r.next)add(el,'p','Follow-up · '+n.question+' ('+n.basis+')')
+  }
+ }
+ if(!box.children.length)add(box,'p',q||status?'No matching entries.':'No entries yet. See Questions for the current research queue.')
+}
+$('input').oninput=render;$('select').onchange=render;render();
+</script></html>

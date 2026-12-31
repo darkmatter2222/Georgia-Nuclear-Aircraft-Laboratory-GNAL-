@@ -1,0 +1,103 @@
+# Archive format · v1
+
+The unit of publication is one UTF-8 JSON object in `data/laps/NNNNNN.json`.
+Use the number from `start`. IDs are globally unique lowercase slugs starting
+with a letter, 2–80 characters, digits and hyphens allowed. References may
+point to earlier laps. No record is silently overwritten.
+
+## Minimal example
+
+This is an illustrative negative lap. Replace every placeholder with real
+research. Never publish example data. The first query must match the lead.
+Search numbers are one-based positions in the searches array.
+
+```json
+{
+  "date": "2000-01-01",
+  "lead": "site",
+  "summary": "Describe the gap and what changed.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" site:osti.gov facilities site plan", "outcome": "Actual outcome"},
+    {"query": "Specific follow-up", "outcome": "Actual outcome"},
+    {"query": "Alternative explanation", "outcome": "Actual outcome"}
+  ],
+  "sources": [],
+  "records": [],
+  "next": [
+    {"id": "map-revision", "question": "Which revision is this?", "basis": "gap", "query": "Precise unused query", "test": "Compare revision blocks against dated inventories."}
+  ]
+}
+```
+
+Use the retrieval date for the lap. Include the search provider in outcomes.
+Add 0–3 follow-ups. Each inherits its parent topic. Use a record or source ID
+as basis whenever possible. For a gap explain the missing evidence in summary.
+The scheduler favors topics with fewer completed laps, then older leads.
+Search query comparisons ignore case and repeated whitespace.
+
+## Source and finding examples
+
+These synthetic objects illustrate the two arrays. Reuse existing source IDs.
+Capture canonical public URLs without session tokens. Keep stable report numbers,
+accessions and original authors in title or publisher. Use published = unknown
+when undated. A family identifies the underlying origin of the information,
+including derivative accounts and mirrored copies. Assign it conservatively.
+
+```json
+{
+  "sources": [
+    {"id":"src-example","search":1,"title":"Example inventory, revision A","url":"https://example.org/inventory","publisher":"Example archive","published":"unknown","family":"inventory-a","type":"primary inventory"}
+  ],
+  "records": [
+    {
+      "id":"evt-example","kind":"event","title":"Example construction milestone",
+      "date":"1958","detail":"One atomic assertion.","status":"tentative",
+      "rationale":"Only one inventory has been inspected.",
+      "evidence":[{"source":"src-example","locator":"p. 4, row 2","stance":"supports","note":"Paraphrase exactly what is documented."}],
+      "links":[]
+    }
+  ]
+}
+```
+
+Use YYYY, YYYY-MM, YYYY-MM-DD or unknown for the historical date.
+Preserve ranges and approximate dates in detail. Never invent a day. Record
+each construction, commissioning, reuse and closure milestone separately.
+Use a page, plate, timestamp, dataset row or section heading for locator.
+
+| Status | Minimum evidence |
+| --- | --- |
+| tentative | One supporting family |
+| confirmed | Two independent supporting families |
+| disputed | Evidence both for and against |
+| refuted | Two independent contradicting families |
+
+Stances are supports and contradicts. Counts are minimums. Verify independence
+manually. Require direct, high-quality documentation before confirmation and
+explain any contrary evidence. Leave unresolved conflicts disputed. Corrections
+use supersedes with the earlier ID and a fresh assessment of all evidence.
+Findings preserves prior versions. Other collection views show current versions.
+
+## Record extensions
+
+- **event, claim, organization, person, artifact** use the common fields above.
+  Use links like `[{"relation":"documented-by","target":"doc-id"}]` to earlier
+  records for graph edges. Include roles and aliases in detail.
+- **place** requires numeric lon (X), lat (Y) in WGS84 decimal degrees, positive
+  accuracy_m and method describing datum, georeferencing and error estimate.
+  Keep original grid coordinates and map revision in detail. Confirm the
+  position itself independently. Keep unlocated buildings as claims.
+- **reading** requires numeric value, unit, instrument, uncertainty and context
+  as text except for value. Give date, original time zone, calibration status,
+  duration, height, background and dataset row where available. Mark unknowns
+  explicitly. Optional GPS needs the same four fields as place. Preserve raw
+  units. Never substitute count rate for dose rate. Use individual records
+  for measurements and cite their original dataset. Suppress private endpoints.
+- **photo** requires credit and rights. Omit image for link-only citations.
+  For reusable material use image like `images/plate-01.jpg` with lowercase
+  slug and jpg, jpeg, png or webp extension. Include license and permission
+  evidence in rights. Use a browser-friendly copy with metadata removed.
+
+The generated index embeds the complete JSON history, questions and queue.
+Derived lap fields number, topic and question, and record field replacedBy,
+are reserved for the builder.

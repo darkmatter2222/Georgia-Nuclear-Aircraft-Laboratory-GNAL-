@@ -1,0 +1,6 @@
+__pycache__/
+.env*
+.scratch/
+.opencode/node_modules/
+.opencode/package*.json
+.opencode/bun.lock*

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "site",
+    "question": "Which facilities operated in Dawson Forest, under what names and on what dates?",
+    "query": "\"Georgia Nuclear Aircraft Laboratory\" site:osti.gov facilities site plan",
+    "test": "Find a dated inventory and compare building numbers with an independently archived map. Separate planned, constructed, operated and demolished."
+  },
+  {
+    "id": "reactors",
+    "question": "Do records identify a second distinct reactor that operated at GNAL?",
+    "query": "\"Georgia Nuclear Aircraft Laboratory\" reactor inventory critical assembly",
+    "test": "Compare identifiers, dates, commissioning logs and operating descriptions. Rule out alternate names, proposed units, irradiation sources and other sites."
+  },
+  {
+    "id": "cesium",
+    "question": "Was a containment building reused for a cesium production line?",
+    "query": "\"Dawsonville\" Lockheed cesium irradiation facility contract",
+    "test": "Trace the building ID across reuse records. Distinguish isotope production, source handling and use of a purchased source to irradiate products."
+  },
+  {
+    "id": "incident",
+    "question": "Do contemporaneous records document an unplanned nuclear or radiological incident?",
+    "query": "\"Dawsonville\" Lockheed incident report radiation site:gov",
+    "test": "Compare dated operational logs, monitoring reports and independent reporting. Distinguish planned experiments, routine releases and accidents."
+  },
+  {
+    "id": "disclosure",
+    "question": "What evidence supports or contradicts a claim of deliberate concealment?",
+    "query": "\"Georgia Nuclear Aircraft Laboratory\" correspondence notification records archive",
+    "test": "Identify the responsible organization at the time, reporting obligations, recipients and actual disclosures. An incident or a missing file alone cannot establish intent."
+  },
+  {
+    "id": "survey",
+    "question": "How do historical surveys compare with documented modern field readings?",
+    "query": "\"Dawson Forest\" radiological survey site:georgia.gov",
+    "test": "Find survey methods, dates, units, uncertainty and background controls. Verify the owner's suggested radiomaps.com attribution and original exports before linking any tracks."
+  },
+  {
+    "id": "archive",
+    "question": "Which photographs, drawings and records can reconstruct the site over time?",
+    "query": "\"Dawsonville\" Lockheed photographic collection Georgia archives",
+    "test": "Reconcile dated captions, accession numbers, authors and map landmarks. Follow named people only through their documented GNAL roles."
+  }
+]
