@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-ch2",
+  "summary": "Chapter 2's footnotes contain no cesium mention. The footnotes PDF for Atomic Adventures (Chapter 2, AFP-67 in the Dawson Forest) has zero occurrences of 'cesium'; all six cesium mentions in the footnotes file are in later chapters (laser, crimes, Goiânia). The chapter text itself was not inspected, so a cesium mention in the body remains unproven.",
+  "searches": [
+    {"query": "\"AFP-67 in the Dawson Forest\" cesium", "outcome": "OpenCode websearch: no Chapter 2 cesium result."},
+    {"query": "\"Atomic Adventures\" \"AFP-67\" cesium-137", "outcome": "OpenCode websearch: footnotes only; cesium-137 in later chapters."},
+    {"query": "Mahaffey \"AFP-67\" cesium chapter 2", "outcome": "OpenCode websearch: no Chapter 2 cesium found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ch2-footnotes-no-cesium",
+      "kind": "claim",
+      "title": "Chapter 2 footnotes: zero cesium mentions",
+      "date": "2017-04-07",
+      "detail": "The Atomic Adventures footnotes PDF, Chapter 2 section (AFP-67 in the Dawson Forest), contains zero occurrences of 'cesium' in 28,219 characters grepped in full text. All six cesium mentions in the file are in later chapters.",
+      "status": "tentative",
+      "rationale": "Single footnotes PDF, grepped in full text; the chapter body was not inspected.",
+      "evidence": [
+        {"source": "src-mahaffey-footnotes", "locator": "Chapter 2 footnotes section", "stance": "supports", "note": "Zero 'cesium' occurrences in the Chapter 2 footnotes section."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "atomic-adventures-ch2-body", "question": "Does the Chapter 2 body text mention cesium?", "basis": "claim-ch2-footnotes-no-cesium", "query": "\"Atomic Adventures\" Chapter 2 Dawson Forest cesium text", "test": "The chapter body must name cesium at GNAL; footnotes alone do not."}
+  ]
+}
