@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-aec-letter-ml",
+  "summary": "No NRC ML number for a 1967 Lockheed AEC letter naming the corrected accident was found. Searches returned only 1963-1964 R-86 / Docket 50-172 correspondence and the Facing South 1979 account; no 1967 ML number, date or letter was shown.",
+  "searches": [
+    {"query": "NRC ML Lockheed AEC 1967 \"50-172\" corrected", "outcome": "OpenCode websearch: 1964 ACRS report only; 1963-1964 R-86 letters, no 1967 ML."},
+    {"query": "ADAMS ML1967 Lockheed \"50-172\" Georgia Nuclear", "outcome": "OpenCode websearch: 1964 ACRS report only; no ML1967 letter."},
+    {"query": "NRC ADAMS Lockheed 1967 hot cell corrected 50-172", "outcome": "OpenCode websearch: 1958 and 1964 ACRS reports only; no 1967 letter."},
+    {"query": "site:nrc.gov ML1967 Lockheed Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: 1964 ACRS report only; no ML1967 letter."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lockheed-aec-letter-ml-not-found",
+      "kind": "claim",
+      "title": "No ML number for 1967 Lockheed AEC letter found",
+      "date": "2026-12-31",
+      "detail": "No NRC ML number naming a 1967 Lockheed letter to the AEC reporting the hot-cell accident as corrected was found. The ML records shown are 1963-1964 R-86 / Docket 50-172 correspondence; the corrected-accident statement remains Facing South 1979 only.",
+      "status": "tentative",
+      "rationale": "Negative search result; ADAMS Public Search was not queried directly by docket.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to the AEC that the accident had been corrected; no recipient, date or letter number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lockheed-aec-letter-adams-docket", "question": "Query ADAMS Public Search directly for Docket 50-172 in 1967?", "basis": "claim-lockheed-aec-letter-ml-not-found", "query": "ADAMS Public Search Docket 50-172 1967 Lockheed letter", "test": "Direct ADAMS search must return an ML number and date; web snippets do not."}
+  ]
+}
