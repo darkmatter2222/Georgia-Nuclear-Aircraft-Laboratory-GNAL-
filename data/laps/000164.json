@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "afp67-order-1956",
+  "summary": "No Air Force facilities order designating AFP 67 in 1956 was found. Plant lists give only AFP #67 GA, PIN 5355, Dawsonville; no order number, date or classification level.",
+  "searches": [
+    {"query": "Air Force facilities order AFP 67 1956 classified", "outcome": "OpenCode websearch: plant lists only; no order."},
+    {"query": "Air Force facilities order \"Air Force Plant 67\" 1956", "outcome": "OpenCode websearch: plant lists only; no order."},
+    {"query": "\"AFP 67\" Air Force facilities order classified", "outcome": "OpenCode websearch: plant lists only; no order."},
+    {"query": "Air Force Plant 67 facilities order designation classified", "outcome": "OpenCode websearch: Wikipedia only; documents remain classified, no order."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-afp67-order-not-found",
+      "kind": "claim",
+      "title": "No Air Force facilities order for AFP 67",
+      "date": "2026-12-31",
+      "detail": "No Air Force facilities order naming AFP 67 designation, date and classification level in 1956 was found. Plant lists give only AFP #67 GA, PIN 5355, Dawsonville.",
+      "status": "tentative",
+      "rationale": "Negative search result; order itself not found.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Monster paragraph", "stance": "supports", "note": "Documents remain classified; no designation date or level."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "afp67-afr-87-5-1956", "question": "Does AFR 87-5 (1955) list AFP 67?", "basis": "claim-afp67-order-not-found", "query": "AFR 87-5 1955 AFP 67 Dawsonville", "test": "AFR must list AFP 67; plant lists alone do not."}
+  ]
+}
