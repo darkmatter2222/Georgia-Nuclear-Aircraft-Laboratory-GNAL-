@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-aec-letter-adams-docket",
+  "summary": "No 1967 Lockheed AEC letter ML number was returned. An ADAMS Public Search results URL for Docket 05000172, 1967, was built and fetched, but returns only the 10,064-byte Angular SPA shell (0 ML hits). Websearches returned only APS guides; no 1967 ML number, date or letter.",
+  "searches": [
+    {"query": "ADAMS Public Search Docket 50-172 1967 Lockheed letter", "outcome": "OpenCode websearch: APS guides only; no 1967 ML."},
+    {"query": "adams-search.nrc.gov Docket 05000172 1967", "outcome": "OpenCode websearch: APS adv-search shell only; no ML."},
+    {"query": "ADAMS Docket 05000172 Lockheed 1967 ML", "outcome": "OpenCode websearch: APS guides only; no ML."},
+    {"query": "site:adams-search.nrc.gov \"05000172\"", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://adams-search.nrc.gov/results/%7B%22all%22%3A%20%5B%7B%22keywords%22%3A%20%2205000172%22%7D%5D%7D", "outcome": "Shell Python fetch: 10,064-byte SPA shell, 0 ML hits; JS loads results."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-adams-docket-05000172-1967-no-ml",
+      "kind": "claim",
+      "title": "APS Docket 05000172 1967 query returns SPA shell only",
+      "date": "2026-12-31",
+      "detail": "No NRC ML number for a 1967 Lockheed AEC letter under Docket 50-172 was returned. The APS results URL returns only the Angular SPA shell (0 ML hits); results require JavaScript.",
+      "status": "tentative",
+      "rationale": "Direct APS URL fetch; APS API needs a subscription key.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Cobalt 60 paragraphs", "stance": "supports", "note": "Lockheed reported to AEC accident corrected; no date or ML number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "adams-docket-05000172-api", "question": "Query APS API for Docket 05000172 in 1967?", "basis": "claim-adams-docket-05000172-1967-no-ml", "query": "APS API Docket 05000172 1967 Lockheed ML", "test": "API JSON must return ML numbers; SPA shell does not."}
+  ]
+}
