@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "cerf-1994-p48-row",
+  "summary": "Printed p. 48 CERF row read: Water Reflector Tank, Lockheed Aircraft Co. Critical Facility for RER, Dawsonville, GA, designation CERF, initial criticality 58 00, shutdown 60 09. No power column in Part V Military table.",
+  "searches": [
+    {"query": "Nuclear Reactors Built 1994 page 48 CERF power", "outcome": "OpenCode websearch: 1994 index CERF p. 48 only; no power."},
+    {"query": "Nuclear Reactors Built 1994 CERF power", "outcome": "OpenCode websearch: 1994 index only; no power."},
+    {"query": "\"Nuclear Reactors Built\" 1994 page 48 CERF", "outcome": "OpenCode websearch: 1994 index only; no power."},
+    {"query": "DOE OSTI-8200-R58 page 48 CERF", "outcome": "OpenCode websearch: 1994 index only; no power."},
+    {"query": "digital.library.unt.edu/ark:/67531/metadc794755/m2/1/high_res_d/97110.pdf", "outcome": "Shell Python pypdf: printed p. 48 CERF row Water Reflector Tank, Dawsonville, 58 00, shutdown 60 09; no power column."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cerf-1994-p48-row",
+      "kind": "claim",
+      "title": "1994 p. 48 CERF row has no power",
+      "date": "1994-12-31",
+      "detail": "Printed p. 48 CERF row gives Water Reflector Tank, Lockheed Aircraft Co. Critical Facility for RER, Dawsonville, GA, designation CERF, initial criticality 58 00, shutdown 60 09. Part V Military table has no power column.",
+      "status": "tentative",
+      "rationale": "Direct pypdf extraction of printed p. 48.",
+      "evidence": [
+        {"source": "src-nuclear-reactors-1994", "locator": "Part V, p. 48, CERF row", "stance": "supports", "note": "Water Reflector Tank, Dawsonville, 58 00, shutdown 60 09; no power column."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cerf-1994-comment", "question": "Does p. 48 CERF comment name power?", "basis": "claim-cerf-1994-p48-row", "query": "1994 CERF comment power Dawsonville", "test": "Comment must state power; row alone does not."}
+  ]
+}
