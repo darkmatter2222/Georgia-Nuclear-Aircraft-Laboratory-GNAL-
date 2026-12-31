@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-4219253-elink-availability",
+  "summary": "No E-Link 2 holder was named. E-Link 2 API records/4219253 returned HTTP 401 Unauthorized; no availability field was retrieved. API v1 still has no availability key.",
+  "searches": [
+    {"query": "OSTI E-Link 4219253 availability", "outcome": "OpenCode websearch: E-Link docs only; no holder."},
+    {"query": "\"4219253\" E-Link availability holder", "outcome": "OpenCode websearch: unrelated DOT 4219253 only."},
+    {"query": "OSTI E-Link 2 4219253 LAC-147", "outcome": "OpenCode websearch: E-Link 2 docs only; no holder."},
+    {"query": "site:osti.gov/elink2api 4219253", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://www.osti.gov/elink2api/records/4219253", "outcome": "Shell Python: HTTP 401 Unauthorized; no availability."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-elink-4219253-401",
+      "kind": "claim",
+      "title": "E-Link 2 4219253 returns 401, no holder",
+      "date": "2026-12-31",
+      "detail": "E-Link 2 API records/4219253 returned HTTP 401 Unauthorized; no availability field or holder was retrieved.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; E-Link 2 requires authentication.",
+      "evidence": [
+        {"source": "src-osti-api-4219253", "locator": "JSON record, all keys", "stance": "supports", "note": "API v1 has no availability key; report_number LAC-147, Pages: 271."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "osti-4219253-elink-auth", "question": "Does authenticated E-Link 2 name a holder?", "basis": "claim-elink-4219253-401", "query": "OSTI E-Link 2 authenticated 4219253 availability holder", "test": "Authenticated record must name a holder; 401 alone does not."}
+  ]
+}
