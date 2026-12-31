@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-back-ocr",
+  "summary": "OCR of the Back canvas JPEG (5046x3901, hash 3de61341...) with RapidOCR found only one text box: 'F3692-5' (confidence 0.759) at the top right. No caption, date or verso inscription was transcribed.",
+  "searches": [
+    {"query": "873pvmcw3w-cor Back OCR inscription", "outcome": "OpenCode websearch: generic OCR guides only; no Emory Back text."},
+    {"query": "\"873pvmcw3w-cor\" OCR", "outcome": "OpenCode websearch: generic OCR guides only."},
+    {"query": "873pvmcw3w-cor Back canvas inscription text", "outcome": "OpenCode websearch: generic canvas guides only."},
+    {"query": "Emory 873pvmcw3w-cor Back OCR", "outcome": "OpenCode websearch: Emory OCR submission pages only."},
+    {"query": "https://curate.library.emory.edu/iiif/2/3de61341ea44684dfb0b021314e79bed72944df8/full/full/0/default.jpg", "outcome": "Shell Python RapidOCR: 1 box, 'F3692-5', confidence 0.759; no caption or date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-emory-back-ocr-f3692-5",
+      "kind": "claim",
+      "title": "Back canvas OCR reads only F3692-5",
+      "date": "2026-12-31",
+      "detail": "RapidOCR on the Back canvas JPEG found only 'F3692-5' (confidence 0.759) at the top right. No caption, date or verso inscription was transcribed.",
+      "status": "tentative",
+      "rationale": "Direct OCR of downloaded JPEG; faint pencil text may be missed.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "Manifest, Back canvas 873pvmcw3w-cor", "stance": "supports", "note": "Back canvas 5046x3901, hash 3de61341...; OCR found only F3692-5."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "emory-back-f3692-5-search", "question": "What is F3692-5?", "basis": "claim-emory-back-ocr-f3692-5", "query": "Emory F3692-5 Lullwater Radiation Center", "test": "A record must explain F3692-5; OCR alone does not."}
+  ]
+}
