@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-title-date",
+  "summary": "No Phillips report title or exact date was found. Only year 1976, author T. Roland Phillips, and recipients Setser/Ledbetter via Facing South 1991 were shown. No title, publication date or EPD series was given.",
+  "searches": [
+    {"query": "\"T. Roland Phillips\" report 1976 Dawson Forest title", "outcome": "OpenCode websearch: Facing South only; 1976 survey, no title/date."},
+    {"query": "T Roland Phillips 1976 Dawson Forest report title date", "outcome": "OpenCode websearch: Facing South only; no title/date."},
+    {"query": "\"Phillips\" 1976 Dawson Forest report title EPD", "outcome": "OpenCode websearch: Facing South only; no title/date."},
+    {"query": "Phillips 1976 Dawson Forest survey title date", "outcome": "OpenCode websearch: Facing South only; no title/date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-title-date-not-found-2",
+      "kind": "claim",
+      "title": "Phillips report title and exact date not found",
+      "date": "2026-12-31",
+      "detail": "No title, exact date or EPD series for the Phillips 1976 report was found. The report is identified only as a 1976 survey by T. Roland Phillips, informing Setser and Ledbetter, via Facing South 1991.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Survey team informed Setser and Ledbetter; no title or exact date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-original-cover", "question": "Retrieve the Phillips report cover page?", "basis": "claim-phillips-title-date-not-found-2", "query": "Phillips 1976 Dawson Forest report cover title", "test": "Cover must give title and date; paraphrase alone does not."}
+  ]
+}
