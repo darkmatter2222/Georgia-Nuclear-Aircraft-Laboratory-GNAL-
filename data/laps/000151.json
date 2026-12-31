@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "rg326-master-full-grep",
+  "summary": "Full RG 326 Master List Excel (accession 97-001/97-037) was grepped: no Georgia, Lockheed or Dawson in any series name or note. Series run to 95 (with 19, 22, 66, 78, 93, 95 noted as not existing); no GNAL series.",
+  "searches": [
+    {"query": "RG 326 Master List Georgia Lockheed series number", "outcome": "OpenCode websearch: Master List series 1-47 shown; no Georgia or Lockheed."},
+    {"query": "RG 326 Master List Lockheed series", "outcome": "OpenCode websearch: Master List only; no Lockheed series."},
+    {"query": "RG 326 Master List Georgia series number", "outcome": "OpenCode websearch: Master List only; no Georgia series."},
+    {"query": "archives.gov RG 326 Master List Georgia Lockheed", "outcome": "OpenCode websearch: Master List only; no Georgia or Lockheed."},
+    {"query": "rg326-atomic-energy-commission-master-series-list.xlsx", "outcome": "Shell Python zipfile grep of xl/sharedStrings.xml: 194 strings, zero Georgia, Lockheed or Dawson."}
+  ],
+  "sources": [
+    {"id": "src-nara-rg326-master-xlsx", "search": 5, "title": "RG 326 Atomic Energy Commission Master Series List (Excel)", "url": "https://archives.gov/files/atlanta/finding-aids/rg326-atomic-energy-commission-master-series-list.xlsx", "publisher": "National Archives at Atlanta", "published": "2018-06-08", "family": "nara-rg326", "type": "primary finding aid spreadsheet"}
+  ],
+  "records": [
+    {
+      "id": "claim-rg326-full-grep-no-gnal",
+      "kind": "claim",
+      "title": "Full RG 326 Master List has no GNAL series",
+      "date": "2026-12-31",
+      "detail": "The full RG 326 Master List Excel for accession 97-001/97-037 was grepped: no Georgia, Lockheed or Dawson appears in any series name or note. Series run to 95, with 19, 22, 66, 78, 93 and 95 noted as not existing.",
+      "status": "tentative",
+      "rationale": "Direct Excel sharedStrings grep; catalog search for GNAL inside series not done.",
+      "evidence": [
+        {"source": "src-nara-rg326-master-xlsx", "locator": "xl/sharedStrings.xml, all 194 strings", "stance": "supports", "note": "Zero Georgia, Lockheed or Dawson strings."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rg326-catalog-gnal-search", "question": "Does catalog search RG 326 for Georgia Nuclear?", "basis": "claim-rg326-full-grep-no-gnal", "query": "catalog.archives.gov recordGroupNumber 326 Georgia Nuclear", "test": "Catalog hit must name a GNAL series; Master List alone does not."}
+  ]
+}
