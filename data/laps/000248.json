@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "lockheed-1969-cesium-lac",
+  "summary": "No LAC report naming 1969 cesium use was found. Web and OSTI API searches return only ORNL-TM-2807 (11,500 Ci Cs-137 shipped Oct-Nov 1969) and a 1960 Georgia Tech irradiator; no LAC-1xx cesium record.",
+  "searches": [
+    {"query": "LAC Lockheed cesium-137 1969 Dawsonville report", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no LAC report."},
+    {"query": "\"LAC\" Lockheed cesium-137 1969 Dawsonville", "outcome": "OpenCode websearch: UCS, Wikipedia, DLG only; no LAC report."},
+    {"query": "site:osti.gov LAC Lockheed cesium 1969", "outcome": "OpenCode websearch: ORNL-TM-2807 only."},
+    {"query": "Lockheed cesium-137 1969 Dawsonville irradiator report", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no irradiator report."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC%20Lockheed%20cesium&size=10", "outcome": "Shell Python OSTI API v1: 20 records, modern Sandia/LANL only; no LAC-1xx cesium report."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-lac-lockheed-cesium", "search": 5, "title": "OSTI API v1 search: LAC Lockheed cesium", "url": "https://www.osti.gov/api/v1/records?search=LAC%20Lockheed%20cesium&size=10", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2026-12-31", "family": "osti-api-lac-lockheed-cesium", "type": "primary OSTI API search"}
+  ],
+  "records": [
+    {
+      "id": "claim-lac-1969-cesium-not-found",
+      "kind": "claim",
+      "title": "No LAC 1969 cesium report found",
+      "date": "2026-12-31",
+      "detail": "OSTI API search LAC Lockheed cesium returns 20 modern records, none LAC-1xx and none naming 1969 cesium use or building at Dawsonville. Only ORNL-TM-2807 names 11,500 Ci Cs-137 shipped to Lockheed-Georgia.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API v1 query plus websearch; negative result only.",
+      "evidence": [
+        {"source": "src-osti-api-lac-lockheed-cesium", "locator": "20 records returned", "stance": "supports", "note": "No LAC-1xx cesium report among results."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac-1969-cesium-report-number", "question": "Is there a LAC-1xx number for 1969 cesium?", "basis": "claim-lac-1969-cesium-not-found", "query": "LAC-1 Lockheed 1969 cesium-137 report number", "test": "A LAC-1xx record must name cesium-137 and 1969; API search alone does not."}
+  ]
+}
