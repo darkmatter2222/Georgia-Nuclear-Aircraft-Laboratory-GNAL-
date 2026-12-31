@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "site-plan-1959-film",
+  "summary": "No dated site plan was found in film 67567. The summary lists pan shots and building construction only, with no plan, date or timestamp. The film itself was not watched, so a plan frame is not excluded.",
+  "searches": [
+    {"query": "\"67567\" Georgia Nuclear Laboratory site plan", "outcome": "OpenCode websearch: USGS and Wikipedia only; no film plan."},
+    {"query": "67567 Georgia Nuclear Laboratory site plan dated", "outcome": "OpenCode websearch: Wikipedia and Pickens Progress only; no dated plan."},
+    {"query": "\"Progress Report No. 1\" 67567 site plan", "outcome": "OpenCode websearch: whatisnuclear summary only; pan shots, no plan."},
+    {"query": "urGYMs0-UcM site plan timestamp", "outcome": "OpenCode websearch: packgoats link only; no timestamp or plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-film-67567-plan-not-found",
+      "kind": "claim",
+      "title": "No dated site plan in film 67567 summary",
+      "date": "2026-12-31",
+      "detail": "The 1959 film 67567 summary lists pan shots of landscape and construction/assembly of buildings, with no site plan, date or timestamp. The film was not watched in this lap.",
+      "status": "tentative",
+      "rationale": "Single catalogue family; film not watched.",
+      "evidence": [
+        {"source": "src-nara-film-67567", "locator": "Summary", "stance": "supports", "note": "Pan shots and building construction only; no site plan or date."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-plan-frame", "question": "Watch film 67567 for a dated site plan frame?", "basis": "claim-film-67567-plan-not-found", "query": "urGYMs0-UcM site plan frame timestamp", "test": "A frame must show a dated plan; summary alone does not."}
+  ]
+}
