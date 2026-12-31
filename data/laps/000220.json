@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-hot-cell-human-watch",
+  "summary": "No hot cell number was logged. Caption cues name hot cells by function only (00:06:02 mockup, 00:06:45-00:07:12 hot cells); no number. Video not watched by eye; file download returned 403.",
+  "searches": [
+    {"query": "Watch urGYMs0-UcM hot cell number timestamp", "outcome": "OpenCode websearch: packgoats link only; no number."},
+    {"query": "\"urGYMs0-UcM\" hot cell number", "outcome": "OpenCode websearch: packgoats link only; no number."},
+    {"query": "urGYMs0-UcM hot cells timestamp 06:45", "outcome": "OpenCode websearch: hot cell guides only; no timestamp."},
+    {"query": "urGYMs0-UcM hot cell mockup timestamp", "outcome": "OpenCode websearch: packgoats link only; no timestamp."},
+    {"query": "urGYMs0-UcM.en-orig.vtt hot cell cues grep", "outcome": "Shell Python grep: hot cell cues 00:06:02, 00:06:45, 00:07:09, 00:07:12; no number."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-no-hot-cell-number-captions",
+      "kind": "claim",
+      "title": "67567 captions show no hot cell number",
+      "date": "2026-12-31",
+      "detail": "Caption cues name hot cells by function only (mockup, hot cells). No hot cell number appears. Video file download returned 403, so on-screen labels were not inspected.",
+      "status": "tentative",
+      "rationale": "Caption track grepped; frames not inspected.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "en-orig VTT cues 00:06:02, 00:06:45-00:07:12", "stance": "supports", "note": "Hot cell mockup and hot cells by function; no number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-hot-cell-storyboard", "question": "Download YouTube storyboard tiles for hot cell frames?", "basis": "claim-67567-no-hot-cell-number-captions", "query": "urGYMs0-UcM storyboard hot cell tile OCR", "test": "Storyboard tile must show a hot cell number and interval; captions alone do not."}
+  ]
+}
