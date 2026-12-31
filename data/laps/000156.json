@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-570-detail-operator",
+  "summary": "No RRDB detail endpoint naming an operator for 570 was found. The Angular main.js exposes only ReactorListSearch/getreactorlistdetails; its 570 record has no operator/owner key. Reactor Atlas names GNAL as operator, but RRDB detail alone does not.",
+  "searches": [
+    {"query": "RRDB detail 570 operator US0179 Lockheed", "outcome": "OpenCode websearch: RRDB list endpoint only; no operator field."},
+    {"query": "RRDB detail 570 operator US0179", "outcome": "OpenCode websearch: RRDB list endpoint only; no operator."},
+    {"query": "IAEA RRDB detail 570 operator Lockheed Critical Experiment", "outcome": "OpenCode websearch: Reactor Atlas names GNAL operator; RRDB list only."},
+    {"query": "nucleus.iaea.org rrdb detail 570 operator", "outcome": "OpenCode websearch: RRDB list endpoint only; no detail endpoint."},
+    {"query": "nucleus.iaea.org/rrdb/main.7c46571fd25652ad.js ReactorListSearch", "outcome": "Shell Python: only Getreactorlistdetails endpoint in main.js."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-570-detail-operator-not-found",
+      "kind": "claim",
+      "title": "No RRDB detail operator for 570",
+      "date": "2026-12-31",
+      "detail": "No RRDB detail endpoint naming an operator for 570 (US0179) was found. The only RRDB API endpoint in main.js is ReactorListSearch/getreactorlistdetails, whose 570 record has no operator/owner key.",
+      "status": "tentative",
+      "rationale": "Direct main.js grep; detail page may fetch same list endpoint.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570 / US0179", "stance": "supports", "note": "facName Lockheed Critical Experiment Reactor; no operator/owner key."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-operator-mirror", "question": "Does a mirror name 570 operator?", "basis": "claim-rrdb-570-detail-operator-not-found", "query": "Lockheed Critical Experiment Reactor operator GNAL mirror", "test": "Mirror must name operator; RRDB list alone does not."}
+  ]
+}
