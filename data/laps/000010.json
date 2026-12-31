@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-30",
+  "lead": "cesium-claim-origin",
+  "summary": "The cesium origin is a shipment, not a production line. ORNL's Radioisotope Program report for 1 Oct–30 Nov 1969 (ORNL-TM-2807) lists 11,500 Ci of cesium-137 shipped to Lockheed-Georgia Nuclear Laboratory in source form, with a further outstanding order of −87,000 Ci. No author, report or contract in the searches inspected states cesium production at GNAL, and Mahaffey's Atomic Adventures footnotes mention cesium-137 only for other incidents. The cesium claim therefore remains a purchased-source shipment, not a containment-building production line.",
+  "searches": [
+    {"query": "\"cesium\" \"Georgia Nuclear Aircraft Laboratory\" Mahaffey", "outcome": "OpenCode websearch: Mahaffey/Dawson County News and Atomic Adventures footnotes mention cesium-137 only for other incidents (190 curie source, crimes, Crocker); no GNAL cesium production."},
+    {"query": "\"Atomic Adventures\" Mahaffey cesium GNAL", "outcome": "OpenCode websearch: Atomic Adventures footnotes (2017) list cesium-137 sources and crimes elsewhere; Chapter 2 is AFP-67 but no cesium production line was shown."},
+    {"query": "\"Georgia Nuclear\" \"cesium\" \"hot cell\" Lockheed 1960", "outcome": "OpenCode websearch: hot-cell histories name cobalt-60; no cesium hot-cell work found."},
+    {"query": "\"Dawsonville\" \"cesium-137\" GNAL", "outcome": "OpenCode websearch: no Dawsonville Cs-137 production result; Georgia DNR soil rows name Co-60/Eu-152."},
+    {"query": "\"Georgia Nuclear Laboratories\" cesium production Lockheed", "outcome": "OpenCode websearch: ORNL-TM-2807 (1969) — 11,500 Ci cesium-137 shipped to Lockheed-Georgia Nuclear Laboratory in source form; no production line."}
+  ],
+  "sources": [
+    {"id": "src-ornl-tm-2807", "search": 5, "title": "Radioisotope Program (8000) Progress Report, October 1–November 30, 1969, ORNL-TM-2807", "url": "https://www.osti.gov/servlets/purl/4725977", "publisher": "Oak Ridge National Laboratory / U.S. Atomic Energy Commission", "published": "1969-12", "family": "ornl-tm-2807", "type": "primary progress report"},
+    {"id": "src-mahaffey-footnotes", "search": 1, "title": "Footnotes for Atomic Adventures", "url": "https://d2fahduf2624mg.cloudfront.net/pre_purchase_docs/BK_BLAK_010004/2020-06-24-03-19-10/bk_blak_010004.pdf", "publisher": "Pegasus Books (James Mahaffey)", "published": "2017-04-07", "family": "mahaffey-atomic-adventures", "type": "secondary book footnotes"}
+  ],
+  "records": [
+    {
+      "id": "evt-cesium-shipment-1969",
+      "kind": "event",
+      "title": "11,500 Ci cesium-137 shipped to Lockheed-Georgia, Oct–Nov 1969",
+      "date": "1969-11",
+      "detail": "ORNL shipped 11,500 Ci of cesium-137 to Lockheed-Georgia Nuclear Laboratory during October–November 1969, in the form of sources (activity billed in a previous fiscal year). The report also lists an outstanding large order of −87,000 Ci cesium-137 for Lockheed-Georgia Nuclear Laboratory. This is a purchased-source shipment, not evidence of cesium production at GNAL.",
+      "status": "tentative",
+      "rationale": "Single primary ORNL report, inspected in full text; the exact shipment date within Oct–Nov 1969 is not given, so the record uses 1969-11 as the period end.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "p. 35, Shipments made during October and November", "stance": "supports", "note": "11,500 Ci of cesium-137 to Lockheed-Georgia Nuclear Laboratory, in the form of sources."},
+        {"source": "src-ornl-tm-2807", "locator": "p. 35, Outstanding large orders table", "stance": "supports", "note": "Cesium-137 −87,000, Lockheed-Georgia Nuclear Laboratory."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-cesium-production-origin-not-found",
+      "kind": "claim",
+      "title": "No cesium production line named for GNAL by Mahaffey or ORNL",
+      "date": "2026-12-30",
+      "detail": "Mahaffey's Atomic Adventures footnotes mention cesium-137 only for other incidents and sources, not GNAL production; the ORNL 1969 report shows a shipment of finished sources. No building, contract or production process for cesium at GNAL was found.",
+      "status": "tentative",
+      "rationale": "Negative result across five searches; the full Atomic Adventures text was not inspected, only its footnotes.",
+      "evidence": [
+        {"source": "src-mahaffey-footnotes", "locator": "Footnote 197 and cesium-137 footnotes", "stance": "supports", "note": "190 curie cesium-137 source and other cesium incidents are described without GNAL production."},
+        {"source": "src-ornl-tm-2807", "locator": "p. 35, Shipments", "stance": "supports", "note": "Cesium-137 shipped in source form; production sections concern ORNL fission-product processing, not Lockheed."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cesium-source-use", "question": "What did Lockheed do with the 11,500 Ci cesium-137 sources shipped in 1969?", "basis": "evt-cesium-shipment-1969", "query": "\"Lockheed-Georgia\" cesium-137 source irradiator 1969", "test": "A Lockheed or AEC record must name the use and building; a shipment alone does not prove irradiation or production."},
+    {"id": "cesium-order-87000", "question": "Was the −87,000 Ci cesium-137 order for Lockheed-Georgia delivered, and when?", "basis": "evt-cesium-shipment-1969", "query": "\"Lockheed-Georgia\" \"87,000\" cesium-137 ORNL", "test": "A later ORNL progress report must show delivery; an outstanding order is not a delivery."},
+    {"id": "atomic-adventures-ch2", "question": "Does Chapter 2 (AFP-67) of Atomic Adventures mention cesium at GNAL?", "basis": "src-mahaffey-footnotes", "query": "\"AFP-67 in the Dawson Forest\" cesium", "test": "The chapter text must name cesium at GNAL; footnotes alone do not."}
+  ]
+}
