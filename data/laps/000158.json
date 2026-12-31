@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "foia-1959-pdf-grep-secret",
+  "summary": "Full 280-page HQ-2017-00045-C PDF grepped: CONFIDENTIAL appears 183 times (proposal pages), SECRET once as a surname (O. J. Secret), TOP SECRET 0. The proposal body is CONFIDENTIAL, not (U) only.",
+  "searches": [
+    {"query": "HQ-2017-00045-C PDF SECRET CONFIDENTIAL", "outcome": "OpenCode websearch: Black Vault index only; no full grep."},
+    {"query": "HQ-2017-00045-C PDF SECRET", "outcome": "OpenCode websearch: Black Vault index only; no grep."},
+    {"query": "HQ-2017-00045-C PDF CONFIDENTIAL", "outcome": "OpenCode websearch: Black Vault index only; no grep."},
+    {"query": "Black Vault HQ-2017-00045-C 279 pages SECRET", "outcome": "OpenCode websearch: Black Vault index only; no grep."},
+    {"query": "documents.theblackvault.com/documents/doe/HQ-2017-00045-CResponsiveDocument.pdf", "outcome": "Shell Python pypdf: 280 pages, 309,940 chars; CONFIDENTIAL 183, SECRET 1 (surname), TOP SECRET 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-foia-1959-pdf-grep",
+      "kind": "claim",
+      "title": "HQ-2017-00045-C PDF: CONFIDENTIAL 183, SECRET 1, TOP SECRET 0",
+      "date": "1959-07",
+      "detail": "Full-text grep of the 280-page HQ-2017-00045-C PDF gives CONFIDENTIAL 183 times, SECRET once (surname O. J. Secret), TOP SECRET 0. The proposal body is marked CONFIDENTIAL on its pages, contradicting (U) only.",
+      "status": "tentative",
+      "rationale": "Direct pypdf full-text grep; OCR may miss a stamped marking.",
+      "evidence": [
+        {"source": "src-black-vault-foia-2017-00045", "locator": "Full PDF text, pypdf", "stance": "supports", "note": "280 pages; CONFIDENTIAL 183, SECRET 1 (surname), TOP SECRET 0."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "foia-1959-confidential-cover", "question": "Does the proposal cover show CONFIDENTIAL?", "basis": "claim-foia-1959-pdf-grep", "query": "HQ-2017-00045-C proposal cover CONFIDENTIAL NP-33", "test": "Cover must show CONFIDENTIAL; grep alone does not."}
+  ]
+}
