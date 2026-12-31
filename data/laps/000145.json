@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "dnr-restricted-boundary-map",
+  "summary": "No DNR/GFC map showing the 3-acre restricted boundary was found. Searches returned only general 3-acre accounts and WMA tract/trail maps; no current boundary polygon or map naming the restricted area was shown.",
+  "searches": [
+    {"query": "DNR Dawson Forest restricted area boundary map 3 acres GNAL", "outcome": "OpenCode websearch: general 3-acre account only; no boundary map."},
+    {"query": "DNR Dawson Forest restricted area boundary map 3 acres", "outcome": "OpenCode websearch: Wikipedia 3-acre account only; no map."},
+    {"query": "GFC Dawson Forest restricted area boundary map GNAL", "outcome": "OpenCode websearch: GFC WMA maps only; no 3-acre boundary."},
+    {"query": "Georgia Forestry Commission Dawson Forest restricted 3-acre map", "outcome": "OpenCode websearch: GFC trail/base maps only; no restricted boundary."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dnr-3-acre-boundary-not-found",
+      "kind": "claim",
+      "title": "No DNR/GFC 3-acre boundary map found",
+      "date": "2026-12-31",
+      "detail": "No DNR or GFC map showing the 3-acre restricted boundary at GNAL was found. Sources give only a general 3-acre restricted area after 1978 testing and WMA tract maps with no restricted-area polygon.",
+      "status": "tentative",
+      "rationale": "Negative search result; GFC base map not inspected at restricted-area scale.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Peak 0.350 microSv/h; no signage or fencing observed; no boundary shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "gfc-base-map-restricted", "question": "Does the GFC base map show the restricted area?", "basis": "claim-dnr-3-acre-boundary-not-found", "query": "GFC Dawson Forest base map restricted area GNAL", "test": "Base map must show a restricted-area polygon; WMA tract map does not."}
+  ]
+}
