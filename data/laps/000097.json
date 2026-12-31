@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-report-dlg",
+  "summary": "No DLG record naming the Phillips 1976 report was found. DLG shows only later EPD surveillance reports (1997-1999, 2000-2002) and Facing South attributes the 1976 survey to T. Roland Phillips. No DLG Phillips title or date was shown.",
+  "searches": [
+    {"query": "site:dlg.usg.edu Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: DLG 1997-1999 and 2000-2002 reports only; no Phillips 1976."},
+    {"query": "DLG Phillips Dawson Forest 1976 report", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips 1976."},
+    {"query": "\"T. Roland Phillips\" DLG Dawson Forest", "outcome": "OpenCode websearch: Facing South only; no DLG Phillips record."},
+    {"query": "Digital Library of Georgia Phillips 1976 Dawson", "outcome": "OpenCode websearch: DLG government publications only; no Phillips report."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-dlg-not-found",
+      "kind": "claim",
+      "title": "No Phillips 1976 report in DLG",
+      "date": "2026-12-31",
+      "detail": "No DLG record naming the Phillips 1976 Dawson Forest report, title or date was found. DLG holds EPD surveillance reports for 1997-1999 and 2000-2002, but not a 1976 Phillips report.",
+      "status": "tentative",
+      "rationale": "Negative search result; DLG search itself not queried by author.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Survey headed by T. Roland Phillips paragraph", "stance": "supports", "note": "Survey headed by T. Roland Phillips; no DLG record given."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-search-phillips-author", "question": "Query DLG by author T. Roland Phillips?", "basis": "claim-phillips-dlg-not-found", "query": "dlg.usg.edu records Phillips Roland author", "test": "DLG must return a Phillips record; snippets alone do not."}
+  ]
+}
