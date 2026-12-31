@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-back-human-transcribe",
+  "summary": "No Back canvas inscription was transcribed. Searches returned only generic transcription guides; the 873pvmcw3w-cor Back canvas pixels were not viewed in this harness.",
+  "searches": [
+    {"query": "Emory Back canvas human transcribe inscription", "outcome": "OpenCode websearch: generic transcription guides only; no Emory Back text."},
+    {"query": "Emory Back canvas transcribe inscription", "outcome": "OpenCode websearch: generic canvas guides only; no inscription."},
+    {"query": "\"873pvmcw3w-cor\" Back inscription", "outcome": "OpenCode websearch: search provider error."},
+    {"query": "849t1g1kj4-cor Back canvas inscription human", "outcome": "OpenCode websearch: generic canvas guides only; no inscription."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-emory-back-transcribe-not-found",
+      "kind": "claim",
+      "title": "Emory Back inscription not transcribed",
+      "date": "2026-12-31",
+      "detail": "No inscription, date or label on the Back canvas (873pvmcw3w-cor) was transcribed. Image pixels were not viewed in this harness.",
+      "status": "tentative",
+      "rationale": "Negative search result; human image view not done.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "Manifest, Back canvas 873pvmcw3w-cor", "stance": "supports", "note": "Back canvas 5046x3901; no caption or inscription in metadata."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "emory-back-ocr", "question": "OCR the Back canvas JPEG?", "basis": "claim-emory-back-transcribe-not-found", "query": "873pvmcw3w-cor Back OCR inscription", "test": "OCR must transcribe text; metadata alone does not."}
+  ]
+}
