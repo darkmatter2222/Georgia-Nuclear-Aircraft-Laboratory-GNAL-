@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "lead": "cer-transfer-date",
+  "summary": "No dated Lockheed, AEC or Georgia Tech transfer record for the 80 W unit was found. Vanguard (2023) gives only the undated words 'later sent to Georgia Tech' and 'later moved to Savannah before the 1996 Olympics'. Facing South (1991), citing Lockheed reports, says the second reactor was removed as waste material in 1971, contradicting a reactor transfer to Georgia Tech or Savannah.",
+  "searches": [
+    {"query": "\"Critical Experiment Facility\" Dawsonville transfer 1971 OR 1972", "outcome": "OpenCode websearch: Vanguard 2023 only for the move; Facing South 1991 gives 1971 waste removal."},
+    {"query": "\"Critical Experiment Facility\" Dawsonville 80 watt transfer", "outcome": "OpenCode websearch: Vanguard 2023 only; no dated transfer document."},
+    {"query": "Lockheed Critical Experiment Facility Dawsonville 1971 moved", "outcome": "OpenCode websearch: Vanguard 2023 only; Lockheed dismantling April 1971, no 80 W transfer record."},
+    {"query": "\"second reactor\" Dawsonville \"waste material\" 1971 Lockheed", "outcome": "OpenCode websearch: Facing South 1991 - second reactor removed as waste material in 1971."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cer-transfer-date-not-found",
+      "kind": "claim",
+      "title": "No dated transfer record for the 80 W unit",
+      "date": "2026-12-31",
+      "detail": "No dated Lockheed, AEC or Georgia Tech document naming the 80 W Critical Experiment Facility transfer from Dawsonville was found. The only transfer statements are Vanguard's undated 'later sent to Georgia Tech' (Mahaffey) and 'later moved to Savannah before the 1996 Olympics' (Johnson).",
+      "status": "tentative",
+      "rationale": "Negative search result; Vanguard is single 2023 student journalism citing oral history.",
+      "evidence": [
+        {"source": "src-ung-vanguard", "locator": "Backstory, Mahaffey and Johnson paragraphs", "stance": "supports", "note": "80-watt Critical Experiment Facility later sent to Georgia Tech; later moved to Savannah before the 1996 Olympics; no date or document."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-cer-removed-waste-1971",
+      "kind": "claim",
+      "title": "Second reactor removed as waste material in 1971",
+      "date": "1971",
+      "detail": "Facing South (1991) states the second reactor, in use for just a few years, was removed as waste material in 1971, according to Lockheed reports. This contradicts the Vanguard oral history that the 80 W unit was sent to Georgia Tech and then Savannah as a reactor.",
+      "status": "tentative",
+      "rationale": "Single 1991 journalism family citing Lockheed reports; the underlying Lockheed report was not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Second reactor paragraph", "stance": "supports", "note": "Second reactor removed as waste material in 1971, Lockheed reports show."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cer-waste-1971-lockheed-report", "question": "Which Lockheed report records the second reactor's 1971 waste removal?", "basis": "claim-cer-removed-waste-1971", "query": "Lockheed report 1971 second reactor waste removal Dawsonville", "test": "A Lockheed report must name the second reactor and waste destination; Facing South alone does not."}
+  ]
+}
