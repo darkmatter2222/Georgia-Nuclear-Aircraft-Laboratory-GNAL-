@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-human-watch",
+  "summary": "The YouTube video urGYMs0-UcM (11:02, uploaded 11 Dec 2013 by Steven Z) was not watched by eye and its video file could not be downloaded (HTTP 403). Its en-orig caption track was downloaded with yt-dlp: 469 cues. Caption timestamps name buildings only by function (reactor building 00:01:02, hot cells 00:06:45-00:07:12); the only numbers are grid references in narration at 00:09:36-00:09:53 (Number 17 in R7, number 22 in P7, 23 in M5, 29 in R5, Number 33 in R3). No numbered building label or site plan was shown.",
+  "searches": [
+    {"query": "Watch urGYMs0-UcM log timestamps building number", "outcome": "OpenCode websearch: generic timestamp results only; no log."},
+    {"query": "\"urGYMs0-UcM\" captions transcript", "outcome": "OpenCode websearch: transcript-tool pages only; no caption text."},
+    {"query": "urGYMs0-UcM YouTube Georgia Nuclear Laboratory duration", "outcome": "OpenCode websearch: Reddit and packgoats links only; no duration."},
+    {"query": "yt-dlp urGYMs0-UcM subtitles", "outcome": "OpenCode websearch: yt-dlp subtitle guides only."},
+    {"query": "https://www.youtube.com/watch?v=urGYMs0-UcM", "outcome": "Shell yt-dlp 2026.07.04: title/duration 11:02, upload 2013-12-11; en-orig VTT 469 cues downloaded; video format 18 download HTTP 403."}
+  ],
+  "sources": [
+    {"id": "src-youtube-67567", "search": 5, "title": "Dawsonville Georgia Nuclear Aircraft Laboratory 1959 full video", "url": "https://www.youtube.com/watch?v=urGYMs0-UcM", "publisher": "Steven Z (YouTube)", "published": "2013-12-11", "family": "youtube-67567", "type": "primary video with en-orig captions"}
+  ],
+  "records": [
+    {
+      "id": "claim-67567-captions-no-numbered-building",
+      "kind": "claim",
+      "title": "67567 captions show no numbered building",
+      "date": "2026-12-31",
+      "detail": "Caption cues name the reactor building (00:01:02) and hot cells (00:06:45-00:07:12) by function only. Numbers at 00:09:36-00:09:53 are grid references (R7, P7, M5, R5, R3), not building numbers. Video file download returned 403, so on-screen labels were not inspected.",
+      "status": "tentative",
+      "rationale": "Caption track grepped directly; frames not inspected.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "en-orig VTT cues 00:01:02, 00:06:45, 00:09:36-00:09:53", "stance": "supports", "note": "Reactor building and hot cells by function; numbers are grid references only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "film-67567-frames-ocr", "question": "Extract frames from urGYMs0-UcM and OCR on-screen labels?", "basis": "claim-67567-captions-no-numbered-building", "query": "urGYMs0-UcM frames OCR building number label", "test": "OCR must give a building number and timestamp; captions alone do not."}
+  ]
+}
