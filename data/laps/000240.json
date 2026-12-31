@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-570-shutdate-mirror",
+  "summary": "No mirror sets 570 shutDate. Reactor Atlas gives Decommissioned and first criticality 1958 only, no shutDate field; RRDB API shutDate null.",
+  "searches": [
+    {"query": "Lockheed Critical Experiment Reactor shutDate mirror US0179", "outcome": "OpenCode websearch: Reactor Atlas Decommissioned only; no shutDate."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" shutDate", "outcome": "OpenCode websearch: Reactor Atlas first criticality 1958 only."},
+    {"query": "US0179 shutDate mirror", "outcome": "OpenCode websearch: RRDB shutDate null only."},
+    {"query": "RRDB 570 shutDate mirror US0179 1971", "outcome": "OpenCode websearch: RRDB shutDate null; no mirror date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-570-mirror-no-shutdate",
+      "kind": "claim",
+      "title": "No mirror sets 570 shutDate",
+      "date": "2026-12-31",
+      "detail": "Reactor Atlas lists Decommissioned and first criticality 1958 only, with no shutDate field. RRDB API shutDate remains null.",
+      "status": "tentative",
+      "rationale": "Negative search result; mirror may add a date later.",
+      "evidence": [
+        {"source": "src-reactoratlas-cer", "locator": "Status / First criticality", "stance": "supports", "note": "Decommissioned, first criticality 1958; no shutDate field."},
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570", "stance": "supports", "note": "shutDate null, DECOMMISSIONED, critDate 1958-06-09."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-shutdate-entel", "question": "Does ENTEL set 570 shutDate?", "basis": "claim-570-mirror-no-shutdate", "query": "ENTEL Lockheed Critical Experiment Reactor shutDate", "test": "ENTEL must set a date; Reactor Atlas alone does not."}
+  ]
+}
