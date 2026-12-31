@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1967-incident-table",
+  "summary": "The AEC 1967 Radiation Incidents section is summary prose, not a facility table. It reports 18 incidents among ~7,000 licensees, with no GNAL, Georgia, Dawsonville or hot-cell entry in the text inspected. No facility/date table naming GNAL was found.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratory\" AEC 1967 incident table", "outcome": "OpenCode websearch: AEC 1967 prose only; 18 incidents, no GNAL."},
+    {"query": "AEC 1967 Radiation Incidents table Georgia Nuclear Laboratory facility date", "outcome": "OpenCode websearch: AEC 1967 prose only; no table."},
+    {"query": "Atomic Energy Commission 1967 Radiation Incidents table GNAL", "outcome": "OpenCode websearch: AEC 1967 prose only; no GNAL."},
+    {"query": "AEC annual report 1967 Radiation Incidents table Georgia", "outcome": "OpenCode websearch: AEC 1967 18 incidents prose; no Georgia entry."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-no-table-gnal",
+      "kind": "claim",
+      "title": "AEC 1967 Radiation Incidents has no GNAL table entry",
+      "date": "1967",
+      "detail": "The AEC 1967 Radiation Incidents section reports 18 incidents among ~7,000 AEC materials licensees in the year ending 30 November 1967, in summary prose only. No facility/date table naming Georgia Nuclear Laboratory, Dawsonville or a hot-cell incident was found.",
+      "status": "tentative",
+      "rationale": "Summary prose inspected; full PDF table grep not done.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Radiation Incidents", "stance": "supports", "note": "18 incidents, 14 involving exposures to 22 persons; no GNAL, Georgia or hot-cell entry."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-pdf-grep-georgia", "question": "Grep the full AEC 1967 PDF for Georgia?", "basis": "claim-aec-1967-no-table-gnal", "query": "AEC 1967 PDF Georgia Dawsonville hot cell", "test": "Full PDF grep must show zero Georgia; prose alone does not."}
+  ]
+}
