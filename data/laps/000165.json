@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-tm-2808-cesium-use",
+  "summary": "No ORNL-TM-2808 naming a Lockheed cesium use was found. Searches returned only ORNL-TM-2807 (11,500 Ci, 1969) and ORNL-TM-2828 in a list; no 2808 title, use or building.",
+  "searches": [
+    {"query": "ORNL-TM-2808 Lockheed cesium-137", "outcome": "OpenCode websearch: ORNL-TM-2828 list only; no 2808."},
+    {"query": "ORNL-TM-2808 Lockheed", "outcome": "OpenCode websearch: unrelated ORNL/TM reports only; no 2808."},
+    {"query": "\"ORNL-TM-2808\" cesium", "outcome": "OpenCode websearch: unrelated cesium papers only; no 2808."},
+    {"query": "ORNL-TM-2808 Lockheed cesium use building", "outcome": "OpenCode websearch: unrelated cesium reports only; no 2808."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2808-cesium-use-not-found",
+      "kind": "claim",
+      "title": "No ORNL-TM-2808 Lockheed cesium use found",
+      "date": "2026-12-31",
+      "detail": "No ORNL-TM-2808 naming a Lockheed cesium-137 use or building was found. The only Lockheed shipment remains ORNL-TM-2807 (Oct-Nov 1969, 11,500 Ci).",
+      "status": "tentative",
+      "rationale": "Negative search result; accession list starts at 2828.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments, Oct-Nov 1969, p. 35", "stance": "supports", "note": "11,500 Ci Cs-137 to Lockheed-Georgia Nuclear Laboratory; no use or building."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2808-osti", "question": "Does OSTI list ORNL-TM-2808?", "basis": "claim-ornl-tm-2808-cesium-use-not-found", "query": "OSTI ORNL-TM-2808 report number", "test": "OSTI must list 2808 title; 2807 alone does not."}
+  ]
+}
