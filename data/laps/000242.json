@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-tm-2808-osti",
+  "summary": "OSTI lists ORNL-TM-2808 (OSTI 4736969) but as HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY-SEPTEMBER, 1969, not a cesium/Lockheed report. ORNL-TM-2807 is the Radioisotope Program report.",
+  "searches": [
+    {"query": "OSTI ORNL-TM-2808 report number", "outcome": "OpenCode websearch: ORNL-TM-2807 only; no 2808 title."},
+    {"query": "site:osti.gov \"ORNL-TM-2808\"", "outcome": "OpenCode websearch: ORNL-2808 medical spectrometry only; no TM-2808."},
+    {"query": "\"ORNL-TM-2808\" OSTI title", "outcome": "OpenCode websearch: ORNL-TM-2807 only."},
+    {"query": "OSTI ORNL-TM-2808 Radioisotope Program", "outcome": "OpenCode websearch: ORNL-TM-2807 only."},
+    {"query": "https://www.osti.gov/api/v1/records?search=ORNL-TM-2808&size=5", "outcome": "Shell Python OSTI API v1: 4736969 ORNL-TM--2808 HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY--SEPTEMBER, 1969."}
+  ],
+  "sources": [
+    {"id": "src-osti-4736969", "search": 5, "title": "OSTI API v1 record 4736969, ORNL-TM-2808", "url": "https://www.osti.gov/api/v1/records?search=ORNL-TM-2808&size=5", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "unknown", "family": "osti-4736969", "type": "primary OSTI API record"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2808-hfir",
+      "kind": "claim",
+      "title": "ORNL-TM-2808 is HFIR quarterly, not cesium",
+      "date": "1969",
+      "detail": "OSTI lists ORNL-TM--2808 (OSTI 4736969) as HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY-SEPTEMBER, 1969. It is not a Lockheed cesium report; ORNL-TM-2807 is the Radioisotope Program report.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API v1 query.",
+      "evidence": [
+        {"source": "src-osti-4736969", "locator": "osti_id 4736969, report_number ORNL-TM--2808", "stance": "supports", "note": "HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY--SEPTEMBER, 1969."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2808-hfir-cesium", "question": "Does HFIR 2808 name Lockheed cesium?", "basis": "claim-ornl-tm-2808-hfir", "query": "ORNL-TM-2808 HIGH FLUX ISOTOPE REACTOR Lockheed cesium", "test": "2808 text must name Lockheed cesium; title alone does not."}
+  ]
+}
