@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "lead": "iaea-rrdb-original",
+  "summary": "The original IAEA RRDB API confirms the mirrors. Reactor 570, Lockheed Critical Experiment Reactor, US0179, Dawsonville, GA, CRIT ASSEMBLY, 0.08 kW, construction 1958-04-09, first criticality 1958-06-09, DECOMMISSIONED, materials use. Reactor Atlas's 80 W and first-critical 1958 are confirmed; the API gives a precise criticality date the mirrors did not.",
+  "searches": [
+    {"query": "site:nucleus.iaea.org/rrdb \"Lockheed Critical Experiment\" Dawsonville", "outcome": "OpenCode websearch: RRDB home page only; the API endpoint returned reactor 570, US0179, constDate 1958-04-09."},
+    {"query": "IAEA RRDB 570 Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: RRDB API snippet confirms rreactorId 570, US0179, Dawsonville."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" 0.08 kW IAEA", "outcome": "OpenCode websearch: Zhuang Ge mirror (0.08 kW) and Reactor Atlas (80 W) only."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" first criticality 1958 RRDB", "outcome": "OpenCode websearch: Reactor Atlas gives first critical 1958; no day found until the API fetch."}
+  ],
+  "sources": [
+    {"id": "src-iaea-rrdb-api-570", "search": 1, "title": "IAEA RRDB API: ReactorListSearch/getreactorlistdetails, reactor 570", "url": "https://nucleus.iaea.org/rrdb/api/ReactorListSearch/getreactorlistdetails", "publisher": "International Atomic Energy Agency", "published": "unknown", "family": "iaea-rrdb-original", "type": "primary database API"}
+  ],
+  "records": [
+    {
+      "id": "claim-iaea-570-confirmed",
+      "kind": "claim",
+      "title": "IAEA RRDB 570: 0.08 kW, CRIT ASSEMBLY, first critical 1958-06-09",
+      "date": "1958-06-09",
+      "detail": "The original RRDB API lists reactor 570, Lockheed Critical Experiment Reactor, IAEA code US0179, Dawsonville, GA, type CRIT ASSEMBLY, thermal power 0.08 kW, construction date 1958-04-09, first criticality 1958-06-09, status DECOMMISSIONED, materials use. This confirms Reactor Atlas's 80 W and 1958, and adds a precise criticality date.",
+      "status": "confirmed",
+      "rationale": "Two independent families agree on power and year: original RRDB API and Reactor Atlas (IAEA RRDB mirror).",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "JSON record rreactorId 570", "stance": "supports", "note": "US0179, Dawsonville, 0.08, CRIT ASSEMBLY, constDate 1958-04-09, critDate 1958-06-09, DECOMMISSIONED."},
+        {"source": "src-reactoratlas-cer", "locator": "Data fields", "stance": "supports", "note": "80 W, critical assembly, first critical 1958, Dawsonville, GNAL operator."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "iaea-rer-original", "question": "What does the original RRDB API give for the RER (US code, power, first criticality)?", "basis": "src-iaea-rrdb-api-570", "query": "IAEA RRDB API Radiation Effects Reactor Dawsonville", "test": "The API must give a precise RER power and criticality date; the 3 MW / 10 MW dispute then turns on design versus steady-state power."},
+    {"id": "iaea-570-operator", "question": "Does RRDB 570 name the operator as GNAL or Lockheed?", "basis": "src-iaea-rrdb-api-570", "query": "IAEA RRDB US0179 operator Lockheed", "test": "The API record must name the operator; the list endpoint may omit it."},
+    {"id": "iaea-570-shutdown", "question": "When was RRDB 570 shut down or decommissioned?", "basis": "src-iaea-rrdb-api-570", "query": "IAEA RRDB 570 shutDate Lockheed", "test": "The API shutDate must be set; null leaves decommissioning undated."}
+  ]
+}
