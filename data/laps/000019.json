@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-30",
+  "lead": "phillips-1976-report",
+  "summary": "Recipients are known only from a 1991 paraphrase: the 1976 state survey team informed EPD program coordinator James Setser and then-division director J. Leonard Ledbetter. No original Phillips report was found in five searches, and no first publication date was given; the first dated publication inspected remains the Atlanta Constitution front page of 14 May 1978.",
+  "searches": [
+    {"query": "\"T. Roland Phillips\" 1976 Dawson Forest survey report", "outcome": "OpenCode websearch: Facing South 1979 only; Phillips headed the 1976 survey, no report found."},
+    {"query": "\"Phillips\" Dawson Forest Setser Ledbetter 1976 report", "outcome": "OpenCode websearch: Facing South 1991 — survey team informed Setser and Ledbetter; no original report."},
+    {"query": "\"T. Roland Phillips\" EPD Georgia 1976", "outcome": "OpenCode websearch: no Phillips biography or EPD record found."},
+    {"query": "\"Phillips report\" Dawson Forest 1976 EPD Setser", "outcome": "OpenCode websearch: Facing South 1979 quotes Phillips on internal-exposure hazard; no report text."},
+    {"query": "Dawson Forest 1976 survey published 1978 Goolrick Phillips", "outcome": "OpenCode websearch: Facing South 1979 — full results unpublished over a year, Goolrick front page 14 May 1978."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-recipients-1991",
+      "kind": "claim",
+      "title": "1976 survey team informed Setser and Ledbetter (1991 paraphrase)",
+      "date": "1976",
+      "detail": "The 1991 account states the state survey team informed EPD program coordinator James Setser and then-division director J. Leonard Ledbetter of hot particles up to 850, 2,278 and 8,760 mrem/year. It does not give a report title, date or publication date.",
+      "status": "tentative",
+      "rationale": "Single 1991 family paraphrasing the report; the original Phillips report was not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "State survey team informed Setser and Ledbetter; figures 850, 2,278 and 8,760 mrem/year."}
+      ],
+      "links": []
+    },
+    {
+      "id": "claim-phillips-first-publication-1978",
+      "kind": "claim",
+      "title": "First publication inspected: Atlanta Constitution, 14 May 1978",
+      "date": "1978-05-14",
+      "detail": "Full results of the 1976 survey went unpublished for more than a year until Bill Brooks took Atlanta Constitution reporter Chester Goolrick to the site; his story ran on the front page on Sunday, May 14, 1978. A Gainesville Times item of 9 March 1977 gave only a low-key 'unsafe levels' explanation.",
+      "status": "confirmed",
+      "rationale": "Two independent families (Facing South 1979 and Unread Signal 2026) agree on the 14 May 1978 front-page publication.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "1976 survey publication paragraph", "stance": "supports", "note": "Full results unpublished for more than a year; Goolrick front page Sunday, May 14, 1978."},
+        {"source": "src-unread-signal-hot-cell", "locator": "What the Georgia Nuclear Laboratory Left Behind", "stance": "supports", "note": "On May 14, 1978 the Atlanta Constitution ran the story on its front page."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-report-title", "question": "What was the title and date of the Phillips 1976 report?", "basis": "claim-phillips-recipients-1991", "query": "\"Phillips\" \"Dawson Forest\" 1976 report title EPD", "test": "The original report must give title and date; a 1991 paraphrase alone does not."},
+    {"id": "phillips-report-archive-2", "question": "Is the Phillips report in the Georgia Archives EPD series?", "basis": "claim-phillips-recipients-1991", "query": "Georgia Archives EPD 1976 Phillips Dawson Forest", "test": "A finding aid must name the series and box; search alone does not prove absence."},
+    {"id": "goolrick-1978-original", "question": "What did Chester Goolrick's 14 May 1978 front-page story actually state?", "basis": "claim-phillips-first-publication-1978", "query": "Chester Goolrick Atlanta Constitution May 14 1978 Dawson Forest", "test": "The original story must give the figures and recipients; Facing South alone does not."}
+  ]
+}
