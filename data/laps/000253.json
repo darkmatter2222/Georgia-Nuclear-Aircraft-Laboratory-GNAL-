@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-50-172-api",
+  "summary": "Anonymous APS POST with size=300 returns all 254 documents for DocketNumber 05000172. The earliest DocumentDate is 1962-06-29; there are no 1960 or 1961 documents. In 1960-1962, q=incident returns only ML20092L114 (Hazards Analysis, 1962-06-29) and q=accident returns only ML20092L114 and ML20092L291 (Hazards Analysis, 1962-12-12). No ML number is titled as a 1960-1962 incident.",
+  "searches": [
+    {"query": "ADAMS API Docket 50-172 incident ML", "outcome": "OpenCode websearch: APS API guide only; keyed adams-api.nrc.gov endpoint, plus anonymous adams-search.nrc.gov/api/search."},
+    {"query": "ADAMS Public Search API endpoint adams-search.nrc.gov", "outcome": "OpenCode websearch: APS guide; POST https://adams-api.nrc.gov/aps/api/search with Ocp-Apim-Subscription-Key, filters field/operator/value."},
+    {"query": "\"DocketNumber\" \"05000172\" ADAMS ML", "outcome": "OpenCode websearch: no 50-172 ML incident; guide example uses DocketNumber starts."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 size 300", "outcome": "Shell Python POST: count 254, 254 results; earliest DocumentDate 1962-06-29; zero documents dated 1960 or 1961."},
+    {"query": "APS DocketNumber 05000172 q incident DocumentDate 1960-01-01 to 1962-12-31", "outcome": "Shell Python POST: count 1, ML20092L114, 1962-06-29, Hazards Analysis."},
+    {"query": "APS DocketNumber 05000172 q accident DocumentDate 1960-01-01 to 1962-12-31 content true", "outcome": "Shell Python POST: count 2, ML20092L114 and ML20092L291, both Hazards Analysis; content:true does not add hits."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-50-172-no-1960-1962-incident-ml",
+      "kind": "claim",
+      "title": "APS Docket 05000172 has no 1960-1962 incident-titled ML",
+      "date": "1962-06-29",
+      "detail": "Anonymous APS POST (size=300) returns 254 documents for DocketNumber 05000172, earliest DocumentDate 1962-06-29, none in 1960 or 1961. q=incident in 1960-1962 returns only ML20092L114 (Hazards Analysis, 1962-06-29); q=accident returns only ML20092L114 and ML20092L291 (Hazards Analysis, 1962-12-12).",
+      "status": "tentative",
+      "rationale": "Direct APS JSON for all 254 documents and date-ranged q searches; title/metadata only, full-text incident wording in Hazards Analyses not yet quoted.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "count / results, size 300", "stance": "supports", "note": "254 documents; earliest DocumentDate 1962-06-29; zero 1960/1961."},
+        {"source": "src-aps-docket-05000172", "locator": "q incident / q accident, DocumentDate 1960-01-01 to 1962-12-31", "stance": "supports", "note": "incident count 1 (ML20092L114); accident count 2 (ML20092L114, ML20092L291); both Hazards Analysis."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-adams-50-172-incident-not-found"}]
+    }
+  ],
+  "next": [
+    {"id": "aps-50-172-1967-accident-q", "question": "Does APS q=accident in 1967 return an ML for Docket 05000172?", "basis": "claim-aps-50-172-no-1960-1962-incident-ml", "query": "APS DocketNumber 05000172 q accident DocumentDate 1967", "test": "API must return an ML dated 1967 with accident in title or content; 1962 Hazards Analyses alone do not."},
+    {"id": "aps-ml20092l114-incident-wording", "question": "Where in ML20092L114 does 'incident' occur?", "basis": "claim-aps-50-172-no-1960-1962-incident-ml", "query": "ML20092L114 incident accident Hazards Analysis content", "test": "Full text must quote incident/accident in context; q count alone does not."},
+    {"id": "aps-docket-05000176-pre1962", "question": "Does paired Docket 05000176 have pre-1962 documents?", "basis": "claim-aps-50-172-no-1960-1962-incident-ml", "query": "APS DocketNumber 05000176 DocumentDate before 1962-06-29", "test": "API must return a DocumentDate before 1962-06-29 for 05000176; 05000172 earliest alone does not."}
+  ]
+}
