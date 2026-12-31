@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "lead": "ajc-5404-full-res",
+  "summary": "The full-resolution AJC negative was retrieved (2649 x 2167, no EXIF), but its landmark could not be identified in this harness: the image-read permission was denied, so no building, person or landmark is asserted. The IIIF manifest confirms only the envelope inscription 'Dawsonville reactor plant life, atomic reactor', Charles Bennett, 23 June 1960, AJCN045-064f. A human viewer still needs to open the IIIF image and record the subject.",
+  "searches": [
+    {"query": "\"AJCN045-064f\" Dawsonville reactor", "outcome": "OpenCode websearch: DLG record only; no caption beyond the envelope inscription."},
+    {"query": "\"Dawsonville reactor plant life\" atomic reactor 1960", "outcome": "OpenCode websearch: DLG record only."},
+    {"query": "\"Charles Bennett\" Dawsonville Georgia Nuclear Aircraft Laboratory photograph", "outcome": "OpenCode websearch: DLG record only; no other Bennett GNAL caption."}
+  ],
+  "sources": [
+    {"id": "src-gsu-ajc-5404-manifest", "search": 1, "title": "IIIF Manifest: Georgia Nuclear Aircraft Laboratory, Dawsonville, June 23, 1960", "url": "https://digitalcollections.library.gsu.edu/iiif/2/ajc:5404/manifest.json", "publisher": "Georgia State University Library Digital Collections", "published": "1960-06-23", "family": "gsu-ajc-5404", "type": "primary IIIF manifest"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5404-landmark-unidentified",
+      "kind": "claim",
+      "title": "AJC 5404 landmark not yet identified",
+      "date": "1960-06-23",
+      "detail": "The IIIF manifest gives a 2649 x 2167 image with no EXIF, dated 1960-06-23, photographer Charles Bennett, citation AJCN045-064f, description only 'Dawsonville reactor plant life, atomic reactor'. The image file was downloaded but could not be viewed in this harness (image-read permission denied), so no landmark is asserted.",
+      "status": "tentative",
+      "rationale": "Single manifest family; visual identification requires a human opening the IIIF image.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-manifest", "locator": "Manifest metadata and canvas resource", "stance": "supports", "note": "2649 x 2167, Bennett, 1960-06-23, AJCN045-064f, envelope inscription only."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-human-view", "question": "What building or person does the AJC 5404 full-resolution image show?", "basis": "claim-ajc-5404-landmark-unidentified", "query": "\"AJCN045-064f\" reactor building", "test": "A human viewer must name the landmark and compare it with the 1959 NARA film; a caption alone is not enough."},
+    {"id": "ajc-5404-exif-strip", "question": "Does the JP2 carry EXIF or a negative number beyond AJCN045-064f?", "basis": "src-gsu-ajc-5404-manifest", "query": "Georgia State University AJC 5404 JP2 EXIF", "test": "The JP2 metadata must state a camera or negative number; the manifest alone gives none."}
+  ]
+}
