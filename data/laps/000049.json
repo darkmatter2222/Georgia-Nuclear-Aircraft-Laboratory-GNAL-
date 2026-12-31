@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-back-canvas",
+  "summary": "The IIIF Back canvas (873pvmcw3w-cor, 5046x3901) carries no caption, date or verso description in the manifest, Emory purl or DLG record. Only the Front/Back labels and image identifiers are given, so what the Back shows and whether it is dated remains unproven without viewing the image pixels.",
+  "searches": [
+    {"query": "\"849t1g1kj4-cor\" back canvas date", "outcome": "OpenCode websearch: unrelated painting-canvas articles only; no Emory Back caption or date."},
+    {"query": "\"849t1g1kj4-cor\" Back canvas", "outcome": "OpenCode websearch: unrelated back-stapled canvas products only."},
+    {"query": "Emory IIIF 849t1g1kj4-cor manifest Back", "outcome": "OpenCode websearch: DLG record (1950/1970, no Verso field) and IIIF guidance only."},
+    {"query": "\"849t1g1kj4\" Verso", "outcome": "OpenCode websearch: unrelated Verso eBooks/software only; no verso inscription found."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-emory-back-canvas-undated",
+      "kind": "claim",
+      "title": "Back canvas of 849t1g1kj4-cor has no caption or date in metadata",
+      "date": "unknown",
+      "detail": "The IIIF manifest gives the Back canvas ID 873pvmcw3w-cor, dimensions 5046x3901 and image hash 3de61341ea44684dfb0b021314e79bed72944df8, but its metadata has no caption, date or description. The Emory purl and DLG record give only Date Created between 1950 and 1970 (1950/1970) and no Verso field, unlike sibling Emory items that carry a Verso inscription.",
+      "status": "tentative",
+      "rationale": "Manifest, purl and DLG agree on absence of a Back caption; all are one Emory family and the image pixels were not inspected.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "Manifest, Back canvas 873pvmcw3w-cor", "stance": "supports", "note": "Label Back, 5046x3901, image hash 3de61341...; no caption or date in metadata."},
+        {"source": "src-dlg-emory-train-yard", "locator": "Record fields", "stance": "supports", "note": "Date of Original 1950/1970; no Description or Verso field."},
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "About This Item", "stance": "supports", "note": "Date Created between 1950 and 1970; no verso inscription."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "emory-back-canvas-view", "question": "What inscription, if any, is visible on the Back canvas image itself?", "basis": "claim-emory-back-canvas-undated", "query": "\"3de61341ea44684dfb0b021314e79bed72944df8\" Emory Back", "test": "A human viewer must transcribe the Back pixels; metadata absence alone does not prove the verso is blank."}
+  ]
+}
