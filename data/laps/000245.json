@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "nara-67567-medialz-guess",
+  "summary": "Guessed medialz URLs for 342-USAF-27180 all return HTTP 200 but 5454 bytes of text/html SPA shell, not MP4 video. The plain, -r1 and -r1-2 forms are indistinguishable; none is a usable digital object.",
+  "searches": [
+    {"query": "342-usaf-27180.mp4 medialz mopix", "outcome": "OpenCode websearch: medialz pattern confirmed for other 342-USAF items (e.g. 342-usaf-49377-r1.mp4); no 27180 hit."},
+    {"query": "\"342-usaf-27180\" medialz", "outcome": "OpenCode websearch: medialz pattern for other items only; no 27180 hit."},
+    {"query": "catalog.archives.gov medialz mopix 342-usaf mp4", "outcome": "OpenCode websearch: other 342-USAF mp4 examples (342-usaf-18486.mp4, 342-usaf-17629-r1-2.mp4); no 27180."},
+    {"query": "site:catalog.archives.gov/medialz 342-usaf", "outcome": "OpenCode websearch: unrelated medialz PDFs; no 27180 mp4."},
+    {"query": "https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180.mp4", "outcome": "Shell Python HEAD/GET: plain, -r1 and -r1-2 all 200, 5454 bytes, text/html SPA shell (doctype html), not MP4."}
+  ],
+  "sources": [
+    {"id": "src-nara-medialz-27180", "search": 5, "title": "NARA medialz guessed URL 342-usaf-27180.mp4", "url": "https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180.mp4", "publisher": "National Archives", "published": "2026-12-31", "family": "nara-67567", "type": "primary HEAD/GET probe"}
+  ],
+  "records": [
+    {
+      "id": "claim-nara-27180-medialz-shell",
+      "kind": "claim",
+      "title": "Guessed medialz 342-usaf-27180 URLs return HTML shell, not video",
+      "date": "2026-12-31",
+      "detail": "HEAD and GET for 342-usaf-27180.mp4, -r1.mp4 and -r1-2.mp4 each return 200, Content-Length 5454, Content-Type text/html, body starting doctype html. No MP4 bytes were returned.",
+      "status": "tentative",
+      "rationale": "Direct HEAD/GET probes; 200 alone does not prove a video exists.",
+      "evidence": [
+        {"source": "src-nara-medialz-27180", "locator": "HEAD/GET status, Content-Length, Content-Type", "stance": "supports", "note": "200, 5454 bytes, text/html SPA shell for all three forms."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "nara-67567-medialz-r1-2-get", "question": "Does a Range GET on -r1 return MP4 magic bytes?", "basis": "claim-nara-27180-medialz-shell", "query": "342-usaf-27180-r1 Range GET MP4 magic", "test": "First bytes must be ftyp box; HTML shell does not count."}
+  ]
+}
