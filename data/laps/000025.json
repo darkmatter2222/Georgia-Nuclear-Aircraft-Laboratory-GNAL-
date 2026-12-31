@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "lead": "incident-1958-1966",
+  "summary": "No unplanned incident dated 1958-1966 was found. The only accidents documented are the 1967 hot-cell accident and an undated cooling-off drum leak; Facing South (1979) says only one other radioactive-material accident is known, with date and details uncertain. Planned irradiation of the surrounding forest in June 1959 and August 1960 was deliberate, not an accident.",
+  "searches": [
+    {"query": "\"Georgia Nuclear Laboratories\" accident 1959 OR 1960 OR 1961 OR 1962 OR 1963 OR 1964 OR 1965", "outcome": "OpenCode websearch: only the 1967 hot-cell accident and undated drum leak; no 1959-1965 accident."},
+    {"query": "\"Georgia Nuclear Laboratories\" incident 1958 1966", "outcome": "OpenCode websearch: Facing South only; no incident dated 1958-1966."},
+    {"query": "\"AFP 67\" accident 1963 OR 1964 OR 1965", "outcome": "OpenCode websearch: no AFP 67 accident; Minnesota AFP-67 aerial survey only."},
+    {"query": "Dawsonville Lockheed radiation accident 1961 1962 1963", "outcome": "OpenCode websearch: no accident; planned 1959 and 1960 forest irradiation only."},
+    {"query": "\"Georgia Nuclear Laboratory\" accident 1960 OR 1961", "outcome": "OpenCode websearch: only 1967 and undated drum events."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-no-incident-1958-1966-found",
+      "kind": "claim",
+      "title": "No unplanned incident dated 1958-1966 found",
+      "date": "2026-12-30",
+      "detail": "In five searches, no unplanned nuclear or radiological incident at GNAL dated 1958-1966 was found. The documented accidents are the 1967 hot-cell accident and an undated cooling-off drum leak; Facing South (1979) states only one other radioactive-material accident is known, date and details uncertain.",
+      "status": "tentative",
+      "rationale": "Negative search result; absence in web sources does not prove no incident occurred.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Only one other accident paragraph", "stance": "supports", "note": "Only one other accident involving radioactive material is known; date and details uncertain."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "incident-1958-1966-aec-list", "question": "Does the AEC Radiation Incidents list for 1959-1966 name GNAL?", "basis": "claim-no-incident-1958-1966-found", "query": "\"Georgia Nuclear\" \"Radiation Incidents\" AEC 1960 OR 1961 OR 1962", "test": "The AEC annual list must name the facility; absence there weakens but does not refute an incident."},
+    {"id": "incident-1959-1960-planned", "question": "Were the June 1959 and August 1960 forest irradiations planned experiments?", "basis": "claim-no-incident-1958-1966-found", "query": "Dawson Forest reactor forest irradiation June 1959 August 1960 planned", "test": "A contemporaneous report must state planned irradiation; a blog recollection alone does not."},
+    {"id": "incident-1958-1966-nrc", "question": "Does NRC Docket 50-172 name a 1958-1966 incident?", "basis": "claim-no-incident-1958-1966-found", "query": "\"Docket 50-172\" accident 1960 OR 1961 OR 1962", "test": "An NRC ML number must name the incident and date."}
+  ]
+}
