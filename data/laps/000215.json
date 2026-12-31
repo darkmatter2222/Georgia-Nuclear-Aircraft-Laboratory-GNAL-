@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "s2m-facebook-comments",
+  "summary": "No Facebook comment naming a serial or lab was found. The Warren Jo post (7 July 2025, GADNR page) shows only Model S2m, 0.350 microSv/h, 7/6/2025, with no comments, serial or lab in the fetched text.",
+  "searches": [
+    {"query": "Warren Jo Dawson Forest Facebook comments S2m serial", "outcome": "OpenCode websearch: Facebook post only; no comments, serial or lab."},
+    {"query": "\"Warren Jo\" Dawson Forest comments S2m serial", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "Warren Jo Dawson Forest Facebook comments calibration lab", "outcome": "OpenCode websearch: Facebook post only; no lab."},
+    {"query": "site:facebook.com Warren Jo Dawson Forest S2m comments", "outcome": "OpenCode websearch: Facebook post only; no comments."},
+    {"query": "https://www.facebook.com/WildlifeResourcesDivisionGADNR/posts/1148411380654392", "outcome": "OpenCode webfetch: post text only; no comments, serial or lab."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-s2m-comments-no-serial-lab",
+      "kind": "claim",
+      "title": "Facebook comments name no serial or lab",
+      "date": "2026-12-31",
+      "detail": "No Facebook comment naming a serial number or calibration lab for Warren Jo's S2m was found. The post gives only Model S2m, 0.350 microSv/h, 7/6/2025.",
+      "status": "tentative",
+      "rationale": "Negative search result; Facebook comments require login to view fully.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Device Better Geiger S2m, peak 0.350 microSv/h, 7/6/2025; no serial or lab."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "s2m-better-geiger-serial", "question": "Does Better Geiger list an S2m serial for Jo?", "basis": "claim-s2m-comments-no-serial-lab", "query": "Better Geiger S2m serial number Dawson Forest", "test": "Manufacturer record must give a serial; post alone does not."}
+  ]
+}
