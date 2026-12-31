@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "tid-8200-cerf-cells-panels",
+  "summary": "Position analysis of TID-8200 22nd Rev. Part V p. 33 (PDF p. 33): CERF row has cells=1 at x470 on its line; no control-panels word at x524 on that line. Panels numbers stop at y238 in the extraction. 15th Rev. p. 26 also lists only a cells sequence, no panels numbers.",
+  "searches": [
+    {"query": "TID-8200 Part V CERF cells control panels number", "outcome": "OpenCode websearch: TID-8200 15th Rev. Part V headers only; no CERF numbers in snippet."},
+    {"query": "\"Critical Facility for RER\" CERF \"No. of cells\"", "outcome": "OpenCode websearch: no CERF row numbers in snippet."},
+    {"query": "TID-8200 CERF Dawsonville cells control panels", "outcome": "OpenCode websearch: TID-8200 22nd Rev. only; no numbers."},
+    {"query": "OSTI 4115425 TID-8200 Part V CERF cells", "outcome": "OpenCode websearch: TID-8200 22nd Rev. Part V pp 29-32; no numbers in snippet."},
+    {"query": "https://www.osti.gov/servlets/purl/4115425", "outcome": "Shell Python: PDF 44 pages; visitor position dump p. 33 gives Lockheed row y160 x470 value 1 (cells), no x524 panels word on that line; panels words end at y238."}
+  ],
+  "sources": [
+    {"id": "src-tid8200-22-p33", "search": 5, "title": "TID-8200 22nd Rev. Part V, Identification of Facilities, PDF p. 33", "url": "https://www.osti.gov/biblio/4115425", "publisher": "U.S. Atomic Energy Commission", "published": "1970-06-30", "family": "tid-8200-22nd", "type": "primary table PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-cells-1-panels-blank",
+      "kind": "claim",
+      "title": "CERF row: 1 cell, no panels number extracted",
+      "date": "1970-06-30",
+      "detail": "In TID-8200 22nd Rev. Part V, the Lockheed Critical Facility for RER, Dawsonville, Ga. row carries the value 1 in the No. of cells column (x470, y160) and no value in the No. of control panels column (x524) on its line. Panels numbers for rows below y238 are absent from the text extraction.",
+      "status": "tentative",
+      "rationale": "Text-position dump of the scanned PDF; panels may be present as an image glyph not captured, so blank is extraction-level only.",
+      "evidence": [
+        {"source": "src-tid8200-22-p33", "locator": "Part V p. 33, Lockheed row y160", "stance": "supports", "note": "x470 value 1; no x524 panels word on the row line."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "cerf-panels-image-glyph", "question": "Is a panels glyph present in the scanned image at CERF row?", "basis": "claim-cerf-cells-1-panels-blank", "query": "TID-8200 Part V CERF panels glyph image scan", "test": "Image inspection must show a digit in panels column; text dump alone does not."}
+  ]
+}
