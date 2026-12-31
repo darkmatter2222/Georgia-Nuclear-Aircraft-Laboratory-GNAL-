@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "gnl-building-number-nrc-r86",
+  "summary": "No building number for the reactor or operations building was found under License R-86. The ACRS 15 July 1964 report cites License R-86 and Docket 50-172 and mentions a reactor building generically, with no number. The R-86 technical specifications and Appendix A Buildings heading were not retrieved; lap 000001 recorded the NRC PDF URL as 404.",
+  "searches": [
+    {"query": "\"License R-86\" Radiation Effects Reactor building number", "outcome": "OpenCode websearch: ACRS 1964 report and Reactor Atlas only; no building number."},
+    {"query": "\"R-86\" Radiation Effects Reactor \"Appendix A\" Buildings", "outcome": "OpenCode websearch: ACRS 1964 report only; no Appendix A text."},
+    {"query": "NRC License R-86 technical specifications Radiation Effects Reactor PDF", "outcome": "OpenCode websearch: ACRS 1964 and other R-number tech specs; no R-86 tech specs PDF."},
+    {"query": "\"Radiation Effects Reactor\" \"Building\" Lockheed Georgia \"R-86\" operations", "outcome": "OpenCode websearch: ACRS 1964 generic reactor building; UCS and local histories name facilities by function only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-building-number-not-found",
+      "kind": "claim",
+      "title": "No R-86 building number for reactor or operations building",
+      "date": "2026-12-31",
+      "detail": "Four searches found no number assigned to the reactor building or operations building under License R-86 (Docket 50-172). The ACRS 1964 report mentions a reactor building only generically, and the technical specifications Appendix A was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; the R-86 technical specifications themselves were not inspected.",
+      "evidence": [
+        {"source": "src-nrc-acrs-1125", "locator": "ACRS 15 July 1964 letter", "stance": "supports", "note": "Cites License R-86, Docket 50-172; reactor building named generically, no number."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "r86-tech-specs-fetch", "question": "Fetch the R-86 technical specifications PDF via NRC ADAMS and read Appendix A Buildings?", "basis": "claim-r86-building-number-not-found", "query": "ADAMS R-86 technical specifications Appendix A Buildings Radiation Effects Reactor", "test": "Appendix A must assign a building number; ACRS letters alone do not."}
+  ]
+}
