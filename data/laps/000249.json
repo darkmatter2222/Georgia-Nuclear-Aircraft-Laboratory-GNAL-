@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-ml1967-api",
+  "summary": "Anonymous APS POST DocketNumber 05000172 returns 254 documents; none has accession ML1967 and none has DocumentDate in 1967. The AccessionNumber startsWith ML1967 filter alone matches 5,465,388 records and is unreliable.",
+  "searches": [
+    {"query": "ADAMS API ML1967 Docket 50-172", "outcome": "OpenCode websearch: APS API guide only; key required for adams-api.nrc.gov."},
+    {"query": "ADAMS API ML1967 Docket 50-172 Radiation Effects", "outcome": "OpenCode websearch: APS API guide only."},
+    {"query": "NRC ADAMS API search ML1967 endpoint", "outcome": "OpenCode websearch: anonymous POST adams-search.nrc.gov/api/search documented."},
+    {"query": "adams.nrc.gov api search ML number", "outcome": "OpenCode websearch: APS guide and bulk access note."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172", "outcome": "Shell Python POST: 254 documents; 0 accession ML1967; DocumentDate 1967 filter returns 0."}
+  ],
+  "sources": [
+    {"id": "src-aps-docket-05000172", "search": 5, "title": "ADAMS Public Search POST, DocketNumber 05000172", "url": "https://adams-search.nrc.gov/api/search", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2026-12-31", "family": "adams-aps", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-aps-docket-no-ml1967",
+      "kind": "claim",
+      "title": "APS Docket 05000172 has no ML1967 and no 1967 date",
+      "date": "2026-12-31",
+      "detail": "Anonymous APS POST for DocketNumber 05000172 returns 254 documents. Zero accessions start ML1967 and zero have DocumentDate in calendar 1967.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; startsWith accession filter alone is unreliable (5,465,388 hits).",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "count / results", "stance": "supports", "note": "254 docket documents; 0 ML1967; 0 DocumentDate in 1967."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "aps-docket-05000172-1967-content", "question": "Does any 05000172 document mention 1967 hot cell?", "basis": "claim-aps-docket-no-ml1967", "query": "APS Docket 05000172 content hot cell 1967", "test": "Full-text q must return a 1967 hot-cell hit; metadata zero alone does not."}
+  ]
+}
