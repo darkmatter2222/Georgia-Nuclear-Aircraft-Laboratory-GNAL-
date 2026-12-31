@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-hot-cell-osti-request",
+  "summary": "No OSTI request for 4219253 was submitted and no hot cell building or number was found. The OSTI abstract for LAC-147 names buildings by function only, with hot cell 0; full text was not retrieved. Per the trust boundary, no form was submitted.",
+  "searches": [
+    {"query": "OSTI request 4219253 hot cell building number", "outcome": "OpenCode websearch: unrelated hot-cell reports only; no LAC-147 hot cell."},
+    {"query": "\"4219253\" \"hot cell\" LAC-147", "outcome": "OpenCode websearch: unrelated hot-cell reports only; no LAC-147 hot cell."},
+    {"query": "OSTI 4219253 hot cell building number paper", "outcome": "OpenCode websearch: OSTI abstract only; hot cell 0."},
+    {"query": "site:osti.gov/biblio/4219253 hot cell", "outcome": "OpenCode websearch: provider error."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-hot-cell-request-not-submitted",
+      "kind": "claim",
+      "title": "No OSTI hot-cell request submitted for 4219253",
+      "date": "2026-12-31",
+      "detail": "No OSTI paper/microfiche request for OSTI 4219253 (LAC-147) was submitted and no hot cell building or number was found. The abstract names buildings by function only, with hot cell 0.",
+      "status": "tentative",
+      "rationale": "Negative result; request requires submitting a form, excluded by the trust boundary.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract and Details", "stance": "supports", "note": "Buildings named by function; no hot cell, no numbers; no digital full text."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "lac147-hot-cell-ntrl", "question": "Does NTRL list a LAC-147 hot cell figure?", "basis": "claim-lac147-hot-cell-request-not-submitted", "query": "NTRL LAC-147 hot cell building number", "test": "NTRL record must name hot cell and number; abstract alone does not."}
+  ]
+}
