@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "nara-67567-api-json",
+  "summary": "NARA proxy v3 JSON for 67567 gives reelTapeDiscNumber 1 and Local ID 342-USAF-27180, RG 342, 16 mm, College Park Motion Pictures. The /api/v2 path needs an x-api-key and returns HTML; the keyless /proxy/v3/records/search endpoint returned JSON.",
+  "searches": [
+    {"query": "catalog.archives.gov API records 67567 JSON", "outcome": "OpenCode websearch: API docs only; /api/v2 needs x-api-key."},
+    {"query": "catalog.archives.gov API 67567 reel Local ID JSON", "outcome": "OpenCode websearch: API docs only; no 67567 JSON."},
+    {"query": "\"67567\" catalog.archives.gov api v2 records JSON", "outcome": "OpenCode websearch: API docs only; no 67567 JSON."},
+    {"query": "NARA API 67567 Georgia Nuclear Laboratory reel", "outcome": "OpenCode websearch: API docs only; no 67567 JSON."},
+    {"query": "catalog.archives.gov/proxy/v3/records/search?naId_is=67567", "outcome": "OpenCode webfetch: JSON, reelTapeDiscNumber 1, localIdentifier 342-USAF-27180."}
+  ],
+  "sources": [
+    {"id": "src-nara-proxy-67567", "search": 5, "title": "NARA Catalog proxy v3 record 67567", "url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=67567", "publisher": "National Archives", "published": "2026-12-31", "family": "nara-67567", "type": "primary catalog API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-nara-67567-reel-local-id",
+      "kind": "claim",
+      "title": "NARA 67567 reel 1, Local ID 342-USAF-27180",
+      "date": "1959-01-01",
+      "detail": "The keyless NARA proxy v3 JSON for NAID 67567 gives reelTapeDiscNumber 1, localIdentifier 342-USAF-27180, RG 342 series 64437, 16 mm film reel, National Archives at College Park - Motion Pictures, production date 1959-01-01.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-nara-proxy-67567", "locator": "record.physicalOccurrences / localIdentifier", "stance": "supports", "note": "reelTapeDiscNumber 1, localIdentifier 342-USAF-27180, 16 mm, RG 342."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "nara-67567-digital-objects", "question": "Does the proxy JSON list digital objects for 67567?", "basis": "claim-nara-67567-reel-local-id", "query": "catalog.archives.gov proxy v3 67567 digital objects", "test": "JSON must list a digital object URL; description alone does not."}
+  ]
+}
