@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "lead": "emory-lullwater-accession",
+  "summary": "The Emory purl gives identifiers but no exact date: dams:22907, Call Number EUA 179, Box 10 Folder 13, Stuart A. Rose Library, date created between 1950 and 1970. The IIIF manifest confirms identifier 849t1g1kj4-cor with Front and Back canvases. No narrower date was found in three searches.",
+  "searches": [
+    {"query": "\"Lullwater Radiation Center\" Emory accession GNAL photograph", "outcome": "OpenCode websearch: DLG record, date 1950/1970, no accession in DLG metadata."},
+    {"query": "\"849t1g1kj4\" Emory", "outcome": "OpenCode websearch: no useful result; purl ID is the Emory digital identifier."},
+    {"query": "\"EUA 179\" Emory \"Lullwater Radiation Center\"", "outcome": "OpenCode websearch: DLG record only; EUA 179 is the Emory call number from the purl page."}
+  ],
+  "sources": [
+    {"id": "src-emory-purl-849t1g1kj4", "search": 1, "title": "Lullwater Radiation Center — Arial view of train yard (Emory Digital Collections)", "url": "https://digital.library.emory.edu/purl/849t1g1kj4-cor", "publisher": "Emory University Libraries", "published": "unknown", "family": "emory-digital-collections", "type": "primary archival record"},
+    {"id": "src-emory-iiif-849t1g1kj4", "search": 1, "title": "IIIF Manifest: Lullwater Radiation Center train yard", "url": "https://curate.library.emory.edu/iiif/849t1g1kj4-cor/manifest", "publisher": "Emory University Libraries", "published": "unknown", "family": "emory-digital-collections", "type": "primary IIIF manifest"}
+  ],
+  "records": [
+    {
+      "id": "claim-emory-accession-found",
+      "kind": "claim",
+      "title": "Emory identifiers: dams:22907, EUA 179, Box 10 Folder 13",
+      "date": "unknown",
+      "detail": "The Emory purl record gives Other Identifiers dams:22907, Call Number EUA 179, Sublocation Box 10 Folder 13, Stuart A. Rose Manuscript, Archives, and Rare Book Library, and Date Created between 1950 and 1970. The IIIF manifest identifier is 849t1g1kj4-cor.",
+      "status": "tentative",
+      "rationale": "Single Emory family (purl and manifest agree on the identifier); no exact date was given.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "dams:22907, EUA 179, Box 10 Folder 13, date between 1950 and 1970."},
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "Manifest metadata", "stance": "supports", "note": "Identifier 849t1g1kj4-cor, Stuart A. Rose Library, Front and Back canvases."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "emory-back-canvas", "question": "What does the Back canvas of 849t1g1kj4-cor show, and is it dated?", "basis": "src-emory-iiif-849t1g1kj4", "query": "\"849t1g1kj4-cor\" back canvas date", "test": "The Back canvas image must carry a caption or date; the manifest alone gives none."},
+    {"id": "emory-eua179-folder13", "question": "What other GNAL photographs share EUA 179, Box 10 Folder 13?", "basis": "src-emory-purl-849t1g1kj4", "query": "\"EUA 179\" \"Box 10\" Emory Georgia Nuclear", "test": "The folder listing must name companion items; the single purl alone does not."},
+    {"id": "emory-dams-22907", "question": "What does dams:22907 record in the DAMS system beyond the purl?", "basis": "src-emory-purl-849t1g1kj4", "query": "\"dams:22907\" Emory", "test": "A DAMS record must give a date or photographer; the purl alone does not."}
+  ]
+}
