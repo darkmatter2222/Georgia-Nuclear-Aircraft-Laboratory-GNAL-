@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "vault-search-roland-phillips",
+  "summary": "Vault CONTENTdm API search for Roland Phillips returned totalResults 0, items []. T. Roland Phillips also 0. No Roland Phillips record was shown.",
+  "searches": [
+    {"query": "vault.georgiaarchives.org search Roland Phillips", "outcome": "OpenCode websearch: Vault portal only; no Roland Phillips record."},
+    {"query": "\"Roland Phillips\" vault.georgiaarchives.org", "outcome": "OpenCode websearch: Vault portal only; no record."},
+    {"query": "site:vault.georgiaarchives.org Roland Phillips", "outcome": "OpenCode websearch: Vault portal only; no record."},
+    {"query": "Georgia Virtual Vault \"Roland Phillips\" Dawson", "outcome": "OpenCode websearch: Vault portal only; no record."},
+    {"query": "https://vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Roland+Phillips", "outcome": "Shell Python: totalResults 0, items []; T. Roland Phillips also 0."}
+  ],
+  "sources": [
+    {"id": "src-vault-api-roland-phillips", "search": 5, "title": "Virtual Vault CONTENTdm API search: Roland Phillips", "url": "https://vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Roland+Phillips", "publisher": "Georgia Archives", "published": "2026-12-31", "family": "georgia-virtual-vault", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-vault-roland-phillips-zero",
+      "kind": "claim",
+      "title": "Vault search Roland Phillips returns 0",
+      "date": "2026-12-31",
+      "detail": "CONTENTdm API search for Roland Phillips and T. Roland Phillips across all collections returned totalResults 0, items [].",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-vault-api-roland-phillips", "locator": "totalResults / items", "stance": "supports", "note": "totalResults 0, items [] for Roland Phillips."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "vault-search-phillips-roland", "question": "Search Vault for Phillips, Roland?", "basis": "claim-vault-roland-phillips-zero", "query": "vault.georgiaarchives.org search Phillips Roland", "test": "API must return a Phillips, Roland record; Roland Phillips 0 alone does not."}
+  ]
+}
