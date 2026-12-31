@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "goolrick-proquest-1978-issue",
+  "summary": "No ProQuest 14 May 1978 front page showing Goolrick's story was retrieved. ProQuest Historical Atlanta Constitution covers 1868-1984, but the advanced search URL redirects to institutional SAML login (HTTP 400); no issue was shown.",
+  "searches": [
+    {"query": "ProQuest Atlanta Constitution May 14 1978 front page Goolrick", "outcome": "OpenCode websearch: ProQuest coverage 1868-1984 only; no issue."},
+    {"query": "ProQuest \"Atlanta Constitution\" \"May 14, 1978\" Goolrick", "outcome": "OpenCode websearch: ProQuest coverage only; no issue."},
+    {"query": "site:proquest.com Atlanta Constitution May 14 1978 Goolrick", "outcome": "OpenCode websearch: ProQuest coverage only."},
+    {"query": "Chester Goolrick Atlanta Constitution May 14 1978 front page", "outcome": "OpenCode websearch: Goolrick obituary only; no issue."},
+    {"query": "https://www.proquest.com/hnpatlantaconstitution2/advanced?accountid=15053", "outcome": "OpenCode webfetch: HTTP 400, SAML login redirect; no issue."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-proquest-1978-issue-not-retrieved",
+      "kind": "claim",
+      "title": "ProQuest 14 May 1978 issue not retrieved",
+      "date": "2026-12-31",
+      "detail": "No ProQuest issue for 14 May 1978 showing Goolrick's front page was retrieved. ProQuest covers 1868-1984, but access requires institutional login.",
+      "status": "tentative",
+      "rationale": "Negative result; ProQuest account not available.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Goolrick front page paragraph", "stance": "supports", "note": "Goolrick story received banner front page display Sunday, May 14, 1978; no scanned issue shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "goolrick-newspaperscom-1978", "question": "Does Newspapers.com show 14 May 1978 front page?", "basis": "claim-proquest-1978-issue-not-retrieved", "query": "Newspapers.com Atlanta Constitution May 14 1978 Goolrick", "test": "Newspapers.com issue must show Goolrick front page; ProQuest login alone does not."}
+  ]
+}
