@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "epd-2003-2005-dlg",
+  "summary": "No DLG 2003-2005 Environmental Radiation Surveillance Report exists. DLG API search for the title returns only 1997-mid 1999 and 2000-2002 radiation surveillance reports; 2003-2005 hits are ambient air reports only. No Dawson Forest section for 2003-2005 was shown.",
+  "searches": [
+    {"query": "DLG Environmental Radiation Surveillance Report 2003 2005 Georgia", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-1999 only."},
+    {"query": "site:dlg.usg.edu \"Environmental Radiation Surveillance\" 2003 2005", "outcome": "OpenCode websearch: DLG 2000-2002 only; 2003-2005 hits are ambient air."},
+    {"query": "\"Environmental radiation surveillance report\" 2003 2005 Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "DLG Environmental Radiation Surveillance Report 2003-2005 Dawson Forest section", "outcome": "OpenCode websearch: DLG 2000-2002 Section I only."},
+    {"query": "https://dlg.usg.edu/records.json?q=Environmental+radiation+surveillance+report", "outcome": "Shell Python DLG API: only 1997-mid 1999 and 2000-2002 radiation surveillance reports."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-no-2003-2005-radiation",
+      "kind": "claim",
+      "title": "No DLG 2003-2005 radiation surveillance report",
+      "date": "2026-12-31",
+      "detail": "DLG API returns only 1997-mid 1999 and 2000-2002 Environmental Radiation Surveillance Reports; no 2003-2005 report or Dawson Forest section was found.",
+      "status": "tentative",
+      "rationale": "Direct DLG API title search; DLG may hold a report under another title.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Section I Dawson Forest Wildlife Management Area (2000-2002)", "stance": "supports", "note": "Latest DLG radiation surveillance report: 2000-2002, published March 2004."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dlg-radiation-2006-2008", "question": "Does DLG hold a 2006-2008 radiation surveillance report?", "basis": "claim-dlg-no-2003-2005-radiation", "query": "DLG Environmental Radiation Surveillance Report 2006 2008 Georgia", "test": "DLG record must give 2006-2008 coverage; 2000-2002 alone does not."}
+  ]
+}
