@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "air-force-plant-67-classification",
+  "summary": "No Air Force order designating Air Force Plant 67 classified was found. Sources give only an 9 April 1956 announcement (Lockheed/Air Force made it official, Gov. Marvin Griffin on hand) and that documents remain classified, with no designation date, level or authorising officer.",
+  "searches": [
+    {"query": "\"Air Force Plant No. 67\" classified designation 1956", "outcome": "OpenCode websearch: Explore Helen 9 April 1956 announcement only; no classified designation."},
+    {"query": "Air Force Plant 67 classified 1956 order", "outcome": "OpenCode websearch: Air Force plant lists only; no order."},
+    {"query": "AFP No. 67 classified designation Air Force", "outcome": "OpenCode websearch: Wikipedia only; documents remain classified, no designation."},
+    {"query": "Air Force Plant 67 secret designation Lockheed 1956", "outcome": "OpenCode websearch: Explore Helen only; no classified designation."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-afp67-classified-designation-not-found",
+      "kind": "claim",
+      "title": "No classified designation for AFP 67 found",
+      "date": "2026-12-31",
+      "detail": "No Air Force order naming a classified designation, date, level or authorising officer for Air Force Plant 67 was found. The only date shown is 9 April 1956, when Lockheed and the Air Force made the project official at Gainesville; documents remain classified, but no designation was shown.",
+      "status": "tentative",
+      "rationale": "Negative search result; Air Force order itself not found.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Monster paragraph", "stance": "supports", "note": "Documents explaining what went on at the site remain classified; no designation date or level."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "afp67-order-1956", "question": "Does an Air Force facilities order designate AFP 67?", "basis": "claim-afp67-classified-designation-not-found", "query": "Air Force facilities order AFP 67 1956 classified", "test": "An order must name designation, date and level; announcement alone does not."}
+  ]
+}
