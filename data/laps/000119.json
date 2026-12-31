@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "dams-22907-api",
+  "summary": "No Emory DAMS API record for 22907 was found. Four searches returned only DAMS ingest and manual pages, an unrelated dam API, and a general Emory DAM page; none gave a date or photographer for dams:22907 beyond the purl.",
+  "searches": [
+    {"query": "Emory DAMS API 22907 metadata", "outcome": "OpenCode websearch: Emory DAMS ingest page only; no 22907 record."},
+    {"query": "Emory DAMS API dams:22907", "outcome": "OpenCode websearch: DAMS manual and unrelated National Inventory of Dams API only."},
+    {"query": "DAMS API 22907 Emory photographer date", "outcome": "OpenCode websearch: Early Emory College Photographs and DAMS manual only; no 22907 metadata."},
+    {"query": "Emory Digital Asset Manager API 22907", "outcome": "OpenCode websearch: general Emory DAM communications page only; no 22907 record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dams-22907-api-not-found",
+      "kind": "claim",
+      "title": "Emory DAMS API gives no 22907 metadata",
+      "date": "2026-12-31",
+      "detail": "No Emory DAMS API record for dams:22907 giving a date or photographer was found. The purl still gives only dams:22907, EUA 179, Box 10 Folder 13, and Date Created between 1950 and 1970.",
+      "status": "tentative",
+      "rationale": "Negative search result; no DAMS API endpoint was queried directly.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "dams:22907, EUA 179, Box 10 Folder 13, 1950-1970; no photographer."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "dams-22907-api-endpoint", "question": "Query the DAMS API endpoint directly for 22907?", "basis": "claim-dams-22907-api-not-found", "query": "Emory DAMS API endpoint dams:22907 JSON", "test": "Direct API JSON must give a date or photographer; search snippets do not."}
+  ]
+}
