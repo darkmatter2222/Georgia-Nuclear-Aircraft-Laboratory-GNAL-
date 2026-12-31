@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "goolrick-ach-1978",
+  "summary": "No scanned 14 May 1978 issue showing Goolrick's story was found. The Atlanta Constitution Historical Archive (ProQuest, 1868-1984) exists, but no issue front page was retrieved; the story remains only via Facing South 1979.",
+  "searches": [
+    {"query": "Atlanta Constitution Historical Archive May 14 1978 front page", "outcome": "OpenCode websearch: archive coverage 1868-1984 only; no 14 May 1978 issue."},
+    {"query": "Atlanta Constitution Historical Archive May 14 1978", "outcome": "OpenCode websearch: ProQuest coverage 1868-1984 only; no issue."},
+    {"query": "Atlanta Constitution Historical Archive 1978 Dawson Forest Goolrick", "outcome": "OpenCode websearch: Facing South only; no scanned issue."},
+    {"query": "site:ajc.com Historical Archive May 14 1978 Dawson Forest", "outcome": "OpenCode websearch: no 1978 issue; unrelated AJC pages only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-goolrick-ach-1978-not-found",
+      "kind": "claim",
+      "title": "No 14 May 1978 scanned issue found",
+      "date": "2026-12-31",
+      "detail": "No scanned 14 May 1978 Atlanta Constitution issue showing Chester Goolrick's Dawson Forest story was found. The Historical Archive covers 1868-1984 via ProQuest, but the issue itself was not retrieved.",
+      "status": "tentative",
+      "rationale": "Negative search result; ProQuest archive not queried by date.",
+      "evidence": [
+        {"source": "src-facing-south-leavings", "locator": "Goolrick front page paragraph", "stance": "supports", "note": "Goolrick story received banner front page display Sunday, May 14, 1978; no scanned issue shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "goolrick-proquest-1978-issue", "question": "Query ProQuest for 14 May 1978 front page?", "basis": "claim-goolrick-ach-1978-not-found", "query": "ProQuest Atlanta Constitution May 14 1978 front page Goolrick", "test": "ProQuest issue must show Goolrick front page; coverage alone does not."}
+  ]
+}
