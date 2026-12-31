@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "section-i-cs137-values",
+  "summary": "Section I water Cs-137 is clear: Table I-4 (2000-2002) gives Cs-137 <5 pCi/L in every Etowah River sample shown. Soil Table I-2 Cs-137 values are not reliably recoverable from DLG OCR: the column order is scrambled and numbers (e.g. 0.69, 0.85, 0.72, 0.77) cannot be assigned to Cs-137 versus Co-60/Eu-152 with confidence. Printed PDF inspection is needed.",
+  "searches": [
+    {"query": "\"Table I-2\" Dawson Forest Cs-137 Co-60 Eu-152", "outcome": "OpenCode websearch: DLG 2000-2002 report only; Table I-2 OCR columns scrambled."},
+    {"query": "Dawson Forest Table I-2 Cs-137 pCi/Kg", "outcome": "OpenCode websearch: DLG report only; no clean Cs-137 soil values."},
+    {"query": "Environmental radiation surveillance 2000-2002 Dawson Forest Cs-137 pCi/L", "outcome": "OpenCode websearch: DLG Table I-4 Cs-137 <5 pCi/L in water samples."},
+    {"query": "Table I-4 Dawson WMA Surface Water Cs-137 <5 pCi/L", "outcome": "OpenCode websearch: DLG full text Table I-4, Cs-137 <5 pCi/L for Sta 300 samples 1999-2002."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-cs137-values",
+      "kind": "claim",
+      "title": "Section I Cs-137: water <5 pCi/L; soil values OCR-unreliable",
+      "date": "2002",
+      "detail": "Table I-4 gives Cs-137 <5 pCi/L for Etowah River upstream samples (Sta 300, 1999-2002). Table I-2 soil Cs-137 column values cannot be assigned reliably from DLG OCR because the Co-60/Cs-137/Eu-152/K-40/Ra columns are misordered; the printed PDF must be inspected.",
+      "status": "tentative",
+      "rationale": "Water value direct from OCR; soil assignment ambiguous in OCR, so tentative.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002", "locator": "Table I-4, Dawson WMA Surface Water Sample Results (pCi/L)", "stance": "supports", "note": "Cs-137 <5 pCi/L in Sta 300 samples 391-417, 1999-2002."},
+        {"source": "src-dlg-2000-2002", "locator": "Table I-2, Soil Sample Results (pCi/Kg)", "stance": "supports", "note": "OCR column order scrambled; Cs-137 values not reliably assignable."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "section-i-table-i2-pdf", "question": "Read printed Table I-2 PDF and assign Cs-137 soil values?", "basis": "claim-section-i-cs137-values", "query": "DLG 2000-2002 Table I-2 PDF Dawson Forest Cs-137", "test": "Printed table must assign each number to a column; OCR alone does not."}
+  ]
+}
