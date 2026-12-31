@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "vault-search-phillips-term",
+  "summary": "Vault CONTENTdm search for 'Phillips 1976' returned totalResults 0 across all collections. No Phillips 1976 record was shown.",
+  "searches": [
+    {"query": "vault.georgiaarchives.org search Phillips 1976", "outcome": "OpenCode websearch: Vault portal only; no Phillips record."},
+    {"query": "vault.georgiaarchives.org search Phillips", "outcome": "OpenCode websearch: Vault portal only; no Phillips record."},
+    {"query": "\"vault.georgiaarchives.org\" Phillips 1976 Dawson", "outcome": "OpenCode websearch: Vault portal only; no record."},
+    {"query": "Georgia Virtual Vault search Phillips 1976 Dawson Forest", "outcome": "OpenCode websearch: Vault portal only; no record."},
+    {"query": "vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Phillips%201976", "outcome": "OpenCode webfetch: totalResults 0, items [] across all collections."}
+  ],
+  "sources": [
+    {"id": "src-vault-api-phillips-1976", "search": 5, "title": "Virtual Vault CONTENTdm API search: Phillips 1976", "url": "https://vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Phillips%201976", "publisher": "Georgia Archives", "published": "2026-12-31", "family": "georgia-virtual-vault", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-vault-phillips-1976-zero",
+      "kind": "claim",
+      "title": "Vault search Phillips 1976 returns 0 results",
+      "date": "2026-12-31",
+      "detail": "CONTENTdm API search for 'Phillips 1976' across all collections returned totalResults 0, items []. No Phillips 1976 record was shown.",
+      "status": "tentative",
+      "rationale": "Direct API JSON fetched 2026-12-31.",
+      "evidence": [
+        {"source": "src-vault-api-phillips-1976", "locator": "totalResults / items", "stance": "supports", "note": "totalResults 0, items [] for 'Phillips 1976'."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "vault-search-roland-phillips", "question": "Search Vault for Roland Phillips?", "basis": "claim-vault-phillips-1976-zero", "query": "vault.georgiaarchives.org search Roland Phillips", "test": "API must return a Roland Phillips record; zero for Phillips 1976 alone does not."}
+  ]
+}
