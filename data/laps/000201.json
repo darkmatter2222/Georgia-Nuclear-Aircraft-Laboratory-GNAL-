@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-occupancy-original",
+  "summary": "No Phillips report methods page was retrieved. Searches returned only ecology occupancy papers and a DLG 1997-1999 surveillance report; no Phillips methods page, occupancy hours or integration assumption was shown.",
+  "searches": [
+    {"query": "Phillips 1976 Dawson Forest report methods occupancy hours", "outcome": "OpenCode websearch: ecology occupancy papers only; no Phillips methods."},
+    {"query": "\"T. Roland Phillips\" Dawson Forest methods occupancy", "outcome": "OpenCode websearch: ecology occupancy papers only; no Phillips."},
+    {"query": "Phillips 1976 Dawson Forest methods page mrem", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips methods."},
+    {"query": "\"Phillips\" Dawson Forest 1976 \"occupancy\" hours survey", "outcome": "OpenCode websearch: ecology occupancy papers only; no Phillips."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-phillips-methods-not-found",
+      "kind": "claim",
+      "title": "Phillips methods page not retrieved",
+      "date": "2026-12-31",
+      "detail": "No Phillips report methods page stating occupancy hours or an integration assumption was found. The 850, 2,278 and 8,760 mrem/year figures appear only via Facing South 1991 paraphrase.",
+      "status": "tentative",
+      "rationale": "Negative search result; original Phillips report not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report", "stance": "supports", "note": "Annual figures 850, 2,278 and 8,760 mrem/year; no occupancy assumption stated."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "phillips-methods-dlg", "question": "Does DLG hold a Phillips 1976 methods scan?", "basis": "claim-phillips-methods-not-found", "query": "DLG Phillips 1976 Dawson Forest methods scan", "test": "DLG record must show methods text; web search alone does not."}
+  ]
+}
