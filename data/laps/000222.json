@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "gfc-base-map-restricted",
+  "summary": "No GFC base map showing a restricted-area polygon was retrieved. The GFC Dawson Forest Basic Features Map page returns an image (HTTP 403 via curl), and searches show only tract/trail maps; no restricted-area polygon, GNAL label or 3-acre boundary was shown.",
+  "searches": [
+    {"query": "GFC Dawson Forest base map restricted area GNAL", "outcome": "OpenCode websearch: GFC base map link only; no polygon."},
+    {"query": "Georgia Forestry Commission Dawson Forest base map restricted GNAL", "outcome": "OpenCode websearch: GFC State Managed Forests only; no polygon."},
+    {"query": "GFC Dawson Forest base map restricted area 3 acres", "outcome": "OpenCode websearch: provider error."},
+    {"query": "site:gatrees.org Dawson Forest base map restricted", "outcome": "OpenCode websearch: GFC base map link only; no restricted polygon."},
+    {"query": "https://gatrees.org/resources/dawson-forest-basic-features-map/", "outcome": "OpenCode webfetch: image content type; shell curl HTTP 403 Cloudflare; no polygon text."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-gfc-base-map-no-restricted-polygon",
+      "kind": "claim",
+      "title": "GFC base map shows no restricted polygon",
+      "date": "2026-12-31",
+      "detail": "No GFC base map showing a restricted-area polygon, GNAL label or 3-acre boundary was retrieved. The base map page is image-only (403 via curl).",
+      "status": "tentative",
+      "rationale": "Negative result; map image pixels not inspected.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Peak 0.350 microSv/h; no signage or fencing observed; no boundary shown."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "gfc-base-map-ocr", "question": "OCR the GFC base map image for restricted?", "basis": "claim-gfc-base-map-no-restricted-polygon", "query": "Dawson Forest Basic Features Map OCR restricted GNAL", "test": "OCR must name restricted/GNAL; link alone does not."}
+  ]
+}
