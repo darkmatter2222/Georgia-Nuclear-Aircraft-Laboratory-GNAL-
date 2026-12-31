@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "mark-ham-gainesville-times",
+  "summary": "The original Gainesville Times 1991 article was not retrieved. Facing South reprint (Dec 1991, Southern Exposure Vol. 19 No. 4) quotes Mark Ham only indirectly: fans reversed, drawing particles into the lab. No Times date, page or direct quote was shown.",
+  "searches": [
+    {"query": "Gainesville Times 1991 Mark Ham Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: Facing South reprint only; Mark Ham indirect quote."},
+    {"query": "\"Mark Ham\" Gainesville Times 1991 Georgia Nuclear", "outcome": "OpenCode websearch: Facing South only; no Times original."},
+    {"query": "Mark Ham health physicist Georgia Nuclear Laboratory 1991", "outcome": "OpenCode websearch: Facing South only; no interview."},
+    {"query": "\"Mark Ham\" Dawson Forest 1991 Times", "outcome": "OpenCode websearch: Facing South only; no Times original."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mark-ham-times-not-retrieved",
+      "kind": "claim",
+      "title": "Gainesville Times 1991 Mark Ham interview not retrieved",
+      "date": "2026-12-31",
+      "detail": "No original Gainesville Times 1991 article quoting Mark Ham was found. Facing South (Dec 1991, Southern Exposure Vol. 19 No. 4) attributes the fans-reversed account to former lab health physicist Mark Ham, with no Times date, page or direct quotation.",
+      "status": "tentative",
+      "rationale": "Negative search result; Times archive not inspected.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "1967 accident paragraph", "stance": "supports", "note": "Mark Ham, former lab health physicist, fans reversed; no Times date or direct quote."}
+      ],
+      "links": []
+    }
+  ],
+  "next": [
+    {"id": "gainesville-times-1991-archive", "question": "Does Georgia Historic Newspapers hold the 1991 Times issue?", "basis": "claim-mark-ham-times-not-retrieved", "query": "Georgia Historic Newspapers Gainesville Times 1991 Mark Ham", "test": "Times issue must quote Ham; Facing South alone does not."}
+  ]
+}
