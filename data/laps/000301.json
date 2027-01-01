@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "nara-67567-medialz-r1-2-get",
+  "summary": "Range GET on -r1 returns HTML, not MP4. Range bytes=0-15 for 342-usaf-27180-r1.mp4 returned 200 text/html, first bytes '<!doctype html><', no ftyp; -r1-2 same.",
+  "searches": [
+    {"query": "342-usaf-27180-r1 Range GET MP4 magic", "outcome": "OpenCode websearch: Range guides only; no 27180-r1 hit."},
+    {"query": "\"342-usaf-27180-r1\" MP4", "outcome": "OpenCode websearch: medialz pattern for other 342-USAF items only."},
+    {"query": "342-usaf-27180-r1.mp4 medialz", "outcome": "OpenCode websearch: medialz pattern only; no 27180-r1."},
+    {"query": "site:catalog.archives.gov/medialz 342-usaf-27180-r1", "outcome": "OpenCode websearch: medialz PDFs only; no 27180-r1 mp4."},
+    {"query": "https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180-r1.mp4 Range bytes=0-15", "outcome": "Shell Python: 200 text/html, first bytes '<!doctype html><', no ftyp; -r1-2 same."}
+  ],
+  "sources": [
+    {"id": "src-nara-medialz-27180-r1", "search": 5, "title": "NARA medialz Range GET 342-usaf-27180-r1.mp4", "url": "https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180-r1.mp4", "publisher": "National Archives", "published": "2026-12-31", "family": "nara-67567", "type": "primary Range GET probe"}
+  ],
+  "records": [
+    {
+      "id": "claim-nara-r1-range-html",
+      "kind": "claim",
+      "title": "Range GET on -r1 returns HTML, not MP4",
+      "date": "2026-12-31",
+      "detail": "Range bytes=0-15 for 342-usaf-27180-r1.mp4 returned 200 text/html, first bytes '<!doctype html><', no ftyp box. -r1-2 returned the same.",
+      "status": "tentative",
+      "rationale": "Direct Range GET; 200 alone does not prove a video.",
+      "evidence": [
+        {"source": "src-nara-medialz-27180-r1", "locator": "Range bytes=0-15, first 16 bytes", "stance": "supports", "note": "200 text/html, '<!doctype html><'; no ftyp."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-nara-27180-medialz-shell"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "nara-27180-r1-range", "question": "Does Range GET return 206 for -r1?", "basis": "claim-nara-r1-range-html", "query": "342-usaf-27180-r1 Range 206", "test": "A 206 response must return ftyp; 200 HTML alone does not."},
+    {"id": "nara-r1-ftyp", "question": "Does -r1 first bytes show ftyp?", "basis": "claim-nara-r1-range-html", "query": "Range GET 342-usaf-27180-r1", "test": "First bytes must be ftyp; HTML alone does not."},
+    {"id": "medialz-r1-range", "question": "Does -r1-2 Range GET return ftyp?", "basis": "claim-nara-r1-range-html", "query": "342-usaf-27180-r1-2 Range bytes=0-15", "test": "First bytes must be ftyp; HTML alone does not."}
+  ]
+}
