@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrl-4219253-plan",
+  "summary": "NTRL searchResults for 4219253 returns 2 unrelated records (FDA Enforcement Report, Corporate Income Tax Returns); no LAC-147 record and no plan.",
+  "searches": [
+    {"query": "NTRL 4219253 plan figure", "outcome": "OpenCode websearch: generic NTRL home only; no plan."},
+    {"query": "NTRL 4219253 LAC-147 site plan", "outcome": "OpenCode websearch: no plan hit."},
+    {"query": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=4219253", "outcome": "Webfetch: 2 results (PB2010111667, PB2010107292), neither 4219253 LAC-147; no plan."},
+    {"query": "NTRL 4219253 LAC-147 plan", "outcome": "OpenCode websearch: no plan hit."}
+  ],
+  "sources": [
+    {"id": "src-ntrl-4219253-384", "search": 3, "title": "NTRL searchResults: 4219253", "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=4219253", "publisher": "National Technical Information Service", "published": "2027-01-01", "family": "ntrl", "type": "primary NTRL search"}
+  ],
+  "records": [
+    {
+      "id": "claim-ntrl-4219253-no-plan",
+      "kind": "claim",
+      "title": "NTRL 4219253 search shows no plan",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for 4219253 returns 2 unrelated records (PB2010111667 FDA Enforcement Report; PB2010107292 Corporate Income Tax Returns). No LAC-147 record and no plan figure was listed.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of NTRL searchResults.",
+      "evidence": [
+        {"source": "src-ntrl-4219253-384", "locator": "Search Results, 1-2 of 2", "stance": "supports", "note": "2 unrelated records; no LAC-147 plan."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-plan-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-4219253-plan-record", "question": "Does NTRL list 4219253 with a plan?", "basis": "claim-ntrl-4219253-no-plan", "query": "NTRL 4219253 plan record", "test": "An NTRL record must name a plan; OSTI abstract alone does not."},
+    {"id": "ntrl-4219253", "question": "Does NTRL list 4219253?", "basis": "claim-ntrl-4219253-no-plan", "query": "NTRL 4219253 record", "test": "An NTRL record must list 4219253; 2 unrelated records alone do not."},
+    {"id": "ntrl-plan-4219253", "question": "Does NTRL show a 4219253 plan?", "basis": "claim-ntrl-4219253-no-plan", "query": "NTRL 4219253 plan LAC-147", "test": "An NTRL record must name a plan; OSTI abstract alone does not."}
+  ]
+}
