@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5400-printed-caption-finding-aid",
+  "summary": "No GSU finding aid caption for AJCN045-064d was found. ArchivesSpace PUI and API searches for AJCN045-064d returned HTTP 403; web searches show only the DLG envelope inscription. No finding aid transcribes a printed caption naming a landmark.",
+  "searches": [
+    {"query": "GSU AJCN045-064d finding aid caption negative envelope", "outcome": "OpenCode websearch: DLG record only; envelope inscription, no finding aid caption."},
+    {"query": "\"AJCN045-064d\" finding aid", "outcome": "OpenCode websearch: DLG record and GSU finding-aid guides only; no AJCN045-064d finding aid."},
+    {"query": "https://archivesspace.library.gsu.edu/search?q=AJCN045-064d", "outcome": "Shell Python: HTTP 403 Forbidden; no search results."},
+    {"query": "https://archivesspace.library.gsu.edu/api/search?q=AJCN045-064d", "outcome": "Shell Python: HTTP 403 Forbidden; no search results."},
+    {"query": "GSU Atlanta Journal-Constitution photographs finding aid AJCN045-064d", "outcome": "OpenCode websearch: GSU ArchivesSpace home only; no AJCN045-064d finding aid record."}
+  ],
+  "sources": [
+    {"id": "src-gsu-archivesspace-ajcn045-064d-343", "search": 3, "title": "GSU ArchivesSpace PUI search: AJCN045-064d", "url": "https://archivesspace.library.gsu.edu/search?q=AJCN045-064d", "publisher": "Georgia State University Library", "published": "2027-01-01", "family": "gsu-archivesspace", "type": "primary ArchivesSpace search"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5400-finding-aid-no-caption",
+      "kind": "claim",
+      "title": "No GSU finding aid caption names the AJC 5400 landmark",
+      "date": "1960-06-23",
+      "detail": "ArchivesSpace PUI and API searches for AJCN045-064d returned HTTP 403 on 2027-01-01. Web searches found only the DLG envelope inscription 'Dawsonville reactor plant life, atomic reactor.' No GSU finding aid transcribes a printed caption naming a landmark.",
+      "status": "tentative",
+      "rationale": "Direct ArchivesSpace fetch and web searches; 403 leaves a null result, not proof of absence.",
+      "evidence": [
+        {"source": "src-gsu-archivesspace-ajcn045-064d-343", "locator": "PUI search URL", "stance": "supports", "note": "HTTP 403; no finding aid record shown."},
+        {"source": "src-dlg-ajc-5400", "locator": "Description field", "stance": "supports", "note": "Envelope inscription only; no landmark."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5400-caption-no-landmark"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-finding-aid-caption", "question": "Does a GSU finding aid caption AJCN045-064d?", "basis": "claim-ajc-5400-finding-aid-no-caption", "query": "GSU finding aid AJCN045-064d caption landmark", "test": "Finding aid must transcribe a caption naming the landmark; 403 alone does not."},
+    {"id": "ajc-5400-archivesspace-caption", "question": "Does ArchivesSpace index AJCN045-064d?", "basis": "claim-ajc-5400-finding-aid-no-caption", "query": "archivesspace AJCN045-064d caption", "test": "ArchivesSpace must return a record with a caption; 403 alone does not."},
+    {"id": "ajc-5400-finding-aid-landmark", "question": "Does any GSU finding aid name the 5400 landmark?", "basis": "claim-ajc-5400-finding-aid-no-caption", "query": "AJCN045-064d finding aid landmark Dawsonville", "test": "Finding aid must name the landmark; DLG metadata alone does not."}
+  ]
+}
