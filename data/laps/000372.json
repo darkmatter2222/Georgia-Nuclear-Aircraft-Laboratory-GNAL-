@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1967-index-georgia-power",
+  "summary": "The AEC 1967 index lists Altamaha Nuclear Power Plant, reactor on order, 338 (PDF idx 387), but no Georgia Power and no Baxley.",
+  "searches": [
+    {"query": "AEC 1967 index Georgia Power Baxley Altamaha", "outcome": "OpenCode websearch: OSTI biblio only; index not shown."},
+    {"query": "AEC 1967 index Altamaha Nuclear Power Plant", "outcome": "OpenCode websearch: no Altamaha index hit."},
+    {"query": "https://osti.gov/servlets/purl/1364395 index Altamaha", "outcome": "Shell Python pypdf idx 387: Altamaha Nuclear Power Plant, reactor on order, 338."},
+    {"query": "AEC 1967 index Baxley Georgia Power squashed", "outcome": "Shell Python squashed grep index idx 386-410: Georgia Power 0, Baxley 0, Altamaha 1."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-index-altamaha-only",
+      "kind": "claim",
+      "title": "AEC 1967 index lists Altamaha, not Georgia Power or Baxley",
+      "date": "1967",
+      "detail": "The AEC 1967 index (PDF idx 386-410) lists Altamaha Nuclear Power Plant, reactor on order, 338 (PDF idx 387). Georgia Power: 0. Baxley: 0.",
+      "status": "tentative",
+      "rationale": "Direct pypdf squashed grep of all index pages.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Index, PDF idx 386-410", "stance": "supports", "note": "Altamaha 1 (idx 387, p. 338); Georgia Power 0; Baxley 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1967-index-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-index-georgia-power-entry", "question": "Does the index list Georgia Power?", "basis": "claim-aec-1967-index-altamaha-only", "query": "AEC 1967 index Georgia Power", "test": "Index must list Georgia Power; Altamaha alone does not."},
+    {"id": "aec-1967-index-baxley", "question": "Does the index list Baxley?", "basis": "claim-aec-1967-index-altamaha-only", "query": "AEC 1967 index Baxley", "test": "Index must list Baxley; Altamaha alone does not."},
+    {"id": "aec-1967-index-altamaha", "question": "Does the index list Altamaha?", "basis": "claim-aec-1967-index-altamaha-only", "query": "AEC 1967 index Altamaha", "test": "Index must list Altamaha; body grep alone does not."}
+  ]
+}
