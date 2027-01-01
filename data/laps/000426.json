@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-plan-sb0",
+  "summary": "sb0 storyboard (600x450, 2 slides) RapidOCR shows no dated plan. Frame 0 has 1 gibberish box ('130431150084'); frame 1 has 0 boxes.",
+  "searches": [
+    {"query": "urGYMs0-UcM storyboard plan visual 1959", "outcome": "OpenCode websearch: storyboard guides only; no dated plan."},
+    {"query": "urGYMs0-UcM sb0 600x450 plan", "outcome": "Shell Python yt-dlp sb0: 600x450, 2 slides; RapidOCR 1 gibberish box, 0 plan."},
+    {"query": "urGYMs0-UcM sb0 plan visual", "outcome": "OpenCode websearch: no dated plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-sb0-no-dated-plan",
+      "kind": "claim",
+      "title": "sb0 shows no dated plan visually",
+      "date": "2027-01-01",
+      "detail": "yt-dlp sb0 for urGYMs0-UcM downloads 2 slides at 600x450. RapidOCR finds 1 gibberish box in slide 1 and 0 boxes in slide 2; no dated plan was OCR'd.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp sb0 download and RapidOCR.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb0, 600x450, 2 slides", "stance": "supports", "note": "RapidOCR: 1 gibberish box, 0 plan boxes."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-storyboard-no-plan-ocr"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-plan-sb0-entry", "question": "Does sb0 show a dated plan visually?", "basis": "claim-sb0-no-dated-plan", "query": "urGYMs0-UcM sb0 dated plan", "test": "A tile must show a dated plan visually; OCR alone does not."},
+    {"id": "sb0-dated-plan", "question": "Does sb0 show a 1959 plan?", "basis": "claim-sb0-no-dated-plan", "query": "urGYMs0-UcM sb0 1959 plan", "test": "A tile must show a 1959 plan; 0 boxes alone do not."},
+    {"id": "sb0-plan-visual", "question": "Does sb0 show a plan visually?", "basis": "claim-sb0-no-dated-plan", "query": "urGYMs0-UcM sb0 plan", "test": "A tile must show a plan visually; OCR alone does not."}
+  ]
+}
