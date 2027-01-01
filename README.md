@@ -159,3 +159,14 @@ by default. Numbered references open original sources. The evidence section
 lists the corresponding locators. Earlier editorial corrections are applied
 from data/faq-revisions.json at their original lap boundary. Future changes
 use the next lap's faq array and the current revision from tools/faq.py.
+
+### Last updated
+
+Every deployed HTML page shows its last content change in Eastern time.
+The sitemap uses the same instant in UTC for each indexed URL. The first
+timestamped deployment establishes the baseline for existing pages. Later
+deployments compare the generated page (excluding inline styles and the
+timestamp itself) with the previous public page-dates.json manifest. The
+timestamp comes from the publishing commit when content changes. A search
+filter or another site's changes cannot alter it. Offline preview builds
+use local build time and do not request the public manifest.

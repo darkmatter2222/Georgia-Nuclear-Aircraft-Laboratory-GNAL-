@@ -34,7 +34,7 @@ jobs:
       - name: Validate research and generate public pages
         run: |
           python3 tools/gnal.py build
-          python3 tools/publish_site.py
+          PUBLISH_PAGES=1 python3 tools/publish_site.py
           python3 tools/check_site.py
           git rev-parse HEAD > _site/revision.txt
       - name: Exercise the archive on mobile and desktop before deployment

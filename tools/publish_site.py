@@ -9,6 +9,9 @@ import xml.etree.ElementTree as ET
 
 import gnal
 import faq
+import page_dates
+import json
+from datetime import datetime, timezone
 
 BASE = 'https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/'
 OUT = Path('_site')
@@ -75,7 +78,7 @@ def substantive(row):
     return row['kind'] != 'claim' or row['status'] in ('confirmed', 'disputed', 'refuted')
 
 
-def build():
+def build(previous=None, now=None):
     data, assets = gnal.archive()
     if OUT.exists():
         raise ValueError('Build in a clean checkout or move _site first')
@@ -275,16 +278,25 @@ Historical evidence and field readings do not establish current site safety.</p>
             pending.extend(edges[path])
     gnal.check(seen == set(pages), 'Unreachable pages')
     root = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    history = {}
+    now = now or datetime.now(timezone.utc)
     for path, html in pages.items():
+        html, history[path] = page_dates.stamp(html, (previous or {}).get(path), now)
         dest = OUT / path / 'index.html'
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(html, encoding='utf8')
         if path in indexed:
-            ET.SubElement(ET.SubElement(root, 'url'), 'loc').text = BASE + path
+            url = ET.SubElement(root, 'url')
+            ET.SubElement(url, 'loc').text = BASE + path
+            ET.SubElement(url, 'lastmod').text = history[path]['updated']
+    (OUT/'page-dates.json').write_text(json.dumps(history), encoding='utf8')
     ET.ElementTree(root).write(OUT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
     print(f'{len(pages)} pages, {len(indexed)} sitemap entries')
 
 
 if __name__ == '__main__':
     os.chdir(gnal.ROOT)
-    build()
+    if os.environ.get('PUBLISH_PAGES') == '1':
+        build(page_dates.previous(BASE), datetime.fromisoformat(gnal.git('show','-s','--format=%cI','HEAD')))
+    else:
+        build()

@@ -166,3 +166,7 @@ permissions or change the harness during research. Keep temporary files in
 .scratch/. Only the new lap, its licensed images and generated hub may ship.
 Never edit prior laps. Correct by adding a linked finding. Keep the master
 prompt and local provider configuration outside this public repository.
+
+Leave page timestamps to the site generator. Use the actual research date
+for the lap and the documented historical dates for events. Do not refresh
+content solely to move the visible update time or sitemap lastmod.

@@ -35,7 +35,8 @@ def probe(target, number=None):
         check(contains(target, live), f'Waiting for {target}, live is {live}')
     home = get(BASE + query)
     check(f'href="{BASE}"' in home and 'Timeline' in home, 'Missing homepage metadata or Timeline')
-    urls = ET.fromstring(get(BASE + 'sitemap.xml' + query)).findall('{*}url/{*}loc')
+    sitemap = ET.fromstring(get(BASE + 'sitemap.xml' + query))
+    urls = sitemap.findall('{*}url/{*}loc')
     check(any(u.text == BASE for u in urls), 'Homepage missing from public sitemap')
     faq_urls = [u.text for u in urls if u.text.startswith(BASE+'faq/') and u.text != BASE+'faq/']
     check(faq_urls and BASE+'faq/' in home, 'Missing FAQ directory')
@@ -43,6 +44,9 @@ def probe(target, number=None):
     detail = get(faq_urls[-1]+query)
     check('class="answer"' in detail and 'class="technical"' in detail
           and detail.count('class="refs"') >= 2, 'Missing cited FAQ explanations')
+    check('class="page-updated"' in home and 'class="page-updated"' in detail,
+          'Missing public date')
+    check(all(node.findtext('{*}lastmod') for node in sitemap.findall('{*}url')), 'Missing public lastmod')
     if number:
         path = f'journal/{number:06}/'
         journal = get(BASE + path + query)

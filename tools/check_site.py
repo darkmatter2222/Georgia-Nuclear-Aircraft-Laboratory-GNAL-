@@ -1,5 +1,8 @@
 """Check rendered HTML independent of the generator's link registry."""
 from html.parser import HTMLParser
+import json
+from datetime import datetime, timezone
+from page_dates import stamp
 from xml.etree import ElementTree as ET
 from publish_site import OUT, BASE, substantive
 from gnal import check
@@ -57,6 +60,15 @@ def verify():
                 check(part.startswith(('<strong>Yes.</strong>', '<strong>No.</strong>')), url)
         check(url in listed and 'class="answer"' in doc and BASE+'timeline/' in doc
               and 'Source record' in doc and ' ↗</a>' in doc, 'Incomplete FAQ '+url)
+    history = json.loads((OUT/'page-dates.json').read_text(encoding='utf8'))
+    for node in ET.parse(OUT/'sitemap.xml').findall('{*}url'):
+        key = node.findtext('{*}loc').removeprefix(BASE)
+        check(node.findtext('{*}lastmod') == history[key]['updated'], 'Wrong lastmod '+key)
+    sample = '<h1>Example</h1>'
+    _, old = stamp(sample, None, datetime(2026,1,1,tzinfo=timezone.utc))
+    later = datetime(2026,1,2,tzinfo=timezone.utc)
+    check(stamp(sample, old, later)[1] == old, 'Unchanged page date moved')
+    check(stamp(sample+'new', old, later)[1]['updated'] != old['updated'], 'Stale timestamp')
     seen, pending, eligible = set(), [BASE], set()
     while pending:
         url = pending.pop()
@@ -65,7 +77,11 @@ def verify():
         seen.add(url)
         rel = url.removeprefix(BASE)
         parser = Audit()
-        parser.feed((OUT / rel / 'index.html').read_text(encoding='utf8'))
+        doc = (OUT / rel / 'index.html').read_text(encoding='utf8')
+        when = history[rel]['updated']
+        check(datetime.fromisoformat(when).tzinfo and doc.count('class="page-updated"') == 1
+              and f'Last updated <time datetime="{when}">' in doc, 'Missing timestamp '+url)
+        parser.feed(doc)
         parser.close()
         check(parser.canonical == [url] and parser.description and parser.headers == 1, url)
         if not parser.noindex:
