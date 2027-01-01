@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-radiation-2006-2008-title",
+  "summary": "DLG title search 'radiation surveillance' returns total_count 2: 1997-mid 1999 and 2000-2002 only. No 2006-2008 report.",
+  "searches": [
+    {"query": "DLG radiation surveillance 2006-2008 title", "outcome": "OpenCode websearch: DLG API guide only; no 2006-2008 report."},
+    {"query": "DLG title radiation surveillance", "outcome": "Shell Python DLG API: total 2 (1997-mid 1999, 2000-2002); no 2006-2008."},
+    {"query": "https://dlg.usg.edu/records.json?q=radiation+surveillance&search_field=title&api_version=2", "outcome": "Shell Python DLG API: total 2, both pre-2006."},
+    {"query": "DLG radiation surveillance 2006-2008", "outcome": "OpenCode websearch: no 2006-2008 hit."}
+  ],
+  "sources": [
+    {"id": "src-dlg-radiation-title-411", "search": 3, "title": "DLG API title search: radiation surveillance", "url": "https://dlg.usg.edu/records.json?q=radiation+surveillance&search_field=title&api_version=2", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-radiation-2006-2008-none",
+      "kind": "claim",
+      "title": "DLG title search returns no 2006-2008 radiation report",
+      "date": "2027-01-01",
+      "detail": "DLG API title search 'radiation surveillance' returns total_count 2: Environmental radiation surveillance report 1997-mid 1999 and 2000-2002. No 2006-2008 report was returned.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON.",
+      "evidence": [
+        {"source": "src-dlg-radiation-title-411", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "Total 2, both pre-2006; no 2006-2008."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-2006-2008-radiation"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-radiation-2006-2008-entry", "question": "Does DLG title search return a 2006-2008 report?", "basis": "claim-dlg-radiation-2006-2008-none", "query": "DLG radiation surveillance 2006-2008 report", "test": "A DLG record must give 2006-2008 coverage; total_count 2 alone does not."},
+    {"id": "dlg-2006-2008-title", "question": "Does DLG hold a 2006-2008 title?", "basis": "claim-dlg-radiation-2006-2008-none", "query": "DLG 2006-2008 radiation title", "test": "A record must give 2006-2008 coverage; 2000-2002 alone does not."},
+    {"id": "dlg-radiation-title", "question": "Does DLG title index 2006-2008?", "basis": "claim-dlg-radiation-2006-2008-none", "query": "DLG radiation surveillance title 2006", "test": "A record must give 2006-2008 coverage; total_count 2 alone does not."}
+  ]
+}
