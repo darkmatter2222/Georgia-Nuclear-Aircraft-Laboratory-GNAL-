@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac147-nsa14-abstract-date",
+  "summary": "NSA abstract 4089 (Vol. 14, No. 4, Feb. 29, 1960) gives LAC-147 as RADIATION EFFECTS REACTOR SAFEGUARDS, [1957], 271p — not a 1960 publication date. The 1960 date is the NSA issue date, not the report date.",
+  "searches": [
+    {"query": "NSA-14-004089 Radiation Effects Reactor Safeguards abstract date", "outcome": "OpenCode websearch: no NSA-14-004089 hit."},
+    {"query": "\"NSA-14-004089\" \"Radiation Effects Reactor Safeguards\"", "outcome": "OpenCode websearch: no abstract hit."},
+    {"query": "https://archive.org/download/nuclear-science-abstracts_1960-02-29_14_4/nuclear-science-abstracts_1960-02-29_14_4_djvu.txt", "outcome": "Shell Python: abstract 4089 LAC-147, [1957], 271p, in NSA Vol. 14 No. 4, Feb. 29, 1960."},
+    {"query": "Nuclear Science Abstracts Vol 14 No 4 4089 LAC-147", "outcome": "OpenCode websearch: NSA Vol. 14 issues only; no 4089 hit."}
+  ],
+  "sources": [
+    {"id": "src-nsa-14-4-4089", "search": 3, "title": "Nuclear Science Abstracts Vol. 14 No. 4, abstract 4089, LAC-147", "url": "https://archive.org/download/nuclear-science-abstracts_1960-02-29_14_4/nuclear-science-abstracts_1960-02-29_14_4_djvu.txt", "publisher": "U.S. Atomic Energy Commission", "published": "1960-02-29", "family": "nsa-14-4", "type": "primary NSA abstract"}
+  ],
+  "records": [
+    {
+      "id": "claim-nsa14-4089-1957",
+      "kind": "claim",
+      "title": "NSA-14 abstract 4089 dates LAC-147 to [1957]",
+      "date": "1960-02-29",
+      "detail": "NSA Vol. 14 No. 4 (Feb. 29, 1960) abstract 4089 lists LAC-147, Lockheed Nuclear Products, Marietta, Ga., RADIATION EFFECTS REACTOR SAFEGUARDS, [1957], 271p. The bracketed date is 1957, not 1960; 1960 is the NSA issue date.",
+      "status": "tentative",
+      "rationale": "Direct djvu text of NSA Vol. 14 No. 4.",
+      "evidence": [
+        {"source": "src-nsa-14-4-4089", "locator": "Abstract 4089, LAC-147", "stance": "supports", "note": "RADIATION EFFECTS REACTOR SAFEGUARDS, [1957], 271p."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac147-date-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "nsa14-4089-1957", "question": "Does NSA abstract 4089 date LAC-147 to 1957?", "basis": "claim-nsa14-4089-1957", "query": "NSA 4089 LAC-147 [1957]", "test": "Abstract must give [1957]; OSTI NSA number alone does not."},
+    {"id": "nsa14-abstract-date", "question": "Does NSA-14 abstract give a 1960 date?", "basis": "claim-nsa14-4089-1957", "query": "NSA-14-004089 1960 date LAC-147", "test": "Abstract must give 1960 as report date; issue date alone does not."},
+    {"id": "nsa14-1960", "question": "Is NSA-14-004089 dated 1960?", "basis": "claim-nsa14-4089-1957", "query": "NSA-14-004089 1960 LAC-147", "test": "Abstract must give 1960; [1957] alone does not."}
+  ]
+}
