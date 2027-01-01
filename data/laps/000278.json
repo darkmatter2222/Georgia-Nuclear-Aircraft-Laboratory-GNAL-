@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-methods-dlg",
+  "summary": "DLG holds no Phillips 1976 methods scan. DLG API fulltext 'T. Roland Phillips' returns total_count 0 and 'Phillips methods Dawson Forest' returns 7631 broad forestry records with no Phillips methods text in the first results; websearches found only Douglas R. Phillips forestry papers and Facing South paraphrase.",
+  "searches": [
+    {"query": "DLG Phillips 1976 Dawson Forest methods scan", "outcome": "OpenCode websearch: DLG Phillips forestry papers and Outdoors in Georgia 1976 only; no Phillips methods scan."},
+    {"query": "site:dlg.usg.edu Phillips 1976 Dawson Forest", "outcome": "OpenCode websearch: Douglas R. Phillips forestry records only; no T. Roland Phillips."},
+    {"query": "\"T. Roland Phillips\" 1976 Dawson Forest DLG", "outcome": "OpenCode websearch: Facing South only; no DLG record."},
+    {"query": "dlg.usg.edu \"Phillips\" \"Dawson Forest\" radiation", "outcome": "OpenCode websearch: McMinn Dawson Forest papers only; no Phillips radiation methods."},
+    {"query": "Digital Library of Georgia Phillips 1976 methods Dawson", "outcome": "OpenCode websearch: no DLG Phillips 1976 methods record."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22&search_field=fulltext&api_version=2&per_page=5 methods", "outcome": "Shell Python: fulltext 'T. Roland Phillips' total_count 0; 'Phillips methods Dawson Forest' total_count 7631, first results forestry, no Phillips methods."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-troland-methods", "search": 6, "title": "DLG API fulltext search: T. Roland Phillips / Phillips methods Dawson Forest", "url": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22&search_field=fulltext&api_version=2&per_page=5", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-no-phillips-methods-scan",
+      "kind": "claim",
+      "title": "DLG holds no Phillips 1976 methods scan",
+      "date": "2026-12-31",
+      "detail": "DLG API fulltext 'T. Roland Phillips' returns total_count 0 and 'Phillips methods Dawson Forest' returns 7631 broad records, first results forestry papers with no Phillips methods text. Websearches found no DLG record showing Phillips 1976 methods, occupancy hours or integration assumptions.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON plus five websearches; all 7631 Phillips-methods records not inspected.",
+      "evidence": [
+        {"source": "src-dlg-fulltext-troland-methods", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "T. Roland Phillips fulltext total_count 0; Phillips methods Dawson Forest total_count 7631, first results forestry only."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-phillips-methods-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-methods-1976", "question": "Does any DLG Phillips record name a 1976 methods page?", "basis": "claim-dlg-no-phillips-methods-scan", "query": "DLG API fulltext T. Roland Phillips methods", "test": "A DLG record must show Phillips methods text; total_count 0 alone does not."},
+    {"id": "dlg-phillips-methods-fulltext", "question": "Does DLG fulltext return Phillips methods text?", "basis": "claim-dlg-no-phillips-methods-scan", "query": "DLG Phillips methods Dawson Forest 1976", "test": "A record must show methods text; broad 7631 hits alone do not."},
+    {"id": "dlg-phillips-1976-scan", "question": "Is a Phillips 1976 scan in DLG under another author name?", "basis": "claim-dlg-no-phillips-methods-scan", "query": "DLG Dawson Forest radiation survey 1976 scan", "test": "A scan must show Phillips methods; title search alone does not."}
+  ]
+}
