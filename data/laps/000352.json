@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac147-title-page-date",
+  "summary": "No LAC-147 title page was found. OSTI servlets/purl/4219253 returns HTTP 404, so no title-page date (1958 or 1960) could be read; OSTI metadata alone gives publication_date 1960-10-31 and ACRS cites 15 January 1958.",
+  "searches": [
+    {"query": "LAC-147 Radiation Effects Reactor Safeguards title page date 1958 1960", "outcome": "OpenCode websearch: ACRS letters cite LAC-147 as 15 January 1958; no title page."},
+    {"query": "\"LAC-147\" \"Radiation Effects Reactor Safeguards\" title page", "outcome": "OpenCode websearch: ACRS letters only; no title page."},
+    {"query": "https://www.osti.gov/servlets/purl/4219253", "outcome": "Shell Python: HTTP 404; no full text or title page."},
+    {"query": "OSTI 4219253 publication_date LAC-147", "outcome": "Shell Python OSTI API: publication_date 1960-10-31; title page not in record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-title-page-no-date",
+      "kind": "claim",
+      "title": "LAC-147 title page date not found",
+      "date": "2027-01-01",
+      "detail": "OSTI servlets/purl/4219253 returns HTTP 404, so no LAC-147 title page could be inspected. OSTI metadata gives publication_date 1960-10-31, while ACRS letters cite LAC-147 as a Hazards Summary Report of 15 January 1958. No title-page date was found.",
+      "status": "tentative",
+      "rationale": "Direct OSTI fetch; full text unavailable.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "OSTI API record / purl", "stance": "supports", "note": "publication_date 1960-10-31; purl HTTP 404; no title page."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac147-date-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac147-title-page", "question": "Does the LAC-147 title page give a date?", "basis": "claim-lac147-title-page-no-date", "query": "LAC-147 title page date", "test": "Title page must state a date; metadata alone does not."},
+    {"id": "lac147-title-date", "question": "Is LAC-147 dated 1958 or 1960?", "basis": "claim-lac147-title-page-no-date", "query": "LAC-147 1958 or 1960 title page", "test": "Title page must state the year; ACRS/OSTI alone does not."},
+    {"id": "lac147-1958-1960", "question": "Does LAC-147 title page show 1958 or 1960?", "basis": "claim-lac147-title-page-no-date", "query": "LAC-147 Radiation Effects Reactor Safeguards 1958 1960", "test": "Title page must show the year; citations alone do not."}
+  ]
+}
