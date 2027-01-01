@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-may-20-1978-458",
+  "summary": "No Goolrick mention was shown for the May 20, 1978 Newspapers.com page 399075614 (Page 29). Searches confirmed the date and page but no name; a direct fetch returned HTTP 429.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com/newspage/399075614 Goolrick May 20 1978 Page 29", "outcome": "OpenCode websearch: no results found for the exact query."},
+    {"query": "\"Dawsonville\" Lockheed reactor oral history historical society GNAL", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen oral histories, UNG Vanguard and Digital Library of Georgia; public discussion only, no Goolrick mention or proof."},
+    {"query": "site:newspapers.com/newspage/399075614 \"Goolrick\"", "outcome": "OpenCode websearch: only the May 20, 1978 Page 29 listing, with no Goolrick text shown."},
+    {"query": "\"399075614\" Atlanta Constitution May 20 1978 Goolrick", "outcome": "OpenCode websearch: May 20, 1978 Page 29 listing and paper 406 overview; no Goolrick mention."},
+    {"query": "Fetch newspapers.com/newspage/399075614 May 20 1978 Goolrick 2027-01-01", "outcome": "OpenCode webfetch: HTTP 429; no Goolrick text shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-may-20-459",
+      "kind": "claim",
+      "title": "No Goolrick mention shown on May 20, 1978 Page 29",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches confirmed Newspapers.com page 399075614 is Saturday, May 20, 1978, Page 29, but showed no Goolrick mention. A direct fetch returned HTTP 429.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; the page image and OCR text were not publicly displayed, so a signed-in view may show Goolrick.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 Page 29 searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "Date and page confirmed; no Goolrick mention shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-spelling-458"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-may-20-1978-goolrick", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does the May 20, 1978 page mention Goolrick?", "answer": "No. Public searches on January 1, 2027 confirmed page 399075614 is May 20, 1978, Page 29, but showed no Goolrick mention. A date and page number alone do not prove the name appears.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-may-20-459"], "aliases": ["Is Goolrick on the May 20, 1978 Page 29?"], "technical": "Search results were checked for the displayed issue date, page and name; only the date and page were shown. A direct fetch returned HTTP 429, so absence is from public results, not proof the page image lacks the name."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-goolric-459", "question": "Does any 1978 Constitution page show Goolric without the second k?", "basis": "claim-newspaperscom-no-goolrick-may-20-459", "query": "newspapers.com Goolric \"Atlanta Constitution\" 1978 Goolrick variant", "test": "A hit must be dated in 1978 and show Goolric; a 1979 byline does not."},
+    {"id": "newspaperscom-406-may-20-ocr-459", "question": "Does the OCR text for 399075614 name Goolrick?", "basis": "claim-newspaperscom-no-goolrick-may-20-459", "query": "newspapers.com/newspage/399075614 Extracted Article Text Goolrick", "test": "OCR text must name Goolrick; the listing date alone does not."}
+  ]
+}
