@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "elink-auth-4219253",
+  "summary": "Authenticated E-Link 2 still returns no availability for 4219253. Direct fetches returned HTTP 401 with no header, HTTP 403 with Bearer test and HTTP 401 with X-API-Key test; no real Bearer token was available, so no 200 record or availability field was retrieved.",
+  "searches": [
+    {"query": "OSTI elink2api records 4219253", "outcome": "OpenCode websearch: OSTI E-Link 2 API documentation only; no 4219253 availability field."},
+    {"query": "\"4219253\" elink2api availability", "outcome": "OpenCode websearch: unrelated DOT, fan and shop 4219253 results; no E-Link availability."},
+    {"query": "OSTI E-Link 2 API Bearer API key records availability", "outcome": "OpenCode websearch: OSTI docs confirm Authorization: Bearer token required; example record shows an availability field, but no 4219253 value."},
+    {"query": "https://www.osti.gov/elink2api/records/4219253 no header Bearer X-API-Key", "outcome": "Shell Python fetch: no header HTTP 401; Bearer test HTTP 403; X-API-Key test HTTP 401; no availability field."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-elink-auth-4219253-no-200-447",
+      "kind": "claim",
+      "title": "No 200 E-Link 2 record gives 4219253 availability",
+      "date": "2027-01-01",
+      "detail": "Direct fetches of elink2api/records/4219253 returned HTTP 401 with no header, HTTP 403 with Bearer test and HTTP 401 with X-API-Key test. No real Bearer token was available, so no 200 record or availability field was retrieved. This is a negative result, not proof a real token would not return availability.",
+      "status": "tentative",
+      "rationale": "Direct API fetches; OSTI documentation confirms a Bearer token is required, and no real token was available this lap.",
+      "evidence": [
+        {"source": "src-elink2-4219253", "locator": "HTTP status, no header / Bearer test / X-API-Key test", "stance": "supports", "note": "401 no header; 403 Bearer test; 401 X-API-Key test; no availability field."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-elink-auth-4219253-no-holder"}],
+      "publication": "journal"
+    }
+  ],
+  "next": [
+    {"id": "elink-auth-4219253-real-key", "question": "Does a real Bearer token return 4219253 availability?", "basis": "claim-elink-auth-4219253-no-200-447", "query": "OSTI E-Link 2 real Bearer token 4219253 availability", "test": "A real token must return HTTP 200 with an availability field; 401/403 alone does not."},
+    {"id": "elink2api-4219253-revision", "question": "Does a revision endpoint give 4219253 availability?", "basis": "claim-elink-auth-4219253-no-200-447", "query": "elink2api records 4219253 revisions endpoint availability", "test": "A revision record must give availability; the single-record 401/403 alone does not."},
+    {"id": "elink2api-4219253-media", "question": "Does the media endpoint name a holder for 4219253?", "basis": "claim-elink-auth-4219253-no-200-447", "query": "OSTI elink2api media 4219253 holder availability", "test": "A media record must name a holder; the single-record 401/403 alone does not."}
+  ]
+}
