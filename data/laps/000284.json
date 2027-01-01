@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-phillips-author-search",
+  "summary": "OSTI API author search returns no 1976 T. Roland Phillips Dawson record. Author 'Phillips, T. Roland' returned 20 modern ATLAS records; author 'Phillips, T.' filtered to 1976 returned 16 records (Phillips T E, T L, R J.N.) with no T. Roland Phillips or Dawson Forest record.",
+  "searches": [
+    {"query": "OSTI API author Phillips T Roland Dawson", "outcome": "OpenCode websearch: OSTI API docs only; no T. Roland Phillips record."},
+    {"query": "\"Phillips, T. Roland\" OSTI", "outcome": "OpenCode websearch: OSTI API docs only; no record."},
+    {"query": "site:osti.gov \"T. Roland Phillips\" author", "outcome": "OpenCode websearch: Phillips, Dawson (tantalum oxide, 1974) only."},
+    {"query": "osti.gov author Phillips Dawson 1976", "outcome": "OpenCode websearch: Phillips, Dawson 1974 only; no 1976 T. Roland."},
+    {"query": "\"T Roland Phillips\" OSTI 1976", "outcome": "OpenCode websearch: OSTI 1976 Phillips T L / T E only; no T. Roland."},
+    {"query": "https://www.osti.gov/api/v1/records?author=Phillips%2C+T.+Roland&size=20", "outcome": "Shell Python OSTI API v1: 20 ATLAS 2026 records; author 'Phillips, T.' in 1976 returned 16 records, none T. Roland Phillips or Dawson."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-author-phillips", "search": 6, "title": "OSTI API v1: author Phillips, T. Roland / Phillips, T. 1976", "url": "https://www.osti.gov/api/v1/records?author=Phillips%2C+T.+Roland&size=20", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2026-12-31", "family": "osti-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-author-phillips-t-roland-no-1976",
+      "kind": "claim",
+      "title": "OSTI author search finds no 1976 T. Roland Phillips",
+      "date": "2026-12-31",
+      "detail": "OSTI API author 'Phillips, T. Roland' returned 20 modern ATLAS records; author 'Phillips, T.' filtered to 1976 returned 16 records by Phillips T E, T L and R J.N., none T. Roland Phillips and none Dawson Forest.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; author search may be fuzzy and may miss a record indexed under a different name form.",
+      "evidence": [
+        {"source": "src-osti-api-author-phillips", "locator": "API JSON, author search", "stance": "supports", "note": "20 ATLAS records for T. Roland; 16 Phillips T. records in 1976, none T. Roland/Dawson."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-phillips-1976-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "osti-author-phillips-1976", "question": "Does OSTI author Phillips T. return a 1976 Dawson record?", "basis": "claim-osti-author-phillips-t-roland-no-1976", "query": "OSTI API author Phillips T. 1976", "test": "API must return a 1976 Dawson record; 16 Phillips T. records alone do not."},
+    {"id": "osti-phillips-t-roland", "question": "Does OSTI index Phillips as T. Roland?", "basis": "claim-osti-author-phillips-t-roland-no-1976", "query": "OSTI API author Phillips Roland Dawson 1976", "test": "API must return a T. Roland record; ATLAS records alone do not."},
+    {"id": "phillips-t-roland-osti", "question": "Is Phillips 1976 in OSTI under another author form?", "basis": "claim-osti-author-phillips-t-roland-no-1976", "query": "OSTI Phillips Dawson Forest 1976 author", "test": "API must return a Dawson 1976 record; author search alone does not."}
+  ]
+}
