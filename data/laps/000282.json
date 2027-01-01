@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac-1xx-1971-api-date-filter",
+  "summary": "OSTI API date-filtered search returns no LAC-1xx 1971 record. API search 'LAC Lockheed' with publication_date 1971 (size 20) returned 8 records (LMSC, TID, BMI, ORNL, SD, CONF) with no LAC-1xx; identifier LAC with 1971 dates returned 0.",
+  "searches": [
+    {"query": "OSTI API LAC Lockheed publication_date 1971 size 20", "outcome": "OpenCode websearch: OSTI API docs only; no LAC-1xx record."},
+    {"query": "\"LAC\" Lockheed 1971 publication_date OSTI", "outcome": "OpenCode websearch: NASA Lockheed 1971 reports only; no LAC-1xx."},
+    {"query": "osti.gov API LAC Lockheed 1971", "outcome": "OpenCode websearch: OSTI API docs only; no LAC-1xx."},
+    {"query": "site:osti.gov LAC Lockheed 1971 second reactor", "outcome": "OpenCode websearch: Facing South and TID reactor lists only; no LAC-1xx."},
+    {"query": "OSTI LAC-1xx 1971 Lockheed Dawson", "outcome": "OpenCode websearch: Facing South only; no LAC-1xx."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC+Lockheed&publication_date_start=01/01/1971&publication_date_end=12/31/1971&size=20", "outcome": "Shell Python OSTI API v1: 8 records, no LAC-1xx; identifier LAC 1971 returned 0."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-lac-1971", "search": 6, "title": "OSTI API v1: LAC Lockheed, publication_date 1971, size 20", "url": "https://www.osti.gov/api/v1/records?search=LAC+Lockheed&publication_date_start=01/01/1971&publication_date_end=12/31/1971&size=20", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2026-12-31", "family": "osti-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-api-1971-no-lac1xx",
+      "kind": "claim",
+      "title": "OSTI API 1971 filter returns no LAC-1xx",
+      "date": "2026-12-31",
+      "detail": "OSTI API v1 search 'LAC Lockheed' filtered to publication_date 1971 (size 20) returned 8 records with report numbers LMSC, TID, BMI, ORNL, SD and CONF, none LAC-1xx. Identifier LAC filtered to 1971 returned 0 records.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; API search may miss records whose publication_date is null or whose report number is not indexed as LAC.",
+      "evidence": [
+        {"source": "src-osti-api-lac-1971", "locator": "API JSON, 8 records", "stance": "supports", "note": "No LAC-1xx report number in 1971-filtered results."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac-1xx-no-1971-waste"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac-1971-identifier", "question": "Does OSTI identifier LAC return 1971 records?", "basis": "claim-osti-api-1971-no-lac1xx", "query": "OSTI API identifier LAC 1971", "test": "API must return a 1971 LAC-1xx record; 0 alone does not."},
+    {"id": "lac-1xx-1971-date", "question": "Does OSTI API return LAC-1xx by date?", "basis": "claim-osti-api-1971-no-lac1xx", "query": "OSTI API LAC 1971 publication_date_start", "test": "API must return a 1971 LAC-1xx record; 8 non-LAC records alone do not."},
+    {"id": "lac-1971-api-filter", "question": "Does a broader API filter return LAC-1xx 1971?", "basis": "claim-osti-api-1971-no-lac1xx", "query": "OSTI API LAC Lockheed 1971 size 20 publication_date", "test": "API must return a LAC-1xx record; size 20 alone does not."}
+  ]
+}
