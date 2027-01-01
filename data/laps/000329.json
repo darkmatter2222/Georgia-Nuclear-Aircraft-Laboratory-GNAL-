@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5400-cdmalt-station-name",
+  "summary": "No source maps cdmalt 'enclosed wildlife monitoring station' to a named building. The ContentDM API cdmalt reads 'Scientists in suits examine an enclosed wildlife monitoring station at the 1960 Dawsonville reactor site.' with no proper name; web searches find only the DLG record.",
+  "searches": [
+    {"query": "AJC 5400 cdmalt enclosed wildlife monitoring station GNAL name", "outcome": "OpenCode websearch: DLG gsu_ajc_5400 only; no named building."},
+    {"query": "\"enclosed wildlife monitoring station\" Dawsonville", "outcome": "OpenCode websearch: DLG record only; no proper name."},
+    {"query": "\"wildlife monitoring station\" \"Georgia Nuclear Aircraft Laboratory\"", "outcome": "OpenCode websearch: DLG record and Dawson Forest WMA only; no station name."},
+    {"query": "AJCN045-064d wildlife monitoring station building name", "outcome": "OpenCode websearch: DLG record only; no building name."},
+    {"query": "https://dlg.usg.edu/record/gsu_ajc_5400", "outcome": "Shell Python ContentDM API id/5400: cdmalt='Scientists in suits examine an enclosed wildlife monitoring station at the 1960 Dawsonville reactor site.'; no proper name; text=null."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5400-cdmalt-no-name",
+      "kind": "claim",
+      "title": "cdmalt names no specific GNAL structure",
+      "date": "1960-06-23",
+      "detail": "ContentDM API cdmalt for AJC 5400 reads 'Scientists in suits examine an enclosed wildlife monitoring station at the 1960 Dawsonville reactor site.' No source maps the enclosed wildlife monitoring station to a named building; cdmalt gives a generic description only.",
+      "status": "tentative",
+      "rationale": "Direct API fetch plus web searches; no proper name in any inspected source.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5400-api", "locator": "field cdmalt", "stance": "supports", "note": "cdmalt describes an enclosed wildlife monitoring station, no proper name."},
+        {"source": "src-dlg-ajc-5400", "locator": "DLG record", "stance": "supports", "note": "Title/envelope/Plant 67 note only; no station name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5400-caption-no-landmark"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-cdmalt-named-building", "question": "Does cdmalt map to a named GNAL building?", "basis": "claim-ajc-5400-cdmalt-no-name", "query": "AJC 5400 cdmalt named building GNAL", "test": "A source must name the building; cdmalt alone does not."},
+    {"id": "ajc-5400-station-name", "question": "What is the name of the enclosed wildlife monitoring station?", "basis": "claim-ajc-5400-cdmalt-no-name", "query": "AJCN045-064d station name Dawsonville", "test": "A source must give a proper name; generic description alone does not."},
+    {"id": "ajc-5400-cdmalt-building", "question": "Does any source name the 5400 building?", "basis": "claim-ajc-5400-cdmalt-no-name", "query": "AJC 5400 wildlife monitoring station building", "test": "A source must name the building; DLG metadata alone does not."}
+  ]
+}
