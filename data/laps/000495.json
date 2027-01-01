@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-archived-494",
+  "summary": "No, no archived Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only UMW Goolrick Chester page, Chester Goolrick III obituary, Newspapers.com welcome and explore pages, Gerald Loeb Award Goolrick 1979 articles, NewspaperArchive and Ancestry, Chester Chronicle 1978, NYU Undercover Reporting 1979, Central Rappahannock and Georgetown Goolrick records, StoryCorps, Facing South May 14, 1978 Goolrick story, New Yorker 1956 Goolrick, and Newspapers.com Chester paper archives.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping archived on page, May 20 1978", "outcome": "OpenCode websearch: UMW Goolrick Chester 58986, Chester Goolrick III obituary, Newspapers.com welcome, Gerald Loeb Award Goolrick 1979, Newspapers.com explore, NewspaperArchive, Chester Chronicle 1978, Ancestry US newspapers; no archived clipping for 399075614."},
+    {"query": "\"GNAL\" Georgia historical societies oral histories fresh angle", "outcome": "OpenCode websearch: Georgia Historical Society oral histories, Kennesaw State GNAL thesis, SaportaReport Georgia oral history, UWG Georgia Political Papers, Recording Preservation Georgia oral histories; public discussion only, no archived clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping archived", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Central Rappahannock 2004-019-014 Beck, StoryCorps, Facing South May 14, 1978, New Yorker 1956, Undercover Reporting browse; no archived clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" archived", "outcome": "OpenCode websearch: Newspapers.com Chester Chronicle, Daily Star Fredericksburg, Chester News, Chester Herald-Tribune, Delaware County Daily Times, Chester and District Standard; no archived Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping archived", "outcome": "OpenCode websearch: Central Rappahannock 2004-019-014, 2012-018-017, 2002-004-008-064, Wilder 1990, 2014-040-020, Georgetown Chester B. Box 33 Folder 51; no archived clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-archived-399075614-495",
+      "kind": "claim",
+      "title": "No archived Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for an archived Chester Goolrick clipping for May 20, 1978 page 399075614 returned only UMW Goolrick Chester page, Chester Goolrick III obituary, Newspapers.com welcome and explore pages, Gerald Loeb Award Goolrick 1979 articles, NewspaperArchive and Ancestry, Chester Chronicle 1978, NYU Undercover Reporting 1979, Central Rappahannock and Georgetown Goolrick records, StoryCorps, Facing South May 14, 1978 Goolrick story, New Yorker 1956 Goolrick, and Newspapers.com Chester paper archives. No archived clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show an archived clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no archived clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-hidden-399075614-494"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-archived", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as archived by its clipper?", "answer": "No. Searches on January 1, 2027 found no archived Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, Newspapers.com welcome and Chester paper pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick records.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-archived-399075614-495"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever archived?"], "technical": "The test required a clipping explicitly shown as archived for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no archived clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-featured-495", "question": "Does any record show a Chester Goolrick clipping for 399075614 as featured?", "basis": "claim-newspaperscom-no-chester-clipping-archived-399075614-495", "query": "newspapers.com 399075614 Chester Goolrick clipping featured on page, May 20 1978", "test": "A featured Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-bookmarked-495", "question": "Does any record show a Chester Goolrick clipping for 399075614 as bookmarked?", "basis": "claim-newspaperscom-no-chester-clipping-archived-399075614-495", "query": "newspapers.com 399075614 Chester Goolrick clipping bookmarked, May 20 1978", "test": "A bookmarked Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
