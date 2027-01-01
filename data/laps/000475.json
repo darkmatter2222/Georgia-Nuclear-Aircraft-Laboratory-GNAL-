@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-author-474",
+  "summary": "No, no clipper name for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com help and blog pages, StoryCorps, NYU Undercover Reporting and obituary results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com clippings 399075614 \"Chester Goolrick\" clipped by May 20, 1978", "outcome": "OpenCode websearch: only Baha'i Library clippings, Newspapers.com clipping/viewing help and blog, Los Angeles Times clipping 41384884; no clipper for 399075614."},
+    {"query": "\"GNAL\" Georgia historical societies oral histories Dawson Forest fresh angle", "outcome": "OpenCode websearch: Dawson News Mahaffey, Pickens Progress, New Georgia Encyclopedia, Dawson Forest Wikipedia, GNAL Wikipedia, SustainAtlanta, North Georgia Mountain Ramblings, Facing South, Warren Jo Facebook post; public discussion only, no clipper or proof."},
+    {"query": "\"399075614\" \"Chester Goolrick\" clipped by", "outcome": "OpenCode websearch: only StoryCorps Chester Goolrick, Undercover Reporting, John Goolrick oral history, Chester Goolrick III obituary, NYU Undercover Reporting; no clipper."},
+    {"query": "site:newspapers.com/clippings 399075614 \"Chester Goolrick\"", "outcome": "OpenCode websearch: no search results found."},
+    {"query": "\"399075614\" Chester Goolrick \"clipped by\" newspapers", "outcome": "OpenCode websearch: only StoryCorps, Undercover Reporting, Williams obituary, John Goolrick oral history and other Chester results; no clipper. Webfetch of https://www.newspapers.com/newspage/399075614/ returned HTTP 403."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-author-399075614-475",
+      "kind": "claim",
+      "title": "No clipper shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a clipper name for a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only help, blog, StoryCorps, Undercover Reporting and obituary results. No clipper was shown.",
+      "status": "tentative",
+      "rationale": "Five searches and one fetch on 2027-01-01; a signed-in view may show a clipper, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches and fetch 2027-01-01", "stance": "supports", "note": "Page identity confirmed; no clipper shown for Chester Goolrick."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-id-399075614-473"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-author", "revision": 1, "topic": "Accidents and public disclosure", "question": "Is there a known clipper for a Chester Goolrick clipping for 399075614?", "answer": "No. Searches on January 1, 2027 found no clipper name for a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only help, blog, StoryCorps and obituary results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-author-399075614-475"], "aliases": ["Is there a known clipper for the Chester Goolrick 399075614 clipping?"], "technical": "The test required a clipper name tied to 399075614 and Chester Goolrick. Searches showed only other clippings and biographical results, and a direct fetch returned HTTP 403. This establishes no clipper was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-section-475", "question": "What section carries Goolrick's September 17, 1977 article?", "basis": "claim-newspaperscom-no-chester-clipping-author-399075614-475", "query": "What section carried Goolrick Presto Instant Indian on 17 September 1977 Atlanta Constitution", "test": "A section must be shown for September 17, 1977."},
+    {"id": "newspaperscom-399075614-chester-clipping-date-475", "question": "When was a Chester Goolrick clipping for 399075614 clipped?", "basis": "claim-newspaperscom-no-chester-clipping-author-399075614-475", "query": "newspapers.com 399075614 \"Chester Goolrick\" clipping date clipped", "test": "A clipping date must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
