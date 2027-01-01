@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "lead": "section-i-table-i2-cs137-max",
+  "summary": "Table I-2 maximum Cs-137 is 460 pCi/Kg dry weight: Sta 7 in-situ North-East of Reactor, Soil and Concrete Structure, 03/24/1999. Printed PDF p. I-7 (PDF p. 295) lists 13 Cs-137 values; 460 is the largest.",
+  "searches": [
+    {"query": "Table I-2 maximum Cs-137 pCi/Kg Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 Table I-2 only; values in OCR."},
+    {"query": "\"Table I-2\" Cs-137 460 Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 only; no 460 hit."},
+    {"query": "Dawson Forest Table I-2 Cs-137 maximum pCi/Kg", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "Environmental radiation surveillance 2000-2002 Table I-2 Cs-137", "outcome": "OpenCode websearch: DLG 2000-2002 Table I-2 only."},
+    {"query": "https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bn200-pe5-bs1-br3-b2000-h2002-belec-p-btext.pdf Table I-2 Cs-137", "outcome": "Shell Python pypdf: printed p. I-7 Table I-2 Cs-137 values 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100, 170; max 460."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-table-i2-cs137-max-460",
+      "kind": "reading",
+      "title": "Table I-2 maximum Cs-137 is 460 pCi/Kg",
+      "date": "1999-03-24",
+      "detail": "Table I-2 maximum Cs-137 is 460 pCi/Kg dry weight: Sta 7 in-situ North-East of Reactor, Soil and Concrete Structure, 03/24/1999. The other 12 Cs-137 values are 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 100, 170.",
+      "status": "tentative",
+      "rationale": "Direct pypdf extraction of printed PDF p. I-7; in-situ values assume uniform distribution to 12 inches.",
+      "value": 460,
+      "unit": "pCi/Kg dry weight",
+      "instrument": "In-lab and in-situ gamma spectrometry (EPD)",
+      "uncertainty": "Not stated in Table I-2",
+      "context": "Table I-2 Soil Sample Results, Section I, printed p. I-7; in-situ results assume uniform distribution to 12 inches.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-7, Table I-2, Sta 7 in-situ North-East of Reactor", "stance": "supports", "note": "Cs-137 460 pCi/Kg dry weight, 03/24/1999; largest of 13 values."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-table-i2-columns-assigned"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "table-i2-cs137-max", "question": "Does Table I-2 give a Cs-137 value above 460?", "basis": "claim-table-i2-cs137-max-460", "query": "Table I-2 Cs-137 460 North-East Reactor", "test": "Printed Table I-2 must give a value above 460; 460 alone does not."},
+    {"id": "cs137-max-i2", "question": "Is 460 the Table I-2 Cs-137 maximum?", "basis": "claim-table-i2-cs137-max-460", "query": "Section I Table I-2 Cs-137 maximum 460", "test": "Printed Table I-2 must confirm 460 is largest; OCR alone does not."},
+    {"id": "table-i2-460", "question": "Does Table I-2 print 460 for Sta 7?", "basis": "claim-table-i2-cs137-max-460", "query": "DLG 2000-2002 Table I-2 460", "test": "Printed Table I-2 must show 460; search alone does not."}
+  ]
+}
