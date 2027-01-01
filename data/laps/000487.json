@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-note-486",
+  "summary": "No, no note for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Facing South May 14, 1978 Goolrick story, StoryCorps, Gerald Loeb Award, Chester Goolrick III obituary, Central Rappahannock and Georgetown Goolrick records, and unrelated Newspapers.com pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping note, May 20 1978", "outcome": "OpenCode websearch: Facing South May 14, 1978 Goolrick story, StoryCorps, Gerald Loeb Award, Chester Goolrick III obituary, Newspapers.com homepage, VMI Institute Report, Goolrick, Chester 58986; no note for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" historical societies oral histories fresh angle", "outcome": "OpenCode websearch: PickensProgress, Kennesaw State thesis, Forsyth News, Dawson News Mahaffey, Pickens lecture, Vanguard, North Georgia History; public discussion only, no note or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping note", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned Central Rappahannock Beck 2004-019-014, Facing South, New Yorker 1956, NYU Undercover Reporting 1979, StoryCorps, Central Rappahannock 2002-013-044; no note for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" note", "outcome": "OpenCode websearch: Free Lance-Star Jan 17, 1907, Lineage, Chester Herald-Tribune, Richmond Enquirer, gillrick profile; no note for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping note", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned Georgetown Chester B. Goolrick Box 33 Folder 51, Historic Fredericksburg, VMI Institute Report, Virginia Museum Goolrick Family Papers; no clipping note for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-note-399075614-487",
+      "kind": "claim",
+      "title": "No clipping note shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a note for a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Facing South May 14, 1978 Goolrick story, StoryCorps, Gerald Loeb Award, Chester Goolrick III obituary, Central Rappahannock and Georgetown Goolrick records and unrelated Newspapers.com pages. No note for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a clipping note, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no clipping note naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-collection-399075614-486"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-note", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a note written on a Chester Goolrick clipping for 399075614?", "answer": "No. Searches on January 1, 2027 found no note written on a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Facing South, StoryCorps, Gerald Loeb Award, Chester Goolrick obituary and Central Rappahannock and Georgetown Goolrick records.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-note-399075614-487"], "aliases": ["Is there a note, if any, written on the Chester Goolrick clipping from the May 20, 1978 page 399075614?"], "technical": "The test required a clipping note tied to 399075614 and Chester Goolrick. Searches showed only other Goolrick notes and archival holdings. This establishes no note was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-source-487", "question": "Does any record give a source for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-clipping-note-399075614-487", "query": "newspapers.com 399075614 Chester Goolrick clipping source, May 20 1978", "test": "A clipping source must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-399075614-chester-clipping-visibility-487", "question": "Does any record show whether a Chester Goolrick clipping for 399075614 is public?", "basis": "claim-newspaperscom-no-chester-clipping-note-399075614-487", "query": "newspapers.com 399075614 Chester Goolrick clipping visibility May 20 1978", "test": "Clipping visibility must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
