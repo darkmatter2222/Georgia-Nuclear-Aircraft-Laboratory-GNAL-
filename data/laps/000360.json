@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-tm-2828-osti-id",
+  "summary": "No OSTI ID for ORNL-TM-2828 was found. OSTI API search=ORNL-TM-2828 returns X-Total-Count 1, only ORNL-TM-2910 (4181138); q=ORNL-TM-2828 returns 523 unrelated records.",
+  "searches": [
+    {"query": "OSTI ORNL-TM-2828 December 1969 OSTI ID", "outcome": "OpenCode websearch: OSTI 4181138 citation only; no 2828 ID."},
+    {"query": "OSTI API ORNL-TM-2828 OSTI ID", "outcome": "Shell Python OSTI API: search=ORNL-TM-2828 X-Total-Count 1, only 2910 (4181138); q= returns 523 unrelated."},
+    {"query": "https://www.osti.gov/api/v1/records?q=ORNL-TM-2828&rows=20", "outcome": "Shell Python OSTI API: X-Total-Count 523, none ORNL-TM-2828."},
+    {"query": "OSTI ORNL-TM-2828 standalone record", "outcome": "OpenCode websearch: no standalone 2828 OSTI record."}
+  ],
+  "sources": [
+    {"id": "src-osti-2828-api-360", "search": 2, "title": "OSTI API v1 search: ORNL-TM-2828", "url": "https://www.osti.gov/api/v1/records?search=ORNL-TM-2828&size=20", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-api-2828", "type": "primary OSTI API search"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2828-no-osti-id",
+      "kind": "claim",
+      "title": "No OSTI ID for ORNL-TM-2828 found",
+      "date": "1969-12",
+      "detail": "OSTI API search=ORNL-TM-2828 returns X-Total-Count 1, only ORNL-TM-2910 (OSTI 4181138). No standalone ORNL-TM-2828 OSTI record was returned.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-2828-api-360", "locator": "X-Total-Count / results", "stance": "supports", "note": "search=ORNL-TM-2828 count 1, only ORNL-TM-2910 (4181138)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-tm-2828-title-date"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-osti", "question": "What is the OSTI ID for ORNL-TM-2828?", "basis": "claim-ornl-tm-2828-no-osti-id", "query": "OSTI ORNL-TM-2828 ID", "test": "OSTI record must give an ID for 2828; citation in 2910 alone does not."},
+    {"id": "ornl-tm-2828-id", "question": "Does OSTI give an ID for 2828?", "basis": "claim-ornl-tm-2828-no-osti-id", "query": "OSTI ID ORNL-TM-2828", "test": "OSTI record must give an ID; search count 1 alone does not."},
+    {"id": "ornl-tm-2828-record", "question": "Does OSTI list ORNL-TM-2828?", "basis": "claim-ornl-tm-2828-no-osti-id", "query": "OSTI ORNL-TM-2828 record", "test": "OSTI record must list 2828; 2910 citation alone does not."}
+  ]
+}
