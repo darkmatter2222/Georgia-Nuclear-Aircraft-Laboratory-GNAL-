@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac147-ntrl-plan",
+  "summary": "NTRL searchResults for LAC-147 returns 2 unrelated records; no LAC-147 record and no plan figure.",
+  "searches": [
+    {"query": "ntrl.ntis.gov LAC-147 plan", "outcome": "OpenCode websearch: generic NTRL home only; no plan."},
+    {"query": "NTRL searchResults LAC-147 plan", "outcome": "Webfetch searchResults: 2 unrelated records (PB2012113994, ADA204883); no plan figure."},
+    {"query": "NTRL LAC-147 plan record", "outcome": "OpenCode websearch: no plan hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-lac147-plan-none",
+      "kind": "claim",
+      "title": "NTRL shows no LAC-147 plan",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for LAC-147 returns 2 unrelated records (PB2012113994, ADA204883). No LAC-147 record and no plan figure was listed.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of NTRL searchResults.",
+      "evidence": [
+        {"source": "src-ntrl-lac147-search", "locator": "Search Results, 1-2 of 2", "stance": "supports", "note": "2 unrelated records; no LAC-147 plan."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-plan-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac147-ntrl-plan-record", "question": "Does ntrl.ntis.gov show LAC-147 plan?", "basis": "claim-ntrl-lac147-plan-none", "query": "ntrl.ntis.gov LAC-147 plan figure", "test": "A record must name a plan figure; NTRL home alone does not."},
+    {"id": "ntrl-lac147-plan-entry", "question": "Does NTRL show LAC-147 plan?", "basis": "claim-ntrl-lac147-plan-none", "query": "NTRL LAC-147 plan figure record", "test": "A record must name a plan; 2 unrelated records alone do not."},
+    {"id": "ntrl-plan-lac147", "question": "Does NTRL name a LAC-147 plan?", "basis": "claim-ntrl-lac147-plan-none", "query": "NTRL plan LAC-147", "test": "A record must name a plan figure; home alone does not."}
+  ]
+}
