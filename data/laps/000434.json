@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-133",
+  "summary": "With node as JS runtime, yt-dlp -f 133 for urGYMs0-UcM still returns HTTP 403 Forbidden; no file was downloaded.",
+  "searches": [
+    {"query": "yt-dlp -f 133 urGYMs0-UcM JS runtime", "outcome": "OpenCode websearch: yt-dlp guides only; no 200 for 133."},
+    {"query": "yt-dlp --js-runtimes node -f 133 urGYMs0-UcM", "outcome": "Shell Python yt-dlp: Downloading 1 format(s): 133, then HTTP Error 403 Forbidden; no file."},
+    {"query": "yt-dlp -f 133 --js-runtimes node urGYMs0-UcM 403", "outcome": "Shell Python: HTTP 403 Forbidden; .scratch/67567-133.mp4 absent."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-133-node-403",
+      "kind": "claim",
+      "title": "Format 133 still 403 with JS runtime",
+      "date": "2027-01-01",
+      "detail": "yt-dlp --js-runtimes node -f 133 for urGYMs0-UcM lists format 133 (240x180) then fails: 'unable to download video data: HTTP Error 403: Forbidden'. No file was downloaded.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download with JS runtime.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp -f 133 --js-runtimes node", "stance": "supports", "note": "HTTP 403; no file downloaded."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-133-240x180-node"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-133-entry", "question": "Does format 133 download with a JS runtime?", "basis": "claim-67567-133-node-403", "query": "yt-dlp -f 133 urGYMs0-UcM JS runtime 200", "test": "A 200 download must return a file; 403 alone does not."},
+    {"id": "film-133-node-434", "question": "Does format 133 download past 403?", "basis": "claim-67567-133-node-403", "query": "yt-dlp -f 133 node urGYMs0-UcM file", "test": "A file must exist; 240x180 listing alone does not."},
+    {"id": "film-133-200", "question": "Can format 133 return 200?", "basis": "claim-67567-133-node-403", "query": "yt-dlp -f 133 urGYMs0-UcM 200 file", "test": "A 200 download must return a file; 403 alone does not."}
+  ]
+}
