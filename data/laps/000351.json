@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-docket-05000176-pre1962",
+  "summary": "APS DocketNumber 05000176 has no pre-1962 documents. DocumentDate lt 1962-06-29 returns count 0; the earliest DocumentDate is 1962-06-29 (86 documents total).",
+  "searches": [
+    {"query": "APS DocketNumber 05000176 DocumentDate before 1962-06-29", "outcome": "OpenCode websearch: APS guides only; no 05000176 date."},
+    {"query": "APS DocketNumber 05000176 DocumentDate lt 1962-06-29", "outcome": "Shell Python APS POST: count 0."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000176 DocumentDate before 1962-06-29", "outcome": "Shell Python APS POST (sort DocumentDate asc): count 0 before 1962-06-29; total 86, earliest 1962-06-29."},
+    {"query": "APS DocketNumber 05000176 earliest DocumentDate", "outcome": "Shell Python APS POST: earliest ML20092L098, 1962-06-29."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-05000176-earliest-1962",
+      "kind": "claim",
+      "title": "Docket 05000176 has no DocumentDate before 1962-06-29",
+      "date": "1962-06-29",
+      "detail": "APS POST DocketNumber 05000176 with DocumentDate lt 1962-06-29 returns count 0. Unfiltered, 86 documents return, earliest DocumentDate 1962-06-29 (ML20092L098).",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; single family.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search DocketNumber 05000176, DocumentDate lt 1962-06-29", "stance": "supports", "note": "Count 0 before 1962-06-29; total 86, earliest 1962-06-29."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-50-172-no-1960-1962-incident-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-05000176-pre1962", "question": "Does 05000176 have pre-1962 documents?", "basis": "claim-aps-05000176-earliest-1962", "query": "APS 05000176 DocumentDate before 1962", "test": "API must return a pre-1962 ML; count 0 alone does not."},
+    {"id": "aps-05000176-earliest", "question": "What is the earliest 05000176 DocumentDate?", "basis": "claim-aps-05000176-earliest-1962", "query": "APS DocketNumber 05000176 earliest ML", "test": "API must return a 1962-06-29 ML; count 0 alone does not."},
+    {"id": "aps-05000176-1962-06-29", "question": "Is 1962-06-29 the earliest 05000176 date?", "basis": "claim-aps-05000176-earliest-1962", "query": "APS 05000176 1962-06-29 earliest", "test": "API must show earliest 1962-06-29; pre-1962 count 0 alone does not."}
+  ]
+}
