@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "ml6505200080-contents",
+  "summary": "The 6505200080 letter itself was not inspected: NRC ML6505200080 PDF and HTML both return 403. The Title List Vol. 7 No. 5 entry (Felton, 84/10/25) only says 'Forwards documents listed in App A' for the 1967 hot-cell FOIA response; no App A contents are listed.",
+  "searches": [
+    {"query": "Title List Vol 7 No 5 6505200080 App A contents", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only; 'Forwards documents listed in App A', no contents."},
+    {"query": "\"6505200080\" Felton App A documents", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only; no App A list."},
+    {"query": "site:nrc.gov \"6505200080\"", "outcome": "OpenCode websearch: no NRC App A contents."},
+    {"query": "\"6505200080\" \"Forwards documents listed in App A\"", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only."},
+    {"query": "https://www.nrc.gov/docs/ML6505/ML6505200080.pdf", "outcome": "Shell Python: HTTP 403 Forbidden; HTML also 403."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ml6505200080-letter-no-appa",
+      "kind": "claim",
+      "title": "6505200080 letter not inspected; Title List lists no App A contents",
+      "date": "2027-01-01",
+      "detail": "The NRC ML6505200080 PDF and HTML return 403. The Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25, partial FOIA response for the 1967 hot-cell accident) says only 'Forwards documents listed in App A'. No App A contents, hot-cell document or number is listed in the searches.",
+      "status": "tentative",
+      "rationale": "Direct NRC 403 fetch and Title List entry; the letter itself was not opened.",
+      "evidence": [
+        {"source": "src-titlelist-vol7-no5", "locator": "P. Operating license stage, 6505200080", "stance": "supports", "note": "'Forwards documents listed in App A'; no contents or number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-titlelist-6505200080-appa-no-contents"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml6505200080-contents-entry", "question": "Does the 6505200080 letter list App A documents?", "basis": "claim-ml6505200080-letter-no-appa", "query": "ML6505200080 letter App A list", "test": "The letter must list App A documents; Title List alone does not."},
+    {"id": "ml6505200080-appa-430", "question": "Does App A in 6505200080 name a hot cell document?", "basis": "claim-ml6505200080-letter-no-appa", "query": "6505200080 App A hot cell document number", "test": "App A must name a hot cell document; 403 alone does not."},
+    {"id": "ml6505200080-letter-430", "question": "Can ML6505200080 be opened past 403?", "basis": "claim-ml6505200080-letter-no-appa", "query": "ML6505200080 PDF 200", "test": "A 200 fetch must return the letter; Title List alone does not."}
+  ]
+}
