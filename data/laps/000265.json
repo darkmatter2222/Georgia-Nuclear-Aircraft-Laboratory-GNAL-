@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "r86-aps-api-key",
+  "summary": "No subscription key was needed: anonymous APS POST (adams-search.nrc.gov/api/search) with q='R-86' and DocketNumber 05000172 returns 184 ML/legacy documents, earliest ML20092L098 (1962-06-29). The LicenseNumber filter is useless here: R-86 equals/starts/contains returns 0, and R-086 starts returns only unrelated ML26155A392 (Kansas, Docket 05000188, 2026-06-08). All 254 Docket 05000172 documents have empty LicenseNumber.",
+  "searches": [
+    {"query": "ADAMS Public Search API License Number R-86 subscription key", "outcome": "OpenCode websearch: keyed adams-api.nrc.gov endpoint only; anonymous adams-search.nrc.gov/api/search already used in laps 253-256."},
+    {"query": "APS API LicenseNumber R-86 ML20092", "outcome": "OpenCode websearch: APS guide only."},
+    {"query": "https://adams-search.nrc.gov/api/search LicenseNumber R-86 equals", "outcome": "Shell Python POST: count 0; R-086 starts count 1 (ML26155A392, Docket 05000188)."},
+    {"query": "https://adams-search.nrc.gov/api/search q R-86 DocketNumber 05000172 content true", "outcome": "Shell Python POST: count 184; earliest ML20092L098, 1962-06-29, License R-86."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 LicenseNumber values", "outcome": "Shell Python POST size=300: all 254 Docket 05000172 documents have LicenseNumber []."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-aps-anonymous-ml",
+      "kind": "claim",
+      "title": "Anonymous APS POST returns 184 R-86 MLs for Docket 05000172",
+      "date": "1962-06-29",
+      "detail": "Anonymous APS POST (no subscription key) q='R-86', DocketNumber equals 05000172, content:true returns 184 documents, earliest ML20092L098 (1962-06-29). LicenseNumber filter returns 0 for R-86 and only ML26155A392 for R-086 starts; all 254 Docket 05000172 documents have empty LicenseNumber.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; keyed adams-api.nrc.gov endpoint not tested, but anonymous endpoint returns ML numbers.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "q R-86, DocketNumber 05000172; LicenseNumber filter", "stance": "supports", "note": "q R-86 count 184, earliest ML20092L098 1962-06-29; LicenseNumber R-86 count 0, R-086 starts count 1 (ML26155A392)."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-r86-aps-spa-no-ml"}]
+    }
+  ],
+  "next": [
+    {"id": "r86-aps-tech-specs-ml", "question": "Which R-86 ML is the technical specifications?", "basis": "claim-r86-aps-anonymous-ml", "query": "APS DocketNumber 05000172 q technical specifications ML20092", "test": "API must return an ML titled technical specifications; q R-86 count alone does not."},
+    {"id": "r86-aps-appendix-a-ml", "question": "Which R-86 ML has Appendix A?", "basis": "claim-r86-aps-anonymous-ml", "query": "APS DocketNumber 05000172 q Appendix A content true", "test": "API must return an ML with Appendix A in content; q R-86 alone does not."},
+    {"id": "r86-aps-keyed-api", "question": "Does keyed adams-api.nrc.gov return LicenseNumber R-86?", "basis": "claim-r86-aps-anonymous-ml", "query": "adams-api.nrc.gov aps api search LicenseNumber R-86 subscription key", "test": "Keyed API must return ML numbers by LicenseNumber; anonymous q alone does not."}
+  ]
+}
