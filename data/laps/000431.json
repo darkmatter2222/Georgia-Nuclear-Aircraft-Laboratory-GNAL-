@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "finding-aid-0405-001",
+  "summary": "Archon still returns HTTP 403 for 0405-03-001 on all three URLs tried. Four searches return only the Georgia Archives retention schedule (description + Permanent retention); no Archon enumeration of boxes was found.",
+  "searches": [
+    {"query": "Georgia Archives Archon 0405-03-001", "outcome": "OpenCode websearch: retention schedule only; no Archon boxes."},
+    {"query": "site:georgiaarchives.as.atlas-sys.com 0405-03-001", "outcome": "OpenCode websearch: Archon home only; no 0405-03-001 record."},
+    {"query": "\"0405-03-001\" Archon boxes", "outcome": "OpenCode websearch: unrelated Archon Studio hits; no boxes."},
+    {"query": "Georgia Archives Archon Environmental Surveillance Nuclear Facilities 0405", "outcome": "OpenCode websearch: retention schedule only; no finding aid."},
+    {"query": "https://find.georgiaarchives.org/archon/repositories/resources?q=0405-03-001", "outcome": "Shell Python: HTTP 403 Forbidden; atlas-sys.com search and home also 403."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-archon-0405-001-403-431",
+      "kind": "claim",
+      "title": "Archon 0405-03-001 still 403; no boxes enumerated",
+      "date": "2027-01-01",
+      "detail": "Direct fetches of georgiaarchives.as.atlas-sys.com/repositories/resources?q=0405-03-001, find.georgiaarchives.org/archon/repositories/resources?q=0405-03-001 and the Archon home all return HTTP 403. Searches return only the retention schedule entry 0405-03-001 (Environmental Surveillance Around Nuclear Facilities Files, Permanent), with no box enumeration.",
+      "status": "tentative",
+      "rationale": "Direct 403 fetches and four searches; Archon could enumerate boxes under a different series number.",
+      "evidence": [
+        {"source": "src-ga-archon-0405-001", "locator": "HTTP status / search results", "stance": "supports", "note": "HTTP 403 on all three URLs; no box enumeration."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-no-finding-aid-0405-001"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "finding-aid-0405-001-entry", "question": "Does Archon enumerate 0405-03-001 boxes?", "basis": "claim-archon-0405-001-403-431", "query": "Archon 0405-03-001 boxes enumeration", "test": "Archon must enumerate boxes; 403 alone does not."},
+    {"id": "archon-0405-431", "question": "Does Archon list 0405-03-001 past 403?", "basis": "claim-archon-0405-001-403-431", "query": "Georgia Archives Archon 0405-03-001 200", "test": "A 200 fetch must enumerate boxes; 403 alone does not."},
+    {"id": "archon-0405-boxes", "question": "Are 0405-03-001 boxes listed anywhere?", "basis": "claim-archon-0405-001-403-431", "query": "\"0405-03-001\" box folder", "test": "A record must enumerate boxes; schedule alone does not."}
+  ]
+}
