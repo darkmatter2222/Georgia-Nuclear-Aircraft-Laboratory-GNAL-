@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-folder-484",
+  "summary": "No, no folder for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Chester Goolrick III obituary, StoryCorps, Georgetown Box 33 Folder 51 for Chester B. Goolrick, and unrelated Newspapers.com profiles.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping folder May 20 1978", "outcome": "OpenCode websearch: Newspapers.com homepage, StoryCorps Allie and Chester Goolrick, Chester Goolrick III obituary, VMI Institute Report, Gerald Loeb Award; no folder for 399075614."},
+    {"query": "\"GNAL\" Georgia local news reader questions fresh angle", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen articles, Pickens Progress, North Georgia History, Unfamiliar Land, GON Forum; public discussion only, no folder or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping folder", "outcome": "OpenCode websearch: Central Rappahannock, StoryCorps, Georgetown Chester B. Goolrick Box 33 Folder 51, NYU Undercover Reporting 1979, Facing South May 14, 1978; no folder for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" folder", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned only unrelated Newspapers.com Lineage, blog search tips, jjgoolsk and gillrick profiles, Goochr399 profile; no Chester Goolrick folder for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping folder", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned only Georgetown Chester B. Goolrick Folder 51, Central Rappahannock, Auburn Goolrick Box 6 Folder 199, Library of Virginia and Fredericksburg court records; no clipping folder for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-folder-399075614-485",
+      "kind": "claim",
+      "title": "No clipping folder shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a folder for a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Chester Goolrick III obituary, StoryCorps, Georgetown Box 33 Folder 51 for Chester B. Goolrick and unrelated Newspapers.com profiles. No folder for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a clipping folder, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no clipping folder naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-people-399075614-484"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-folder", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any public record give a folder for a Chester Goolrick clipping for 399075614?", "answer": "No. Searches on January 1, 2027 found no folder for a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary and StoryCorps results, a Georgetown folder for Chester B. Goolrick and unrelated Newspapers.com profiles.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-folder-399075614-485"], "aliases": ["Which folder, if any, holds the Chester Goolrick clipping from the May 20, 1978 page 399075614?"], "technical": "The test required a clipping folder tied to 399075614 and Chester Goolrick. Searches showed only other Goolrick folders and archival boxes. This establishes no folder was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-collection-485", "question": "Does any record give a collection for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-clipping-folder-399075614-485", "query": "newspapers.com 399075614 Chester Goolrick clipping collection, May 20 1978", "test": "A clipping collection must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-399075614-chester-clipping-note-485", "question": "Does any record give a note for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-clipping-folder-399075614-485", "query": "newspapers.com 399075614 Chester Goolrick clipping note May 20 1978", "test": "A clipping note must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
