@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-neighbour-ids-1978-454",
+  "summary": "No neighbouring newspage ID was shown to open May 14, 1978. Searches returned only the April 27, 1978 ID 398857778, other-dated IDs and secondary accounts of the May 14 front page; a direct fetch of 398857779 returned HTTP 429.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspage IDs after 398857778 May 14 1978 Atlanta Constitution", "outcome": "OpenCode websearch: paper 406 overview and a December 1978 newspage 398965728; no May 14, 1978 ID."},
+    {"query": "GNAL Georgia Nuclear Aircraft Laboratory historical society oral history Dawson Forest", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen oral histories; public discussion only, no newspage ID or proof."},
+    {"query": "site:newspapers.com/newspage \"May 14, 1978\" Atlanta Constitution Goolrick", "outcome": "OpenCode websearch: only 399057478 (September 12, 1982), 398857778 (April 27, 1978) and 398771161 (February 25, 1978); no May 14, 1978 page."},
+    {"query": "\"newspage/398857779\" OR \"newspage/398857780\" OR \"newspage/398858000\" Atlanta Constitution", "outcome": "OpenCode websearch: only other-dated IDs (399801385, 399448753, 400185653); no neighbour of 398857778."},
+    {"query": "Fetch newspapers.com/newspage/398857779 2027-01-01", "outcome": "OpenCode webfetch: HTTP 429; no date or page shown."},
+    {"query": "\"May 14, 1978\" \"Atlanta Constitution\" Goolrick newspapers.com", "outcome": "OpenCode websearch: Facing South and The Unread Signal report the front-page story; no Newspapers.com May 14, 1978 newspage ID."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-neighbour-may-14-455",
+      "kind": "claim",
+      "title": "No neighbouring ID shown for May 14, 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches around April 27, 1978 newspage 398857778 returned only other dates (February 25, 1978; September 12, 1982; December 1978) and a direct fetch of 398857779 returned HTTP 429. No neighbouring ID was shown opening May 14, 1978.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; IDs are sequential only in appearance, and a subscription browse may assign a May 14 ID not yet returned publicly.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Neighbour-ID searches and 398857779 fetch, 2027-01-01", "stance": "supports", "note": "Only other-dated IDs shown; no May 14, 1978 neighbour."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-clipping-454"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-neighbour-ids-may-14-1978", "revision": 1, "topic": "Accidents and public disclosure", "question": "Do IDs neighbouring April 27, 1978 open May 14, 1978?", "answer": "No. Searches on January 1, 2027 found no neighbouring newspage ID that opens the May 14, 1978 Atlanta Constitution. The April 27, 1978 ID exists, but no May 14 page was shown beside it.", "verdict": "Documented", "records": ["claim-newspaperscom-no-neighbour-may-14-455"], "aliases": ["Does the newspage after 398857778 show May 14, 1978?"], "technical": "Neighbour IDs were tested by search and direct fetch. 398857779 returned HTTP 429 and no date was readable, so sequence alone does not prove the next page. Absence from public results does not prove the May 14 scan is missing."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-goolrick-search-term-455", "question": "Does Newspapers.com OCR search find Goolrick in 1978?", "basis": "claim-newspaperscom-no-neighbour-may-14-455", "query": "Newspapers.com OCR Goolrick 1978 Atlanta Constitution May", "test": "An OCR hit must be dated May 14, 1978; a name hit alone does not."},
+    {"id": "newspaperscom-406-may-14-page-455", "question": "Does any Newspapers.com page show May 14, 1978 front page?", "basis": "claim-newspaperscom-no-neighbour-may-14-455", "query": "newspapers.com \"May 14, 1978\" \"Atlanta Constitution\" front page", "test": "A page must be dated May 14, 1978 and show the front page; a report of it does not."}
+  ]
+}
