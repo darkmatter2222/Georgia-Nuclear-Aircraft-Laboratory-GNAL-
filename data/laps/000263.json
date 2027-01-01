@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "atcor-osti-1972-date-filter",
+  "summary": "Correct OSTI date filter (q=Atcor, publication_date_start/end 1972, rows=20) returns X-Total-Count 4, none Atcor Elmwood/GNAL: ORNL-4436(Suppl.1), HEDL-TME-72-67, ORNL-TM-3689, ORNL-4746. Wrong parameters (search/size/publication_date_from) return the unfiltered 20, including the 1969 ATCOR cask paper.",
+  "searches": [
+    {"query": "OSTI API Atcor 1972 reportNumber size 20", "outcome": "OpenCode websearch: OSTI API docs only; no 1972 Atcor record."},
+    {"query": "OSTI API v1 records datePublished filter publication_date parameter", "outcome": "OpenCode websearch: docs list publication_date_start/end (MM/DD/YYYY), rows, q; search/size are not documented."},
+    {"query": "https://www.osti.gov/api/v1/records?search=Atcor&size=20&publication_date_from=01/01/1972&publication_date_to=12/31/1972", "outcome": "Shell Python: 20 records, identical to unfiltered; date filter had no effect; only 1969 ATCOR cask paper."},
+    {"query": "https://www.osti.gov/api/v1/records?q=Atcor&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "outcome": "Shell Python: X-Total-Count 4; ORNL-4436(Suppl.1) 4627481, HEDL-TME-72-67 4613514, ORNL-TM-3689 6780882, ORNL-4746 4679651; none Atcor Elmwood/GNAL."},
+    {"query": "https://www.osti.gov/api/v1/records?biblio=Atcor&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "outcome": "Shell Python: X-Total-Count 0."}
+  ],
+  "sources": [
+    {"id": "src-osti-atcor-1972-filter", "search": 4, "title": "OSTI API v1 q=Atcor, 1972 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?q=Atcor&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2026-12-31", "family": "osti-atcor-1972", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-atcor-osti-1972-filter-no-gnal",
+      "kind": "claim",
+      "title": "OSTI 1972 Atcor date filter returns no Atcor/GNAL record",
+      "date": "1972",
+      "detail": "OSTI API q=Atcor with publication_date_start 01/01/1972 and publication_date_end 12/31/1972, rows=20, returns X-Total-Count 4: ORNL-4436(Suppl.1) (4627481), HEDL-TME-72-67 (4613514), ORNL-TM-3689 (6780882) and ORNL-4746 (4679651). None names Atcor Elmwood or GNAL. biblio=Atcor with the same dates returns 0.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON with documented parameters; q matches full record, not title only.",
+      "evidence": [
+        {"source": "src-osti-atcor-1972-filter", "locator": "X-Total-Count / results", "stance": "supports", "note": "1972 q=Atcor count 4; ORNL-4436, HEDL-TME-72-67, ORNL-TM-3689, ORNL-4746; none Atcor Elmwood/GNAL."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-atcor-osti-no-report"}]
+    }
+  ],
+  "next": [
+    {"id": "atcor-osti-1972-fulltext", "question": "Does OSTI fulltext Atcor in 1972 return a GNAL record?", "basis": "claim-atcor-osti-1972-filter-no-gnal", "query": "OSTI API fulltext Atcor 1972 GNAL Elmwood", "test": "fulltext=Atcor 1972 must return a GNAL record; q count 4 alone does not."},
+    {"id": "atcor-osti-1972-identifier", "question": "Does OSTI identifier Atcor in 1972 return a report number?", "basis": "claim-atcor-osti-1972-filter-no-gnal", "query": "OSTI API identifier Atcor 1972 report number", "test": "identifier=Atcor 1972 must return a report number; q count 4 alone does not."},
+    {"id": "atcor-osti-1972-elmwood", "question": "Does OSTI q=Elmwood in 1972 return Atcor?", "basis": "claim-atcor-osti-1972-filter-no-gnal", "query": "OSTI API q Elmwood 1972 Atcor", "test": "q=Elmwood 1972 must return an Atcor record; q=Atcor alone does not."}
+  ]
+}
