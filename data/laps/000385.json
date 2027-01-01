@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "pui-eua179-box10",
+  "summary": "Emory PUI still returns 403. /search?q[]=EUA+179 and /repositories/3 return HTTP 403 with a cookie-jar opener; no Box 10 enumeration.",
+  "searches": [
+    {"query": "archives.libraries.emory.edu PUI EUA 179 403", "outcome": "OpenCode websearch: PUI home only; no Box 10."},
+    {"query": "archives.libraries.emory.edu/search EUA 179 Box 10", "outcome": "Shell Python cookie-jar: /search?q[]=EUA+179 HTTP 403, no cookies."},
+    {"query": "https://archives.libraries.emory.edu/search?q%5B%5D=EUA+179", "outcome": "Shell Python: HTTP 403 Forbidden; no Box 10."},
+    {"query": "PUI EUA 179 Box 10 403", "outcome": "OpenCode websearch: no Box 10 enumeration."}
+  ],
+  "sources": [
+    {"id": "src-pui-eua179-385", "search": 3, "title": "Emory ArchivesSpace PUI search: EUA 179", "url": "https://archives.libraries.emory.edu/search?q%5B%5D=EUA+179", "publisher": "Emory University Libraries", "published": "2027-01-01", "family": "emory-pui", "type": "primary PUI search"}
+  ],
+  "records": [
+    {
+      "id": "claim-pui-eua179-403-persistent",
+      "kind": "claim",
+      "title": "Emory PUI still 403 for EUA 179",
+      "date": "2027-01-01",
+      "detail": "Emory ArchivesSpace PUI /search?q[]=EUA+179 and /repositories/3 return HTTP 403 with a cookie-jar opener on 2027-01-01; no cookies set, no Box 10 enumeration.",
+      "status": "tentative",
+      "rationale": "Direct Python cookie-jar fetch.",
+      "evidence": [
+        {"source": "src-pui-eua179-385", "locator": "HTTP 403", "stance": "supports", "note": "HTTP 403, no cookies, no Box 10."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-pui-eua179-403-no-box10"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "pui-eua179-box10-enumerate", "question": "Does PUI enumerate EUA 179 Box 10?", "basis": "claim-pui-eua179-403-persistent", "query": "Emory PUI EUA 179 Box 10", "test": "PUI must enumerate Box 10; 403 alone does not."},
+    {"id": "pui-eua179-403-persistent", "question": "Is PUI 403 for EUA 179 persistent?", "basis": "claim-pui-eua179-403-persistent", "query": "Emory PUI EUA 179 403", "test": "A 200 PUI page must enumerate Box 10; 403 alone does not."},
+    {"id": "pui-box10", "question": "Does PUI show Box 10 for EUA 179?", "basis": "claim-pui-eua179-403-persistent", "query": "Emory ArchivesSpace Box 10 EUA 179", "test": "PUI must show Box 10; 403 alone does not."}
+  ]
+}
