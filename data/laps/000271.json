@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-cover-dlg",
+  "summary": "DLG holds no Phillips 1976 cover scan. DLG API fulltext 'T. Roland Phillips' returns total_count 0; title Phillips returns 785 records (first 10 are obituaries/photos, none Phillips 1976); title 'Dawson Forest' returns only 7 Lullwater Radiation Center records, none Phillips.",
+  "searches": [
+    {"query": "DLG Phillips 1976 Dawson Forest cover scan", "outcome": "OpenCode websearch: DLG Dawson Forest records are Lullwater/McMinn only; no Phillips cover."},
+    {"query": "site:dlg.usg.edu Phillips Dawson Forest 1976 cover", "outcome": "OpenCode websearch: no Phillips record."},
+    {"query": "site:dlg.usg.edu \"T. Roland Phillips\"", "outcome": "OpenCode websearch: no T. Roland Phillips record."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22&search_field=fulltext&api_version=2 cover", "outcome": "Shell Python: total_count 0."},
+    {"query": "https://dlg.usg.edu/records.json?q=Phillips&search_field=title&api_version=2&per_page=10", "outcome": "Shell Python: total_count 785; first 10 are obituaries/photos, none Phillips 1976."},
+    {"query": "https://dlg.usg.edu/records.json?q=Dawson+Forest&search_field=title&api_version=2&per_page=10", "outcome": "Shell Python: total_count 7, all Lullwater Radiation Center; none Phillips."}
+  ],
+  "sources": [
+    {"id": "src-dlg-phillips-title-785", "search": 5, "title": "DLG API title search: Phillips", "url": "https://dlg.usg.edu/records.json?q=Phillips&search_field=title&api_version=2&per_page=10", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-no-phillips-cover",
+      "kind": "claim",
+      "title": "DLG holds no Phillips 1976 cover scan",
+      "date": "2026-12-31",
+      "detail": "DLG API fulltext 'T. Roland Phillips' returns total_count 0. Title Phillips returns 785 records, none a 1976 Phillips report in the first 10; title 'Dawson Forest' returns only 7 Lullwater Radiation Center records, none Phillips. No DLG Phillips 1976 cover scan was found.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; title/fulltext searches only, all 785 Phillips title records not inspected.",
+      "evidence": [
+        {"source": "src-dlg-fulltext-troland", "locator": "response.pages.total_count", "stance": "supports", "note": "T. Roland Phillips fulltext total_count 0."},
+        {"source": "src-dlg-phillips-title-785", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "Phillips title total 785, first 10 obituaries/photos; Dawson Forest title total 7, Lullwater only."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-phillips-cover-not-found"}]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-title-all-785", "question": "Does any of the 785 Phillips title records name T. Roland?", "basis": "claim-dlg-no-phillips-cover", "query": "DLG API title Phillips per_page 100 Roland", "test": "API must return a T. Roland record; first 10 alone do not."},
+    {"id": "dlg-dawson-forest-7-cover", "question": "Do the 7 Dawson Forest DLG records include a Phillips cover?", "basis": "claim-dlg-no-phillips-cover", "query": "DLG Dawson Forest Lullwater Phillips cover", "test": "A record must show a Phillips cover image; title list alone does not."}
+  ]
+}
