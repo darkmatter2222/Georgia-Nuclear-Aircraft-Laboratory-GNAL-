@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-private-491",
+  "summary": "No, no private Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com homepage, Knox County Library note that clips are public by default, UMW Goolrick pages, StoryCorps, NYU Undercover Reporting 1979 articles, Facing South May 14, 1978 Goolrick story, Central Rappahannock Goolrick records and unrelated Newspapers.com pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping private, May 20 1978", "outcome": "OpenCode websearch: Newspapers.com homepage, Knox County Library (clips public by default, edit to make private), UMW Goolrick Chester 58986, StoryCorps, ProQuest LibGuides, Chester Goolrick III obituary, Organize Your Family History, Wikipedia Newspapers.com; no private clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" video discussions local blogs fresh angle", "outcome": "OpenCode websearch: Unfamiliar Land, Dawson News Mahaffey, Outdoors Trader, North Georgia Mountain Ramblings, PickensProgress, Vanguard, AdvRider, Kennesaw State thesis; public discussion only, no private clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping private", "outcome": "OpenCode websearch (retry after HTTP 429): NYU Undercover Reporting 1979, Central Rappahannock Beck 2004-019-014 and Hunter 2012-018-017, StoryCorps, Facing South May 14, 1978 Goolrick story, New Yorker 1956; no private clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" private", "outcome": "OpenCode websearch (retry after HTTP 429): Newspapers.com Free Lance-Star Lineage and 1986, jjgoolsk and gillrick profiles, Daily Progress obituary, Chester Jennings and Maxwell/Chester articles, News and Reporter Chester; no private Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping private", "outcome": "OpenCode websearch: Virginia Museum John Tackett Goolrick, Library of Virginia history records, Project Gutenberg John T. Goolrick, Robert Goolrick Pynchon Q&A, State Dept. Peter Goolrick, Central Rappahannock Senator Goolrick, Chosi Goolrick, CaseFoundry Board of Supervisors v. Goolrick; no private clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-private-399075614-492",
+      "kind": "claim",
+      "title": "No private Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a private Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Newspapers.com homepage, Knox County Library note that clips are public by default, UMW Goolrick pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South May 14, 1978 Goolrick story, Central Rappahannock Goolrick records and unrelated Newspapers.com pages. No private clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a private clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no private clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-public-399075614-491"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-private", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as private?", "answer": "No. Searches on January 1, 2027 found no private Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Newspapers.com homepage, Knox County Library note that clips are public by default, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick records.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-private-399075614-492"], "aliases": ["Was a Chester Goolrick clipping ever marked private in connection with the May 20, 1978 page 399075614?"], "technical": "The test required a clipping explicitly shown as private for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no private clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-shared-492", "question": "Does any record show a Chester Goolrick clipping for 399075614 as shared?", "basis": "claim-newspaperscom-no-chester-clipping-private-399075614-492", "query": "newspapers.com 399075614 Chester Goolrick clipping shared, May 20 1978", "test": "A shared Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-hidden-492", "question": "Does any record show a Chester Goolrick clipping for 399075614 as hidden?", "basis": "claim-newspaperscom-no-chester-clipping-private-399075614-492", "query": "newspapers.com 399075614 Chester Goolrick clipping hidden, May 20 1978", "test": "A hidden Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
