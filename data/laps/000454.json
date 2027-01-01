@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-clippings-goolrick-453",
+  "summary": "No Newspapers.com clipping shows Goolrick on May 14, 1978. Searches returned only a Star Tribune clip, a January 1, 1978 Georgia history clip and an Otto Wright clip; the paper 406 clippings page loaded as placeholders with no Goolrick entry.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Newspapers.com clippings Goolrick May 14 1978 Atlanta", "outcome": "OpenCode websearch: Star Tribune clip 115570380 and a January 1, 1978 Atlanta Constitution clip; no Goolrick May 14, 1978 clipping."},
+    {"query": "Dawsonville Lockheed reactor Reddit forum GNAL Dawson Forest", "outcome": "OpenCode websearch: Reddit r/Atlanta and GON forum threads on GNAL; public discussion only, no Goolrick clipping or proof."},
+    {"query": "site:newspapers.com/clip \"Atlanta Constitution\" Goolrick", "outcome": "OpenCode websearch: only clip 28639011, Otto Wright murder, Page 3; no Goolrick."},
+    {"query": "Fetch newspapers.com/clippings/?t=406 2027-01-01", "outcome": "OpenCode webfetch: All Clippings page loaded as Loading placeholders; no Goolrick entry shown."},
+    {"query": "site:newspapers.com/article \"Atlanta Constitution\" \"May 14, 1978\" Goolrick", "outcome": "OpenCode websearch: Lewis Grizzard 1978 article and a 1970 obituary; no Goolrick May 14, 1978 article."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-clipping-454",
+      "kind": "claim",
+      "title": "No Newspapers.com clipping shows Goolrick May 14 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, clipping searches for Goolrick returned only a Star Tribune clip, a January 1, 1978 Georgia history clip and an Otto Wright clip, and the paper 406 clippings page showed no Goolrick entry. No clipping dated May 14, 1978 showing Goolrick was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in user may see more clippings, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Clippings searches and ?t=406 fetch, 2027-01-01", "stance": "supports", "note": "No May 14, 1978 Goolrick clipping shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-may-14-newspage-id-453"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-clipping-may-14-1978", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does a Newspapers.com clipping show Goolrick on May 14, 1978?", "answer": "No. Public clipping searches on January 1, 2027 found no clipping dated May 14, 1978 showing Goolrick. A clipping list alone does not prove the front page, and none was displayed.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-clipping-454"], "aliases": ["Is there a Goolrick clipping for the May 14, 1978 Constitution?"], "technical": "Clipping searches tested clip, article and paper-clippings routes for paper 406. Each returned clip was checked for paper, date and name; all were for other papers, dates or subjects. This establishes absence from public results, not absence from a subscriber view."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-neighbour-ids-1978-454", "question": "Do IDs neighbouring April 27 1978 open May 14 1978?", "basis": "claim-newspaperscom-no-goolrick-clipping-454", "query": "newspage IDs after 398857778 May 14 1978 Atlanta Constitution", "test": "A neighbouring ID must show May 14, 1978; April 27 alone does not."},
+    {"id": "newspaperscom-406-goolrick-search-term-454", "question": "Does Newspapers.com OCR search find Goolrick in 1978?", "basis": "claim-newspaperscom-no-goolrick-clipping-454", "query": "newspapers.com search Goolrick 1978 Atlanta Constitution OCR", "test": "An OCR hit must be dated May 14, 1978; a name hit alone does not."}
+  ]
+}
