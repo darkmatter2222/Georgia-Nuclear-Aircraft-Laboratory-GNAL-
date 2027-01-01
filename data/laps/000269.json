@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-iic-38-lockheed-cesium",
+  "summary": "ORNL-IIC-38 (FY 1971, OSTI 4682384, 41 pages) entry 158 lists Lockheed-Georgia Company, Dawsonville, GA 30534, with 137Cs, FPSS, 85Kr and 237Np. The alphabetical index cross-references Cesium 137 to customer 158. No amount (curies/millicuries) is given for Lockheed-Georgia in the entry or index.",
+  "searches": [
+    {"query": "ORNL-IIC-38 FY 1971 Lockheed-Georgia Dawsonville cesium-137", "outcome": "OpenCode websearch: OSTI 4682384 only; no amount shown."},
+    {"query": "\"ORNL-IIC-38\" Lockheed cesium", "outcome": "OpenCode websearch: OSTI 4682384 February 1972; no amount."},
+    {"query": "site:osti.gov \"ORNL-IIC-38\"", "outcome": "OpenCode websearch: OSTI 4682384 only."},
+    {"query": "https://www.osti.gov/servlets/purl/4682384", "outcome": "Shell Python pypdf: 41 pages; PDF index 14 entry 158 Lockheed-Georgia Dawsonville 137Cs, FPSS, 85Kr, 237Np; no amount."},
+    {"query": "ORNL-IIC-38 Cesium 137 index 158 amount", "outcome": "Shell Python pypdf: PDF index 28 Cesium 137 cross-reference includes 158; summary table (PDF index 39) gives isotope totals only, not per-customer amounts."}
+  ],
+  "sources": [
+    {"id": "src-ornl-iic-38", "search": 4, "title": "List of AEC Radioisotope Customers with Summary of Radioisotope Shipments, FY 1971 (ORNL-IIC-38)", "url": "https://www.osti.gov/servlets/purl/4682384", "publisher": "Oak Ridge National Laboratory", "published": "1972-02", "family": "ornl-iic-38", "type": "primary customer list"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-iic-38-lockheed-cesium-no-amount",
+      "kind": "claim",
+      "title": "IIC-38 lists Lockheed-Georgia 137Cs but no amount",
+      "date": "1971",
+      "detail": "ORNL-IIC-38 entry 158 (Lockheed-Georgia Company, Dawsonville, GA 30534) lists 137Cs, FPSS, 85Kr and 237Np; the Cesium 137 index cross-references customer 158. No curie/millicurie amount for Lockheed-Georgia cesium-137 is given in the entry or index.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full 41-page PDF; OCR garbles some isotope symbols but 137Cs and entry 158 are legible.",
+      "evidence": [
+        {"source": "src-ornl-iic-38", "locator": "PDF index 14, entry 158; PDF index 28, Cesium 137 index", "stance": "supports", "note": "Lockheed-Georgia Dawsonville: 137Cs, FPSS, 85Kr, 237Np; Cesium 137 index includes 158; no amount."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ornl-iic-32-no-lockheed-cesium"}]
+    }
+  ],
+  "next": [
+    {"id": "ornl-iic-38-158-amount-source", "question": "Where is the 137Cs amount for customer 158?", "basis": "claim-ornl-iic-38-lockheed-cesium-no-amount", "query": "ORNL-IIC-38 customer 158 Lockheed Georgia cesium amount curies", "test": "A source must give a curie amount tied to customer 158; entry isotope list alone does not."},
+    {"id": "ornl-tm-2828-lockheed-11500ci", "question": "Is the 11,500 Ci Lockheed-Georgia shipment in ORNL-TM-2828?", "basis": "claim-ornl-iic-38-lockheed-cesium-no-amount", "query": "ORNL-TM-2828 11,500 Ci cesium-137 Lockheed-Georgia", "test": "ORNL-TM-2828 text must state 11,500 Ci to Lockheed-Georgia; IIC-38 alone does not."}
+  ]
+}
