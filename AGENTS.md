@@ -35,8 +35,14 @@ a specific open question. Avoid general nuclear history and unrelated sites.
    documented gap. Give a concrete query and what would change the conclusion.
    Rotate questions. Do not recycle queries, pad laps or infer absence from
    silence. If exhausted, stop until new evidence or a new seed is available.
-5. Run `python tools/gnal.py build`, inspect index.html and the new records,
-   then `python tools/gnal.py publish`. Inspect the Timeline specifically:
+5. Apply the publication guidance in FORMAT.md to every new finding.
+   Compare the substance against existing findings and queued leads. Do not
+   append lap numbers to queries or paraphrase an exhausted lead. Log failed
+   retrievals in search outcomes. When nothing new is established, use an
+   empty records array. Review titles, uncertainty, evidence locators and
+   related IDs as a reader arriving directly from a search result would.
+6. Run `python tools/gnal.py build`, inspect index.html and the new records,
+   then `python tools/gnal.py check` and `python tools/gnal.py publish`. Inspect the Timeline specifically:
    any new or corrected event appears once, oldest first (undated last),
    superseded events are absent, and each title and citation link opens its
    source document. Completion requires verified origin/main.
@@ -52,3 +58,8 @@ permissions or change the harness during research. Keep temporary files in
 .scratch/. Only the new lap, its licensed images and generated hub may ship.
 Never edit prior laps. Correct by adding a linked finding. Keep the master
 prompt and local provider configuration outside this public repository.
+
+
+GitHub Actions builds public pages and the sitemap after the push. Never
+commit _site or maintain an extra list of URLs during a lap. A verified
+push alone does not establish deployment or search engine inclusion.

@@ -21,3 +21,9 @@ from current `event` records, oldest first with undated events last, and
 every entry is clickable through to its source material. A lap is not
 complete if it adds or corrects an event but the rebuilt Timeline does not
 show it once, in order, with working source links.
+
+Make each new finding understandable outside the research journal. Follow
+the publication rules in FORMAT.md. Use the historical names found in the
+evidence, distinguish reported observations from interpretations, and link
+related findings. Preserve negative searches in the journal. Stop a line
+of inquiry when no materially different source or test remains.

@@ -7,6 +7,8 @@ records actually establish? This project follows those questions through
 technical reports, historical maps, photographs, archival collections and
 documented field observations.
 
+[Browse the public archive](https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/) · [Directory](https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/directory/) · [XML sitemap](https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/sitemap.xml)
+
 Open [index.html](index.html) locally after cloning to explore the archive.
 The hub runs offline and links back to original sources. Keep the images
 directory alongside it. GitHub's file viewer displays the HTML source.
@@ -85,3 +87,26 @@ divergence before resuming. Never force push. Run the offline suite with
 Validation checks structure and evidence counts. Historical interpretation,
 source independence, reproduction rights and measurement quality still need
 review. This archive provides no site access or radiation safety guidance.
+
+## Public website
+
+The Pages workflow rebuilds the interactive index and generates static HTML
+on changes to main affecting data, tools, images, the index or the workflow.
+Records use their ID within their collection. Source pages show citing
+findings. The journal preserves search attempts. Only eligible canonical
+pages appear in sitemap.xml. See FORMAT.md for publication choices.
+Source pages qualify when cited by an eligible finding. A sitemap helps
+discovery but cannot guarantee indexing.
+
+In a separate clean checkout with no _site directory, run:
+
+```sh
+python tools/gnal.py build
+python tools/publish_site.py
+python tools/check_site.py
+```
+
+The checker follows rendered links from the homepage and compares canonical
+URLs and robots metadata with the sitemap. Only _site is deployed. Links use
+the production project URL in tools/publish_site.py. Update BASE if moving
+the site. Keep generated artifacts out of the research checkout.

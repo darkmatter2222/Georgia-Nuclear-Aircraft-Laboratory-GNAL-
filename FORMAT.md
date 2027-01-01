@@ -78,6 +78,29 @@ explain any contrary evidence. Leave unresolved conflicts disputed. Corrections
 use supersedes with the earlier ID and a fresh assessment of all evidence.
 Findings preserves prior versions. Other collection views show current versions.
 
+## Publication and discoverability
+
+For new records, set the optional field `publication` deliberately.
+
+- `"article"` identifies a distinct, useful, sourced finding. A tentative
+  finding can qualify if it clearly explains the limits of the evidence.
+- `"journal"` keeps a record accessible with noindex. Use for supporting
+  research notes that warrant a record but lack standalone historical value.
+- Omitted or `"auto"` preserves compatibility. Current non-claim records,
+  confirmed, disputed and refuted claims, and selected legacy claims qualify.
+  Superseded versions always remain accessible with noindex.
+
+Write a specific title using the subject, action and supported date or
+location. Lead detail with the finding in plain language. Expand unfamiliar
+abbreviations on first use. Avoid repetitive keywords, vague pronouns and
+lap IDs in titles. Give the precise evidence locator and explain conflicting
+accounts. Use links only for meaningful relationships. IDs form permanent
+URLs. Keep existing IDs intact and use supersedes for corrections.
+
+A failed request or unsuccessful query belongs in searches[].outcome and
+summary. Do not create a finding solely to fill the records array. A source
+mentioning a facility cannot establish that another archive lacks records.
+
 ## Record extensions
 
 - **event, claim, organization, person, artifact** use the common fields above.
