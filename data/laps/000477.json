@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-date-476",
+  "summary": "No, no clipping date for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com help and blog pages, StoryCorps, NYU Undercover Reporting and obituary results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 \"Chester Goolrick\" clipping date, clipped", "outcome": "OpenCode websearch: only Newspapers.com help/blog pages, LNP clipping 178542941, StoryCorps and obituary; no clipping date for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" local news reader questions fresh angle", "outcome": "OpenCode websearch: Explore Helen GNAL article, UNG Vanguard, Dawson News Mahaffey and pageant-queen articles, Pickens Progress, Facing South, North Georgia History; public discussion only, no clipping date or proof."},
+    {"query": "\"399075614\" \"Chester Goolrick\" \"clipped\" date", "outcome": "OpenCode websearch: only StoryCorps, Undercover Reporting, NYU Undercover Reporting, obituary and coin-clipping results; no clipping date."},
+    {"query": "site:newspapers.com/clippings 399075614 Chester Goolrick date", "outcome": "OpenCode websearch: no search results found."},
+    {"query": "https://www.newspapers.com/newspage/399075614/", "outcome": "Webfetch: HTTP 403; no clipping date shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-date-399075614-477",
+      "kind": "claim",
+      "title": "No clipping date shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a clipping date for a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only help, blog, StoryCorps, Undercover Reporting and obituary results. No clipping date was shown.",
+      "status": "tentative",
+      "rationale": "Five searches and one fetch on 2027-01-01; a signed-in view may show a clipping date, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches and fetch 2027-01-01", "stance": "supports", "note": "Page identity confirmed; no clipping date shown for Chester Goolrick."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-author-399075614-475"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-date", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show when the 399075614 Chester Goolrick clipping was clipped?", "answer": "No. Searches on January 1, 2027 found no clipping date for a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only help, blog, StoryCorps and obituary results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-date-399075614-477"], "aliases": ["When was the Chester Goolrick 399075614 clipping clipped?"], "technical": "The test required a clipping date tied to 399075614 and Chester Goolrick. Searches showed only other clippings and biographical results, and a direct fetch returned HTTP 403. This establishes no clipping date was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-edition-477", "question": "What edition carried Goolrick's September 17, 1977 article?", "basis": "claim-newspaperscom-no-chester-clipping-date-399075614-477", "query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" edition, Atlanta Constitution", "test": "An edition must be shown for September 17, 1977."},
+    {"id": "newspaperscom-399075614-chester-clipping-title-477", "question": "What title carries a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-clipping-date-399075614-477", "query": "newspapers.com 399075614 \"Chester Goolrick\" clipping title", "test": "A clipping title must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
