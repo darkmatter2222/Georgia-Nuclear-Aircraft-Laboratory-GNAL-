@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac-1971-api-filter",
+  "summary": "Broader OSTI search=LAC Lockheed with 1971 dates returns X-Total-Count 8; first 5 are LMSC-A-984555, TID/SNA-2072, BMI-171-203, ORNL-TM-3446, ORNL-4740 — none LAC-1xx.",
+  "searches": [
+    {"query": "OSTI API LAC Lockheed 1971 size 20 publication_date", "outcome": "OpenCode websearch: OSTI API docs only; no LAC-1xx."},
+    {"query": "OSTI API search LAC Lockheed 1971", "outcome": "Shell Python OSTI API: X-Total-Count 8; first 5 none LAC-1xx."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC+Lockheed&size=20&publication_date_start=01/01/1971&publication_date_end=12/31/1971", "outcome": "Shell Python OSTI API: X-Total-Count 8; first 5 LMSC-A-984555, TID/SNA-2072, BMI-171-203, ORNL-TM-3446, ORNL-4740."},
+    {"query": "OSTI LAC Lockheed 1971 LAC-1xx", "outcome": "OpenCode websearch: no LAC-1xx 1971 hit."}
+  ],
+  "sources": [
+    {"id": "src-osti-lac-lockheed-1971", "search": 3, "title": "OSTI API v1 search: LAC Lockheed, 1971 date filter, size 20", "url": "https://www.osti.gov/api/v1/records?search=LAC+Lockheed&size=20&publication_date_start=01/01/1971&publication_date_end=12/31/1971", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-lac-lockheed-1971", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-lac-lockheed-1971-8",
+      "kind": "claim",
+      "title": "Broader OSTI LAC Lockheed 1971 returns 8, none LAC-1xx",
+      "date": "1971",
+      "detail": "OSTI API search=LAC Lockheed with publication_date_start 01/01/1971 and publication_date_end 12/31/1971, size 20, returns X-Total-Count 8. First 5 records are LMSC-A-984555, TID/SNA-2072, BMI-171-203, ORNL-TM-3446 and ORNL-4740; none is LAC-1xx.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON; first 5 only.",
+      "evidence": [
+        {"source": "src-osti-lac-lockheed-1971", "locator": "X-Total-Count / first 5", "stance": "supports", "note": "Count 8; first 5 none LAC-1xx."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-api-1971-no-lac1xx"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac-1971-api-filter-entry", "question": "Does a broader API filter return LAC-1xx 1971?", "basis": "claim-osti-lac-lockheed-1971-8", "query": "OSTI API LAC Lockheed 1971 LAC-1xx record", "test": "API must return a LAC-1xx record; size 20 alone does not."},
+    {"id": "lac-1971-filter", "question": "Does OSTI return LAC-1xx 1971?", "basis": "claim-osti-lac-lockheed-1971-8", "query": "OSTI LAC Lockheed 1971 LAC-1xx record", "test": "API must return a LAC-1xx record; count 8 alone does not."},
+    {"id": "lac-lockheed-1971", "question": "Does OSTI list LAC-1xx Lockheed 1971?", "basis": "claim-osti-lac-lockheed-1971-8", "query": "OSTI LAC Lockheed 1971", "test": "API must return a LAC-1xx record; first 5 alone do not."}
+  ]
+}
