@@ -138,3 +138,17 @@ uses Playwright and Chrome to test desktop and mobile navigation before upload.
 For an optional local check, install Playwright in a virtual environment and run
 `python tools/check_browser.py` after building _site. Set CHROME_BIN if needed.
 The ordinary research commands require only the Python standard library and Git.
+
+## Fact or fiction
+
+[Search the GNAL FAQ](https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/faq/).
+Filter by topic or verdict, or search the answers, dates, aliases, document
+titles, publishers and evidence notes. Share the filtered URL or link to a
+single permanent answer. The full list and detail pages work without scripts.
+
+The baseline lives in data/faq.json. Append additions or revisions via the
+next lap as described in FORMAT.md. Run `python tools/faq.py hot cell`
+to find existing questions before drafting. Research runs through the
+existing GO controller or tools/loop.py. While it is running with web search
+available, each new ship requires a discussion search in the lap. GitHub
+Pages builds and verifies the submitted evidence. It does not run a crawler.

@@ -144,6 +144,8 @@ def archive():
                   follow['basis'] == 'gap', 'Invalid lead basis')
             enqueue(follow, topic, i)
         history.append(dict(lap, number=i, topic=topic, question=lead['question']))
+    import faq
+    faq.collect(history, records)
     ranked = sorted(queue.values(), key=lambda x: (counts[x['topic']], x['born']))
     return dict(questions=seeds, laps=history, queue=ranked), assets
 
@@ -205,6 +207,8 @@ def main(action):
     data, assets = archive()
     laps = data['laps']
     if action in ('start','queue'):
+        import faq
+        faq.prompt(laps)
         print('Next file: data/laps/%06d.json' % (len(laps)+1))
         for lap in laps[-3:]:
             print(lap['number'], lap['summary'])

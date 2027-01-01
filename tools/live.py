@@ -37,6 +37,10 @@ def probe(target, number=None):
     check(f'href="{BASE}"' in home and 'Timeline' in home, 'Missing homepage metadata or Timeline')
     urls = ET.fromstring(get(BASE + 'sitemap.xml' + query)).findall('{*}url/{*}loc')
     check(any(u.text == BASE for u in urls), 'Homepage missing from public sitemap')
+    faq_urls = [u.text for u in urls if u.text.startswith(BASE+'faq/') and u.text != BASE+'faq/']
+    check(faq_urls and BASE+'faq/' in home, 'Missing FAQ directory')
+    check('id="answers"' in get(BASE+'faq/'+query), 'Missing FAQ search')
+    check('class="answer"' in get(faq_urls[-1]+query), 'Missing FAQ answer')
     if number:
         path = f'journal/{number:06}/'
         journal = get(BASE + path + query)

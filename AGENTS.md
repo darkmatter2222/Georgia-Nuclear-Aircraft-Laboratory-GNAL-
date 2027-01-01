@@ -38,6 +38,30 @@ for review. Never invent a lap or close, label or reply to issues automatically.
    Preserve navigation, original sources, credit lines, forms and the sitemap.
    Do not modify UI code during ordinary research.
 
+## Fact or fiction on every lap
+
+- After the first queued query, use one of the 3–6 searches for new public
+  GNAL questions. Follow the rotating hint from start. Vary names, dates,
+  local news, public forums, comments and oral histories. Read actual threads.
+  Record the search number in communitySearch. Summarize the question and
+  public URL in the outcome without private details, usernames or directions.
+  Record genuine null results. Do not bypass logins, interact or post.
+- Run `python tools/faq.py search terms` before adding an answer. Compare
+  intent, aliases, dates, people, facility names, earlier questions and
+  queued leads. A paraphrase, acronym or different spelling belongs on the
+  same ID. Review semantic overlap manually even if automated checks pass.
+- Investigate the question using independent evidence. Community discussion
+  establishes interest, never proof. If an answer is ready, include it in
+  faq in this lap. Otherwise add a distinct testable next lead within the
+  existing limit, and prioritize unresolved public questions in later laps.
+  Do not pad the queue. Review existing answers for every new or conflicting
+  finding. Cite both sides, explain exactly where accounts diverge, and say
+  what would resolve the conflict. Include related event IDs in records.
+- If a record is superseded, revise all dependent answers. On concurrent
+  revision or overlap, reread main and reconcile under the existing ID.
+  Never change a slug just to get past the validator. Review the answer,
+  timeline, linked sources and mobile search checks before declaring success.
+
 ## One lap
 
 1. Run `python tools/gnal.py start` from the repo root. This syncs main and

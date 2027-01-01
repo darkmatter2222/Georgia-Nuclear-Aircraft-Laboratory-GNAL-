@@ -1,0 +1,721 @@
+[
+  {
+    "id": "where",
+    "topic": "Origins and buildings",
+    "question": "Where was the Georgia Nuclear Aircraft Laboratory?",
+    "answer": "The records place Lockheed’s Radiation Effects Reactor at Dawsonville, Georgia. The environmental surveys describe the site as Dawson Forest. Air Force Plant 67 is another name to look for in photo catalogs.",
+    "verdict": "Confirmed",
+    "records": [
+      "claim-rer-dawsonville",
+      "claim-section-i-co60-eu152-gnal",
+      "claim-ajc-5400-subject"
+    ]
+  },
+  {
+    "id": "purpose",
+    "topic": "Origins and buildings",
+    "question": "What did GNAL have to do with nuclear aircraft?",
+    "answer": "It was a ground research site. The records show tests of reactor configurations and a proposal to study materials under radiation at very low temperatures. These records do not document a nuclear-powered airplane flying from Dawson Forest.",
+    "verdict": "Documented",
+    "records": [
+      "claim-cerf-rer-configurations-1958",
+      "claim-nara-film-1959",
+      "claim-foia-1959-marking-unclassified"
+    ],
+    "aliases": [
+      "Did a nuclear airplane ever fly from GNAL?"
+    ]
+  },
+  {
+    "id": "buildings",
+    "topic": "Origins and buildings",
+    "question": "Which buildings appear in the GNAL safeguards report?",
+    "answer": "The abstract identifies the Radiation Effects Reactor, operations and Critical Experiment buildings, plus support facilities. It does not give a numbered site plan.",
+    "verdict": "Reported",
+    "records": [
+      "claim-lac147-inventory-1960",
+      "claim-acrs-1959-lac147-generic"
+    ]
+  },
+  {
+    "id": "hot-cells",
+    "topic": "Origins and buildings",
+    "question": "Was there just one hot cell in the hot-cell building?",
+    "answer": "A local history describes four shielded work cells inside a separate concrete structure. References to one building and multiple cells can both be accurate.",
+    "verdict": "Reported",
+    "records": [
+      "claim-hot-cell-building"
+    ]
+  },
+  {
+    "id": "railroad",
+    "topic": "Origins and buildings",
+    "question": "Did a railroad cross the Etowah River to reach the laboratory?",
+    "answer": "A local account describes a 2.5-mile rail link across the river. Emory catalogs an aerial image of the train yard, which corroborates a rail facility but does not establish the route by itself.",
+    "verdict": "Reported",
+    "records": [
+      "claim-hot-cell-building",
+      "photo-emory-train-yard"
+    ],
+    "aliases": [
+      "Was there a train at the nuclear lab?"
+    ]
+  },
+  {
+    "id": "support",
+    "topic": "Origins and buildings",
+    "question": "What was the Nuclear Support Facility?",
+    "answer": "A local history groups administrative and laboratory buildings under that name. It describes a cooling tower and a meteorological tower nearby. The weather station also appears in the construction film inventory.",
+    "verdict": "Reported",
+    "records": [
+      "claim-nsf-admin-lab",
+      "claim-nara-film-1959"
+    ]
+  },
+  {
+    "id": "shield",
+    "topic": "Origins and buildings",
+    "question": "Was a reactor installed at the Shield Defense Facility?",
+    "answer": "The local account distinguishes purchase from installation. It says the planned hanging reactor was purchased but never installed. A procurement record alone would not demonstrate operation.",
+    "verdict": "Reported",
+    "records": [
+      "claim-sdf-reactor-not-installed"
+    ]
+  },
+  {
+    "id": "underground",
+    "topic": "Origins and buildings",
+    "question": "Do records show an underground city beneath Dawson Forest?",
+    "answer": "The records support a much narrower statement. A 1972 inspection identified a duct beneath the hot-cell floor. Neither that duct nor the building inventory demonstrates an underground city or a connected tunnel network.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-corrected-claim-incomplete",
+      "claim-lac147-inventory-1960"
+    ],
+    "aliases": [
+      "Are there secret tunnels in Dawson Forest?"
+    ]
+  },
+  {
+    "id": "wildlife",
+    "topic": "Origins and buildings",
+    "question": "Did radiation create giant animals or two-headed deer in Dawson Forest?",
+    "answer": "The archive documents scientists monitoring wildlife and measurements of soil activation. Neither establishes the rumored animal changes or a cause. A documented observation and a study of its cause would be separate pieces of evidence.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-ajc-5400-subject",
+      "claim-section-i-co60-eu152-gnal"
+    ],
+    "aliases": [
+      "Did radiation cause mutant deer or giant chickens?"
+    ]
+  },
+  {
+    "id": "wildlife-study",
+    "topic": "Origins and buildings",
+    "question": "Was wildlife actually monitored at GNAL?",
+    "answer": "A June 1960 photo catalog entry describes scientists entering a wildlife study area to monitor reactor effects. It documents the activity without reporting biological results.",
+    "verdict": "Reported",
+    "records": [
+      "claim-ajc-5400-subject"
+    ]
+  },
+  {
+    "id": "closure",
+    "topic": "Origins and buildings",
+    "question": "When did the Georgia Nuclear Aircraft Laboratory close?",
+    "answer": "A photo catalog description gives 1971. A 1972 account of dismantling helps explain later activity. Closure, equipment removal and environmental monitoring are different milestones.",
+    "verdict": "Reported",
+    "records": [
+      "claim-ajc-5400-subject",
+      "claim-corrected-claim-incomplete"
+    ]
+  },
+  {
+    "id": "wrong-building",
+    "topic": "Origins and buildings",
+    "question": "Was Building 4475 part of GNAL?",
+    "answer": "The record traced by the archive places that building at Marshall Space Flight Center. A matching number from another facility cannot identify a Dawson Forest structure.",
+    "verdict": "Reported",
+    "records": [
+      "claim-building-4475-is-msfc"
+    ]
+  },
+  {
+    "id": "two-reactors",
+    "topic": "Reactors",
+    "question": "Did GNAL operate more than one reactor?",
+    "answer": "Yes. The archive distinguishes the Radiation Effects Reactor from a much smaller Lockheed critical assembly. The two have separate international database identifiers, US0178 and US0179.",
+    "verdict": "Confirmed",
+    "records": [
+      "claim-second-critical-assembly-80w",
+      "claim-iaea-570-confirmed",
+      "claim-rrdb-rer-api-439"
+    ],
+    "aliases": [
+      "How many reactors were at Dawson Forest?"
+    ]
+  },
+  {
+    "id": "rer-start",
+    "topic": "Reactors",
+    "question": "When did the Radiation Effects Reactor first operate?",
+    "answer": "Inventories agree on 1958. The database lists January 1, which may stand for a year-only date. The film’s December hot tests are a separately documented milestone.",
+    "verdict": "Reported",
+    "records": [
+      "event-rer-startup-1958",
+      "claim-rrdb-rer-api-439",
+      "claim-nara-film-1959"
+    ]
+  },
+  {
+    "id": "rer-power",
+    "topic": "Reactors",
+    "question": "Was the Radiation Effects Reactor rated at 3 or 10 megawatts?",
+    "answer": "Both figures appear. A 1959 inventory lists 10 MW thermal. A later inventory and international database list 3 MW. The records here do not settle whether the difference reflects design, licensing or operation.",
+    "verdict": "Disputed",
+    "records": [
+      "claim-rer-10000kw-1959",
+      "claim-rrdb-rer-api-439",
+      "event-rer-startup-1958"
+    ]
+  },
+  {
+    "id": "rer-design",
+    "topic": "Reactors",
+    "question": "Was the RER a tank reactor or a pool reactor?",
+    "answer": "The early inventory calls it a tank reactor. The international database calls it a pool reactor. The construction film refers to a pool, but that wording alone does not resolve the formal classification.",
+    "verdict": "Disputed",
+    "records": [
+      "claim-rer-10000kw-1959",
+      "claim-rrdb-rer-api-439",
+      "claim-nara-film-1959"
+    ]
+  },
+  {
+    "id": "second-power",
+    "topic": "Reactors",
+    "question": "Was the smaller reactor really a 3 MW machine?",
+    "answer": "A retrospective account assigns it 3 MW. The international entry for the critical assembly lists 0.08 kW, or 80 watts. The 3 MW figure also appears against the separate RER, a possible source of confusion.",
+    "verdict": "Disputed",
+    "records": [
+      "claim-cer-3mw-disputed",
+      "claim-iaea-570-confirmed",
+      "claim-rrdb-rer-api-439"
+    ]
+  },
+  {
+    "id": "first-critical",
+    "topic": "Reactors",
+    "question": "When did the Lockheed critical assembly first go critical?",
+    "answer": "The international database gives June 9, 1958 for first criticality. Its April 9 date is for construction. Those entries refer to different milestones.",
+    "verdict": "Confirmed",
+    "records": [
+      "claim-iaea-570-confirmed"
+    ]
+  },
+  {
+    "id": "cerf",
+    "topic": "Reactors",
+    "question": "What did CERF experiments investigate?",
+    "answer": "The 1959 Atomic Energy Commission inventory describes experiments with Radiation Effects Reactor core configurations. The entry identifies a research task without giving a separate power rating.",
+    "verdict": "Reported",
+    "records": [
+      "claim-cerf-rer-configurations-1958",
+      "claim-cerf-no-power-1959"
+    ]
+  },
+  {
+    "id": "lac",
+    "topic": "Reactors",
+    "question": "What does LAC mean in the 1959 critical facility inventory?",
+    "answer": "It denotes Lockheed Aircraft Corporation at Dawsonville. The entry lists one cell and one control panel, which describes the facility rather than a power rating.",
+    "verdict": "Reported",
+    "records": [
+      "claim-lac-critical-facility-1959"
+    ]
+  },
+  {
+    "id": "rer-ii",
+    "topic": "Reactors",
+    "question": "Does the listing for RER-II prove another reactor ran at GNAL?",
+    "answer": "No. The December 1966 inventory puts RER-II under planned facilities and leaves startup and power blank. It cannot establish later construction or operation.",
+    "verdict": "Reported",
+    "records": [
+      "claim-rer-ii-planned-only"
+    ]
+  },
+  {
+    "id": "shutdown",
+    "topic": "Reactors",
+    "question": "When was the 80-watt assembly shut down?",
+    "answer": "The database marks the assembly decommissioned but leaves the shutdown date blank. A report of removal in 1971 cannot supply an exact date of last operation.",
+    "verdict": "Unresolved",
+    "records": [
+      "claim-rrdb-570-shutdate-null",
+      "claim-cer-removed-waste-1971"
+    ]
+  },
+  {
+    "id": "transfer",
+    "topic": "Reactors",
+    "question": "Was the small reactor moved to Georgia Tech or Savannah?",
+    "answer": "An oral account describes transfers to Georgia Tech and then Savannah. A different report says the second reactor was removed as waste in 1971. A transfer document with matching equipment identifiers would help distinguish those accounts.",
+    "verdict": "Disputed",
+    "records": [
+      "claim-80w-moved-georgia-tech-savannah",
+      "claim-cer-removed-waste-1971"
+    ]
+  },
+  {
+    "id": "georgia-tech",
+    "topic": "Reactors",
+    "question": "Was Georgia Tech’s 5 MW research reactor the GNAL assembly?",
+    "answer": "The histories describe different units. Georgia Tech records a 5 MW project with first criticality in December 1964. The Dawsonville assembly is recorded at 80 watts in 1958. This distinction leaves the separate transfer story open.",
+    "verdict": "Reported",
+    "records": [
+      "claim-gatech-reactor-separate",
+      "claim-iaea-570-confirmed"
+    ]
+  },
+  {
+    "id": "operator",
+    "topic": "Reactors",
+    "question": "Does the international reactor entry name the operator of unit 570?",
+    "answer": "The facility name includes Lockheed, but the inspected database response has no operator field. A mirror gives GNAL as operator. The mirror supplies an attribution that the original response alone cannot establish.",
+    "verdict": "Reported",
+    "records": [
+      "claim-rrdb-570-operator-omitted",
+      "claim-570-operator-gnal-mirror"
+    ]
+  },
+  {
+    "id": "hot-cell-work",
+    "topic": "Accidents and public disclosure",
+    "question": "What work was being done in the hot cell in 1967?",
+    "answer": "The accounts describe sealing cobalt-60 into sources. This work provides the context for the reported airborne contamination incident.",
+    "verdict": "Confirmed",
+    "records": [
+      "claim-hot-cell-cobalt-60-1967",
+      "evt-1967-hot-cell-accident"
+    ]
+  },
+  {
+    "id": "accident",
+    "topic": "Accidents and public disclosure",
+    "question": "Did a nuclear accident happen in Dawson Forest in 1967?",
+    "answer": "Yes. Two accounts describe cobalt-60 entering the laboratory ventilation system during hot-cell work. They describe contamination during source handling, not a reactor meltdown.",
+    "verdict": "Confirmed",
+    "records": [
+      "evt-1967-hot-cell-accident",
+      "claim-damper-vs-fans-disputed"
+    ],
+    "aliases": [
+      "Was there a nuclear meltdown at GNAL?"
+    ]
+  },
+  {
+    "id": "mechanism",
+    "topic": "Accidents and public disclosure",
+    "question": "What caused the 1967 airflow reversal?",
+    "answer": "One account says a damper failed to open. Another describes fans reversing. They agree on the direction change and spread of contamination but identify different immediate mechanisms.",
+    "verdict": "Disputed",
+    "records": [
+      "claim-damper-vs-fans-disputed",
+      "evt-1967-hot-cell-accident"
+    ]
+  },
+  {
+    "id": "accident-date",
+    "topic": "Accidents and public disclosure",
+    "question": "Was July 1 the exact date of the 1967 accident?",
+    "answer": "July 1 appears in a later decay calculation. The earlier accounts give only the year. A calculation’s starting date is insufficient to establish the day of the accident.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-july-1-1967-date-invention",
+      "evt-1967-hot-cell-accident"
+    ]
+  },
+  {
+    "id": "report",
+    "topic": "Accidents and public disclosure",
+    "question": "Did Lockheed report the accident to the Atomic Energy Commission?",
+    "answer": "A retrospective account says Lockheed reported the problem as corrected. The archive has not identified a dated receipt or named recipient, so the exact notification remains unverified.",
+    "verdict": "Reported",
+    "records": [
+      "claim-lockheed-reported-aec-1967",
+      "claim-aec-receipt-not-found"
+    ]
+  },
+  {
+    "id": "duct",
+    "topic": "Accidents and public disclosure",
+    "question": "Was all the contamination removed after the accident?",
+    "answer": "The initial correction account is incomplete. During dismantling in 1972, an inspection found cobalt-60 contamination in a concrete air duct below the hot-cell floor.",
+    "verdict": "Confirmed",
+    "records": [
+      "claim-corrected-claim-incomplete",
+      "claim-lockheed-reported-aec-1967",
+      "evt-1967-hot-cell-accident"
+    ]
+  },
+  {
+    "id": "drums",
+    "topic": "Accidents and public disclosure",
+    "question": "Were radioactive waste drums reported to have leaked?",
+    "answer": "A 1979 account describes a separate leak involving cobalt-60 drums at a storage area. The date and mechanism are uncertain. Corrosion and storm damage were proposed as explanations, not established causes.",
+    "verdict": "Reported",
+    "records": [
+      "evt-cooling-off-drum-leak",
+      "claim-drum-leak-date-unknown"
+    ]
+  },
+  {
+    "id": "cover-up",
+    "topic": "Accidents and public disclosure",
+    "question": "Is there proof of a deliberate cover-up at Dawson Forest?",
+    "answer": "There is evidence of delayed publication of survey results. The records reviewed do not establish who had a duty to disclose, what they knew or an intent to conceal. Delay alone cannot answer those questions.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-concealment-not-established",
+      "evt-1976-survey-published-1978",
+      "claim-phillips-recipients-1991"
+    ]
+  },
+  {
+    "id": "front-page",
+    "topic": "Accidents and public disclosure",
+    "question": "When did the 1976 survey reach the newspaper’s front page?",
+    "answer": "The archive traces the front-page Atlanta Constitution story to Sunday, May 14, 1978. That date refers to publication rather than the field survey.",
+    "verdict": "Confirmed",
+    "records": [
+      "evt-1976-survey-published-1978",
+      "claim-phillips-first-publication-1978"
+    ]
+  },
+  {
+    "id": "reporter",
+    "topic": "Accidents and public disclosure",
+    "question": "How did the newspaper learn about the survey?",
+    "answer": "The account describes Bill Brooks taking reporter Chester Goolrick to the site. Goolrick’s story appeared in the Atlanta Constitution in May 1978.",
+    "verdict": "Reported",
+    "records": [
+      "evt-1976-survey-published-1978"
+    ]
+  },
+  {
+    "id": "officials",
+    "topic": "Accidents and public disclosure",
+    "question": "Who was reportedly told about the 1976 hot spots?",
+    "answer": "A 1991 account names James Setser and J. Leonard Ledbetter. It is a retrospective account, not a dated copy of the original notification.",
+    "verdict": "Reported",
+    "records": [
+      "claim-phillips-recipients-1991",
+      "claim-phillips-recipients-only-1991"
+    ]
+  },
+  {
+    "id": "cesium-line",
+    "topic": "Surveys and isotopes",
+    "question": "Did GNAL manufacture cesium-137 in a converted building?",
+    "answer": "The archive found evidence of shipments to Lockheed, but no identified production line or conversion contract. Receiving sealed sources and producing an isotope are different activities. The manufacturing claim remains unsupported.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-cesium-line-not-found",
+      "evt-cesium-shipment-1969",
+      "claim-cesium-production-origin-not-found"
+    ],
+    "aliases": [
+      "Did Lockheed produce caesium 137 here?"
+    ]
+  },
+  {
+    "id": "shipment",
+    "topic": "Surveys and isotopes",
+    "question": "How much cesium-137 did Oak Ridge ship to Lockheed in 1969?",
+    "answer": "The October–November progress report lists 11,500 curies shipped as sources. A separate outstanding order should not be added to the delivered quantity.",
+    "verdict": "Reported",
+    "records": [
+      "evt-cesium-shipment-1969"
+    ]
+  },
+  {
+    "id": "fallout",
+    "topic": "Surveys and isotopes",
+    "question": "Did the state survey attribute cesium-137 to GNAL operations?",
+    "answer": "The 2000–2002 report discusses cesium-137 as fallout. It separately identifies cobalt-60 and europium-152 as associated with site activity. A cesium column in a table alone does not identify its origin.",
+    "verdict": "Reported",
+    "records": [
+      "claim-section-i-cs137-fallout-only",
+      "claim-section-i-co60-eu152-gnal"
+    ]
+  },
+  {
+    "id": "soil",
+    "topic": "Surveys and isotopes",
+    "question": "How did cobalt-60 and europium-152 get into the soil near the reactor?",
+    "answer": "The state report attributes these isotopes in nearby soil to neutron activation during outdoor operation. That interpretation concerns soil near the reactor and should be distinguished from the hot-cell incident.",
+    "verdict": "Reported",
+    "records": [
+      "claim-section-i-co60-eu152-gnal",
+      "evt-1967-hot-cell-accident"
+    ]
+  },
+  {
+    "id": "survey-method",
+    "topic": "Surveys and isotopes",
+    "question": "Why did the 1976 survey find spots an earlier survey could miss?",
+    "answer": "An account contrasts a walking survey of general levels with a close search at ground level in 1976. Small localized spots could be missed by the first approach. Instrument and sampling details remain incomplete.",
+    "verdict": "Reported",
+    "records": [
+      "claim-phillips-method-outline",
+      "reading-1976-cooling-off-8760"
+    ]
+  },
+  {
+    "id": "survey-figure",
+    "topic": "Surveys and isotopes",
+    "question": "Did the 8,760 mrem per year figure apply to the entire forest?",
+    "answer": "No. The account describes a particular hot spot in the 1976 survey. It does not give a site-wide average or an individual visitor’s measured dose.",
+    "verdict": "Reported",
+    "records": [
+      "reading-1976-cooling-off-8760",
+      "claim-phillips-method-outline"
+    ]
+  },
+  {
+    "id": "direct-radiation",
+    "topic": "Surveys and isotopes",
+    "question": "What did the 2000–2002 report say about direct radiation near the reactor?",
+    "answer": "The report attributed less than 10 mrem per year of direct radiation to the identified activity under its stated assumptions. This historical estimate is specific to the report’s location and conditions.",
+    "verdict": "Reported",
+    "records": [
+      "claim-dnr-2000-2002-under-10"
+    ]
+  },
+  {
+    "id": "modern-reading",
+    "topic": "Surveys and isotopes",
+    "question": "What does the reported 2025 reading of 0.350 µSv/h represent?",
+    "answer": "It was described as a peak ground-level reading near the former main laboratory using a Better Geiger S2m. The account lacks duration, calibration details and a comparison background. It cannot establish a forest-wide level.",
+    "verdict": "Reported",
+    "records": [
+      "reading-2025-dnr-peak-0350"
+    ]
+  },
+  {
+    "id": "comparison",
+    "topic": "Surveys and isotopes",
+    "question": "Can the 1976 survey and the 2025 meter reading establish a trend?",
+    "answer": "No reliable trend follows from those two numbers. They describe different locations, measurement methods and time bases. A historical annual estimate and a spot dose rate are not matched observations.",
+    "verdict": "Reported",
+    "records": [
+      "reading-1976-cooling-off-8760",
+      "reading-2025-dnr-peak-0350",
+      "claim-phillips-method-outline"
+    ]
+  },
+  {
+    "id": "safety",
+    "topic": "Surveys and isotopes",
+    "question": "Can these historical records establish whether Dawson Forest is safe today?",
+    "answer": "No. Historical surveys and isolated readings cannot evaluate present conditions or personal exposure. Consult current land-manager notices for access restrictions and current agency assessments for site conditions.",
+    "verdict": "Unresolved",
+    "records": [
+      "claim-dnr-2000-2002-under-10",
+      "reading-2025-dnr-peak-0350",
+      "reading-1976-cooling-off-8760"
+    ],
+    "aliases": [
+      "Is Dawson Forest radioactive today?"
+    ]
+  },
+  {
+    "id": "tables",
+    "topic": "Surveys and isotopes",
+    "question": "How can I distinguish the isotope columns in the state soil table?",
+    "answer": "Use the printed header on page I-7 of Table I-2. It orders cobalt-60, cesium-137, europium-152, potassium-40, radium-226 and radium-228. Plain-text extraction can scramble their alignment.",
+    "verdict": "Reported",
+    "records": [
+      "claim-table-i2-columns-assigned",
+      "claim-section-i-cs137-values"
+    ]
+  },
+  {
+    "id": "film",
+    "topic": "Photographs and films",
+    "question": "Is there surviving film of GNAL construction?",
+    "answer": "The National Archives catalogs a first-quarter 1959 progress film. Search for NAID 67567 or local identifier 342-USAF-27180. The catalog describes a 16 mm reel.",
+    "verdict": "Reported",
+    "records": [
+      "claim-nara-film-1959",
+      "claim-nara-67567-reel-local-id"
+    ]
+  },
+  {
+    "id": "hot-tests",
+    "topic": "Photographs and films",
+    "question": "When were the first hot tests shown in the progress film conducted?",
+    "answer": "The catalog summary places the tests on December 15, 1958. The film’s 1959 production date refers to the later progress report.",
+    "verdict": "Reported",
+    "records": [
+      "claim-nara-film-1959",
+      "claim-nara-67567-reel-local-id"
+    ]
+  },
+  {
+    "id": "film-buildings",
+    "topic": "Photographs and films",
+    "question": "What equipment and structures can researchers trace through the construction film?",
+    "answer": "The catalog lists the reactor pool, water and filter systems, weather station, instrumentation lab and a hot-cell mockup. A documented mockup is not proof of a completed operating cell.",
+    "verdict": "Reported",
+    "records": [
+      "claim-nara-film-1959"
+    ]
+  },
+  {
+    "id": "ajc",
+    "topic": "Photographs and films",
+    "question": "Who photographed GNAL for the Atlanta Journal-Constitution in 1960?",
+    "answer": "Catalog records credit Charles Bennett and date the images to June 23, 1960. The archive links to the holdings rather than assuming permission to reproduce the negatives.",
+    "verdict": "Reported",
+    "records": [
+      "photo-ajc-1960",
+      "claim-ajc-5400-subject"
+    ]
+  },
+  {
+    "id": "landmark",
+    "topic": "Photographs and films",
+    "question": "Does photo 5404 identify a particular laboratory building?",
+    "answer": "The catalog describes the negative and its envelope, but the archive has not established a landmark from the image. Matching an envelope inscription alone would not identify a building.",
+    "verdict": "Unresolved",
+    "records": [
+      "photo-ajc-1960",
+      "claim-ajc-5404-landmark-unidentified"
+    ]
+  },
+  {
+    "id": "train-photo",
+    "topic": "Photographs and films",
+    "question": "Where can I find the aerial photograph of the GNAL train yard?",
+    "answer": "Emory lists the image in collection EUA 179, Box 10, Folder 13. Its identifier is dams:22907. The catalog date spans 1950–1970 rather than a single year.",
+    "verdict": "Reported",
+    "records": [
+      "photo-emory-train-yard",
+      "claim-emory-accession-found"
+    ]
+  },
+  {
+    "id": "photo-map",
+    "topic": "Photographs and films",
+    "question": "Why does the train-yard catalog location point toward Atlanta?",
+    "answer": "The location metadata conflicts with the Dawsonville subject. The archive treats it as an unresolved catalog discrepancy and does not use it as a surveyed train-yard location.",
+    "verdict": "Unresolved",
+    "records": [
+      "photo-emory-train-yard",
+      "claim-rer-dawsonville"
+    ]
+  },
+  {
+    "id": "lac147",
+    "topic": "Documents and archives",
+    "question": "What is Lockheed report LAC-147?",
+    "answer": "Advisory committee references identify it as the Radiation Effects Reactor safeguards and hazards summary dated January 15, 1958. The bibliographic entry describes the facilities discussed.",
+    "verdict": "Reported",
+    "records": [
+      "claim-lac147-1958-hazards",
+      "claim-lac147-inventory-1960"
+    ]
+  },
+  {
+    "id": "full-text",
+    "topic": "Documents and archives",
+    "question": "Can I download the full LAC-147 report from OSTI?",
+    "answer": "The inspected OSTI record 4219253 offers a citation. Its availability guidance points toward paper and microfiche holdings. The absence of a digital copy there does not establish classification.",
+    "verdict": "Reported",
+    "records": [
+      "claim-osti-4219253-citation-only",
+      "claim-lac147-fulltext-not-found"
+    ]
+  },
+  {
+    "id": "classified",
+    "topic": "Documents and archives",
+    "question": "Are all the GNAL documents still classified?",
+    "answer": "No blanket conclusion is justified. Public inventories, photographs and a released proposal exist. An uncited statement about continuing classification cannot determine the status of every file.",
+    "verdict": "Unverified",
+    "records": [
+      "claim-documents-classified",
+      "claim-foia-2017-00045-series",
+      "photo-ajc-1960"
+    ]
+  },
+  {
+    "id": "markings",
+    "topic": "Documents and archives",
+    "question": "Why does the July 1959 proposal appear both unclassified and confidential?",
+    "answer": "The release index marks the title as unclassified while pages inside the released document carry confidential markings. Title markings, original page markings and present release status answer different questions.",
+    "verdict": "Documented",
+    "records": [
+      "claim-foia-1959-marking-unclassified",
+      "claim-foia-1959-pdf-grep",
+      "claim-foia-2017-00045-series"
+    ]
+  },
+  {
+    "id": "proposal",
+    "topic": "Documents and archives",
+    "question": "What did the July 1959 Lockheed proposal investigate?",
+    "answer": "Its title identifies proposed work on radiation effects on materials at cryogenic temperatures. A proposal establishes research intent. It does not by itself establish that the experiments were completed.",
+    "verdict": "Reported",
+    "records": [
+      "claim-foia-1959-marking-unclassified",
+      "claim-foia-2017-00045-series"
+    ]
+  },
+  {
+    "id": "docket",
+    "topic": "Documents and archives",
+    "question": "Which regulatory docket should I search for the Radiation Effects Reactor?",
+    "answer": "The advisory committee correspondence points to Docket 50-172 and License R-86. The electronic search system also uses the padded docket number 05000172.",
+    "verdict": "Reported",
+    "records": [
+      "claim-50-172-is-rer-docket",
+      "claim-aps-50-172-cesium-ml"
+    ]
+  },
+  {
+    "id": "foia",
+    "topic": "Documents and archives",
+    "question": "Which records identify the 2026 request for GNAL reactor files?",
+    "answer": "The archive traces request FOIA-2026-000231 to ML26097A323 and response ML26097A322. A response entry alone does not prove every requested record was supplied.",
+    "verdict": "Reported",
+    "records": [
+      "claim-foia-2026-000231-aps-mls",
+      "claim-50-172-is-rer-docket"
+    ]
+  },
+  {
+    "id": "inspection",
+    "topic": "Documents and archives",
+    "question": "Can NRC records help trace cesium references after 1969?",
+    "answer": "A docket search identifies a 1970 special inspection report and a 1991 review. A search match is a reason to read those documents, not independent evidence of a cesium factory.",
+    "verdict": "Reported",
+    "records": [
+      "claim-aps-50-172-cesium-ml",
+      "evt-cesium-shipment-1969"
+    ]
+  },
+  {
+    "id": "december",
+    "topic": "Documents and archives",
+    "question": "Which report follows the October–November 1969 Oak Ridge shipment report?",
+    "answer": "The December report is ORNL-TM-2828. A later progress report references it. Identifying the volume does not establish that it lists another Lockheed delivery.",
+    "verdict": "Reported",
+    "records": [
+      "claim-ornl-tm-2828-title-date",
+      "evt-cesium-shipment-1969"
+    ]
+  }
+]

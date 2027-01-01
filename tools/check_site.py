@@ -29,6 +29,8 @@ class Audit(HTMLParser):
 
 
 def verify():
+    import check_faq
+    check_faq.verify()
     home = (OUT/'index.html').read_text(encoding='utf8')
     for asset in ('images/dawson-illustration.webp', 'images/hot-cell-2015.webp'):
         check(asset in home and (OUT/asset).is_file(), 'Missing archive image ' + asset)
@@ -42,6 +44,13 @@ def verify():
     urls = ET.parse(OUT / 'sitemap.xml').findall('{*}url/{*}loc')
     listed = {x.text for x in urls}
     check(len(listed) == len(urls) <= 50000 and BASE in listed, 'Invalid sitemap')
+    faq_files = list((OUT/'faq').glob('*/index.html'))
+    check(faq_files and BASE+'faq/' in listed and BASE+'faq/' in home, 'Missing FAQ')
+    for f in faq_files:
+        url = BASE+'faq/'+f.parent.name+'/'
+        doc = f.read_text(encoding='utf8')
+        check(url in listed and 'class="answer"' in doc and BASE+'timeline/' in doc
+              and 'Source record' in doc and ' ↗</a>' in doc, 'Incomplete FAQ '+url)
     seen, pending, eligible = set(), [BASE], set()
     while pending:
         url = pending.pop()

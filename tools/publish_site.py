@@ -8,6 +8,7 @@ import shutil
 import xml.etree.ElementTree as ET
 
 import gnal
+import faq
 
 BASE = 'https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/'
 OUT = Path('_site')
@@ -19,6 +20,11 @@ TOPICS = {'site': 'Facilities and site history', 'incident': 'Incidents',
           'survey': 'Environmental surveys', 'archive': 'Maps and photographs',
           'cesium': 'Cesium research'}
 STYLE = """
+.finder:not([hidden]){display:flex;gap:10px;flex-wrap:wrap;align-items:end;background:#e4eade;padding:20px;border-top:4px solid #be873c}
+.finder label{flex:1 1 100%;font-weight:600}.finder input,.finder select{font:inherit;padding:10px;border:1px solid #8caa9b;border-radius:5px;color:#193c36;background:white;width:100%;max-width:100%}
+.finder select{flex:1 1 180px}.finder output{flex:1 1 100%}
+#answers li>a,.answer{font:normal 1.35rem/1.45 Georgia}#answers li{padding:22px;margin:16px 0}
+#answers small{margin-bottom:8px}#answers [data-verdict=Disputed]{border-color:#b85216}
 *{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#193c36;
 font:17px/1.65 system-ui;overflow-wrap:anywhere}header{background:#123b34;
 border-top:5px solid #e7ae52}header a{color:#fffefa}
@@ -131,6 +137,8 @@ def build():
             body = '<small>Research archive</small>' + body
         robots = '' if include else '<meta name="robots" content="noindex">'
         nav = link('', 'GNAL · Dawson Forest') + ' / ' + link('directory/', 'Directory')
+        if not path.startswith('faq/'):
+            nav += ' / ' + link('faq/', 'Fact or fiction?')
         group = path.split('/')[0] + '/'
         if group != path:
             nav += ' / ' + link(group, group[:-1].title())
@@ -149,6 +157,15 @@ def build():
 <p>Georgia Nuclear Aircraft Laboratory · Dawson Forest, Georgia.
 Historical evidence and field readings do not establish current site safety.</p></footer></body></html>"""
 
+    questions = faq.collect(laps, rows)
+    def emit(path, *args):
+        nonlocal current
+        if path is not None:
+            current = path
+        else:
+            page(*args)
+
+    faq.render(questions, rows, sources, link, record, source, listing, emit)
     groups = defaultdict(list)
     by_topic = defaultdict(list)
     for key, row in rows.items():
@@ -181,6 +198,9 @@ Historical evidence and field readings do not establish current site safety.</p>
         if links:
             body += '<h2>Related research</h2>' + listing(links)
         body += '<p>' + topic(lap['topic']) + ' · ' + journal(lap) + '</p>'
+        answers = [link('faq/'+q['id']+'/', q['question']) for q in questions.values() if key in q['records']]
+        if answers:
+            body += '<h2>Questions answered here</h2>' + listing(answers)
         page((row['status'].title() + ' · ' if row['status'] != 'confirmed' else '') + row['title'], row['status'].title() + ' — ' + row['detail'], body, substantive(row))
 
     for group, keys in groups.items():
@@ -237,6 +257,9 @@ Historical evidence and field readings do not establish current site safety.</p>
     meta = f'<link rel="canonical" href="{BASE}"><meta name="description" content="Explore the Georgia Nuclear Aircraft Laboratory in Dawson Forest through historical events, environmental surveys, photographs and original sources.">'
     pages[''] = hub.replace('<title>', meta + '<title>', 1).replace(
         '<!--DIRECTORY-->', '<div class="wrap directory">Archive directory · ' + nav + '</div>')
+    feature = '<a class="gold" href="' + BASE + 'faq/">Fact or fiction? Search ' + str(len(questions)) + ' answers →</a>'
+    pages[''] = pages[''].replace('<div class="actions">', '<div class="actions">'+feature, 1)
+    edges[''].add('faq/')
     indexed.add('')
 
     seen, pending = set(), ['']

@@ -41,6 +41,8 @@ def draft():
     new = set(git('ls-files', '--others', '--exclude-standard').splitlines())
     data, assets = gnal.archive()
     number = len(data['laps'])
+    import faq
+    faq.validate_scan(data['laps'][-1])
     lap = f'data/laps/{number:06}.json'
     check(lap in new, 'Expected one new JSON lap')
     images = {r['image'] for r in data['laps'][-1]['records'] if 'image' in r}

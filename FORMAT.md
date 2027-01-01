@@ -16,9 +16,10 @@ Search numbers are one-based positions in the searches array.
   "date": "2000-01-01",
   "lead": "site",
   "summary": "Describe the gap and what changed.",
+  "communitySearch": 2,
   "searches": [
     {"query": "\"Georgia Nuclear Aircraft Laboratory\" site:osti.gov facilities site plan", "outcome": "Actual outcome"},
-    {"query": "Specific follow-up", "outcome": "Actual outcome"},
+    {"query": "Public discussion search", "outcome": "Provider, public question and URL or negative result"},
     {"query": "Alternative explanation", "outcome": "Actual outcome"}
   ],
   "sources": [],
@@ -162,3 +163,37 @@ derives dotted contextual links from shared sources and shared logs.
 Never create a relationship just to fill space on the map. Photographs
 need provenance, credit and rights. Keep externally restricted images as
 catalog links. Respect requests to omit usernames from public descriptions.
+
+## FAQ changes in a new lap
+
+communitySearch is the one-based index of the public discussion query,
+after the reserved first search. New ships require it. Historical files
+stay unchanged. Use an optional faq array in the same JSON object.
+
+```json
+{"faq":[{"id":"example-intent","revision":1,"topic":"Reactors",
+"question":"What does this inventory establish?",
+"answer":"Give the supported conclusion and limits in plain language.",
+"verdict":"Reported","records":["example-record-id"],
+"aliases":["What did the inventory document?"]}]}
+```
+
+Never ship placeholders. Use current record IDs, including dated events
+where applicable, instead of bare URLs. Cite inspected documents through
+each record's evidence with stance, locator and note. Each answer needs
+its own supporting evidence. Source stances apply to the underlying
+finding. A disputed answer needs at least two sources and must explain
+the disagreement in the answer itself.
+
+Choose Confirmed for corroborated conclusions, Documented for a specific
+documented fact, Reported for attributed accounts, Disputed for competing
+accounts, Unverified for unsupported assertions, Unresolved for open
+questions with useful evidence, or Refuted for direct counterevidence.
+Missing evidence alone cannot refute a claim.
+
+For an update supply the complete entry with the same id and the next
+revision number. Default revision is 1. Preserve prior aliases and add
+the old question as an alias if rewording. Aliases are searchable and
+never get separate pages. Run python tools/faq.py to see current revisions.
+The generator uses only the latest revision. One stable canonical URL per
+question is linked from /faq/ and included in sitemap.xml.

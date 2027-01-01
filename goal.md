@@ -37,3 +37,10 @@ Investigate contributions and corrections as leads. Review attachments
 safely and verify provenance before citing. Keep the timeline and evidence
 map current through structured records. Check the generated interface
 and both browser tests before declaring publication successful.
+
+Grow the Fact or Fiction FAQ every research round. Look for real questions
+in public discussions, trace the answers to primary evidence and search
+for opposing accounts. Follow the FAQ protocol in AGENTS.md and FORMAT.md.
+Maintain one answer per intent. Improve the existing page when possible.
+A genuine negative result belongs in the journal. Never invent a question
+or promote a rumor to meet a publication quota.

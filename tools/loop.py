@@ -16,7 +16,7 @@ def cycle(launcher):
         print('No leads remain.')
         return False
     parent = gnal.git('rev-parse','HEAD')
-    subprocess.run([launcher, 'run', 'Read AGENTS.md and goal.md. Execute one GNAL lap using python tools/gnal.py ship. Verify Pages before finishing.'], check=True)
+    subprocess.run([launcher, 'run', 'Read AGENTS.md and goal.md. Check public chatter, reconcile FAQ answers and record communitySearch. Execute one GNAL lap using python tools/gnal.py ship. Verify Pages before finishing.'], check=True)
     gnal.clean()
     gnal.branch()
     after, _ = gnal.archive()
