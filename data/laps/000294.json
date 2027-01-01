@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-ytdlp-240p",
+  "summary": "No 240p format exists and download returns 403. yt-dlp -F for urGYMs0-UcM lists only 240x180 (format 133/18, 144p), no 426x240 240p; downloading format 133 returned HTTP 403 Forbidden.",
+  "searches": [
+    {"query": "yt-dlp urGYMs0-UcM 240p format download", "outcome": "OpenCode websearch: yt-dlp guides only; no 240p for urGYMs0-UcM."},
+    {"query": "urGYMs0-UcM 240p yt-dlp", "outcome": "OpenCode websearch: yt-dlp guides only; no 240p."},
+    {"query": "urGYMs0-UcM 240p format", "outcome": "OpenCode websearch: yt-dlp guides only; no 240p."},
+    {"query": "\"urGYMs0-UcM\" 240p", "outcome": "OpenCode websearch: packgoats link only; no 240p."},
+    {"query": "python -m yt_dlp -F urGYMs0-UcM 240p", "outcome": "Shell Python: formats 160 (192x144), 133 (240x180), 18 (240x180); no 426x240 240p format."},
+    {"query": "python -m yt_dlp -f 133 urGYMs0-UcM", "outcome": "Shell Python: HTTP Error 403 Forbidden; no file downloaded."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-no-240p-format",
+      "kind": "claim",
+      "title": "No 240p format for urGYMs0-UcM; download 403",
+      "date": "2026-12-31",
+      "detail": "yt-dlp -F lists only 240x180 (format 133, 144p) and 18 (240x180), no 426x240 240p format. Downloading format 133 returned HTTP 403 Forbidden.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp list and download; a JS runtime may expose more formats.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp -F / -f 133", "stance": "supports", "note": "No 240p format; format 133 HTTP 403."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-frames-ocr-not-done"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-240p", "question": "Does a JS runtime expose a 240p format?", "basis": "claim-67567-no-240p-format", "query": "yt-dlp urGYMs0-UcM 240p 133", "test": "A 426x240 format must appear; 240x180 alone does not."},
+    {"id": "film-67567-133", "question": "Does format 133 download with a JS runtime?", "basis": "claim-67567-no-240p-format", "query": "yt-dlp -f 133 urGYMs0-UcM JS runtime", "test": "A 200 download must return a file; 403 alone does not."},
+    {"id": "film-240p-133", "question": "Does format 18 download 240x180?", "basis": "claim-67567-no-240p-format", "query": "yt-dlp -f 18 urGYMs0-UcM 240x180", "test": "A 200 download must return a file; 403 alone does not."}
+  ]
+}
