@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5404-jp2-resd-absent",
+  "summary": "5403.jp2 res box (offset 77, size 26) contains only one nested box, resc (size 18); no resd box is present in jp2h.",
+  "searches": [
+    {"query": "5403.jp2 resd box absent resc only", "outcome": "OpenCode websearch: JP2 resd/resc format only; no 5403.jp2 dump."},
+    {"query": "JP2 resd box res resc 5403", "outcome": "OpenCode websearch: res box may contain resc and resd; no 5403 dump."},
+    {"query": "5403.jp2 jp2h box dump res resc resd", "outcome": "Shell Python box parse: res at offset 77, size 26, nested resc only (size 18); jp2h contains ihdr, colr, res only."},
+    {"query": "5403.jp2 resd absent", "outcome": "Shell Python: resd bytes absent in jp2h (offset 32-103)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-5403-resd-absent",
+      "kind": "claim",
+      "title": "5403.jp2 res contains resc only; resd absent",
+      "date": "2013-07-18",
+      "detail": "5403.jp2 jp2h/res box (offset 77, size 26) contains a single nested resc box (size 18, payload 025800fe025800fe0404). No resd box appears in jp2h; jp2h contains ihdr, colr and res only.",
+      "status": "tentative",
+      "rationale": "Direct Python box dump of jp2h.",
+      "evidence": [
+        {"source": "src-ajc-5403-jp2", "locator": "jp2h/res, offset 77, size 26", "stance": "supports", "note": "Nested resc only (size 18); no resd; jp2h = ihdr, colr, res."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-resc-600dpi"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5403-resd", "question": "Is resd absent in 5403.jp2?", "basis": "claim-5403-resd-absent", "query": "5403.jp2 resd box", "test": "Box dump must show res contains resc only; resc values alone do not."},
+    {"id": "ajc-5403-resc-only", "question": "Does 5403.jp2 res contain resc only?", "basis": "claim-5403-resd-absent", "query": "5403.jp2 res resc only", "test": "Box dump must show resc only; res size alone does not."},
+    {"id": "ajc-5403-resd-absent", "question": "Is there no resd in 5403.jp2?", "basis": "claim-5403-resd-absent", "query": "5403.jp2 resd absent jp2h", "test": "Box dump must show no resd; resc payload alone does not."}
+  ]
+}
