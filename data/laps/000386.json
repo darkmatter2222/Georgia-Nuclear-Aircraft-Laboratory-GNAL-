@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1968-table4-count-20",
+  "summary": "Table 4 (printed p. 135) lists 20 rows: 5 issued before 1967 and 15 from January 1967 onward, reconciling with the p. 133 text (15 since Jan 1967 plus 5 before).",
+  "searches": [
+    {"query": "AEC 1968 Table 4 20 hot-cell irradiators 15 since 1967", "outcome": "OpenCode websearch: AEC 1968 Table 4 only; row count not shown."},
+    {"query": "AEC 1968 Table 4 20 rows 1967", "outcome": "OpenCode websearch: no row count."},
+    {"query": "AEC 1968 Table 4 20 facilities", "outcome": "Shell Python pypdf idx 148: 20 rows; 5 pre-1967 (1961-1966), 15 from Jan 1967 onward."},
+    {"query": "AEC 1968 Table 4 20 hot-cell rows", "outcome": "Shell Python pypdf idx 148: 20 licensee rows counted; p. 133 text says 15 since Jan 1967 plus 5 before."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1968-table4-20-rows",
+      "kind": "claim",
+      "title": "Table 4 lists 20 facilities: 5 before 1967, 15 since",
+      "date": "1968",
+      "detail": "Table 4 (printed p. 135) lists 20 hot-cell irradiator facilities: 5 issued before 1967 (1961-1966) and 15 from January 1967 onward, reconciling with the p. 133 text (15 since Jan 1967 plus 5 before).",
+      "status": "tentative",
+      "rationale": "Direct row count of printed p. 135.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Table 4, printed p. 135 (PDF idx 148)", "stance": "supports", "note": "20 rows: 5 pre-1967, 15 from Jan 1967 onward."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1968-table4-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-table4-count", "question": "Does Table 4 list 20 facilities?", "basis": "claim-aec-1968-table4-20-rows", "query": "AEC 1968 Table 4 row count 20", "test": "Row count must be 20; p. 133 text alone does not."},
+    {"id": "aec-1968-table4-20", "question": "Does Table 4 reconcile 15+5?", "basis": "claim-aec-1968-table4-20-rows", "query": "AEC 1968 Table 4 15 since 1967 5 before", "test": "Row count must be 15+5; Table 4 alone does not."},
+    {"id": "aec-1968-table4-reconcile", "question": "Does Table 4 reconcile with p. 133?", "basis": "claim-aec-1968-table4-20-rows", "query": "AEC 1968 Table 4 p. 133 20", "test": "Row count must reconcile with p. 133; Table 4 alone does not."}
+  ]
+}
