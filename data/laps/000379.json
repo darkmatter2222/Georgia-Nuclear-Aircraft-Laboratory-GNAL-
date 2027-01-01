@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1968-table4-lockheed-250k",
+  "summary": "No source ties the Lockheed Marietta 250,000-curie Table 4 row to the GNAL/Dawsonville hot cell. The row says Marietta, Ga., commercial irradiation, January 1967; GNAL hot-cell sources place the hot cell at Dawsonville.",
+  "searches": [
+    {"query": "Lockheed Georgia Marietta hot cell 250,000 curies commercial irradiation January 1967", "outcome": "OpenCode websearch: AEC 1968 Table 4 only; no GNAL tie."},
+    {"query": "\"Lockheed-Georgia\" Marietta \"250,000 curies\" hot cell", "outcome": "OpenCode websearch: AEC 1968 Table 4 only; no GNAL tie."},
+    {"query": "Lockheed Georgia Marietta hot cell Dawsonville GNAL", "outcome": "OpenCode websearch: GNAL hot cell at Dawsonville; Marietta row separate."},
+    {"query": "Lockheed Marietta 250,000 curies Dawsonville", "outcome": "OpenCode websearch: no Dawsonville tie for Marietta row."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-marietta-250k-not-gnal",
+      "kind": "claim",
+      "title": "Marietta 250,000-curie row is not tied to GNAL hot cell",
+      "date": "1968",
+      "detail": "AEC 1968 Table 4 lists Lockheed Aircraft Corp., Lockheed-Georgia Co., Marietta, Ga., 250,000 curies, commercial irradiation, January 1967. No inspected source ties that Marietta row to the Dawsonville/GNAL hot cell.",
+      "status": "tentative",
+      "rationale": "Direct Table 4 extraction plus websearch; GNAL hot cell is Dawsonville.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Table 4, printed p. 135 (PDF index 148)", "stance": "supports", "note": "Marietta, Ga., 250,000 curies, commercial irradiation, January 1967; no Dawsonville."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1968-table4-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-table4-lockheed-250k-row", "question": "Is the Marietta 250,000-curie row the GNAL hot cell?", "basis": "claim-marietta-250k-not-gnal", "query": "Lockheed Marietta 250,000 GNAL hot cell", "test": "A source must tie the Marietta row to Dawsonville/GNAL; Table 4 alone does not."},
+    {"id": "aec-1968-marietta-gnal", "question": "Does a source tie Marietta to GNAL?", "basis": "claim-marietta-250k-not-gnal", "query": "Marietta 250,000 Dawsonville GNAL", "test": "A source must tie Marietta to Dawsonville; Table 4 alone does not."},
+    {"id": "aec-1968-table4-marietta", "question": "Is Table 4 Marietta row Dawsonville?", "basis": "claim-marietta-250k-not-gnal", "query": "AEC 1968 Table 4 Marietta Dawsonville", "test": "A source must tie Marietta to Dawsonville; Table 4 alone does not."}
+  ]
+}
