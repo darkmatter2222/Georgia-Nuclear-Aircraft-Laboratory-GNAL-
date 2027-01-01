@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "atcor-osti-1972-identifier",
+  "summary": "OSTI identifier=Atcor returns X-Total-Count 0, with and without 1972 dates. No report number was returned.",
+  "searches": [
+    {"query": "OSTI API identifier Atcor 1972 report number", "outcome": "OpenCode websearch: OSTI API docs only; no report number."},
+    {"query": "OSTI API identifier=Atcor 1972", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "https://www.osti.gov/api/v1/records?identifier=Atcor&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "OSTI identifier Atcor 1972 report", "outcome": "OpenCode websearch: no report number."}
+  ],
+  "sources": [
+    {"id": "src-osti-atcor-1972-identifier", "search": 3, "title": "OSTI API v1 identifier=Atcor, 1972 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?identifier=Atcor&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-atcor-1972", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-atcor-osti-1972-identifier-0",
+      "kind": "claim",
+      "title": "OSTI identifier=Atcor 1972 returns 0",
+      "date": "1972",
+      "detail": "OSTI API identifier=Atcor with publication_date_start 01/01/1972 and publication_date_end 12/31/1972, rows=20, returns X-Total-Count 0. Without dates it also returns 0. No report number was returned.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-atcor-1972-identifier", "locator": "X-Total-Count", "stance": "supports", "note": "identifier=Atcor 1972 count 0; no report number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-atcor-osti-1972-filter-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "atcor-osti-identifier", "question": "Does OSTI identifier Atcor return a report number?", "basis": "claim-atcor-osti-1972-identifier-0", "query": "OSTI identifier Atcor report number", "test": "identifier=Atcor must return a report number; count 0 alone does not."},
+    {"id": "atcor-osti-identifier-1972", "question": "Does identifier=Atcor 1972 return a record?", "basis": "claim-atcor-osti-1972-identifier-0", "query": "OSTI identifier Atcor 1972 record", "test": "API must return a record; count 0 alone does not."},
+    {"id": "atcor-identifier-1972", "question": "Does identifier Atcor 1972 return Atcor?", "basis": "claim-atcor-osti-1972-identifier-0", "query": "OSTI identifier Atcor 1972 Atcor", "test": "API must return an Atcor record; count 0 alone does not."}
+  ]
+}
