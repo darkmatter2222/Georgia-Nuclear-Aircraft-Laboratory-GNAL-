@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "rrdb-570-done-year",
+  "summary": "RRDB getreactorlistdetails for 570 gives doneYear null (shutDate null, shutPlanDate null, status DECOMMISSIONED). No doneYear was set.",
+  "searches": [
+    {"query": "IAEA RRDB history endpoint 570", "outcome": "OpenCode websearch: RRDB API doneYear null; no doneYear."},
+    {"query": "RRDB getreactorlistdetails 570 doneYear", "outcome": "Shell Python RRDB API: doneYear null, shutDate null, shutPlanDate null, DECOMMISSIONED."},
+    {"query": "https://nucleus.iaea.org/rrdb/api/reactorListSearch/getreactorlistdetails?rreactorId=570", "outcome": "Shell Python RRDB API: rreactorId 570 doneYear null."},
+    {"query": "RRDB 570 doneYear", "outcome": "OpenCode websearch: no doneYear hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-570-doneyear-null",
+      "kind": "claim",
+      "title": "RRDB 570 doneYear is null",
+      "date": "2027-01-01",
+      "detail": "RRDB getreactorlistdetails for rreactorId 570 (US0179) gives doneYear null, shutDate null, shutPlanDate null, status DECOMMISSIONED.",
+      "status": "tentative",
+      "rationale": "Direct RRDB API fetch.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570", "stance": "supports", "note": "doneYear null, shutDate null, shutPlanDate null, DECOMMISSIONED."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rrdb-570-history-no-shutdate"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-done-year-entry", "question": "Does RRDB set doneYear for 570?", "basis": "claim-rrdb-570-doneyear-null", "query": "RRDB 570 doneYear US0179", "test": "A record must set doneYear; null doneYear alone does not."},
+    {"id": "rrdb-570-doneyear", "question": "Is RRDB 570 doneYear set?", "basis": "claim-rrdb-570-doneyear-null", "query": "RRDB doneYear 570", "test": "API must set doneYear; null alone does not."},
+    {"id": "rrdb-570-done", "question": "Does RRDB 570 have a done year?", "basis": "claim-rrdb-570-doneyear-null", "query": "RRDB 570 done year", "test": "API must set doneYear; null alone does not."}
+  ]
+}
