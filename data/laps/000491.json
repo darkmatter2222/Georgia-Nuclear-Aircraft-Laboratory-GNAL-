@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-public-490",
+  "summary": "No, no public Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com homepage, Chester Goolrick III obituary, UMW Goolrick pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South May 14, 1978 Goolrick story, Central Rappahannock Goolrick records and unrelated Newspapers.com pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping public, May 20 1978", "outcome": "OpenCode websearch: Chester Goolrick III obituary, UMW Goolrick Chester 58986, Newspapers.com homepage, Chester Chronicle 1978, NewspaperArchive search; no public clipping for 399075614."},
+    {"query": "\"Dawson Forest\" nuclear historical societies oral histories fresh angle", "outcome": "OpenCode websearch: Kennesaw State thesis, PickensProgress, Forsyth News, Dawson News Mahaffey, Vanguard, North Georgia History, Facing South; public discussion only, no public clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping public", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Central Rappahannock Beck 2004-019-014, StoryCorps, Facing South May 14, 1978 Goolrick story, New Yorker 1956; no public clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" public", "outcome": "OpenCode websearch: Newspapers.com Free Lance-Star 1907 and 1986, jjgoolsk and gillrick profiles, Richmond Enquirer 1843, Delaware County Daily Times Chester; no Chester Goolrick public clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping public", "outcome": "OpenCode websearch: Library of Virginia history records, Project Gutenberg John T. Goolrick, Virginia Museum John Tackett Goolrick, Central Rappahannock Senator Goolrick, VMI Institute Report; no public clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-public-399075614-491",
+      "kind": "claim",
+      "title": "No public Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a public Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Newspapers.com homepage, Chester Goolrick III obituary, UMW Goolrick pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South May 14, 1978 Goolrick story, Central Rappahannock Goolrick records and unrelated Newspapers.com pages. No public clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a public clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no public clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-edited-399075614-490"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-public", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614 as public?", "answer": "No. Searches on January 1, 2027 found no public Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Newspapers.com homepage, Chester Goolrick obituary, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick records.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-public-399075614-491"], "aliases": ["Is a Chester Goolrick clipping from the May 20, 1978 page 399075614 listed anywhere as a public clipping?"], "technical": "The test required a clipping explicitly shown as public for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no public clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-private-491", "question": "Does any record show a Chester Goolrick clipping for 399075614 as private?", "basis": "claim-newspaperscom-no-chester-clipping-public-399075614-491", "query": "newspapers.com 399075614 Chester Goolrick clipping private, May 20 1978", "test": "A private Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-shared-491", "question": "Does any record show a Chester Goolrick clipping for 399075614 as shared?", "basis": "claim-newspaperscom-no-chester-clipping-public-399075614-491", "query": "newspapers.com 399075614 Chester Goolrick clipping shared May 20 1978", "test": "A shared Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
