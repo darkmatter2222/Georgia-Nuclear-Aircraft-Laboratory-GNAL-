@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-hot-cell-ntrl",
+  "summary": "No NTRL record naming a LAC-147 hot cell figure or building number was found. NTRL search for LAC-147 returned only 2 unrelated records (PB2012113994, ADA204883); websearches found only unrelated hot-cell reports.",
+  "searches": [
+    {"query": "NTRL LAC-147 hot cell building number", "outcome": "OpenCode websearch: NTRL hot-cell closure DE2003805993 only; no LAC-147 hot cell."},
+    {"query": "\"LAC-147\" \"hot cell\" NTRL", "outcome": "OpenCode websearch: NTRL hot-cell closure only; no LAC-147."},
+    {"query": "NTRL 4219253 hot cell figure", "outcome": "OpenCode websearch: NTRL hot-cell closure only; no 4219253 figure."},
+    {"query": "site:ntrl.ntis.gov LAC-147 hot cell", "outcome": "OpenCode websearch: NTRL hot-cell closure only."},
+    {"query": "LAC-147 hot cell building number 4219253", "outcome": "OpenCode websearch: unrelated hot-cell buildings only; no LAC-147 number."},
+    {"query": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=LAC-147", "outcome": "OpenCode webfetch: 2 results, PB2012113994 and ADA204883; neither LAC-147 hot cell."}
+  ],
+  "sources": [
+    {"id": "src-ntrl-lac147-search", "search": 6, "title": "NTRL search: LAC-147", "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=LAC-147", "publisher": "National Technical Information Service", "published": "unknown", "family": "ntrl-lac147", "type": "primary NTRL search"}
+  ],
+  "records": [
+    {
+      "id": "claim-ntrl-no-lac147-hot-cell-figure",
+      "kind": "claim",
+      "title": "NTRL shows no LAC-147 hot cell figure",
+      "date": "2026-12-31",
+      "detail": "NTRL search for LAC-147 returned only 2 unrelated records (PB2012113994, ADA204883), neither a hot cell figure or building number. Five websearches found only unrelated hot-cell reports.",
+      "status": "tentative",
+      "rationale": "Direct NTRL fetch; search may tokenize LAC-147 and miss report-number field.",
+      "evidence": [
+        {"source": "src-ntrl-lac147-search", "locator": "Search results, 1-2 of 2", "stance": "supports", "note": "PB2012113994 and ADA204883 only; no LAC-147 hot cell figure."},
+        {"source": "src-osti-lac147", "locator": "Abstract", "stance": "supports", "note": "LAC-147 abstract names buildings by function; no hot cell number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac147-hot-cell-request-not-submitted"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-lac147-hot-cell", "question": "Does NTRL report-number search name LAC-147 hot cell?", "basis": "claim-ntrl-no-lac147-hot-cell-figure", "query": "NTRL LAC-147 hot cell figure 4219253", "test": "An NTRL record must name hot cell and number; 2 unrelated hits alone do not."},
+    {"id": "ntrl-4219253-hot-cell", "question": "Does NTRL 4219253 record name hot cell?", "basis": "claim-ntrl-no-lac147-hot-cell-figure", "query": "NTRL hot cell LAC-147", "test": "A record must name hot cell and number; abstract alone does not."},
+    {"id": "lac147-ntrl-hot-cell", "question": "Does NTRL show LAC-147 hot cell building?", "basis": "claim-ntrl-no-lac147-hot-cell-figure", "query": "NTRL LAC-147 hot cell building", "test": "A record must name a building number; search alone does not."}
+  ]
+}
