@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-tm-2828-lockheed-cesium",
+  "summary": "No 2828 text naming a Lockheed cesium-137 delivery was found. ORNL-TM-2910 (Feb 1970) has Lockheed count 0; the Lockheed 11,500 Ci cesium-137 shipment is in ORNL-TM-2807 (Oct-Nov 1969), not 2828 (December 1969).",
+  "searches": [
+    {"query": "ORNL-TM-2828 December 1969 Lockheed cesium-137 shipment", "outcome": "OpenCode websearch: ORNL-TM-2807 Oct-Nov Lockheed shipment only; no 2828 text."},
+    {"query": "\"ORNL-TM-2828\" Lockheed cesium", "outcome": "OpenCode websearch: no 2828 Lockheed cesium hit."},
+    {"query": "https://www.osti.gov/servlets/purl/4181138", "outcome": "Shell Python pypdf ORNL-TM-2910: Lockheed 0, cesium 28; no Lockheed cesium-137 delivery."},
+    {"query": "https://www.osti.gov/servlets/purl/4725977", "outcome": "Shell Python pypdf ORNL-TM-2807: Lockheed 3, cesium 39; '11,500 Ci of cesium-137 to Lockheed-Georgia' (Oct-Nov 1969, not 2828)."},
+    {"query": "ORNL-TM-2828 Lockheed cesium-137 December", "outcome": "OpenCode websearch: no 2828 Lockheed cesium hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-2828-no-lockheed-cesium",
+      "kind": "claim",
+      "title": "No 2828 Lockheed cesium-137 delivery found",
+      "date": "1969-12",
+      "detail": "ORNL-TM-2828 full text was not located. ORNL-TM-2910 (Feb 1970) has Lockheed count 0. The only Lockheed cesium-137 delivery found is ORNL-TM-2807 (Oct-Nov 1969): 11,500 Ci cesium-137 to Lockheed-Georgia Nuclear Laboratory.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of 2910 and 2807; 2828 itself uninspected.",
+      "evidence": [
+        {"source": "src-osti-4181138", "locator": "Full PDF grep", "stance": "supports", "note": "Lockheed 0 in ORNL-TM-2910."},
+        {"source": "src-ornl-tm-2807", "locator": "Shipments section", "stance": "supports", "note": "11,500 Ci cesium-137 to Lockheed-Georgia, Oct-Nov 1969 (2807, not 2828)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-tm-2828-title-date"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-lockheed-delivery", "question": "Does 2828 list a Lockheed cesium-137 delivery?", "basis": "claim-2828-no-lockheed-cesium", "query": "ORNL-TM-2828 Lockheed delivery amount", "test": "2828 text must name Lockheed with cesium-137 and amount; 2807 alone does not."},
+    {"id": "ornl-tm-2828-cesium", "question": "Does 2828 name cesium-137?", "basis": "claim-2828-no-lockheed-cesium", "query": "ORNL-TM-2828 cesium-137 December 1969", "test": "2828 text must name cesium-137; citation alone does not."},
+    {"id": "ornl-tm-2828-december", "question": "Does 2828 list a December Lockheed delivery?", "basis": "claim-2828-no-lockheed-cesium", "query": "ORNL-TM-2828 December Lockheed shipment", "test": "2828 text must name Lockheed delivery; Oct-Nov 2807 alone does not."}
+  ]
+}
