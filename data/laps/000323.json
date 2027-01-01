@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1967-1969-full-grep",
+  "summary": "Full-text pypdf grep of AEC Annual Reports 1967 (OSTI 1364395, 411 pp), 1968 (1364404, 362 pp) and 1969 (1364409, 361 pp): Dawsonville 0 in all three; GNAL 0; Radiation Effects Reactor 0. 'Dawson' hits are surnames only (Frank G. Dawson, J. M. Dawson). Radiation Incidents sections list materials-licensee incidents only; no GNAL entry.",
+  "searches": [
+    {"query": "OSTI AEC 1967 1968 1969 full text Dawsonville incident grep", "outcome": "OpenCode websearch: AEC annual reports only; no GNAL incident."},
+    {"query": "OSTI AEC Annual Report 1967 Dawsonville", "outcome": "OpenCode websearch: OSTI 1364395 only; no Dawsonville incident."},
+    {"query": "OSTI AEC Annual Report 1968 Dawsonville", "outcome": "OpenCode websearch: OSTI 1364404 only; no Dawsonville incident."},
+    {"query": "OSTI AEC Annual Report 1969 Dawsonville", "outcome": "OpenCode websearch: OSTI 1364409 only; no Dawsonville incident."},
+    {"query": "https://www.osti.gov/servlets/purl/1364409", "outcome": "Shell Python pypdf of all three purls: Dawsonville 0, GNAL 0, Radiation Effects Reactor 0 in each; Dawson only surnames."}
+  ],
+  "sources": [
+    {"id": "src-aec-1969", "search": 5, "title": "Annual Report to Congress of the Atomic Energy Commission for 1969 (OSTI 1364409)", "url": "https://www.osti.gov/servlets/purl/1364409", "publisher": "U.S. Atomic Energy Commission", "published": "1970-01-31", "family": "aec-annual-1969", "type": "primary AEC annual report"}
+  ],
+  "records": [
+    {
+      "id": "claim-aec-1967-1969-grep-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1967-1969 grep: no GNAL incident",
+      "date": "2027-01-01",
+      "detail": "Full-text grep of AEC 1967, 1968 and 1969 annual reports found Dawsonville 0, GNAL 0 and Radiation Effects Reactor 0 in each. 'Dawson' hits are surnames only. Radiation Incidents sections list materials-licensee incidents only; no GNAL entry.",
+      "status": "tentative",
+      "rationale": "Direct pypdf full-text grep of all three PDFs; OCR may miss a table entry.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Full PDF grep, 411 pages", "stance": "supports", "note": "Dawsonville 0, GNAL 0, Radiation Effects Reactor 0; Radiation Incidents p. 145 lists 18 materials incidents."},
+        {"source": "src-aec-1968", "locator": "Full PDF grep, 362 pages", "stance": "supports", "note": "Dawsonville 0, GNAL 0, Radiation Effects Reactor 0."},
+        {"source": "src-aec-1969", "locator": "Full PDF grep, 361 pages", "stance": "supports", "note": "Dawsonville 0, GNAL 0, Radiation Effects Reactor 0; Radiation Incidents p. 153 lists nine licensee incidents."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1959-1961-grep-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1970-1972-full-grep", "question": "Grep AEC 1970-1972 full text for Dawsonville incident?", "basis": "claim-aec-1967-1969-grep-no-gnal", "query": "OSTI AEC 1970 1971 1972 full text Dawsonville incident grep", "test": "Full text must show zero GNAL incident; snippets do not."},
+    {"id": "aec-1967-1969-incident-table", "question": "Do AEC 1967-1969 incident tables list GNAL?", "basis": "claim-aec-1967-1969-grep-no-gnal", "query": "AEC 1967 1968 1969 Radiation Incidents table Dawsonville GNAL", "test": "Table must name GNAL/Dawsonville; grep zero alone does not prove table absence."},
+    {"id": "aec-1967-1969-dawsonville-context", "question": "Does any AEC 1967-1969 Dawson mention Dawsonville?", "basis": "claim-aec-1967-1969-grep-no-gnal", "query": "AEC 1967 1968 1969 Dawson Dawsonville Lockheed", "test": "Context must tie Dawson to Dawsonville; surnames alone do not."}
+  ]
+}
