@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "osti-4219253-elink-auth",
+  "summary": "Authenticated E-Link 2 still names no holder. No header returned HTTP 401; Bearer test returned HTTP 403; no real API key was available, so no availability field was retrieved.",
+  "searches": [
+    {"query": "OSTI E-Link 2 authenticated 4219253 availability holder", "outcome": "OpenCode websearch: E-Link docs only; no holder."},
+    {"query": "OSTI E-Link 2 4219253 holder", "outcome": "OpenCode websearch: E-Link docs only; no holder."},
+    {"query": "site:osti.gov \"4219253\" availability", "outcome": "OpenCode websearch: E-Link docs only; no holder."},
+    {"query": "\"4219253\" E-Link 2 holder", "outcome": "OpenCode websearch: DOT 4219253 only; no holder."},
+    {"query": "OSTI E-Link 2 authenticated availability holder LAC-147", "outcome": "OpenCode websearch: E-Link docs only; no holder."},
+    {"query": "https://www.osti.gov/elink2api/records/4219253 Bearer", "outcome": "Shell Python: no header HTTP 401; Bearer test HTTP 403; no availability field."}
+  ],
+  "sources": [
+    {"id": "src-elink2-4219253", "search": 6, "title": "E-Link 2 API: records/4219253", "url": "https://www.osti.gov/elink2api/records/4219253", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "unknown", "family": "osti-elink2", "type": "primary E-Link 2 API"}
+  ],
+  "records": [
+    {
+      "id": "claim-elink-auth-4219253-no-holder",
+      "kind": "claim",
+      "title": "Authenticated E-Link 2 names no holder for 4219253",
+      "date": "2026-12-31",
+      "detail": "E-Link 2 records/4219253 returned HTTP 401 with no header and HTTP 403 with Bearer test; no real API key was available, so no availability field or holder was retrieved.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; a real Bearer key could return availability.",
+      "evidence": [
+        {"source": "src-elink2-4219253", "locator": "HTTP status, no header / Bearer test", "stance": "supports", "note": "401 no header; 403 Bearer test; no availability field."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-elink-4219253-401"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "elink-4219253-holder", "question": "Does a real Bearer key name a holder?", "basis": "claim-elink-auth-4219253-no-holder", "query": "E-Link 2 Bearer 4219253", "test": "A real key must return availability; 403 alone does not."},
+    {"id": "elink-auth-4219253", "question": "Does authenticated E-Link 2 return availability?", "basis": "claim-elink-auth-4219253-no-holder", "query": "OSTI elink2api records 4219253", "test": "A 200 record must name availability; 401 alone does not."},
+    {"id": "osti-elink-4219253", "question": "Does E-Link 2 name a holder for LAC-147?", "basis": "claim-elink-auth-4219253-no-holder", "query": "OSTI E-Link 2 4219253 LAC-147 holder", "test": "A record must name a holder; 403 alone does not."}
+  ]
+}
