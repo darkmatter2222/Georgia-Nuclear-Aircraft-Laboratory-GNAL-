@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-goolrick-1978-byline-461",
+  "summary": "No 1978 Atlanta Constitution page showing a Goolrick byline was shown. Searches returned only other-dated pages and a December 1979 byline; a direct fetch of paper 406 showed 4,137,504 pages, 1868-2026.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com \"Chester Goolrick\" \"Atlanta Constitution\" 1978 byline May", "outcome": "OpenCode websearch: paper 406 overview and NYU Undercover byline dated Dec 4, 1979 (Chester Goolrick, Paul Lieberman); no 1978 byline shown."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" Reddit forum GNAL Dawson Forest", "outcome": "OpenCode websearch: Reddit r/Georgia and r/Atlanta GNAL threads and Dawson News Mahaffey; public discussion only, no byline or proof."},
+    {"query": "site:newspapers.com/newspage \"Chester Goolrick\" \"Atlanta Constitution\" 1978", "outcome": "OpenCode websearch: only other-dated pages (May 20, Oct 13 and Oct 17, 1978; Aug 28, 1977; 2002, 1939, 1966, 2000, 1992); no byline shown."},
+    {"query": "\"Goolrick\" byline \"Atlanta Constitution\" 1978", "outcome": "OpenCode websearch: Dec 3, 1979 byline, Chester Goolrick \"Presto: Instant Indian\" Sep 17, 1977, and paper 406 overview; no 1978 byline shown."},
+    {"query": "Fetch newspapers.com/paper/the-atlanta-constitution/406 Goolrick byline 2027-01-01", "outcome": "OpenCode webfetch: paper 406 overview, 4,137,504 searchable pages, 1868-2026; no Goolrick byline shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-1978-byline-462",
+      "kind": "claim",
+      "title": "No 1978 Goolrick byline shown on a Constitution page",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for a Chester Goolrick byline in the Atlanta Constitution in 1978 returned only other-dated pages and a December 1979 byline. No 1978 byline was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and a paper 406 fetch on 2027-01-01; a signed-in search may return a byline, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolrick 1978 byline searches and fetch of paper 406, 2027-01-01", "stance": "supports", "note": "No 1978 Goolrick byline shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-ocr-399075614-461"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-1978-byline", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does a 1978 Constitution page show a Goolrick byline?", "answer": "No. Public searches on January 1, 2027 showed no 1978 Atlanta Constitution page with a Goolrick byline. The byline found was dated December 1979, so a 1979 byline does not prove a 1978 one.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-1978-byline-462"], "aliases": ["Is there a Goolrick byline in the Atlanta Constitution in 1978?"], "technical": "Queries combined Chester Goolrick, Atlanta Constitution, 1978 and byline, plus a site:newspapers.com/newspage search. Results were other-dated pages and a Dec 3/4, 1979 byline. Absence is from public results, not proof no 1978 byline exists behind a subscription."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-399075614-image-462", "question": "Does the image for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-goolrick-1978-byline-462", "query": "newspapers.com/image/399075614 Goolrick May 20 1978 image", "test": "The image must show Goolrick; a byline absence alone does not."},
+    {"id": "newspaperscom-goolrick-1978-byline-oct-462", "question": "Does the October 13, 1978 page 398996294 show a Goolrick byline?", "basis": "claim-newspaperscom-no-goolrick-1978-byline-462", "query": "site:newspapers.com/newspage/398996294 Goolrick byline October 13 1978", "test": "The page must show a Goolrick byline dated October 13, 1978."}
+  ]
+}
