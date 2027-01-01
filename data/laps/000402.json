@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ia-ch2-cesium-401",
+  "summary": "No unborrowed IA text file returned 200. djvu.txt and hocr_searchtext.txt.gz both return HTTP 401; no cesium grep was possible.",
+  "searches": [
+    {"query": "archive.org atomicadventures0000maha djvu 200 cesium", "outcome": "OpenCode websearch: IA borrow record only; no 200 text."},
+    {"query": "atomicadventures0000maha djvu.txt 401", "outcome": "Shell Python: djvu.txt HTTP 401 Unauthorized."},
+    {"query": "atomicadventures0000maha hocr_searchtext 401", "outcome": "Shell Python: hocr_searchtext.txt.gz HTTP 401 Unauthorized."},
+    {"query": "archive.org atomicadventures0000maha text file 200", "outcome": "OpenCode websearch: no 200 text file."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ia-all-text-401",
+      "kind": "claim",
+      "title": "All IA text files for atomicadventures0000maha return 401",
+      "date": "2027-01-01",
+      "detail": "atomicadventures0000maha_djvu.txt and atomicadventures0000maha_hocr_searchtext.txt.gz both return HTTP 401 on 2027-01-01. No 200 text file was found to grep for cesium.",
+      "status": "tentative",
+      "rationale": "Direct IA fetch; borrow-only access.",
+      "evidence": [
+        {"source": "src-ia-atomic-adventures-metadata", "locator": "files djvu.txt and hocr_searchtext.txt.gz", "stance": "supports", "note": "Both HTTP 401; no cesium grep possible."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ia-ch2-cesium-grep-401"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ia-ch2-cesium-401-entry", "question": "Does any unborrowed IA text file grep cesium?", "basis": "claim-ia-all-text-401", "query": "atomicadventures0000maha text 200 cesium", "test": "A 200 text file must grep cesium; 401 alone does not."},
+    {"id": "ia-djvu-200", "question": "Does djvu.txt return 200?", "basis": "claim-ia-all-text-401", "query": "atomicadventures0000maha djvu 200", "test": "djvu.txt must return 200; 401 alone does not."},
+    {"id": "ia-text-401", "question": "Is IA text still 401?", "basis": "claim-ia-all-text-401", "query": "atomicadventures0000maha text 401", "test": "A 200 file must return; 401 alone does not."}
+  ]
+}
