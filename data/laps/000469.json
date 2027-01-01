@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-clipping-chester-468",
+  "summary": "No Chester-named clipping for page 399075614 showing Goolrick was shown. Exact searches returned only Chester Chronicle, StoryCorps Chester Goolrick and other Chester/Goolrick results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com clipping 399075614 Chester Goolrick May 20 1978 Chester", "outcome": "OpenCode websearch: only Chester Chronicle paper, StoryCorps Allie/Chester Goolrick, Chester County and other Chester results; no clipping for 399075614."},
+    {"query": "\"Dawsonville\" Lockheed reactor local news reader questions GNAL", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant queen, North Georgia History, UNG Vanguard, Facing South, Pickens Progress and UCS; public discussion only, no clipping or proof."},
+    {"query": "\"399075614\" Chester Goolrick clipping", "outcome": "OpenCode websearch: only StoryCorps Chester Goolrick, Chester Goolrick III obituary and other Chester/Goolrick results; no 399075614 clipping."},
+    {"query": "site:newspapers.com/newspage/399075614 Chester Goolrick May 20 1978", "outcome": "OpenCode websearch: no search results found."},
+    {"query": "Fetch newspapers.com/newspage/399075614 Chester Goolrick clipping 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403; no Chester-named clipping shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-399075614-469",
+      "kind": "claim",
+      "title": "No Chester-named clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for a Chester-named Newspapers.com clipping for page 399075614 (May 20, 1978) naming Goolrick returned no relevant clipping, and a direct fetch returned HTTP 403. No such clipping was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display a clipping, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Chester clipping searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "No Chester-named clipping naming Goolrick shown for 399075614."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-aug-28-468"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-titled-clipping", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does a clipping titled Chester for 399075614 name Chester Goolrick?", "answer": "No. Public searches on January 1, 2027 showed no Chester-titled Newspapers.com clipping for page 399075614 naming Chester Goolrick. The page ID and title alone do not prove such a clipping exists.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-399075614-469"], "aliases": ["Is there a Chester-titled Chester Goolrick clipping on May 20, 1978?"], "technical": "Exact queries combined the page ID, Chester, Goolrick, clipping and May 20, 1978, testing title rather than any clipping. Results were Chester Chronicle, StoryCorps Chester Goolrick, or other Chester papers. A direct fetch returned HTTP 403, so absence is from public results, not proof the page lacks a titled clipping."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-1977-byline-sep-469", "question": "Does a September 1977 Constitution page show a Goolrick byline?", "basis": "claim-newspaperscom-no-chester-clipping-399075614-469", "query": "site:newspapers.com Goolrick byline September 1977 Atlanta Constitution page September", "test": "A page must show a Goolrick byline dated September 1977."},
+    {"id": "newspaperscom-399075614-chester-clipping-469", "question": "Does a Chester-named clipping for 399075614 show Goolrick under Chester Goolrick?", "basis": "claim-newspaperscom-no-chester-clipping-399075614-469", "query": "newspapers.com clipping 399075614 \"Chester Goolrick\" May 20 1978", "test": "A clipping must name Chester Goolrick and show the page."}
+  ]
+}
