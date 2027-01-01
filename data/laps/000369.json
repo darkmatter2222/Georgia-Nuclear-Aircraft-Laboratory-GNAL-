@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "nrdc-1976-representative-name",
+  "summary": "Facing South (Dec. 1, 1991) does not name the 1976 NRDC representative. It says only 'a representative of the Natural Resources Defense Council — an environmental group — began asking questions' in 1976.",
+  "searches": [
+    {"query": "Facing South 1991 NRDC representative 1976 Dawson Forest name", "outcome": "OpenCode websearch: Facing South text only; no name."},
+    {"query": "\"representative of the Natural Resources Defense Council\" 1976 Dawson", "outcome": "OpenCode websearch: Facing South text only; no name."},
+    {"query": "https://www.facingsouth.org/1991/12/nuclear-forest", "outcome": "Webfetch: 'a representative of the Natural Resources Defense Council' began asking questions in 1976; no name given."},
+    {"query": "Facing South Nuclear Forest NRDC 1976 representative", "outcome": "OpenCode websearch: Facing South text only; no name."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-facingsouth-1991-nrdc-unnamed",
+      "kind": "claim",
+      "title": "Facing South does not name the 1976 NRDC representative",
+      "date": "1991-12-01",
+      "detail": "Facing South's 'The Nuclear Forest' says only that in 1976 'a representative of the Natural Resources Defense Council' began asking questions about the former lab site. No name is given.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of full article.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "The 1976 Report section", "stance": "supports", "note": "'a representative of the Natural Resources Defense Council' — no name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-yale-nrdc-no-phillips-dawson"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "nrdc-1976-representative", "question": "Who was the 1976 NRDC representative?", "basis": "claim-facingsouth-1991-nrdc-unnamed", "query": "NRDC representative 1976 Dawson Forest name", "test": "A source must name the representative; Facing South alone does not."},
+    {"id": "nrdc-1976-name", "question": "Does any source name the 1976 NRDC representative?", "basis": "claim-facingsouth-1991-nrdc-unnamed", "query": "NRDC 1976 Dawson Forest representative name", "test": "A source must name the representative; container list alone does not."},
+    {"id": "nrdc-representative-1976", "question": "Who asked questions in 1976?", "basis": "claim-facingsouth-1991-nrdc-unnamed", "query": "NRDC 1976 Dawson Forest questions name", "test": "A source must name the person; Facing South alone does not."}
+  ]
+}
