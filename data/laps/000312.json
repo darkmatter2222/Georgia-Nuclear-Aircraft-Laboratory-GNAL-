@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "foia-1959-cover-image-ocr",
+  "summary": "Image OCR of cover p. 6 reads 'CLASSIFICATION CHANGED' and 'DTIC USERS ONLY', not CONFIDENTIAL. Tesseract OCR of the rendered 200 dpi page shows no CONFIDENTIAL word.",
+  "searches": [
+    {"query": "HQ-2017-00045-C cover stamp CONFIDENTIAL OCR", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "\"HQ-2017-00045-C\" CONFIDENTIAL", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "NP-33 July 1959 cover CONFIDENTIAL", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "HQ-2017-00045-CResponsiveDocument.pdf cover", "outcome": "OpenCode websearch: Black Vault cover only; no CONFIDENTIAL."},
+    {"query": "HQ-2017-00045-CResponsiveDocument.pdf cover p. 6 image OCR", "outcome": "Shell Python pdfplumber render 200 dpi + Tesseract: 'CLASSIFICATION CHANGED' and 'DTIC USERS ONLY'; CONFIDENTIAL 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-foia-cover-image-ocr-no-confidential",
+      "kind": "claim",
+      "title": "Cover image OCR reads no CONFIDENTIAL",
+      "date": "1959-07",
+      "detail": "Image OCR of PDF p. 6 (NP-33, July 1959) reads 'CLASSIFICATION CHANGED' and 'DTIC USERS ONLY', with CONFIDENTIAL count 0. The stamp does not cleanly show CONFIDENTIAL.",
+      "status": "tentative",
+      "rationale": "Direct pdfplumber render 200 dpi + Tesseract OCR; stamp may be faint.",
+      "evidence": [
+        {"source": "src-black-vault-gnl-proposal", "locator": "PDF p. 6, rendered image OCR", "stance": "supports", "note": "OCR: 'CLASSIFICATION CHANGED', 'DTIC USERS ONLY'; CONFIDENTIAL 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-foia-cover-confidential-garbled"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "foia-cover-ocr", "question": "Does higher-dpi OCR read CONFIDENTIAL?", "basis": "claim-foia-cover-image-ocr-no-confidential", "query": "FOIA cover image OCR CONFIDENTIAL", "test": "Image OCR must read CONFIDENTIAL; 200 dpi alone does not."},
+    {"id": "foia-1959-ocr", "question": "Does the cover stamp show CONFIDENTIAL visually?", "basis": "claim-foia-cover-image-ocr-no-confidential", "query": "HQ-2017-00045-C p. 6 OCR", "test": "Image OCR must read CONFIDENTIAL; text layer alone does not."},
+    {"id": "cover-image-ocr", "question": "Does the stamp image show CONFIDENTIAL?", "basis": "claim-foia-cover-image-ocr-no-confidential", "query": "HQ-2017-00045-C cover stamp image CONFIDENTIAL", "test": "Image OCR must read CONFIDENTIAL; garbled text alone does not."}
+  ]
+}
