@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-tm-2808-hfir-cesium",
+  "summary": "HFIR 2808 names no Lockheed cesium. OSTI 4736969 description is empty; servlets/purl/4736969 returns 404, so no full text names Lockheed or cesium.",
+  "searches": [
+    {"query": "ORNL-TM-2808 HIGH FLUX ISOTOPE REACTOR Lockheed cesium", "outcome": "OpenCode websearch: HFIR guides only; no Lockheed cesium."},
+    {"query": "\"ORNL-TM-2808\" Lockheed cesium", "outcome": "OpenCode websearch: HFIR guides only; no Lockheed cesium."},
+    {"query": "ORNL-TM-2808 HIGH FLUX ISOTOPE REACTOR cesium", "outcome": "OpenCode websearch: HFIR cesium guides only; no 2808 text."},
+    {"query": "4736969 Lockheed cesium", "outcome": "OpenCode websearch: OSTI 4736969 only; no Lockheed cesium."},
+    {"query": "https://www.osti.gov/api/v1/records/4736969 Lockheed cesium", "outcome": "Shell Python: description empty; servlets/purl/4736969 HTTP 404; no Lockheed or cesium."}
+  ],
+  "sources": [
+    {"id": "src-osti-4736969-319", "search": 5, "title": "OSTI API v1 record 4736969, ORNL-TM-2808", "url": "https://www.osti.gov/api/v1/records/4736969", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1969-01-01", "family": "osti-4736969", "type": "primary OSTI API record"}
+  ],
+  "records": [
+    {
+      "id": "claim-2808-no-lockheed-cesium",
+      "kind": "claim",
+      "title": "HFIR 2808 names no Lockheed cesium",
+      "date": "1969",
+      "detail": "OSTI 4736969 (ORNL-TM--2808, HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY-SEPTEMBER, 1969) has empty description; servlets/purl/4736969 returns 404. No full text names Lockheed or cesium.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API fetch; full text not available via purl.",
+      "evidence": [
+        {"source": "src-osti-4736969-319", "locator": "API JSON description / purl", "stance": "supports", "note": "Description empty; purl HTTP 404; Lockheed 0, cesium 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-tm-2808-hfir"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-2808-lockheed-cesium", "question": "Does 2808 full text name Lockheed cesium?", "basis": "claim-2808-no-lockheed-cesium", "query": "OSTI 4736969 Lockheed cesium", "test": "Full text must name Lockheed cesium; API alone does not."},
+    {"id": "hfir-2808-cesium", "question": "Does HFIR 2808 name cesium?", "basis": "claim-2808-no-lockheed-cesium", "query": "ORNL-TM-2808 Lockheed cesium", "test": "2808 text must name cesium; title alone does not."},
+    {"id": "ornl-tm-2808-cesium", "question": "Does ORNL-TM-2808 name Lockheed?", "basis": "claim-2808-no-lockheed-cesium", "query": "ORNL-TM-2808 HIGH FLUX ISOTOPE REACTOR Lockheed", "test": "2808 text must name Lockheed; API alone does not."}
+  ]
+}
