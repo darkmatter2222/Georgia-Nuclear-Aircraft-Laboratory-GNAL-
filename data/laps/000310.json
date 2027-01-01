@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "rrdb-570-operator-lockheed",
+  "summary": "No source names Lockheed as 570 operator. RRDB getlistofreactors for 570 gives operatorName Georgia Nuclear Aircraft Laboratory and ownerName Lockheed Aircraft Corporation; Reactor Atlas operator is GNAL.",
+  "searches": [
+    {"query": "Lockheed Critical Experiment Reactor operator Lockheed Aircraft", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL; no Lockheed operator."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" \"operator\" Lockheed", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL only."},
+    {"query": "US0179 operator Lockheed Aircraft Corporation", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL only."},
+    {"query": "RRDB 570 operator Lockheed Aircraft", "outcome": "OpenCode websearch: Reactor Atlas Operator GNAL only."},
+    {"query": "Lockheed Critical Experiment Reactor operated by Lockheed", "outcome": "OpenCode websearch: Reactor Atlas operated by GNAL only."},
+    {"query": "https://nucleus.iaea.org/rrdb/api/reactorListSearch/getlistofreactors 570 operatorName", "outcome": "Shell Python: 570 operatorName GNAL, ownerName Lockheed Aircraft Corporation."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-570-operator-lockheed-owner",
+      "kind": "claim",
+      "title": "570 operator is GNAL, owner is Lockheed",
+      "date": "2027-01-01",
+      "detail": "RRDB getlistofreactors for 570 gives operatorName Georgia Nuclear Aircraft Laboratory and ownerName Lockheed Aircraft Corporation. No source names Lockheed as operator.",
+      "status": "tentative",
+      "rationale": "Direct RRDB API fetch; Reactor Atlas mirrors operator GNAL.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-list-570", "locator": "getlistofreactors, rreactorId 570", "stance": "supports", "note": "operatorName GNAL; ownerName Lockheed Aircraft Corporation."},
+        {"source": "src-reactoratlas-cer", "locator": "Operator field", "stance": "supports", "note": "Operator Georgia Nuclear Aircraft Laboratory."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-570-operator-gnal-mirror"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-operator-lockheed-source", "question": "Does any source name Lockheed as 570 operator?", "basis": "claim-570-operator-lockheed-owner", "query": "RRDB 570 operatorName Lockheed", "test": "A source must name Lockheed operator; owner alone does not."},
+    {"id": "rrdb-570-owner-lockheed", "question": "Does RRDB name Lockheed as 570 owner?", "basis": "claim-570-operator-lockheed-owner", "query": "570 operator Lockheed Aircraft Corporation", "test": "RRDB must name Lockheed owner; operator GNAL alone does not."},
+    {"id": "film-570-operator-lockheed", "question": "Does a mirror name Lockheed operator for 570?", "basis": "claim-570-operator-lockheed-owner", "query": "Lockheed Critical Experiment Reactor operator Lockheed Aircraft Corporation", "test": "A mirror must name Lockheed operator; GNAL alone does not."}
+  ]
+}
