@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-api-05000172-1967",
+  "summary": "APS API with q Lockheed, DocketNumber 05000172 and DocumentDate 1967 returns count 0. All dates for 05000172 return count 254, earliest 1962-06-29; no 1967 Lockheed ML was returned.",
+  "searches": [
+    {"query": "APS API 05000172 Lockheed 1967 ML", "outcome": "OpenCode websearch: APS guides only; no 1967 ML."},
+    {"query": "APS q Lockheed DocketNumber 05000172 1967", "outcome": "Shell Python APS POST: count 0 for 1967."},
+    {"query": "APS 05000172 all dates count 254", "outcome": "Shell Python APS POST: count 254; earliest 1962-06-29."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-05000172-lockheed-1967-442-none",
+      "kind": "claim",
+      "title": "APS returns no 1967 Lockheed ML for 05000172",
+      "date": "2027-01-01",
+      "detail": "APS POST with q Lockheed, DocketNumber 05000172 and DocumentDate 1967-01-01 to 1967-12-31 returned count 0. All dates for 05000172 returned count 254, earliest 1962-06-29; no 1967 Lockheed ML was returned.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; a 1967 letter could be filed under another docket or date.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search, count 0 for 1967 Lockheed", "stance": "supports", "note": "0 documents dated 1967; 254 all dates."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-api-05000172-1967-no-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-api-05000172-1967-entry", "question": "Does APS API return a 1967 Lockheed ML?", "basis": "claim-aps-05000172-lockheed-1967-442-none", "query": "APS API 05000172 Lockheed 1967 ML entry", "test": "API must return an ML; ML20092L958 1968 alone does not."},
+    {"id": "aps-05000172-lockheed-442", "question": "Does APS return a 1967 Lockheed ML?", "basis": "claim-aps-05000172-lockheed-1967-442-none", "query": "APS 05000172 Lockheed 1967 ML 442", "test": "API must return an ML; count 254 alone does not."},
+    {"id": "aps-lockheed-1967-442", "question": "Is there a 1967 Lockheed ML for 05000172?", "basis": "claim-aps-05000172-lockheed-1967-442-none", "query": "APS Lockheed 05000172 1967-01-01 1967-12-31", "test": "API must return a 1967 ML; count 0 alone does not."}
+  ]
+}
