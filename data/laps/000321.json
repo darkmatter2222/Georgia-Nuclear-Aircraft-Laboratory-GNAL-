@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-01",
+  "lead": "ml25161a106-nr103-lac147",
+  "summary": "NR 103 full text was not located. The ACRS letter lists NR 103 (Radiation Effects Reactor High Power Test Program, Sept 1960) as a reference but contains no 147; OSTI API searches for NR-103 and NR 103 return 20 records each, none a Lockheed NR 103. No evidence NR 103 cites LAC 147.",
+  "searches": [
+    {"query": "NR 103 Radiation Effects Reactor High Power Test Program LAC 147", "outcome": "OpenCode websearch: ACRS and OSTI RER pages only; no NR 103 text naming LAC 147."},
+    {"query": "\"NR-103\" \"Radiation Effects Reactor\"", "outcome": "OpenCode websearch: ACRS 1958 letter and Missouri R-103 license only; no NR 103 text."},
+    {"query": "\"High Power Test Program\" \"Radiation Effects Reactor\" 1960", "outcome": "OpenCode websearch: Argonne and other high-power reports only; no NR 103 text."},
+    {"query": "NR 103 Lockheed High Power", "outcome": "OpenCode websearch: modern Lockheed high-power laser/drone items only; no NR 103."},
+    {"query": "https://www.osti.gov/api/v1/records?search=NR-103", "outcome": "Shell Python: 20 records, all modern/non-Lockheed; no NR 103 Radiation Effects Reactor report."},
+    {"query": "https://www.osti.gov/api/v1/records?search=NR+103", "outcome": "Shell Python: 20 records, all modern/non-Lockheed; no NR 103 Radiation Effects Reactor report."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-nr103-321", "search": 5, "title": "OSTI API v1 records search: NR-103", "url": "https://www.osti.gov/api/v1/records?search=NR-103", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-api-nr103", "type": "primary OSTI API search"}
+  ],
+  "records": [
+    {
+      "id": "claim-nr103-lac147-unlocated",
+      "kind": "claim",
+      "title": "NR 103 full text not located; no LAC 147 citation shown",
+      "date": "1960-09",
+      "detail": "ML25161A106 references NR 103 Radiation Effects Reactor High Power Test Program dated Sept 1960, but its text has 147 count 0 and LAC count 0. OSTI API searches for NR-103 and NR 103 returned 20 records each, none a Lockheed NR 103 report. No NR 103 text citing LAC 147 was found.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of cached ML25161A106 (2 pages) and direct OSTI API fetch; NR 103 itself uninspected.",
+      "evidence": [
+        {"source": "src-nrc-ml25161a106", "locator": "References, p. 1357", "stance": "supports", "note": "Lists NR 103 High Power Test Program, Sept 1960; 147 count 0, LAC count 0."},
+        {"source": "src-osti-api-nr103-321", "locator": "API JSON, 20 records", "stance": "supports", "note": "No Lockheed NR 103 Radiation Effects Reactor report among results."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ml25161a106-grep"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "nr103-fulltext-lac147", "question": "Does NR 103 full text cite LAC 147?", "basis": "claim-nr103-lac147-unlocated", "query": "NR 103 full text LAC 147 September 1960", "test": "NR 103 text must cite LAC 147; ACRS letter alone does not."},
+    {"id": "nr103-osti-report-number", "question": "What OSTI report number is NR 103?", "basis": "claim-nr103-lac147-unlocated", "query": "NR-103 Radiation Effects Reactor OSTI report number Lockheed 1960", "test": "OSTI record must give NR 103 a report number and title; API search alone does not."},
+    {"id": "nr103-cites-lac147", "question": "Does NR 103 cite LAC 147 anywhere?", "basis": "claim-nr103-lac147-unlocated", "query": "\"NR 103\" \"LAC 147\" Lockheed", "test": "NR 103 text must contain LAC 147; absence from ACRS letter does not prove absence from NR 103."}
+  ]
+}
