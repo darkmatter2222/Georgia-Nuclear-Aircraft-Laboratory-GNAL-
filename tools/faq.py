@@ -39,6 +39,9 @@ def validate_scan(lap):
 def collect(laps, rows):
     seed = Path('data/faq.json')
     entries = json.loads(seed.read_text(encoding='utf8')) if seed.exists() else []
+    # Apply editorial revisions at the original lap boundary, preserving history.
+    revisions = Path('data/faq-revisions.json')
+    updates = json.loads(revisions.read_text(encoding='utf8')) if revisions.exists() else {}
     questions = {}
     seen = {}
     signatures = []
@@ -47,6 +50,7 @@ def collect(laps, rows):
             validate_scan(lap)
         require(isinstance(lap.get('faq', []), list), 'Expected faq array')
         entries.extend(lap.get('faq', []))
+        entries.extend(updates.get(str(lap.get('number')), []))
     for q in entries:
         require(isinstance(q, dict) and all(isinstance(q.get(k), str) and q[k].strip()
                 for k in ('id', 'question', 'answer', 'topic', 'verdict')), 'Incomplete FAQ')
@@ -82,6 +86,15 @@ def collect(laps, rows):
     answers = set()
     for key,q in questions.items():
         require(all('replacedBy' not in rows[k] for k in q['records']), 'Revise stale FAQ '+key)
+        require(re.match(r'^(?:Is|Are|Was|Were|Do|Does|Did|Has|Have|Had|Can|Could|Will|Would|Should|May|Might) ', q['question'], re.I),
+                'Ask one yes/no question for '+key)
+        require(re.fullmatch(r'(Yes|No)\. \S.{18,}', q['answer'], re.S),
+                'Start with Yes. or No. and explain in plain language for '+key)
+        tech = q.get('technical')
+        require(isinstance(tech,str) and len(tech.strip()) >= 40
+                and not re.match(r'^(yes|no)[.,!]', tech.strip(), re.I)
+                and normalize(tech) != normalize(q['answer'].split(' ',1)[1]),
+                'Provide a distinct technical explanation without a second verdict for '+key)
         answer = normalize(q['answer'])
         require(answer and answer not in answers, 'Duplicate answer '+key)
         answers.add(answer)
@@ -112,6 +125,7 @@ def render(questions, rows, sources, link, record, source, listing, emit):
         emit('faq/'+key+'/')
         parts = []
         dates = []
+        references = {}
         terms = list(q.get('aliases', []))
         related = set()
         for ref in q['records']:
@@ -121,13 +135,23 @@ def render(questions, rows, sources, link, record, source, listing, emit):
             citations = []
             for a in r['evidence']:
                 s = sources[a['source']]
+                number = references.setdefault(a['source'], len(references)+1)
                 terms.extend([s['title'], s['publisher'], a['locator'], a['note']])
-                citations.append(f'<small>{e(a["stance"])} the linked finding · {e(a["locator"])}</small>'
+                citations.append(f'<small>[{number}] {e(a["stance"])} the linked finding · {e(a["locator"])}</small>'
                     + f'<a href="{e(s["url"])}">{e(s["title"])} ↗</a><p>{e(a["note"])}</p>'
                     + link('sources/'+s['id']+'/', 'Source record'))
             parts.append('<h3>'+record(ref)+'</h3><p>'+e(r['rationale'])+'</p>'+listing(citations))
             dates.append((r['date'],ref))
-        body = '<small>'+e(q['topic'])+' / '+e(q['verdict'])+'</small><p class="answer">'+e(q['answer'])+'</p>'
+        refs = '<span class="refs">' + ' '.join(
+            f'<a href="{e(sources[sid]["url"])}" title="{e(sources[sid]["title"])}" '
+            f'aria-label="Source {n} — {e(sources[sid]["title"])}">[{n}]</a>'
+            for sid,n in references.items()) + '</span>'
+        decision, plain = q['answer'].split(' ',1)
+        short = f'<p class="answer"><strong>{decision}</strong> {e(plain)} {refs}</p>'
+        science = '<p class="technical">'+e(q['technical'])+' '+refs+'</p>'
+        body = '<small>'+e(q['topic'])+' / '+e(q['verdict'])+'</small>'
+        body += '<h2>In plain language</h2>'+short+'<h2>Scientific explanation</h2>'+science
+        terms.append(q['technical'])
         body += '<h2>Timeline</h2>'+listing(e(d)+' · '+record(k) for d,k in sorted(dates))
         body += link('timeline/', 'Explore the full GNAL timeline →')
         body += '<h2>'+('Where sources disagree' if q['verdict']=='Disputed' else 'What the sources say')+'</h2>'
@@ -141,7 +165,8 @@ def render(questions, rows, sources, link, record, source, listing, emit):
         emit('faq/')
         cards.append(f'<li data-topic="{e(q["topic"])}" data-verdict="{e(q["verdict"])}" '
             + f'data-terms="{e(" ".join(terms))}"><small>{e(q["topic"])} · {e(q["verdict"])}</small>'
-            + question(key)+'<p>'+e(q['answer'])+'</p></li>')
+            + question(key)+short+'<details><summary>Scientific explanation</summary>'
+            + science+'</details></li>')
     emit('faq/')
     controls = '<label>Search questions, answers and sources<input id="query" type="search" placeholder="Try hot cell, 80 watts or cobalt-60"></label>'
     for field in ('topic','verdict'):
@@ -161,5 +186,5 @@ if __name__ == '__main__':
     rows = {r['id']:r for lap in data['laps'] for r in lap['records']}
     words = signature(' '.join(sys.argv[1:]))
     faq = collect(data['laps'], rows)
-    for q in sorted(faq.values(),key=lambda q:-len(words & signature(q['question']+' '+q['answer']))):
+    for q in sorted(faq.values(),key=lambda q:-len(words & signature(q['question']+' '+q['answer']+' '+q['technical']))):
         print(q['id'],q.get('revision',1),q['question'])

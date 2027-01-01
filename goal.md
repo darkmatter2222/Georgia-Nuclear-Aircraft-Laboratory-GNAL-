@@ -44,3 +44,7 @@ for opposing accounts. Follow the FAQ protocol in AGENTS.md and FORMAT.md.
 Maintain one answer per intent. Improve the existing page when possible.
 A genuine negative result belongs in the journal. Never invent a question
 or promote a rumor to meet a publication quota.
+
+For each FAQ, give one defensible Yes or No, a plain-language explanation
+and a separate scientific or documentary explanation with citations for both.
+Preserve uncertainty by asking about what the evidence establishes.

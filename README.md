@@ -152,3 +152,10 @@ to find existing questions before drafting. Research runs through the
 existing GO controller or tools/loop.py. While it is running with web search
 available, each new ship requires a discussion search in the lap. GitHub
 Pages builds and verifies the submitted evidence. It does not run a crawler.
+
+FAQ cards show the yes/no answer and plain-language explanation. Expand
+Scientific explanation for the technical basis. Individual pages show both
+by default. Numbered references open original sources. The evidence section
+lists the corresponding locators. Earlier editorial corrections are applied
+from data/faq-revisions.json at their original lap boundary. Future changes
+use the next lap's faq array and the current revision from tools/faq.py.

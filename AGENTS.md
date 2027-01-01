@@ -40,6 +40,14 @@ for review. Never invent a lap or close, label or reply to issues automatically.
 
 ## Fact or fiction on every lap
 
+- Ask one yes/no question per page. Write answer starting with Yes. or No.
+  and a clear explanation for a general reader. Write a separate technical
+  field for the scientific basis, units, methods and uncertainty. For historical
+  topics, explain how document dates, provenance and conflicts affect the
+  conclusion. Check both texts against the linked source passages. When the
+  outcome is uncertain ask if the cited evidence establishes the claim.
+  Never treat a failed search as proof something did not happen.
+
 - After the first queued query, use one of the 3–6 searches for new public
   GNAL questions. Follow the rotating hint from start. Vary names, dates,
   local news, public forums, comments and oral histories. Read actual threads.

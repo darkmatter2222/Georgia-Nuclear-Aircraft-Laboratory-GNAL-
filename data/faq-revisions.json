@@ -1,0 +1,20 @@
+{
+  "450": [
+    {
+      "id": "google-books-cef-snippet",
+      "revision": 2,
+      "topic": "Reactors",
+      "question": "Did the Google Books preview of Atomic Adventures show a transfer date for the Critical Experiment Facility?",
+      "answer": "No. The search found no passage giving a date. The printed book may contain material the preview leaves out.",
+      "verdict": "Documented",
+      "records": [
+        "claim-google-books-cef-searchwithinvolume-no-snippet-450"
+      ],
+      "aliases": [
+        "Does Google Books show a CEF snippet in Atomic Adventures?",
+        "Does Google Books CEF search show a snippet?"
+      ],
+      "technical": "On January 1, 2027, the Google Books search for CEF in ISBN 9781681774213 returned zero matches. The alternate preview contained the query in its web address parameters only. This result applies to the searchable preview, not the complete text."
+    }
+  ]
+}

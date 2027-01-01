@@ -23,6 +23,9 @@ STYLE = """
 .finder:not([hidden]){display:flex;gap:10px;flex-wrap:wrap;align-items:end;background:#e4eade;padding:20px;border-top:4px solid #be873c}
 .finder label{flex:1 1 100%;font-weight:600}.finder input,.finder select{font:inherit;padding:10px;border:1px solid #8caa9b;border-radius:5px;color:#193c36;background:white;width:100%;max-width:100%}
 .finder select{flex:1 1 180px}.finder output{flex:1 1 100%}
+.refs a{font:600 .86rem system-ui;padding:3px;white-space:nowrap}
+.answer strong{color:#125748}summary{cursor:pointer;font-weight:600;color:#19594d}
+#answers .answer{font:inherit}#answers details{border-top:1px solid #d5ded6;padding-top:10px}
 #answers li>a,.answer{font:normal 1.35rem/1.45 Georgia}#answers li{padding:22px;margin:16px 0}
 #answers small{margin-bottom:8px}#answers [data-verdict=Disputed]{border-color:#b85216}
 *{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#193c36;

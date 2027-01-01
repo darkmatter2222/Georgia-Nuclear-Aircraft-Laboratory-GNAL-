@@ -172,11 +172,21 @@ stay unchanged. Use an optional faq array in the same JSON object.
 
 ```json
 {"faq":[{"id":"example-intent","revision":1,"topic":"Reactors",
-"question":"What does this inventory establish?",
-"answer":"Give the supported conclusion and limits in plain language.",
+"question":"Does the inventory establish that the facility opened?",
+"answer":"No. The inventory lists a plan but gives no opening date.",
+"technical":"The entry is in the planned facilities table. A commissioning record would be needed to establish that operations began.",
 "verdict":"Reported","records":["example-record-id"],
 "aliases":["What did the inventory document?"]}]}
 ```
+
+Each question must ask one yes/no proposition. The answer field starts
+with exactly "Yes. " or "No. " and then gives a brief explanation in everyday
+words. The technical field is required and explains the measurements, units,
+method, precision and uncertainty or the dated documentary evidence and its
+limitations. Do not repeat the verdict. Both explanations must be supported
+by the cited records. The generator numbers and links those sources in both.
+For uncertain evidence ask whether the records establish the claim. Do not
+convert absence of evidence into a categorical denial of the event.
 
 Never ship placeholders. Use current record IDs, including dated events
 where applicable, instead of bare URLs. Cite inspected documents through

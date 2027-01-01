@@ -40,7 +40,9 @@ def probe(target, number=None):
     faq_urls = [u.text for u in urls if u.text.startswith(BASE+'faq/') and u.text != BASE+'faq/']
     check(faq_urls and BASE+'faq/' in home, 'Missing FAQ directory')
     check('id="answers"' in get(BASE+'faq/'+query), 'Missing FAQ search')
-    check('class="answer"' in get(faq_urls[-1]+query), 'Missing FAQ answer')
+    detail = get(faq_urls[-1]+query)
+    check('class="answer"' in detail and 'class="technical"' in detail
+          and detail.count('class="refs"') >= 2, 'Missing cited FAQ explanations')
     if number:
         path = f'journal/{number:06}/'
         journal = get(BASE + path + query)

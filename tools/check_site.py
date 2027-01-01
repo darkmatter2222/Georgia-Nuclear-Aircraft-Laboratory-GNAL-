@@ -46,9 +46,15 @@ def verify():
     check(len(listed) == len(urls) <= 50000 and BASE in listed, 'Invalid sitemap')
     faq_files = list((OUT/'faq').glob('*/index.html'))
     check(faq_files and BASE+'faq/' in listed and BASE+'faq/' in home, 'Missing FAQ')
+    directory = (OUT/'faq/index.html').read_text(encoding='utf8')
     for f in faq_files:
         url = BASE+'faq/'+f.parent.name+'/'
         doc = f.read_text(encoding='utf8')
+        for name in ('answer', 'technical'):
+            part = doc.split(f'<p class="{name}">', 1)[-1].split('</p>',1)[0]
+            check(part in directory and '<span class="refs"><a href="http' in part, url)
+            if name == 'answer':
+                check(part.startswith(('<strong>Yes.</strong>', '<strong>No.</strong>')), url)
         check(url in listed and 'class="answer"' in doc and BASE+'timeline/' in doc
               and 'Source record' in doc and ' ↗</a>' in doc, 'Incomplete FAQ '+url)
     seen, pending, eligible = set(), [BASE], set()

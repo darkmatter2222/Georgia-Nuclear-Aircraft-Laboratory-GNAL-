@@ -39,6 +39,8 @@ def verify():
             check(page.locator('#contribute a[href*="issues/new?template="]').count() == 2, 'Missing forms')
             check(page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Page overflow')
             page.goto((ROOT/'_site/faq/index.html').as_uri())
+            page.locator('#answers summary').first.click()
+            page.locator('#answers .technical .refs a').first.wait_for()
             page.locator('#query').fill('cobalt-60')
             check(page.locator('#answers li:visible').count() > 0, 'FAQ search')
             page.locator('#query').fill('zzz-unknown-999')
