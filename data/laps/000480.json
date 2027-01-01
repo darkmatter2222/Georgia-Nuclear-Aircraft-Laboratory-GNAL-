@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-goolrick-sep-17-1977-author-name-479",
+  "summary": "Yes, the BIA bibliography credits the September 17, 1977 \"Presto: Instant Indian\" article to Goolrick, Chester — the full first name, not the initial C. No \"C. Goolrick\" form for this article was shown.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" byline \"Chester\" OR \"C. Goolrick\" Atlanta Constitution", "outcome": "OpenCode websearch: BIA petition PDFs cite Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977; no \"C. Goolrick\" form for this article shown."},
+    {"query": "\"GNAL\" Georgia video discussions local blogs fresh angle", "outcome": "OpenCode websearch: Jasper GA News Facebook post, Dawson News Mahaffey article, Unfamiliar Land, Reddit r/urbanexploration GNAL hot cell; public discussion only, no author form or proof."},
+    {"query": "\"Presto: Instant Indian\" \"Goolrick, Chester\" September 17 1977", "outcome": "OpenCode websearch: BIA petition PDF bibliography gives Goolrick, Chester; \"Goolrick, C.\" appears only for a separate 1948 Gilbert entry."},
+    {"query": "site:newspapers.com \"Presto: Instant Indian\" Goolrick byline", "outcome": "OpenCode websearch: only unrelated Indian clippings; no September 17, 1977 byline form."},
+    {"query": "\"September 17, 1977\" Goolrick \"Atlanta Constitution\" \"Chester\"", "outcome": "OpenCode websearch: only BIA petition PDF bibliography and Chester Goolrick biographical results; no \"C. Goolrick\" form for this article."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-goolrick-sep-17-1977-chester-480",
+      "kind": "claim",
+      "title": "September 17, 1977 article credited to Goolrick, Chester",
+      "date": "2027-01-01",
+      "detail": "The BIA petition bibliography cites Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977, using the full first name Chester. Searches on 2027-01-01 showed no \"C. Goolrick\" form for this article.",
+      "status": "tentative",
+      "rationale": "The bibliography form may differ from the printed byline; a Newspapers.com page view could show the byline directly, so this rests on the bibliography citation.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "BIA petition bibliography: Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977; searches 2027-01-01", "stance": "supports", "note": "Full first name Chester shown; no C. form for this article."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-sep-17-1977-edition-478"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-author-name", "revision": 1, "topic": "Accidents and public disclosure", "question": "Is Goolrick's September 17, 1977 article credited to Chester or C. Goolrick?", "answer": "Yes. The article is credited to Chester. The BIA petition bibliography cites Goolrick, Chester for \"Presto: Instant Indian\" in the Atlanta Constitution on September 17, 1977. Searches found no \"C. Goolrick\" form for this article.", "verdict": "Documented", "records": ["claim-newspaperscom-goolrick-sep-17-1977-chester-480"], "aliases": ["Does the September 17, 1977 \"Presto: Instant Indian\" citation use the full name Chester Goolrick?"], "technical": "The test compared the Chester and C. forms for September 17, 1977. The BIA bibliography gives Goolrick, Chester with title, paper and date; a \"Goolrick, C.\" entry in the same bibliography belongs to a separate 1948 Gilbert work. The printed byline itself was not shown, so the bibliography form is the evidence."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-tags-480", "question": "Does any record give tags for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-goolrick-sep-17-1977-chester-480", "query": "newspapers.com 399075614 \"Chester Goolrick\" clipping tags, May 20, 1978", "test": "Clipping tags must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-goolrick-sep-17-1977-author-initial-480", "question": "Does any source show \"C. Goolrick\" for the September 17, 1977 article?", "basis": "claim-newspaperscom-goolrick-sep-17-1977-chester-480", "query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" \"C. Goolrick\" Atlanta Constitution", "test": "A \"C. Goolrick\" form must be shown for September 17, 1977."}
+  ]
+}
