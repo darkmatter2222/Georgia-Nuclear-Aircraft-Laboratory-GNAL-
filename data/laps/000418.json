@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-2006-2008-surveillance",
+  "summary": "DLG fulltext 'Environmental Radiation Surveillance Report 2006-2008' returns 1,646 broad hits; title search returns only 1997-1999 and 2000-2002. No 2006-2008 report.",
+  "searches": [
+    {"query": "DLG Environmental Radiation Surveillance Report 2006-2008", "outcome": "OpenCode websearch: DLG API guide only; no 2006-2008 report."},
+    {"query": "DLG API fulltext Environmental Radiation Surveillance Report 2006-2008", "outcome": "Shell Python DLG API: total 1,646 broad hits; first hits 2008/2010 ambient air, 1997-1999 report."},
+    {"query": "https://dlg.usg.edu/records.json?q=Environmental+Radiation+Surveillance+Report+2006-2008&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: total 1,646; no 2006-2008 report in first hits."},
+    {"query": "DLG 2006-2008 surveillance report", "outcome": "OpenCode websearch: no 2006-2008 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-2006-2008-surveillance-none",
+      "kind": "claim",
+      "title": "No DLG 2006-2008 surveillance report found",
+      "date": "2027-01-01",
+      "detail": "DLG fulltext 'Environmental Radiation Surveillance Report 2006-2008' returns 1,646 broad hits; title search returns only 1997-mid 1999 and 2000-2002. No 2006-2008 report was shown.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; broad fulltext only.",
+      "evidence": [
+        {"source": "src-dlg-radiation-title-411", "locator": "response.pages.total_count", "stance": "supports", "note": "Title search total 2, both pre-2006; fulltext total 1,646 broad."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-2006-2008-radiation"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-2006-2008-surveillance-entry", "question": "Does DLG hold a 2006-2008 surveillance report?", "basis": "claim-dlg-2006-2008-surveillance-none", "query": "DLG 2006-2008 surveillance", "test": "A record must give 2006-2008 coverage; 2000-2002 alone does not."},
+    {"id": "dlg-surveillance-2006", "question": "Does DLG return 2006 surveillance?", "basis": "claim-dlg-2006-2008-surveillance-none", "query": "DLG surveillance 2006 report", "test": "A record must give 2006 coverage; broad hits alone do not."},
+    {"id": "dlg-2006-2008", "question": "Is there a DLG 2006-2008 report?", "basis": "claim-dlg-2006-2008-surveillance-none", "query": "DLG 2006-2008 report", "test": "A record must give 2006-2008 coverage; 2000-2002 alone does not."}
+  ]
+}
