@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-plan-ntrl",
+  "summary": "No NTRL record naming a LAC-147 site plan figure was found. Five searches returned only generic NTRL and OSTI pages; OSTI 4219253 abstract describes site features in prose with no plan figure, and no digital full text is available.",
+  "searches": [
+    {"query": "NTRL LAC-147 site plan figure", "outcome": "OpenCode websearch: generic NTRL home only; no LAC-147 record."},
+    {"query": "\"LAC-147\" \"site plan\" NTRL", "outcome": "OpenCode websearch: NTRL home and unrelated site plans only."},
+    {"query": "NTRL 4219253 site plan figure", "outcome": "OpenCode websearch: NTRL home only; no plan figure."},
+    {"query": "site:osti.gov LAC-147 site plan figure", "outcome": "OpenCode websearch: OSTI 4219253 abstract only; no plan figure."},
+    {"query": "LAC-147 Dawson Forest site plan figure 4219253", "outcome": "OpenCode websearch: Yukon Dawson Forest and OSTI LAC pages only; no GNAL plan figure."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-no-lac147-plan-figure",
+      "kind": "claim",
+      "title": "NTRL shows no LAC-147 site plan figure",
+      "date": "2026-12-31",
+      "detail": "No NTRL record naming a site plan figure for LAC-147 (OSTI 4219253) was found. OSTI 4219253 abstract describes site features in prose, names no plan figure, and OSTI states no digital full text copy is available.",
+      "status": "tentative",
+      "rationale": "Negative result; NTRL search page timed out on fetch, so an NTRL record could still exist.",
+      "evidence": [
+        {"source": "src-osti-lac147", "locator": "Abstract / availability", "stance": "supports", "note": "Prose site description; no plan figure; no digital full text copy available."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac147-plan-request-not-submitted"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-lac147-plan-figure", "question": "Does NTRL name a plan figure for LAC-147?", "basis": "claim-ntrl-no-lac147-plan-figure", "query": "NTRL LAC-147 site plan figure 4219253", "test": "An NTRL record must name a plan figure; OSTI abstract alone does not."},
+    {"id": "ntrl-4219253-plan", "question": "Does NTRL list 4219253 with a plan?", "basis": "claim-ntrl-no-lac147-plan-figure", "query": "NTRL 4219253 plan figure", "test": "An NTRL record must name a plan; OSTI abstract alone does not."},
+    {"id": "lac147-ntrl-plan", "question": "Does ntrl.ntis.gov show LAC-147 plan?", "basis": "claim-ntrl-no-lac147-plan-figure", "query": "ntrl.ntis.gov LAC-147 plan", "test": "A record must name a plan figure; NTRL home alone does not."}
+  ]
+}
