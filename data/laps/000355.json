@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "yale-nrdc-5167-energy-1976",
+  "summary": "No 1976 energy folder in Yale NRDC 5167 names Dawson. Full EAD grep (574 pages) gives Dawson 0; 1976 energy/nuclear folders name Oak Ridge, Clinch River, LMFBR and GESMO, not Dawson.",
+  "searches": [
+    {"query": "Yale NRDC 5167 energy 1976 Dawson folder", "outcome": "OpenCode websearch: Yale resource 5167 only; no Dawson folder."},
+    {"query": "\"5167\" 1976 energy Dawson Yale", "outcome": "OpenCode websearch: no Dawson hit."},
+    {"query": "https://ead-pdfs.library.yale.edu/5167.pdf 1976 energy Dawson", "outcome": "Shell Python pypdf: Dawson 0 in 574 pages; 1976 energy folders name Oak Ridge, Clinch River, LMFBR, GESMO."},
+    {"query": "Yale NRDC 5167 1976 Dawson", "outcome": "OpenCode websearch: no Dawson hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-yale-5167-1976-energy-no-dawson",
+      "kind": "claim",
+      "title": "No 1976 energy folder in 5167 names Dawson",
+      "date": "1976",
+      "detail": "The Yale NRDC EAD 5167 (574 pages) contains Dawson 0. Its 1976 energy/nuclear container entries name Oak Ridge, Clinch River, LMFBR, GESMO and NRC cases, not Dawson or Dawson Forest.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full EAD; container descriptions only.",
+      "evidence": [
+        {"source": "src-yale-nrdc-5167-ead", "locator": "full EAD grep, 574 pages", "stance": "supports", "note": "Dawson 0; 1976 energy folders name Oak Ridge, Clinch River, LMFBR, GESMO."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-yale-nrdc-no-phillips-dawson"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "yale-5167-energy-1976", "question": "Does a 1976 energy folder in 5167 name Dawson?", "basis": "claim-yale-5167-1976-energy-no-dawson", "query": "Yale 5167 1976 energy Dawson folder", "test": "Container list must name a 1976 Dawson folder; EAD grep alone does not."},
+    {"id": "yale-5167-dawson-1976", "question": "Does 5167 name Dawson in 1976?", "basis": "claim-yale-5167-1976-energy-no-dawson", "query": "Yale NRDC 5167 Dawson 1976", "test": "Container list must name Dawson in 1976; Dawson 0 alone does not."},
+    {"id": "yale-5167-energy-dawson", "question": "Does 5167 energy section name Dawson?", "basis": "claim-yale-5167-1976-energy-no-dawson", "query": "Yale NRDC 5167 energy Dawson", "test": "Container list must name Dawson; energy folders alone do not."}
+  ]
+}
