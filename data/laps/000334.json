@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "geos-1004924-review-status",
+  "summary": "GEOS detail page for submittal 1004924 states Review Status: Approved. The PublicApplicationList POST for 1004924 (Dawson Forest WRF Phase 1, Stormwater Construction General Permit, submitted 06/01/2026) shows the same status in its Review Status column.",
+  "searches": [
+    {"query": "GEOS submittal 1004924 Dawson Forest WRF review status", "outcome": "OpenCode websearch: GEOS portal and Dawson Forest WRF notices only; no 1004924 status."},
+    {"query": "\"1004924\" \"Dawson Forest WRF\" GEOS", "outcome": "OpenCode websearch: no 1004924 hit."},
+    {"query": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationList.aspx Submittal 1004924", "outcome": "Shell Python ASP.NET POST txtSubmissionId=1004924: row shows Dawson Forest WRF Phase 1, Stormwater Construction General Permit, submitted 06/01/2026, Review Status Approved."},
+    {"query": "GEOS PublicApplicationDetail 1004924 Approved", "outcome": "Shell Python View postback to PublicApplicationDetail.aspx: Review Status: Approved."}
+  ],
+  "sources": [
+    {"id": "src-geos-1004924-detail-334", "search": 4, "title": "GEOS PublicApplicationDetail: submittal 1004924", "url": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationDetail.aspx", "publisher": "Georgia Environmental Protection Division", "published": "2027-01-01", "family": "geos-portal", "type": "primary portal detail page"}
+  ],
+  "records": [
+    {
+      "id": "claim-geos-1004924-approved",
+      "kind": "claim",
+      "title": "GEOS 1004924 review status is Approved",
+      "date": "2026-06-01",
+      "detail": "GEOS PublicApplicationDetail for submittal 1004924 (Dawson Forest WRF - Phase 1 - Upgrade and Expansion to 1.25 MGD, Stormwater Construction General Permit, submitted 06/01/2026) states Review Status: Approved.",
+      "status": "tentative",
+      "rationale": "Direct ASP.NET View postback; list row and detail page agree.",
+      "evidence": [
+        {"source": "src-geos-1004924-detail-334", "locator": "Review Status field", "stance": "supports", "note": "Review Status: Approved."},
+        {"source": "src-geos-public-portal", "locator": "PublicApplicationList row 1004924", "stance": "supports", "note": "Review Status column: Approved; submitted 06/01/2026."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-geos-dawson-forest-post-wrf-only"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "geos-1004924-status", "question": "Is GEOS 1004924 status Approved?", "basis": "claim-geos-1004924-approved", "query": "GEOS 1004924 status Approved", "test": "Detail page must state Approved; list row alone does not."},
+    {"id": "geos-1004924-approved", "question": "Does GEOS 1004924 show Approved?", "basis": "claim-geos-1004924-approved", "query": "GEOS 1004924 Approved Dawson Forest WRF", "test": "Detail page must state Approved; search row alone does not."},
+    {"id": "geos-1004924-review", "question": "What is GEOS 1004924 review status?", "basis": "claim-geos-1004924-approved", "query": "GEOS 1004924 Review Status", "test": "Detail page must state review status; 1004924 alone does not."}
+  ]
+}
