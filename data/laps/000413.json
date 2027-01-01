@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "purl-849t1g1kj4-creator",
+  "summary": "DLG catalog page for 849t1g1kj4-cor shows no Creator field. It lists date, format, genre, subjects, identifiers and Box 10, Folder 13 only.",
+  "searches": [
+    {"query": "digital.library.emory.edu 849t1g1kj4 Creator", "outcome": "OpenCode websearch: DLG record only; no Creator."},
+    {"query": "DLG 849t1g1kj4 Creator", "outcome": "OpenCode websearch: no Creator hit."},
+    {"query": "https://digital.library.emory.edu/catalog/849t1g1kj4-cor", "outcome": "Webfetch: Find This Item and About This Item show no Creator field; Box 10, Folder 13 only."},
+    {"query": "Emory Digital Collections 849t1g1kj4 Creator", "outcome": "OpenCode websearch: no Creator hit."}
+  ],
+  "sources": [
+    {"id": "src-dlg-849t1g1kj4", "search": 3, "title": "Emory Digital Collections: 849t1g1kj4-cor", "url": "https://digital.library.emory.edu/catalog/849t1g1kj4-cor", "publisher": "Emory University Libraries", "published": "2027-01-01", "family": "emory-dlg", "type": "primary DLG record"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-849t1g1kj4-no-creator",
+      "kind": "claim",
+      "title": "DLG names no creator for 849t1g1kj4",
+      "date": "2027-01-01",
+      "detail": "DLG catalog page for 849t1g1kj4-cor shows Date Created, Format, Genre, Subjects, identifiers and Sublocation Box 10, Folder 13, with no Creator field.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of DLG record.",
+      "evidence": [
+        {"source": "src-dlg-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "No Creator field; Box 10, Folder 13 only."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-purl-849t1g1kj4-no-creator"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "purl-849t1g1kj4-creator-entry", "question": "Does DLG name a creator for 849t1g1kj4?", "basis": "claim-dlg-849t1g1kj4-no-creator", "query": "DLG 849t1g1kj4 Creator field", "test": "DLG must name a creator; purl alone does not."},
+    {"id": "dlg-849t1g1kj4-creator", "question": "Does DLG give a creator?", "basis": "claim-dlg-849t1g1kj4-no-creator", "query": "Emory DLG 849t1g1kj4 creator", "test": "DLG must name a creator; purl alone does not."},
+    {"id": "dlg-creator-849t1g1kj4", "question": "Is there a DLG creator for 849t1g1kj4?", "basis": "claim-dlg-849t1g1kj4-no-creator", "query": "Emory DLG 849t1g1kj4 Creator field", "test": "DLG must name a creator; purl alone does not."}
+  ]
+}
