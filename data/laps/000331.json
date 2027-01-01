@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "cerf-1993-comment-power",
+  "summary": "The 1993 edition (DOE/OSTI-8200-R57, OSTI 10141005) Part V pages show no CERF row. RapidOCR of Part V civilian (PDF idx 40) and military (idx 41) pages finds no Lockheed, Dawsonville, CERF or RER entry; the embedded OCR text layer contains no CERF or Dawsonville. No 1993 CERF Comment names a power value.",
+  "searches": [
+    {"query": "Nuclear Reactors Built 1993 CERF Dawsonville comment power", "outcome": "OpenCode websearch: 1994 edition only; no 1993 CERF power."},
+    {"query": "\"Nuclear Reactors Built, Being Built, or Planned\" 1993 UNT CERF", "outcome": "OpenCode websearch: 1994 and 1996 editions only; no 1993 CERF."},
+    {"query": "site:digital.library.unt.edu \"Nuclear Reactors Built\" 1993 CERF", "outcome": "OpenCode websearch: 1994 edition only; no 1993 CERF."},
+    {"query": "\"Nuclear Reactors Built\" 1993 \"CERF\" Dawsonville \"Comment\"", "outcome": "OpenCode websearch: 1994 edition only; no 1993 CERF Comment."},
+    {"query": "\"8200-R57\" CERF Dawsonville", "outcome": "OpenCode websearch: no CERF hit; OSTI 10141005 identified as 1993 edition."},
+    {"query": "https://www.osti.gov/servlets/purl/10141005", "outcome": "Shell Python: 82-page PDF; RapidOCR of Part V idx 40-41 finds no CERF/Lockheed/Dawsonville row; pypdf text layer has CERF 0, Dawsonville 0."}
+  ],
+  "sources": [
+    {"id": "src-osti-10141005-1993", "search": 6, "title": "Nuclear reactors built, being built, or planned 1993, DOE/OSTI-8200-R57 (OSTI 10141005)", "url": "https://www.osti.gov/servlets/purl/10141005", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1993-08-01", "family": "nrb-1993", "type": "primary DOE report"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-1993-comment-no-power",
+      "kind": "claim",
+      "title": "1993 CERF Comment names no power",
+      "date": "1993-08-01",
+      "detail": "Part V of DOE/OSTI-8200-R57 (1993) shows no CERF row in RapidOCR inspection of PDF pages 40-41; the text layer has CERF 0 and Dawsonville 0. No 1993 CERF Comment states a power value.",
+      "status": "tentative",
+      "rationale": "RapidOCR plus pypdf text grep; a faint CERF row could be missed by OCR.",
+      "evidence": [
+        {"source": "src-osti-10141005-1993", "locator": "Part V, PDF idx 40-41", "stance": "supports", "note": "No CERF/Lockheed/Dawsonville row; no Comment with power."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cerf-1994-comment-blank-no-power"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "cerf-1993-power", "question": "Does 1993 name CERF power anywhere?", "basis": "claim-cerf-1993-comment-no-power", "query": "8200-R57 CERF power kW", "test": "1993 text must give CERF power; Part V blank alone does not."},
+    {"id": "cerf-1993-comment", "question": "Does 1993 CERF Comment state power?", "basis": "claim-cerf-1993-comment-no-power", "query": "Nuclear Reactors Built 1993 CERF Comment power", "test": "CERF Comment must state power; 1994 blank alone does not."},
+    {"id": "cerf-1993-row", "question": "Is there a 1993 CERF row?", "basis": "claim-cerf-1993-comment-no-power", "query": "DOE/OSTI-8200-R57 CERF row Dawsonville", "test": "1993 table must list CERF; OCR absence alone does not."}
+  ]
+}
