@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-sb0-plan-ocr",
+  "summary": "sb2 is not available (only sb1 and sb0 listed). sb1 downloads as 1 frame at 480x270; RapidOCR finds 0 boxes, so no plan was OCR'd in sb1 or sb2.",
+  "searches": [
+    {"query": "urGYMs0-UcM sb1 sb2 plan OCR", "outcome": "OpenCode websearch: storyboard guides only; no plan."},
+    {"query": "yt-dlp -f sb1 urGYMs0-UcM", "outcome": "Shell Python yt-dlp --js-runtimes node: sb1 480x270, 1 frame; RapidOCR 0 boxes."},
+    {"query": "yt-dlp -f sb2 urGYMs0-UcM", "outcome": "Shell Python: Requested format is not available; only sb1/sb0 listed."},
+    {"query": "RapidOCR sb1 480x270 plan", "outcome": "Shell Python RapidOCR: 0 boxes in the single sb1 frame; no plan."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-sb1-no-plan-433",
+      "kind": "claim",
+      "title": "sb1/sb2 OCR shows no plan",
+      "date": "2027-01-01",
+      "detail": "yt-dlp --list-formats --js-runtimes node lists only sb1 (48x27) and sb0 (60x45); sb2 download returns 'Requested format is not available'. sb1 downloads as 1 frame at 480x270 and RapidOCR finds 0 boxes, so no plan was OCR'd in sb1 or sb2.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp sb1/sb2 download and RapidOCR.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb1, 480x270, 1 frame; sb2 unavailable", "stance": "supports", "note": "RapidOCR: 0 boxes; no plan."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-storyboard-no-plan-ocr"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-sb0-plan-ocr-entry", "question": "Does sb1 or sb2 OCR show a plan?", "basis": "claim-sb1-no-plan-433", "query": "urGYMs0-UcM sb1 sb2 plan OCR entry", "test": "A sb1/sb2 tile must show a plan; sb0 alone does not."},
+    {"id": "sb1-plan-433", "question": "Does sb1 show a plan visually?", "basis": "claim-sb1-no-plan-433", "query": "urGYMs0-UcM sb1 plan visual", "test": "A tile must show a plan visually; 0 boxes alone do not."},
+    {"id": "sb2-plan-433", "question": "Does sb2 exist for urGYMs0-UcM?", "basis": "claim-sb1-no-plan-433", "query": "yt-dlp sb2 urGYMs0-UcM 200", "test": "A 200 download must return sb2; sb1 alone does not."}
+  ]
+}
