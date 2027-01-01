@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrs-cerf-web-ui",
+  "summary": "NTRS web UI did not list a CERF LAC ER record. Webfetch of ntrs.nasa.gov/search returns transport error; websearch finds only LAC ER-8231 (cryogenic materials), not a CERF LAC ER record.",
+  "searches": [
+    {"query": "NTRS web search CERF Lockheed Nuclear Products LAC ER", "outcome": "OpenCode websearch: LAC ER-8231 cryogenic materials only; no CERF LAC ER record."},
+    {"query": "https://ntrs.nasa.gov/search?query=CERF%20Lockheed%20Nuclear%20Products", "outcome": "Webfetch: transport error; no result list."},
+    {"query": "https://ntrs.nasa.gov/search?q=CERF%20Lockheed%20Nuclear%20Products", "outcome": "Webfetch: transport error; no result list."},
+    {"query": "NTRS CERF LAC ER Lockheed", "outcome": "OpenCode websearch: no CERF LAC ER record."}
+  ],
+  "sources": [
+    {"id": "src-ntrs-cerf-web-ui", "search": 2, "title": "NTRS web search: CERF Lockheed Nuclear Products", "url": "https://ntrs.nasa.gov/search?query=CERF%20Lockheed%20Nuclear%20Products", "publisher": "NASA Technical Reports Server", "published": "2027-01-01", "family": "ntrs", "type": "primary web search"}
+  ],
+  "records": [
+    {
+      "id": "claim-ntrs-cerf-web-ui-transport",
+      "kind": "claim",
+      "title": "NTRS web UI shows no CERF LAC ER record",
+      "date": "2027-01-01",
+      "detail": "Webfetch of ntrs.nasa.gov/search returns transport error, so no CERF LAC ER record was listed. Websearch finds only LAC ER-8231 (cryogenic materials), not a CERF LAC ER record.",
+      "status": "tentative",
+      "rationale": "Webfetch transport error; websearch null for CERF LAC ER.",
+      "evidence": [
+        {"source": "src-ntrs-cerf-web-ui", "locator": "Webfetch transport error", "stance": "supports", "note": "Transport error; no CERF LAC ER record listed."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrs-api-120s-timeout"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrs-cerf-web", "question": "Does NTRS web UI list a CERF LAC ER record?", "basis": "claim-ntrs-cerf-web-ui-transport", "query": "NTRS CERF LAC ER web UI", "test": "Web UI must list a CERF LAC ER record; transport error alone does not."},
+    {"id": "ntrs-cerf-ui", "question": "Does NTRS UI show CERF LAC ER?", "basis": "claim-ntrs-cerf-web-ui-transport", "query": "NTRS UI CERF LAC ER", "test": "Web UI must list a record; transport error alone does not."},
+    {"id": "ntrs-cerf-lac-er", "question": "Does NTRS list CERF LAC ER?", "basis": "claim-ntrs-cerf-web-ui-transport", "query": "NTRS CERF LAC ER record", "test": "Web UI must list a CERF LAC ER record; LAC ER-8231 alone does not."}
+  ]
+}
