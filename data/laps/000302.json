@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "dlg-phillips-author-api",
+  "summary": "DLG API author search returns no 1976 T. Roland Phillips record. Creator search for 'Phillips, T. Roland' returned 6 unrelated records; with year_facet 1976 it returned 0.",
+  "searches": [
+    {"query": "DLG API author Phillips T Roland 1976", "outcome": "OpenCode websearch: DLG API docs only; no Phillips record."},
+    {"query": "DLG API \"Phillips, T. Roland\" 1976", "outcome": "OpenCode websearch: DLG API docs only; no record."},
+    {"query": "site:dlg.usg.edu author Phillips T Roland 1976", "outcome": "OpenCode websearch: DLG 1976 publications only; no Phillips."},
+    {"query": "\"Phillips, T. Roland\" DLG 1976", "outcome": "OpenCode websearch: no DLG Phillips record."},
+    {"query": "https://dlg.usg.edu/records.json?q=Phillips%2C+T.+Roland&search_field=creator&api_version=2&per_page=10", "outcome": "Shell Python DLG API: creator total_count 6 (unrelated); year_facet 1976 total_count 0."}
+  ],
+  "sources": [
+    {"id": "src-dlg-author-phillips-1976", "search": 5, "title": "DLG API creator search: Phillips, T. Roland, 1976", "url": "https://dlg.usg.edu/records.json?q=Phillips%2C+T.+Roland&search_field=creator&api_version=2&per_page=10", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-author-phillips-1976-zero",
+      "kind": "claim",
+      "title": "DLG author search finds no 1976 T. Roland Phillips",
+      "date": "2026-12-31",
+      "detail": "DLG API creator search for 'Phillips, T. Roland' returned 6 unrelated records; with year_facet 1976 it returned 0. No 1976 Phillips report was returned.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; creator field may index a different name form.",
+      "evidence": [
+        {"source": "src-dlg-author-phillips-1976", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "Creator total_count 6; 1976 year_facet total_count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-phillips-1976-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-author-phillips-1976", "question": "Does DLG creator search return a 1976 Phillips record?", "basis": "claim-dlg-author-phillips-1976-zero", "query": "DLG API creator Phillips T Roland", "test": "API must return a 1976 Phillips record; total_count 6 alone does not."},
+    {"id": "dlg-phillips-author", "question": "Does DLG index Phillips as T. Roland?", "basis": "claim-dlg-author-phillips-1976-zero", "query": "DLG creator Phillips Roland 1976", "test": "API must return a Phillips record; 0 alone does not."},
+    {"id": "phillips-dlg-author", "question": "Does DLG author search return Phillips 1976?", "basis": "claim-dlg-author-phillips-1976-zero", "query": "DLG API author Phillips 1976 Dawson", "test": "API must return a 1976 Phillips record; creator search alone does not."}
+  ]
+}
