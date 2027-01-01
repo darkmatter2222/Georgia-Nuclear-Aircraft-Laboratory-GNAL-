@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-clearance-fulltext",
+  "summary": "DLG fulltext search returns no 1972 clearance drum record. Fulltext 'Dawson Forest clearance drum 1972' returned 1,840 broad hits (first 5 unrelated 1972/1975/1976 publications); quoted 'Dawson Forest clearance' returned 30 hits, first 5 field reports 2011-2013.",
+  "searches": [
+    {"query": "DLG fulltext Dawson Forest clearance drum 1972", "outcome": "OpenCode websearch: Facing South only; no DLG clearance record."},
+    {"query": "\"Dawson Forest\" \"clearance\" \"drum\" 1972 DLG", "outcome": "OpenCode websearch: Facing South only; no DLG record."},
+    {"query": "site:dlg.usg.edu fulltext Dawson Forest clearance drum", "outcome": "OpenCode websearch: DLG 1997-1999 only; no clearance record."},
+    {"query": "DLG fulltext \"Dawson Forest\" clearance", "outcome": "OpenCode websearch: DLG 1997-1999 only; no clearance record."},
+    {"query": "https://dlg.usg.edu/records.json?q=Dawson+Forest+clearance+drum+1972&search_field=fulltext&api_version=2&per_page=10", "outcome": "Shell Python DLG API: total_count 1840, first 5 unrelated; quoted 'Dawson Forest clearance' total_count 30, first 5 field reports 2011-2013."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-clearance-1972", "search": 5, "title": "DLG API fulltext search: Dawson Forest clearance drum 1972", "url": "https://dlg.usg.edu/records.json?q=Dawson+Forest+clearance+drum+1972&search_field=fulltext&api_version=2&per_page=10", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-no-1972-clearance",
+      "kind": "claim",
+      "title": "DLG fulltext shows no 1972 clearance drum record",
+      "date": "2027-01-01",
+      "detail": "DLG fulltext 'Dawson Forest clearance drum 1972' returned 1,840 broad hits, first 5 unrelated; quoted 'Dawson Forest clearance' returned 30 hits, first 5 field reports 2011-2013. No 1972 clearance drum record was shown.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; fulltext search is OR-broad, all 1,840 hits not inspected.",
+      "evidence": [
+        {"source": "src-dlg-fulltext-clearance-1972", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "Total_count 1840, first 5 unrelated; quoted clearance total_count 30, first 5 field reports 2011-2013."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-1972-clearance"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-clearance", "question": "Does DLG fulltext return a 1972 clearance record?", "basis": "claim-dlg-fulltext-no-1972-clearance", "query": "DLG fulltext Dawson Forest clearance drum", "test": "Fulltext must return a 1972 clearance record; broad 1840 hits alone do not."},
+    {"id": "dlg-fulltext-drum-clearance", "question": "Does DLG fulltext return a drum clearance?", "basis": "claim-dlg-fulltext-no-1972-clearance", "query": "DLG fulltext clearance 1972", "test": "Fulltext must return a clearance record; quoted 30 hits alone do not."},
+    {"id": "dlg-1972-clearance", "question": "Does DLG hold a 1972 clearance report?", "basis": "claim-dlg-fulltext-no-1972-clearance", "query": "DLG 1972 clearance Dawson Forest drum", "test": "A record must name drums and 1972; fulltext alone does not."}
+  ]
+}
