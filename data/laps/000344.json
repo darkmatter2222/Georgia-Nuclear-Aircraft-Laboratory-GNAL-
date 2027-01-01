@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-ml20092l114-incident-wording",
+  "summary": "ML20092L114 (1962-06-29 Hazards Analysis) uses 'incident' once — 'without incident' — and 'accident' 3 times in maximum-credible-accident context. No incident is described.",
+  "searches": [
+    {"query": "ML20092L114 incident accident Hazards Analysis content", "outcome": "OpenCode websearch: no ML20092L114 text."},
+    {"query": "\"ML20092L114\" incident", "outcome": "OpenCode websearch: no ML20092L114 hit."},
+    {"query": "https://adams-search.nrc.gov/api/search/ML20092L114", "outcome": "Shell Python APS GET: content 11,953 chars; incident 1 ('without incident'), accident 3 (maximum credible accident)."},
+    {"query": "ML20092L114 without incident", "outcome": "OpenCode websearch: no ML20092L114 hit."}
+  ],
+  "sources": [
+    {"id": "src-aps-ml20092l114-344", "search": 3, "title": "APS API document ML20092L114, Hazards Analysis 1962-06-29", "url": "https://adams-search.nrc.gov/api/search/ML20092L114", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1962-06-29", "family": "adams-aps", "type": "primary API JSON full text"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml20092l114-incident-once",
+      "kind": "claim",
+      "title": "ML20092L114 'incident' occurs once, as 'without incident'",
+      "date": "1962-06-29",
+      "detail": "ML20092L114 content field has incident count 1 ('The reactor has operated satisfactorily and without incident') and accident count 3, all in maximum-credible-accident discussion. No incident is described.",
+      "status": "tentative",
+      "rationale": "Direct APS API GET content field.",
+      "evidence": [
+        {"source": "src-aps-ml20092l114-344", "locator": "document.content grep", "stance": "supports", "note": "incident 1 ('without incident'); accident 3 (maximum credible accident)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-50-172-no-1960-1962-incident-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml20092l114-incident", "question": "Where does 'incident' occur in ML20092L114?", "basis": "claim-ml20092l114-incident-once", "query": "ML20092L114 incident context", "test": "Full text must quote incident in context; q count alone does not."},
+    {"id": "ml20092l114-accident", "question": "Where does 'accident' occur in ML20092L114?", "basis": "claim-ml20092l114-incident-once", "query": "ML20092L114 accident maximum credible", "test": "Full text must quote accident in context; q count alone does not."},
+    {"id": "ml20092l114-without-incident", "question": "Does ML20092L114 say 'without incident'?", "basis": "claim-ml20092l114-incident-once", "query": "ML20092L114 without incident Hazards Analysis", "test": "Full text must quote 'without incident'; q count alone does not."}
+  ]
+}
