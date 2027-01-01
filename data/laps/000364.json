@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "f3692-5-box10",
+  "summary": "No Box 10 item using F3692-5 was found. Web searches for F3692-5 with Box 10 and Emory/EUA 179 return only unrelated Box 10 and F3692 product hits.",
+  "searches": [
+    {"query": "\"F3692-5\" \"Box 10\" Emory", "outcome": "OpenCode websearch: no F3692-5 Box 10 Emory hit."},
+    {"query": "\"F3692-5\" Emory Box 10", "outcome": "OpenCode websearch: no F3692-5 hit."},
+    {"query": "\"F3692-5\" EUA 179 Box 10", "outcome": "OpenCode websearch: no F3692-5 hit."},
+    {"query": "\"F3692-5\" \"Box 10\"", "outcome": "OpenCode websearch: no F3692-5 Box 10 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-f3692-5-box10-none",
+      "kind": "claim",
+      "title": "No Box 10 item uses F3692-5",
+      "date": "2027-01-01",
+      "detail": "Web searches for F3692-5 with Box 10, Emory and EUA 179 return no Box 10 record using F3692-5 as a negative number.",
+      "status": "tentative",
+      "rationale": "Websearch null result only; PUI 403 may hide a Box 10 record.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179 Box 10 Folder 13; websearches find no F3692-5 Box 10 record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-f3692-5-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "f3692-5-box10-item", "question": "Does any Box 10 item use F3692-5?", "basis": "claim-f3692-5-box10-none", "query": "F3692-5 Box 10 item Emory", "test": "A Box 10 record must use F3692-5; null search alone does not."},
+    {"id": "f3692-5-box10-record", "question": "Does Box 10 use F3692-5?", "basis": "claim-f3692-5-box10-none", "query": "F3692-5 Box 10 negative", "test": "A Box 10 record must use F3692-5; this negative lap alone does not."},
+    {"id": "f3692-5-box-10", "question": "Is F3692-5 a Box 10 negative?", "basis": "claim-f3692-5-box10-none", "query": "F3692-5 Box 10 EUA 179", "test": "A Box 10 record must use F3692-5; null search alone does not."}
+  ]
+}
