@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-240p-133",
+  "summary": "With node as JS runtime, yt-dlp -f 18 for urGYMs0-UcM (240x180) still returns HTTP 403 Forbidden; no file was downloaded.",
+  "searches": [
+    {"query": "yt-dlp -f 18 urGYMs0-UcM 240x180", "outcome": "OpenCode websearch: yt-dlp guides only; no 200 for format 18."},
+    {"query": "yt-dlp --js-runtimes node -f 18 urGYMs0-UcM", "outcome": "Shell Python yt-dlp: Downloading 1 format(s): 18, then HTTP Error 403 Forbidden; no file."},
+    {"query": "yt-dlp -f 18 --js-runtimes node urGYMs0-UcM 403", "outcome": "Shell Python: HTTP 403 Forbidden; .scratch/67567-18.mp4 absent."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-18-node-403",
+      "kind": "claim",
+      "title": "Format 18 still 403 with JS runtime",
+      "date": "2027-01-01",
+      "detail": "yt-dlp --js-runtimes node -f 18 for urGYMs0-UcM lists format 18 (240x180) then fails: 'unable to download video data: HTTP Error 403: Forbidden'. No file was downloaded.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download with JS runtime.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp -f 18 --js-runtimes node", "stance": "supports", "note": "HTTP 403; no file downloaded."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-133-240x180-node"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-240p-133-entry", "question": "Does format 18 download 240x180?", "basis": "claim-67567-18-node-403", "query": "yt-dlp -f 18 urGYMs0-UcM 240x180 200", "test": "A 200 download must return a file; 403 alone does not."},
+    {"id": "film-18-node-440", "question": "Does format 18 download past 403?", "basis": "claim-67567-18-node-403", "query": "yt-dlp -f 18 node urGYMs0-UcM file", "test": "A file must exist; 240x180 listing alone does not."},
+    {"id": "film-18-200", "question": "Can format 18 return 200?", "basis": "claim-67567-18-node-403", "query": "yt-dlp -f 18 urGYMs0-UcM 200 file", "test": "A 200 download must return a file; 403 alone does not."}
+  ]
+}
