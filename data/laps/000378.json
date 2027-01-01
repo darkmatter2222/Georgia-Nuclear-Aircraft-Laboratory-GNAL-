@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrl-lac147-plan-figure",
+  "summary": "NTRL searchResults for LAC-147 returns 2 unrelated records (Greenhouse Gas Performance Analysis, Waterborne Transportation Lines); no LAC-147 record and no plan figure.",
+  "searches": [
+    {"query": "NTRL LAC-147 site plan figure 4219253", "outcome": "OpenCode websearch: generic NTRL home only; no plan figure."},
+    {"query": "ntrl.ntis.gov \"LAC-147\" plan", "outcome": "OpenCode websearch: generic NTRL home only; no plan."},
+    {"query": "NTRL searchResults LAC-147 2 records", "outcome": "Webfetch: 2 results (PB2012113994, ADA204883), neither LAC-147; no plan figure."},
+    {"query": "NTRL LAC-147 plan figure", "outcome": "OpenCode websearch: no plan figure."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-lac147-no-plan",
+      "kind": "claim",
+      "title": "NTRL LAC-147 search shows no plan figure",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for LAC-147 returns 2 unrelated records (PB2012113994 Greenhouse Gas Performance Analysis; ADA204883 Waterborne Transportation Lines). No LAC-147 record and no plan figure was listed.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of NTRL searchResults.",
+      "evidence": [
+        {"source": "src-ntrl-lac147-search", "locator": "Search Results, 1-2 of 2", "stance": "supports", "note": "2 unrelated records; no LAC-147 plan figure."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-plan-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-lac147-plan", "question": "Does NTRL name a plan figure for LAC-147?", "basis": "claim-ntrl-lac147-no-plan", "query": "NTRL LAC-147 plan", "test": "An NTRL record must name a plan figure; OSTI abstract alone does not."},
+    {"id": "ntrl-4219253-plan-figure", "question": "Does NTRL list 4219253 with a plan?", "basis": "claim-ntrl-lac147-no-plan", "query": "NTRL 4219253 plan", "test": "An NTRL record must name a plan; OSTI abstract alone does not."},
+    {"id": "ntrl-plan-figure", "question": "Does NTRL show a LAC-147 plan figure?", "basis": "claim-ntrl-lac147-no-plan", "query": "NTRL LAC-147 figure plan", "test": "An NTRL record must name a plan figure; 2 unrelated records alone do not."}
+  ]
+}
