@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "rrdb-570-shutdate-1971",
+  "summary": "No RRDB mirror sets 570 shutDate to 1971. RRDB API gives shutDate null for US0179; mirrors (Reactor Atlas, Zhuang Ge) give only first criticality 1958 and Decommissioned, no shutDate.",
+  "searches": [
+    {"query": "RRDB 570 shutDate 1971 mirror history", "outcome": "OpenCode websearch: RRDB API shutDate null; mirrors give first criticality only."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" shutDate 1971", "outcome": "OpenCode websearch: Reactor Atlas Decommissioned, first critical 1958; no shutDate 1971."},
+    {"query": "US0179 shutDate 1971 RRDB", "outcome": "OpenCode websearch: RRDB API shutDate null for US0179."},
+    {"query": "RRDB 570 1971 shutDate mirror", "outcome": "OpenCode websearch: no mirror with shutDate 1971."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-570-no-1971-mirror",
+      "kind": "claim",
+      "title": "No RRDB mirror sets 570 shutDate to 1971",
+      "date": "2027-01-01",
+      "detail": "RRDB API for rreactorId 570 (US0179) gives shutDate null. Mirrors (Reactor Atlas, Zhuang Ge) give first criticality 1958 and status Decommissioned only; no mirror sets shutDate 1971.",
+      "status": "tentative",
+      "rationale": "Direct RRDB API fetch plus mirror websearch.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570", "stance": "supports", "note": "shutDate null, shutPlanDate null, doneYear null."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rrdb-570-history-no-shutdate"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-shutdate-1971-mirror", "question": "Does any RRDB mirror set 570 shutDate to 1971?", "basis": "claim-rrdb-570-no-1971-mirror", "query": "RRDB 570 shutDate 1971 mirror", "test": "A mirror must set shutDate 1971; null API alone does not."},
+    {"id": "rrdb-570-mirror", "question": "Does an RRDB mirror set shutDate?", "basis": "claim-rrdb-570-no-1971-mirror", "query": "RRDB mirror 570 shutDate", "test": "A mirror must set shutDate; null API alone does not."},
+    {"id": "rrdb-570-1971", "question": "Is 570 shutDate 1971 in any mirror?", "basis": "claim-rrdb-570-no-1971-mirror", "query": "RRDB 570 1971 shutDate", "test": "A mirror must set shutDate 1971; null API alone does not."}
+  ]
+}
