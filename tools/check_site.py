@@ -17,7 +17,7 @@ class Audit(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'a' and a.get('href', '').startswith(BASE):
-            self.links.add(a['href'])
+            self.links.add(a['href'].split('#', 1)[0])
         if tag == 'link' and a.get('rel') == 'canonical':
             self.canonical.append(a['href'])
         if tag == 'meta' and a.get('name') == 'description':
@@ -29,6 +29,11 @@ class Audit(HTMLParser):
 
 
 def verify():
+    home = (OUT/'index.html').read_text(encoding='utf8')
+    for asset in ('images/dawson-illustration.webp', 'images/hot-cell-2015.webp'):
+        check(asset in home and (OUT/asset).is_file(), 'Missing archive image ' + asset)
+    for template in ('contribute.yml', 'correction.yml'):
+        check('/issues/new?template=' + template in home, 'Missing form link ' + template)
     claim = dict(kind='claim', id='sample', status='tentative')
     check(not substantive(claim), 'Unclassified tentative claim')
     check(substantive(dict(claim, publication='article')), 'Article omitted')

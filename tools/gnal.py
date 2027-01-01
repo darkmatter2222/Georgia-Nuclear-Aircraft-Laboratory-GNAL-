@@ -151,6 +151,8 @@ def archive():
 def build(data):
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False).replace('<', r'\u003c')
     template = Path('tools/hub.html').read_text(encoding='utf8')
+    template = template.replace('__STYLE__', Path('tools/hub.css').read_text(encoding='utf8'))
+    template = template.replace('__SCRIPT__', Path('tools/hub.js').read_text(encoding='utf8'))
     Path('index.html').write_bytes(template.replace('__ARCHIVE__', payload).encode())
 
 
@@ -189,6 +191,8 @@ def main(action):
         remote = git('rev-parse', 'FETCH_HEAD')
         if action == 'start':
             git('merge', '--ff-only', remote)
+            import inbox
+            inbox.review()
         if action == 'retry':
             if remote != git('rev-parse', 'HEAD'):
                 check(git('rev-parse', 'HEAD^') == remote and

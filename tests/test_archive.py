@@ -40,6 +40,9 @@ class Archive(unittest.TestCase):
         os.chdir('work')
         shutil.copy(ROOT/'data/questions.json','data')
         shutil.copytree(ROOT/'tools','tools')
+        Path('images').mkdir()
+        for name in ('hot-cell-2015.webp', 'dawson-illustration.webp'):
+            (Path('images')/name).write_bytes(b'fixture')
         self.lap = example()
 
     def save(self):
@@ -57,8 +60,8 @@ class Archive(unittest.TestCase):
         data, _ = gnal.archive()
         gnal.build(data)
         html = Path('index.html').read_text(encoding='utf8')
-        self.assertIn("ol.className='timeline'", html)
-        self.assertIn("function timeline(box,q,status)", html)
+        self.assertIn("ol.className = 'timeline'", html)
+        self.assertIn("function timeline(box, q, status)", html)
 
     def test_event_needs_support(self):
         self.lap['records'][0]['status'] = 'refuted'
@@ -93,7 +96,8 @@ class Archive(unittest.TestCase):
             gnal.archive()
 
     @patch('live.wait')
-    def test_git_cycle(self, wait):
+    @patch('inbox.review')
+    def test_git_cycle(self, review, wait):
         git = gnal.git
         git('init','-b','main')
         Path('.gitignore').write_text('.scratch/\n__pycache__/\n')

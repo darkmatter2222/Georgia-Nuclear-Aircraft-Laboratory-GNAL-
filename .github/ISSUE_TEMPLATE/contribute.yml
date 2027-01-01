@@ -1,0 +1,35 @@
+name: Share a document or memory
+description: Help document GNAL and Dawson Forest with a lead, photograph, report or firsthand account.
+title: "[Contribution] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Your GitHub username is visible. Redact names of private individuals, contact details, signatures and location metadata before uploading. Only share material you have permission to make public. If unsure, describe where a researcher can find it instead.
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What would you like to share?
+      description: Tell us what you remember or what the material shows. Separate firsthand knowledge from things you heard. Approximate dates are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Where did this come from?
+      description: Include any known date, creator, document number, collection, page or connection to GNAL. Unknown is fine.
+  - type: textarea
+    id: material
+    attributes:
+      label: Documents, images or links
+      description: Drag a redacted PDF or photo here, paste a link or give an archive reference. Wait for uploads to finish. Note any reuse restrictions. Uploading does not grant permission to republish.
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit on the GNAL website
+      description: The GitHub issue itself stays public either way.
+      options:
+        - Please omit my username from the website
+        - You may credit my GitHub username
+    validations:
+      required: true

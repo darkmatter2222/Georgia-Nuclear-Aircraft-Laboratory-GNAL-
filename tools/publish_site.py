@@ -21,7 +21,11 @@ TOPICS = {'site': 'Facilities and site history', 'incident': 'Incidents',
 STYLE = """
 *{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#193c36;
 font:17px/1.65 system-ui;overflow-wrap:anywhere}header{background:#123b34;
-border-top:5px solid #e7ae52}header a{color:#fffefa}header div,main,footer{
+border-top:5px solid #e7ae52}header a{color:#fffefa}
+header{background:#0d302e;border-top:0;border-bottom:3px solid #ebba71}
+header>div{font-size:15px;font-weight:600}header a,footer a{text-underline-offset:4px}
+main{padding-top:44px}h1{letter-spacing:-.03em}h2{margin-top:38px}
+li{border:1px solid #d3dbce;border-radius:6px}footer{border-top:1px solid #ccd2c6;font-size:15px}header div,main,footer{
 max-width:880px;margin:auto;padding:24px 5%}header div,small{font:600 14px/1.6 monospace}
 h1,h2{font:normal clamp(30px,5vw,48px)/1.14 Georgia;margin:24px 0 16px}
 h2{font-size:27px}a{color:#19594d;text-underline-offset:3px}a:hover{color:#b85216}
@@ -67,7 +71,7 @@ def build():
     if OUT.exists():
         raise ValueError('Build in a clean checkout or move _site first')
     OUT.mkdir()
-    for asset in assets:
+    for asset in assets | {'images/dawson-illustration.webp', 'images/hot-cell-2015.webp'}:
         dest = OUT / asset
         dest.parent.mkdir(exist_ok=True)
         shutil.copyfile(asset, dest)
@@ -141,8 +145,9 @@ def build():
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{BASE}{path}"><style>{STYLE}</style></head>
 <body><header><div>{nav}</div></header><main><h1>{title}</h1>{body}</main>
-<footer>Georgia Nuclear Aircraft Laboratory · Dawson Forest, Georgia.
-Historical evidence and field readings do not establish current site safety.</footer></body></html>"""
+<footer><a href="{BASE}#contribute">Share information or suggest a correction ↗</a>
+<p>Georgia Nuclear Aircraft Laboratory · Dawson Forest, Georgia.
+Historical evidence and field readings do not establish current site safety.</p></footer></body></html>"""
 
     groups = defaultdict(list)
     by_topic = defaultdict(list)
@@ -165,6 +170,7 @@ Historical evidence and field readings do not establish current site safety.</fo
                      'context', 'lat', 'lon', 'accuracy_m', 'method'):
             if name in row:
                 body += f'<p><b>{name.replace("_"," ").title()}</b> {e(row[name])}</p>'
+        body += f'<p><a href="{BASE}#map/{key}">Trace connections in the evidence map →</a></p>'
         body += '<h2>Evidence assessment</h2><p>' + e(row['rationale']) + '</p>'
         body += listing(f'<small>{e(a["stance"])} · {e(a["locator"])}</small>'
                         + external(sources[a['source']]) + '<p>' + e(a['note']) + '</p>'
@@ -229,7 +235,8 @@ Historical evidence and field readings do not establish current site safety.</fo
                                   ['directory', 'topics', *sorted(groups), 'sources', 'journal'])
     gnal.check('<main>' in hub and '<title>' in hub, 'Unexpected homepage template')
     meta = f'<link rel="canonical" href="{BASE}"><meta name="description" content="Explore the Georgia Nuclear Aircraft Laboratory in Dawson Forest through historical events, environmental surveys, photographs and original sources.">'
-    pages[''] = hub.replace('<title>', meta + '<title>', 1).replace('<main>', '<main><p>' + nav + '</p>', 1)
+    pages[''] = hub.replace('<title>', meta + '<title>', 1).replace(
+        '<!--DIRECTORY-->', '<div class="wrap directory">Archive directory · ' + nav + '</div>')
     indexed.add('')
 
     seen, pending = set(), ['']
