@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "titlelist-appa-contents",
+  "summary": "Four searches return only Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25, 'Forwards documents listed in App A'). No Title List prints App A contents or a hot-cell document number.",
+  "searches": [
+    {"query": "Title List 6505200080 App A hot cell document number", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only; no contents."},
+    {"query": "\"6505200080\" App A hot cell number", "outcome": "OpenCode websearch: unrelated numbers; no hot-cell document number."},
+    {"query": "Title List 6505200080 App A hot cell contents", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only; no contents."},
+    {"query": "\"6505200080\" hot cell document number Title List", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-titlelist-appa-contents-444-none",
+      "kind": "claim",
+      "title": "No Title List prints App A contents",
+      "date": "2027-01-01",
+      "detail": "Four searches return only Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25), which says only 'Forwards documents listed in App A'. No Title List prints App A contents or a hot-cell document number.",
+      "status": "tentative",
+      "rationale": "Direct websearch; App A itself (in the 403 letter) was not inspected.",
+      "evidence": [
+        {"source": "src-titlelist-vol7-no5", "locator": "P. Operating license stage, 6505200080", "stance": "supports", "note": "'Forwards documents listed in App A'; no contents or number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-titlelist-6505200080-appa-no-contents"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "titlelist-appa-contents-entry", "question": "Does any Title List print App A contents?", "basis": "claim-titlelist-appa-contents-444-none", "query": "Title List App A contents 6505200080 entry", "test": "A Title List must print contents; Vol 7 No 5 alone does not."},
+    {"id": "titlelist-6505-444", "question": "Does a Title List print 6505200080 App A contents?", "basis": "claim-titlelist-appa-contents-444-none", "query": "Title List 6505200080 App A contents 444", "test": "A Title List must print contents; entry alone does not."},
+    {"id": "titlelist-appa-444", "question": "Is App A contents printed in a Title List?", "basis": "claim-titlelist-appa-contents-444-none", "query": "\"6505200080\" App A Title List contents", "test": "A Title List must print contents; Vol 7 No 5 alone does not."}
+  ]
+}
