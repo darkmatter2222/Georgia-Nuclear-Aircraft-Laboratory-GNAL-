@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "gainesville-times-1991-microfilm",
+  "summary": "The Gainesville Times FAQ places The Times microfilm dating to its 1947 founding at the Gainesville branch of the Hall County Library System, and Hall County Library lists microfilm of local Hall County newspapers through the current day (sporadically). Neither source explicitly names a 1991 reel or guarantees completeness for 1991, so the 1991 holding is tentative.",
+  "searches": [
+    {"query": "Gainesville Times microfilm 1991 library Hall County", "outcome": "OpenCode websearch: Times FAQ and Hall County Library genealogy pages; no explicit 1991 reel."},
+    {"query": "\"Gainesville Times\" microfilm 1991 Hall County library", "outcome": "OpenCode websearch: same FAQ and Hall County pages only."},
+    {"query": "Gainesville Times newspaper microfilm holdings 1991", "outcome": "OpenCode websearch: Times FAQ (1947 founding) and Hall County microfilm range only; no 1991 catalog entry."},
+    {"query": "site:worldcat.org \"Gainesville Times\" microfilm Georgia", "outcome": "OpenCode websearch: no Georgia Times microfilm record; Florida and Alabama Gainesville results only."},
+    {"query": "University of North Georgia Gainesville Times microfilm archive", "outcome": "OpenCode websearch: UNG archives and Georgia Historic Newspapers 2018+ only; no 1991 microfilm."}
+  ],
+  "sources": [
+    {"id": "src-gainesville-times-faq-2026", "search": 1, "title": "FAQs for the Gainesville Times — How can I view old newspapers?", "url": "https://gainesvilletimes.com/about/frequently-asked-questions-faqs", "publisher": "Gainesville Times", "published": "unknown", "family": "gainesville-times", "type": "publisher FAQ"},
+    {"id": "src-hall-county-genealogy-2026", "search": 1, "title": "Hall County Library — Genealogy Resources", "url": "https://hallcountylibrary.org/services/community/genealogy.php", "publisher": "Hall County Library System", "published": "unknown", "family": "hall-county-library", "type": "library guide"}
+  ],
+  "records": [
+    {
+      "id": "claim-times-1991-microfilm-hall-county",
+      "kind": "claim",
+      "title": "Hall County Library likely holds 1991 Times microfilm",
+      "date": "2026-12-31",
+      "detail": "The Times FAQ says archived copies dating to its 1947 founding are on microfilm at the Gainesville branch of the Hall County Library System. Hall County Library says its collection includes microfilm of local Hall County newspapers from the late 1800s through the current day (sporadically). Neither source explicitly names 1991 or guarantees a complete 1991 run.",
+      "status": "tentative",
+      "rationale": "A 1947-start range includes 1991, but neither source names a 1991 reel, catalog entry or completeness check; a PINES catalog entry naming 1991 would confirm it.",
+      "evidence": [
+        {"source": "src-gainesville-times-faq-2026", "locator": "How can I view old newspapers?", "stance": "supports", "note": "Microfilm dating to 1947 founding at Gainesville branch, Hall County Library System."},
+        {"source": "src-hall-county-genealogy-2026", "locator": "Genealogy & Local History Collection", "stance": "supports", "note": "Microfilm of local Hall County newspapers late 1800s through current day (sporadically)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ghn-times-no-1991"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "times-1991-reel", "question": "Does a PINES catalog entry name a 1991 Times reel?", "basis": "claim-times-1991-microfilm-hall-county", "query": "Gainesville Times microfilm 1991 reel Hall County", "test": "A catalog entry must name 1991; the 1947 range alone does not."},
+    {"id": "hall-pines-times-1991", "question": "What does the PINES catalog list for The Times microfilm?", "basis": "claim-times-1991-microfilm-hall-county", "query": "Hall County Library PINES catalog Times microfilm 1991", "test": "PINES must list The Times microfilm with dates; the library guide alone does not."},
+    {"id": "times-1991-microfilm-gap", "question": "Are any 1991 Times issues missing from the microfilm?", "basis": "claim-times-1991-microfilm-hall-county", "query": "Gainesville Times 1991 microfilm reel number", "test": "A reel list must show 1991 completeness; a start date alone does not."}
+  ]
+}
