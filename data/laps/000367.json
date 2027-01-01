@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-tm-2828-p3-rubidium",
+  "summary": "No 2828 p. 3 text was found. ORNL-TM-2910 footnote 4 (PDF idx 12) cites Rupp, ORNL-TM-2828, p. 3 for the SrO rubidium-81* irradiation sentence, but 2828 itself was not located.",
+  "searches": [
+    {"query": "ORNL-TM-2828 p. 3 rubidium-81 December 1969", "outcome": "OpenCode websearch: no 2828 p. 3 text."},
+    {"query": "\"ORNL-TM-2828\" \"p. 3\" rubidium", "outcome": "OpenCode websearch: no 2828 p. 3 hit."},
+    {"query": "ORNL-TM-2910 footnote 4 ORNL-TM-2828 p. 3", "outcome": "Shell Python pypdf ORNL-TM-2910: footnote 4 cites ORNL-TM-2828, p. 3 for SrO rubidium-81* sentence."},
+    {"query": "ORNL-TM-2828 rubidium-81* p. 3", "outcome": "OpenCode websearch: no 2828 p. 3 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-2828-p3-rubidium-not-found",
+      "kind": "claim",
+      "title": "ORNL-TM-2828 p. 3 rubidium-81* text not found",
+      "date": "1969-12",
+      "detail": "ORNL-TM-2910 footnote 4 (PDF idx 12) cites A. F. Rupp, Radioisotope Program (8000) Progress Report for December 1969, ORNL-TM-2828, p. 3 for the SrO rubidium-81* irradiation result. The 2828 p. 3 text itself was not located.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of 2910; 2828 uninspected.",
+      "evidence": [
+        {"source": "src-osti-4181138", "locator": "PDF idx 12, footnote 4", "stance": "supports", "note": "Cites ORNL-TM-2828, p. 3 for SrO rubidium-81* sentence."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-tm-2828-title-date"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-p3", "question": "What does 2828 p. 3 state?", "basis": "claim-2828-p3-rubidium-not-found", "query": "ORNL-TM-2828 p. 3", "test": "2828 p. 3 text must be quoted; footnote 4 alone does not."},
+    {"id": "ornl-tm-2828-rubidium", "question": "Does 2828 p. 3 name rubidium-81*?", "basis": "claim-2828-p3-rubidium-not-found", "query": "ORNL-TM-2828 rubidium-81*", "test": "2828 p. 3 must name rubidium-81*; footnote alone does not."},
+    {"id": "ornl-tm-2828-p3-rubidium-text", "question": "Does 2828 p. 3 state rubidium-81*?", "basis": "claim-2828-p3-rubidium-not-found", "query": "ORNL-TM-2828 p. 3 rubidium-81*", "test": "2828 p. 3 must state rubidium-81*; 2910 footnote alone does not."}
+  ]
+}
