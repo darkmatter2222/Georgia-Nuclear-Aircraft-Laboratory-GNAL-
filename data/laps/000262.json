@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "ornl-tm-2828-title",
+  "summary": "ORNL-TM-2828 is 'Radioisotope Program (8000) Progress Report for December 1969' by A. F. Rupp. The February 1970 OSTI report (4181138, ORNL-TM-2910) cites it at footnote 4 (p. 3) and again as 'ORNL-2828, p. 13'. OSTI API search for ORNL-TM-2828 still returns only ORNL-TM-2910, so no standalone 2828 OSTI record was found.",
+  "searches": [
+    {"query": "ORNL-TM-2828 December 1969 progress report title", "outcome": "OpenCode websearch: OSTI 4181138 cites Rupp, December 1969, ORNL-TM-2828, p. 3."},
+    {"query": "\"ORNL-TM-2828\"", "outcome": "OpenCode websearch: DOE finding aid list only; no title."},
+    {"query": "\"ORNL/TM-2828\" title", "outcome": "OpenCode websearch: DOE finding aid only."},
+    {"query": "\"2828\" \"RADIOISOTOPE PROGRAM\" December 1969 ORNL", "outcome": "OpenCode websearch: OSTI 4181138 citation only."},
+    {"query": "https://www.osti.gov/scitech/servlets/purl/4181138", "outcome": "Shell Python pypdf: footnote 4, PDF p. 12: A. F. Rupp, Radioisotope Program (8000) Progress Report for December 1969, USAEC Rpt. ORNL-TM-2828, p. 3; footnote 10, PDF p. 17: ORNL-2828, p. 13."},
+    {"query": "https://www.osti.gov/api/v1/records?search=ORNL-TM-2828&size=20 standalone 2828 record", "outcome": "Shell Python: only ORNL-TM-2910 (February 1970); no standalone 2828 record."}
+  ],
+  "sources": [
+    {"id": "src-osti-4181138", "search": 5, "title": "RADIOISOTOPE PROGRAM (8000) PROGRESS REPORT FOR FEBRUARY 1970 (ORNL-TM-2910)", "url": "https://www.osti.gov/scitech/servlets/purl/4181138", "publisher": "Oak Ridge National Laboratory", "published": "1970-01-01", "family": "osti-4181138", "type": "primary OSTI report PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-ornl-tm-2828-title-date",
+      "kind": "claim",
+      "title": "ORNL-TM-2828 is the December 1969 Radioisotope Program progress report",
+      "date": "1969-12",
+      "detail": "ORNL-TM-2828 is 'Radioisotope Program (8000) Progress Report for December 1969' by A. F. Rupp, cited in the February 1970 ORNL-TM-2910 report (OSTI 4181138) at footnote 4 (p. 3) and footnote 10 (ORNL-2828, p. 13).",
+      "status": "tentative",
+      "rationale": "Primary citation inside OSTI 4181138; standalone 2828 title page and OSTI record not inspected.",
+      "evidence": [
+        {"source": "src-osti-4181138", "locator": "PDF p. 12, footnote 4; PDF p. 17, footnote 10", "stance": "supports", "note": "Rupp, Radioisotope Program (8000) Progress Report for December 1969, ORNL-TM-2828, p. 3; ORNL-2828, p. 13."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ornl-tm-2828-no-lockheed"}]
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-lockheed-cesium", "question": "Does ORNL-TM-2828 list a Lockheed cesium-137 delivery?", "basis": "claim-ornl-tm-2828-title-date", "query": "ORNL-TM-2828 December 1969 Lockheed cesium-137 shipment", "test": "2828 text must name Lockheed with cesium-137 and amount; citation alone does not."},
+    {"id": "ornl-tm-2828-osti-id", "question": "What is the OSTI ID for ORNL-TM-2828?", "basis": "claim-ornl-tm-2828-title-date", "query": "OSTI ORNL-TM-2828 December 1969 OSTI ID", "test": "OSTI record must give an ID for 2828; citation in 2910 alone does not."},
+    {"id": "ornl-tm-2828-p3-rubidium", "question": "What does ORNL-TM-2828 p. 3 state about rubidium-81*?", "basis": "claim-ornl-tm-2828-title-date", "query": "ORNL-TM-2828 p. 3 rubidium-81 December 1969", "test": "2828 p. 3 text must be quoted; footnote 4 in 2910 alone does not."}
+  ]
+}
