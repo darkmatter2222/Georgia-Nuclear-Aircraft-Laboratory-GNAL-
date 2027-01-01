@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "foia-ml26097a322-document-list",
+  "summary": "ML26097A322 lists the released documents. Its APS content field (7,511 characters) contains 127 unique ML numbers, ending with 'This completes the NRC's processing of your request' signed 2026-03-24.",
+  "searches": [
+    {"query": "ML26097A322 FOIA-2026-000231 Resp 1 Final document list", "outcome": "OpenCode websearch: no ML26097A322 text; other FOIA Resp 1 forms only."},
+    {"query": "\"ML26097A322\" FOIA-2026-000231", "outcome": "OpenCode websearch: no ML26097A322 hit."},
+    {"query": "https://adams-search.nrc.gov/api/search/ML26097A322", "outcome": "Shell Python APS GET: content 7,511 chars; 127 unique ML numbers listed."},
+    {"query": "ML26097A322 document list ML20024J222", "outcome": "OpenCode websearch: no ML26097A322 hit."}
+  ],
+  "sources": [
+    {"id": "src-aps-ml26097a322-333", "search": 3, "title": "APS API document ML26097A322, FOIA-2026-000231 Resp 1 Final", "url": "https://adams-search.nrc.gov/api/search/ML26097A322", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2026-03-24", "family": "adams-aps", "type": "primary API JSON full text"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml26097a322-lists-mls",
+      "kind": "claim",
+      "title": "ML26097A322 lists 127 released ML numbers",
+      "date": "2026-03-24",
+      "detail": "ML26097A322 (FOIA-2026-000231 Resp 1 Final, 2026-03-24) content field lists 127 unique ML numbers, including ML20127E804, ML20092L114 and ML20092L280, before 'This completes the NRC's processing of your request.'",
+      "status": "tentative",
+      "rationale": "Direct APS API GET content field; ML numbers extracted by regex.",
+      "evidence": [
+        {"source": "src-aps-ml26097a322-333", "locator": "document.content, ML number list", "stance": "supports", "note": "127 unique ML numbers; list ends with completion statement signed 2026-03-24."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-foia-2026-000231-aps-mls"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml26097a322-ml-list", "question": "Does ML26097A322 list ML numbers?", "basis": "claim-ml26097a322-lists-mls", "query": "ML26097A322 ML list FOIA-2026-000231", "test": "Content must list ML numbers; metadata alone does not."},
+    {"id": "ml26097a322-document-list", "question": "Does ML26097A322 list the released documents?", "basis": "claim-ml26097a322-lists-mls", "query": "ML26097A322 released documents list", "test": "Content must list ML numbers; APS title alone does not."},
+    {"id": "ml26097a322-127-mls", "question": "Does ML26097A322 list 127 ML numbers?", "basis": "claim-ml26097a322-lists-mls", "query": "ML26097A322 127 ML numbers", "test": "Content must contain 127 unique ML numbers; sample alone does not."}
+  ]
+}
