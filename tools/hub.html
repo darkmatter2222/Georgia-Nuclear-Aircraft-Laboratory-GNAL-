@@ -18,6 +18,15 @@ article.confirmed{border-left-color:#197959}article.disputed,article.refuted{bor
 small,summary,a{color:#23675f}details{border-top:1px solid #dde3d9;margin-top:14px;padding-top:10px}
 img{max-width:100%;max-height:480px}footer{margin:32px 0;color:#52635c;font-size:14px}
 :target{outline:3px solid #c4892a}code{white-space:pre-wrap}header p{color:#c7dcd3}
+ol.timeline{list-style:none;position:relative;margin:28px 0;padding-left:32px}
+ol.timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:#8caa9b}
+ol.timeline>li{position:relative;padding:18px 20px;background:#fffefa;border:1px solid #d8ded2;border-left:4px solid #8caa9b;border-radius:5px;margin:0 0 16px}
+ol.timeline>li::before{content:"";position:absolute;left:-27px;top:24px;width:13px;height:13px;border-radius:50%;background:#f4f3ec;border:3px solid #8caa9b}
+ol.timeline>li.confirmed{border-left-color:#197959}ol.timeline>li.confirmed::before{border-color:#197959}
+ol.timeline>li.disputed,ol.timeline>li.refuted{border-left-color:#af5530}ol.timeline>li.disputed::before,ol.timeline>li.refuted::before{border-color:#af5530}
+ol.timeline>li>h3>a::after{content:" ↗"}
+.timeline-sources{margin:12px 0 4px;padding-left:18px}
+.timeline-sources li{margin:4px 0}
 </style>
 <header><div><b>GNAL &nbsp; / &nbsp; DAWSON FOREST, GEORGIA</b>
 <h1>Georgia Nuclear Aircraft Laboratory</h1><p id="stats"></p></div></header>
@@ -66,10 +75,35 @@ function finding(el,r){
  const d=add(el,'details');add(d,'summary','Evidence & assessment ('+r.evidence.length+')');add(d,'p',r.rationale);
  for(const c of r.evidence){add(d,'b',c.stance+' · '+c.locator+' ');source(d,sources.get(c.source));add(d,'p',c.note)}
 }
+function timeline(box,q,status){
+ add(box,'p','Oldest first; undated events last. The title links to the first supporting source and each citation below links to its original document.').className='timeline-note';
+ const rows=live.filter(r=>r.kind==='event'&&(!status||r.status===status))
+  .sort((a,b)=>((a.date==='unknown')-(b.date==='unknown'))||a.date.localeCompare(b.date));
+ const ol=add(box,'ol');ol.className='timeline';
+ for(const r of rows){
+  if(!JSON.stringify([r,...r.evidence.map(c=>sources.get(c.source))]).toLowerCase().includes(q))continue;
+  const li=add(ol,'li');li.id=r.id;li.className=r.status;
+  add(li,'small',(r.date==='unknown'?'UNDATED':r.date.toUpperCase())+'  /  '+r.status.toUpperCase());
+  const primary=r.evidence.find(c=>c.stance==='supports')||r.evidence[0], s=sources.get(primary.source);
+  const a=add(li,'h3'), link=add(a,'a',r.title);
+  link.href=s.url;link.target='_blank';link.rel='noopener noreferrer';link.title=s.title+' — '+primary.locator;
+  add(li,'p',r.detail);
+  const ul=add(li,'ul');ul.className='timeline-sources';
+  for(const c of r.evidence){
+   const s2=sources.get(c.source), item=add(ul,'li');
+   add(item,'small',c.stance.toUpperCase()+' · ');
+   const src=add(item,'a',s2.title);src.href=s2.url;src.target='_blank';src.rel='noopener noreferrer';
+   add(item,'span',' — '+c.locator);
+  }
+  jump(li,r.id,'Finding details');
+ }
+ if(!ol.children.length){ol.remove();add(box,'p',q||status?'No matching events.':'No timeline events yet. See Questions for the current research queue.')}
+}
 function render(){
  const box=$('section'), kinds=views[current], q=$('input').value.toLowerCase(), status=$('select').value;
  $('select').hidden=!kinds;box.replaceChildren();$('h2').textContent=current;
  for(const b of $('nav').children)b.className=b.textContent===current?'active':'';
+ if(current==='Timeline'){timeline(box,q,status);return}
  let rows=kinds?(current==='Findings'?all:live).filter(r=>kinds.includes(r.kind)&&(!status||r.status===status)).sort((a,b)=>a.date.localeCompare(b.date)):
  current==='Questions'?data.queue:current==='Sources'?[...sources.values()]:[...laps].reverse();
  for(const r of rows){

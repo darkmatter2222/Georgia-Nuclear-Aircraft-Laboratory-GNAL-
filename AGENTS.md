@@ -27,14 +27,19 @@ a specific open question. Avoid general nuclear history and unrelated sites.
    image rights, redact private details and strip EXIF before adding files.
    Use only public historical location evidence. Avoid private addresses,
    access directions, current security details and personal tracks. Never infer
-   isotope, exposure risk or safety from a meter spike.
+   isotope, exposure risk or safety from a meter spike. Use `event` for dated
+   milestones (construction, commissioning, reuse, incidents, closure) so
+   they appear in the Timeline; use `claim` for undated assertions.
 4. Close the chosen lead by recording its ID even for a genuine negative search.
    Propose up to three distinct, falsifiable follow-ups tied to a source or
    documented gap. Give a concrete query and what would change the conclusion.
    Rotate questions. Do not recycle queries, pad laps or infer absence from
    silence. If exhausted, stop until new evidence or a new seed is available.
 5. Run `python tools/gnal.py build`, inspect index.html and the new records,
-   then `python tools/gnal.py publish`. Completion requires verified origin/main.
+   then `python tools/gnal.py publish`. Inspect the Timeline specifically:
+   any new or corrected event appears once, oldest first (undated last),
+   superseded events are absent, and each title and citation link opens its
+   source document. Completion requires verified origin/main.
    For a network failure after commit retry with `python tools/gnal.py retry`.
    On divergence preserve work, stop and report. Never force push, reset, or
    include unrelated changes. Report lap, SHA, evidence gained and next lead.

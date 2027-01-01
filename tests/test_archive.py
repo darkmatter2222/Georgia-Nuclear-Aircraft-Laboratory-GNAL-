@@ -50,6 +50,22 @@ class Archive(unittest.TestCase):
         gnal.build(data)
         self.assertNotIn('<script>alert',Path('index.html').read_text(encoding='utf8'))
 
+    def test_timeline_render(self):
+        self.save()
+        data, _ = gnal.archive()
+        gnal.build(data)
+        html = Path('index.html').read_text(encoding='utf8')
+        self.assertIn("ol.className='timeline'", html)
+        self.assertIn("function timeline(box,q,status)", html)
+
+    def test_event_needs_support(self):
+        self.lap['records'][0]['status'] = 'refuted'
+        for cite in self.lap['records'][0]['evidence']:
+            cite['stance'] = 'contradicts'
+        self.save()
+        with self.assertRaises(ValueError):
+            gnal.archive()
+
     def test_reprints(self):
         self.lap['sources'][1]['family']='AA'
         self.save()

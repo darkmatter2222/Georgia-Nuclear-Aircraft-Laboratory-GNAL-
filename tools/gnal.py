@@ -112,6 +112,8 @@ def archive():
             yes, no = (len(x) for x in families.values())
             check({'tentative': yes > 0, 'confirmed': yes >= 2, 'disputed': yes and no,
                    'refuted': no >= 2}[status], 'Insufficient independent evidence')
+            if kind == 'event':
+                check(families['supports'], 'Timeline events need a supporting source')
             for link in row.get('links', []):
                 require(link, 'relation target')
                 check(link['target'] in records, 'Unknown link')
