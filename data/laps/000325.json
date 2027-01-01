@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac-1969-cesium-report-number",
+  "summary": "No LAC-1xx number for 1969 cesium was found. OSTI API search 'LAC-1 Lockheed cesium' returns 5 records, none LAC-1xx; 'cesium-137 Lockheed-Georgia' returns ORNL-TM-2807 (11,500 Ci Cs-137 to Lockheed-Georgia, Oct-Nov 1969) as the only 1969 cesium hit, with no LAC-1xx record.",
+  "searches": [
+    {"query": "LAC-1 Lockheed 1969 cesium-137 report number", "outcome": "OpenCode websearch: ORNL-TM-2807 11,500 Ci Cs-137 to Lockheed-Georgia only; no LAC-1xx."},
+    {"query": "\"LAC-1\" Lockheed cesium-137 1969", "outcome": "OpenCode websearch: ORNL radioisotope progress report only; no LAC-1xx."},
+    {"query": "Lockheed \"LAC-1\" report cesium Dawsonville", "outcome": "OpenCode websearch: no LAC-1xx cesium report; only ORNL shipment."},
+    {"query": "site:osti.gov \"LAC-\" Lockheed 1969 cesium", "outcome": "OpenCode websearch: ORNL-TM-2807 and cesium ion propellant only; no LAC-1xx."},
+    {"query": "https://www.osti.gov/api/v1/records?search=LAC-1+Lockheed+cesium&size=10", "outcome": "Shell Python OSTI API JSON: 5 records, none LAC-1xx, none 1969 cesium."},
+    {"query": "https://www.osti.gov/api/v1/records?search=cesium-137+Lockheed-Georgia&size=10", "outcome": "Shell Python OSTI API JSON: 20 records; only ORNL-TM-2807 names 1969 Cs-137 to Lockheed-Georgia; no LAC-1xx."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-lac1-lockheed-cesium-325", "search": 5, "title": "OSTI API v1 search: LAC-1 Lockheed cesium", "url": "https://www.osti.gov/api/v1/records?search=LAC-1+Lockheed+cesium&size=10", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-api-lac1-lockheed-cesium", "type": "primary OSTI API search"}
+  ],
+  "records": [
+    {
+      "id": "claim-lac-1xx-1969-cesium-none",
+      "kind": "claim",
+      "title": "No LAC-1xx number for 1969 cesium found",
+      "date": "1969",
+      "detail": "OSTI API searches for LAC-1 Lockheed cesium (5 records) and cesium-137 Lockheed-Georgia (20 records) show no LAC-1xx report. The only 1969 cesium record is ORNL-TM-2807, naming 11,500 Ci Cs-137 shipped to Lockheed-Georgia in Oct-Nov 1969.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON fetch with Accept application/json; negative result only.",
+      "evidence": [
+        {"source": "src-osti-api-lac1-lockheed-cesium-325", "locator": "5 records returned", "stance": "supports", "note": "None LAC-1xx, none 1969 cesium."},
+        {"source": "src-osti-api-lac-lockheed-cesium", "locator": "20 records returned", "stance": "supports", "note": "Prior lap: no LAC-1xx cesium report."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac-1969-cesium-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac-1xx-1969-cesium", "question": "Does a LAC-1xx record name 1969 cesium?", "basis": "claim-lac-1xx-1969-cesium-none", "query": "LAC-1xx Lockheed cesium-137 1969 report", "test": "Record must be LAC-1xx and name cesium-137 and 1969; API search alone does not."},
+    {"id": "lac-1xx-cesium-137", "question": "Does any LAC-1xx record name cesium-137?", "basis": "claim-lac-1xx-1969-cesium-none", "query": "LAC-1xx cesium-137 Lockheed report number", "test": "Record must be LAC-1xx and name cesium-137; ORNL-TM-2807 alone does not."},
+    {"id": "lac-1xx-lockheed-1969", "question": "Does any LAC-1xx Lockheed report date to 1969?", "basis": "claim-lac-1xx-1969-cesium-none", "query": "LAC-1xx Lockheed 1969 report", "test": "Record must be LAC-1xx, Lockheed, and 1969; API search alone does not."}
+  ]
+}
