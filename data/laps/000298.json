@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "goolrick-newspaperscom-1978",
+  "summary": "Newspapers.com shows no 14 May 1978 Goolrick front page. Paper 406 (1868-2026, 4,137,478 pages) was fetched, but no 1978 issue or Goolrick front page was shown; five searches found only archive coverage, no issue.",
+  "searches": [
+    {"query": "Newspapers.com Atlanta Constitution May 14 1978 Goolrick", "outcome": "OpenCode websearch: Newspapers.com paper 406 coverage only; no 1978 issue."},
+    {"query": "\"Atlanta Constitution\" \"May 14, 1978\" Goolrick Newspapers.com", "outcome": "OpenCode websearch: Newspapers.com paper 406 only; no issue."},
+    {"query": "site:newspapers.com \"Atlanta Constitution\" 1978 Goolrick", "outcome": "OpenCode websearch: Newspapers.com paper 406 only."},
+    {"query": "Newspapers.com Chester Goolrick May 14 1978", "outcome": "OpenCode websearch: Goolrick obituary only; no issue."},
+    {"query": "\"Goolrick\" \"May 14, 1978\" Atlanta Constitution front page", "outcome": "OpenCode websearch: Newspapers.com paper 406 only."},
+    {"query": "https://www.newspapers.com/paper/the-atlanta-constitution/406/ May 14 1978 Goolrick", "outcome": "OpenCode webfetch: paper 406, 1868-2026, 4,137,478 pages; no 1978 issue or Goolrick front page."}
+  ],
+  "sources": [
+    {"id": "src-newspaperscom-406", "search": 6, "title": "The Atlanta Constitution Archive - Newspapers.com", "url": "https://www.newspapers.com/paper/the-atlanta-constitution/406/", "publisher": "Newspapers.com by Ancestry", "published": "2026-12-31", "family": "newspaperscom-406", "type": "primary newspaper archive"}
+  ],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-1978-goolrick",
+      "kind": "claim",
+      "title": "Newspapers.com shows no 1978 Goolrick front page",
+      "date": "2026-12-31",
+      "detail": "Newspapers.com paper 406 covers 1868-2026 (4,137,478 pages), but no 14 May 1978 issue or Goolrick front page was shown in five searches or the paper fetch.",
+      "status": "tentative",
+      "rationale": "Direct paper fetch; issue may require subscription browse by date.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Archive Info / paper page", "stance": "supports", "note": "1868-2026, 4,137,478 pages; no 1978 Goolrick issue shown."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-proquest-1978-issue-not-retrieved"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "newspaperscom-1978-goolrick", "question": "Does Newspapers.com 406 show May 14 1978?", "basis": "claim-newspaperscom-no-1978-goolrick", "query": "Newspapers.com 406 May 14 1978", "test": "A 1978 issue must show Goolrick front page; paper coverage alone does not."},
+    {"id": "newspaperscom-406-1978", "question": "Does paper 406 have a 1978 Goolrick issue?", "basis": "claim-newspaperscom-no-1978-goolrick", "query": "newspapers.com paper 406 1978 Goolrick", "test": "An issue must show Goolrick; coverage alone does not."},
+    {"id": "goolrick-newspaperscom", "question": "Does Newspapers.com show Goolrick 1978?", "basis": "claim-newspaperscom-no-1978-goolrick", "query": "Newspapers.com Goolrick 1978 Atlanta Constitution", "test": "A front page must show Goolrick; paper page alone does not."}
+  ]
+}
