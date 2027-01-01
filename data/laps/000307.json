@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "worldcat-sru-wskey",
+  "summary": "SRU with a dummy WSKey still returns 520. SRU title search for Radiation Effects Reactor Safeguards returned HTTP 520 with wskey=test and with no wskey; no OCLC number or holdings.",
+  "searches": [
+    {"query": "WorldCat SRU wskey Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: WorldCat SRU docs only; no OCLC."},
+    {"query": "WorldCat SRU WSKey OCLC", "outcome": "OpenCode websearch: WorldCat SRU docs only; no OCLC."},
+    {"query": "worldcat.org SRU wskey", "outcome": "OpenCode websearch: WorldCat SRU docs only; no OCLC."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" WorldCat OCLC", "outcome": "OpenCode websearch: ACRS citation only; no OCLC."},
+    {"query": "http://worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+%22Radiation+Effects+Reactor+Safeguards%22&wskey=test", "outcome": "Shell Python: HTTP 520 with wskey=test and with no wskey; no OCLC or holdings."}
+  ],
+  "sources": [
+    {"id": "src-worldcat-sru-wskey", "search": 5, "title": "WorldCat SRU search: Radiation Effects Reactor Safeguards, wskey=test", "url": "http://worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+%22Radiation+Effects+Reactor+Safeguards%22&wskey=test", "publisher": "OCLC WorldCat", "published": "2027-01-01", "family": "worldcat-sru", "type": "primary SRU probe"}
+  ],
+  "records": [
+    {
+      "id": "claim-worldcat-sru-wskey-520",
+      "kind": "claim",
+      "title": "WorldCat SRU with dummy WSKey returns 520",
+      "date": "2027-01-01",
+      "detail": "WorldCat SRU title search for Radiation Effects Reactor Safeguards returned HTTP 520 with wskey=test and with no wskey. No OCLC number, library or holding was shown.",
+      "status": "tentative",
+      "rationale": "Direct SRU fetch; a real WSKey may return records.",
+      "evidence": [
+        {"source": "src-worldcat-sru-wskey", "locator": "HTTP status", "stance": "supports", "note": "HTTP 520 with wskey=test and with no wskey; no OCLC."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-api-no-oclc"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-sru-wskey-520", "question": "Does a real WSKey return OCLC?", "basis": "claim-worldcat-sru-wskey-520", "query": "WorldCat SRU wskey=test 520", "test": "A real WSKey must return OCLC; 520 alone does not."},
+    {"id": "worldcat-sru-test", "question": "Does SRU with a real WSKey return holdings?", "basis": "claim-worldcat-sru-wskey-520", "query": "SRU wskey Radiation Effects Reactor Safeguards", "test": "SRU must return OCLC and holdings; 520 alone does not."},
+    {"id": "sru-wskey-520", "question": "Does SRU return numberOfRecords with a WSKey?", "basis": "claim-worldcat-sru-wskey-520", "query": "WorldCat SRU numberOfRecords Radiation Effects Reactor Safeguards", "test": "SRU must return numberOfRecords > 0; 520 alone does not."}
+  ]
+}
