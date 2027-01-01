@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-goolrick-sep-17-1977-author-initial-481",
+  "summary": "No, no source showed \"C. Goolrick\" for the September 17, 1977 \"Presto: Instant Indian\" article. Searches returned only Chester Goolrick results, Newspapers.com browse pages and other-dated pages, and the BIA bibliography form Goolrick, Chester.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Goolrick \"Presto: Instant Indian\" September 17 1977 \"C. Goolrick\" byline Atlanta Constitution", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned Newspapers.com 1977 browse, Loeb Award Chester Goolrick, paper 406 and Sep 18, 1977 page; no \"C. Goolrick\" form for September 17, 1977."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" public forums Reddit fresh angle", "outcome": "OpenCode websearch: first attempt HTTP 429; retry returned AdvRider GNAL thread, Something Awful, Rocketry Forum, Dawson News Mahaffey, Atlas Obscura; public discussion only, no C. Goolrick form or proof."},
+    {"query": "\"Presto: Instant Indian\" \"C. Goolrick\" September 1977", "outcome": "OpenCode websearch: only Robert Goolrick, Page Goolrick, Esquire William K. Goolrick and 1977 literature results; no \"C. Goolrick\" for September 17, 1977."},
+    {"query": "site:newspapers.com \"Presto: Instant Indian\" Goolrick \"C. Goolrick\"", "outcome": "OpenCode websearch: only unrelated Presto clippings and a BranAndJus profile; no September 17, 1977 byline."},
+    {"query": "\"September 17, 1977\" Goolrick \"Atlanta Constitution\" \"C. Goolrick\"", "outcome": "OpenCode websearch: Chester Goolrick III obituary, StoryCorps, Facing South Bill Brooks / Chester Goolrick, Gerald Loeb, Sep 6-22 1977 Newspapers.com pages; only Chester, no \"C. Goolrick\" for this article."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-c-goolrick-sep-17-1977-482",
+      "kind": "claim",
+      "title": "No \"C. Goolrick\" form shown for September 17, 1977 article",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for \"C. Goolrick\" for Goolrick's September 17, 1977 \"Presto: Instant Indian\" Atlanta Constitution article returned only Chester Goolrick results, Newspapers.com browse pages and other-dated pages. No \"C. Goolrick\" form for this article was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; the printed byline itself was not shown, so this is a negative search result, not proof the byline used Chester.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "BIA petition bibliography: Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977; searches 2027-01-01", "stance": "supports", "note": "Full first name Chester shown; no C. form for this article."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-goolrick-sep-17-1977-chester-480"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-c-form", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any source show \"C. Goolrick\" for the September 17, 1977 article?", "answer": "No. Searches on January 1, 2027 found no \"C. Goolrick\" form for the September 17, 1977 \"Presto: Instant Indian\" article. They returned only Chester Goolrick results and other-dated pages, while the BIA bibliography gives Goolrick, Chester.", "verdict": "Documented", "records": ["claim-newspaperscom-no-c-goolrick-sep-17-1977-482"], "aliases": ["Was the September 17, 1977 \"Presto: Instant Indian\" byline printed as C. Goolrick?"], "technical": "The test compared the C. and Chester forms for September 17, 1977. The BIA bibliography gives Goolrick, Chester with title, paper and date. The printed byline itself was not shown, so this establishes no C. form was found, not that the byline used Chester."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-description-482", "question": "Does any record give a description for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-c-goolrick-sep-17-1977-482", "query": "newspapers.com 399075614 Chester Goolrick clipping description May 20 1978", "test": "A clipping description must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-399075614-chester-clipping-people-482", "question": "Does any record give people for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-c-goolrick-sep-17-1977-482", "query": "newspapers.com 399075614 \"Chester Goolrick\" clipping people May 20 1978", "test": "Clipping people must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
