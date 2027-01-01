@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1968-hotcell-table4",
+  "summary": "Table 4, printed p. 135, lists 20 hot-cell irradiator facilities, including Lockheed Aircraft Corp., Lockheed-Georgia Co., Marietta, Ga. (250,000 curies, commercial irradiation, January 1967). It lists no GNAL, Dawsonville or Radiation Effects Reactor hot cell; the Lockheed entry is a Marietta commercial irradiator.",
+  "searches": [
+    {"query": "AEC 1968 Table 4 hot-cell irradiation facilities Lockheed", "outcome": "OpenCode websearch: no Table 4 result."},
+    {"query": "\"Table 4\" AEC 1968 \"hot cell\" irradiators", "outcome": "OpenCode websearch: no AEC 1968 Table 4 result."},
+    {"query": "https://www.osti.gov/servlets/purl/1364404 Table 4 p. 135", "outcome": "Shell Python pypdf: PDF index 148, printed p. 135, Table 4 Hot-Cell Irradiator Facilities Licensed by AEC, 20 rows."},
+    {"query": "AEC 1968 Table 4 Lockheed Georgia Marietta 250,000", "outcome": "Shell Python pypdf: Lockheed Aircraft Corp., Lockheed-Georgia Co., Marietta, Ga., 250,000 curies, Commercial irradiation, January 1967."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1968-table4-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1968 Table 4 lists Lockheed Marietta, not GNAL",
+      "date": "1968",
+      "detail": "Table 4 (printed p. 135) lists 20 hot-cell irradiator facilities. The only Lockheed row is Lockheed Aircraft Corp., Lockheed-Georgia Co., Marietta, Ga., 250,000 curies, commercial irradiation, January 1967. No GNAL, Dawsonville or Radiation Effects Reactor hot cell is listed.",
+      "status": "tentative",
+      "rationale": "Direct pypdf extraction of printed p. 135; OCR garbles some dates but Lockheed row is legible.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Table 4, printed p. 135 (PDF index 148)", "stance": "supports", "note": "20 rows; Lockheed-Georgia Marietta 250,000 curies, commercial irradiation, January 1967; no GNAL/Dawsonville."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-aec-1968-grep-no-gnal"}]
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-table4-lockheed-250k", "question": "Is the Lockheed Marietta 250,000-curie row the GNAL hot cell?", "basis": "claim-aec-1968-table4-no-gnal", "query": "Lockheed Georgia Marietta hot cell 250,000 curies commercial irradiation January 1967", "test": "A source must tie the Marietta row to Dawsonville/GNAL; Table 4 alone does not."},
+    {"id": "aec-1968-table4-count-20", "question": "Does Table 4 list 20 facilities as text says 15 since Jan 1967 plus 5 before?", "basis": "claim-aec-1968-table4-no-gnal", "query": "AEC 1968 Table 4 20 hot-cell irradiators 15 since 1967", "test": "Row count must reconcile with p. 133 text; Table 4 alone does not."}
+  ]
+}
