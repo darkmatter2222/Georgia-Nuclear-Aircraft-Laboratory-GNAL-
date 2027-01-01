@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "osti-phillips-t-roland",
+  "summary": "OSTI author=Phillips, Roland with 1976 dates returns X-Total-Count 0. No T. Roland Phillips record was returned.",
+  "searches": [
+    {"query": "OSTI API author Phillips Roland Dawson 1976", "outcome": "OpenCode websearch: OSTI API docs only; no T. Roland record."},
+    {"query": "OSTI API author=Phillips, Roland 1976", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "https://www.osti.gov/api/v1/records?author=Phillips%2C+Roland&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "OSTI Phillips Roland 1976", "outcome": "OpenCode websearch: no T. Roland hit."}
+  ],
+  "sources": [
+    {"id": "src-osti-phillips-roland-417", "search": 3, "title": "OSTI API v1 author=Phillips, Roland, 1976 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?author=Phillips%2C+Roland&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-phillips-roland", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-phillips-roland-1976-0",
+      "kind": "claim",
+      "title": "OSTI author Phillips, Roland 1976 returns 0",
+      "date": "1976",
+      "detail": "OSTI API author=Phillips, Roland with publication_date_start 01/01/1976 and publication_date_end 12/31/1976, rows=20, returns X-Total-Count 0. No T. Roland Phillips record was returned.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-phillips-roland-417", "locator": "X-Total-Count", "stance": "supports", "note": "author=Phillips, Roland 1976 count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-author-phillips-t-roland-no-1976"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "osti-phillips-t-roland-entry", "question": "Does OSTI index Phillips as T. Roland?", "basis": "claim-osti-phillips-roland-1976-0", "query": "OSTI Phillips T. Roland", "test": "API must return a T. Roland record; count 0 alone does not."},
+    {"id": "osti-phillips-roland", "question": "Does OSTI return Phillips, Roland?", "basis": "claim-osti-phillips-roland-1976-0", "query": "OSTI Phillips Roland", "test": "API must return a Roland record; count 0 alone does not."},
+    {"id": "osti-t-roland", "question": "Does OSTI index T. Roland?", "basis": "claim-osti-phillips-roland-1976-0", "query": "OSTI T. Roland Phillips", "test": "API must return a T. Roland record; count 0 alone does not."}
+  ]
+}
