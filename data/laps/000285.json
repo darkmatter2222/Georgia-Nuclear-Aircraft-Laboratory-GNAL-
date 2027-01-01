@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "dlg-radiation-2006-2008",
+  "summary": "DLG holds no 2006-2008 Environmental Radiation Surveillance Report. DLG API title search for 'Environmental radiation surveillance report 2006' and '2008' each returned only 1997-mid 1999 and 2000-2002; the unfiltered title search returned 3 records, none 2006-2008.",
+  "searches": [
+    {"query": "DLG Environmental Radiation Surveillance Report 2006 2008 Georgia", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-1999 only."},
+    {"query": "site:dlg.usg.edu \"Environmental Radiation Surveillance\" 2006 2008", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "\"Environmental radiation surveillance report\" 2006 2008 Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "DLG Environmental Radiation Surveillance Report 2006-2008 Dawson Forest", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "Georgia EPD Environmental Radiation Surveillance 2006 2008 DLG", "outcome": "OpenCode websearch: DLG 2000-2002 only."},
+    {"query": "https://dlg.usg.edu/records.json?q=Environmental+radiation+surveillance+report+2006&search_field=title&api_version=2&per_page=10", "outcome": "Shell Python DLG API: 2006 and 2008 title searches total_count 2 each, only 1997-mid 1999 and 2000-2002."}
+  ],
+  "sources": [
+    {"id": "src-dlg-radiation-2006-title", "search": 6, "title": "DLG API title search: Environmental radiation surveillance report 2006", "url": "https://dlg.usg.edu/records.json?q=Environmental+radiation+surveillance+report+2006&search_field=title&api_version=2&per_page=10", "publisher": "Digital Library of Georgia", "published": "2026-12-31", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-no-2006-2008-radiation",
+      "kind": "claim",
+      "title": "No DLG 2006-2008 radiation surveillance report",
+      "date": "2026-12-31",
+      "detail": "DLG API title searches for 'Environmental radiation surveillance report 2006' and '2008' each returned only 1997-mid 1999 and 2000-2002 (total_count 2). No 2006-2008 report or Dawson Forest section was found.",
+      "status": "tentative",
+      "rationale": "Direct DLG API title search; a report under another title could exist.",
+      "evidence": [
+        {"source": "src-dlg-radiation-2006-title", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "2006 and 2008 title searches total_count 2 each, only 1997-mid 1999 and 2000-2002."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-2003-2005-radiation"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-radiation-2006-2008-title", "question": "Does DLG title search return a 2006-2008 report?", "basis": "claim-dlg-no-2006-2008-radiation", "query": "DLG radiation surveillance 2006-2008 title", "test": "A DLG record must give 2006-2008 coverage; total_count 2 alone does not."},
+    {"id": "dlg-2006-2008-surveillance", "question": "Does DLG hold a 2006-2008 surveillance report under another title?", "basis": "claim-dlg-no-2006-2008-radiation", "query": "DLG Environmental Radiation Surveillance Report 2006-2008", "test": "A record must give 2006-2008 coverage; 2000-2002 alone does not."},
+    {"id": "dlg-radiation-2008", "question": "Does DLG hold a 2008 radiation report?", "basis": "claim-dlg-no-2006-2008-radiation", "query": "DLG Environmental radiation surveillance report 2008", "test": "A record must give 2008 coverage; title search total_count 2 alone does not."}
+  ]
+}
