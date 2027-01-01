@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5404-jp2-resc-5400-compare",
+  "summary": "5405.jp2 (AJC 5400) res/resc payload is also 600, 254, 600, 254, 4, 4 — (600/254)*10^4 = 23,622.05 pixels per metre = 600 dpi both directions, matching 5403.jp2.",
+  "searches": [
+    {"query": "5405.jp2 resc resolution values dpi", "outcome": "OpenCode websearch: JP2 resc format only; no 5405.jp2 dump."},
+    {"query": "JP2 resc box numerator denominator exponent 5405", "outcome": "OpenCode websearch: resc fields are numerator, denominator and exponent-base-10."},
+    {"query": "https://cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5400/filename/5405.jp2 res resc offset 77", "outcome": "Shell Python box parse: res box at offset 77, size 26; nested resc payload hex 025800fe025800fe0404."},
+    {"query": "5405.jp2 resc hex 025800fe", "outcome": "Shell Python struct unpack >HHHHBB: 600, 254, 600, 254, 4, 4; dpi = (254*600*10^4)/(10000*254) = 600."}
+  ],
+  "sources": [
+    {"id": "src-ajc-5405-jp2", "search": 3, "title": "AJC 5400 JP2 file 5405.jp2", "url": "https://cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5400/filename/5405.jp2", "publisher": "Georgia State University Library Digital Collections", "published": "2013-07-18", "family": "gsu-ajc-5400-api", "type": "primary JP2 file"}
+  ],
+  "records": [
+    {
+      "id": "claim-5405-resc-600dpi",
+      "kind": "claim",
+      "title": "5405.jp2 resc is 600 dpi both directions",
+      "date": "2013-07-18",
+      "detail": "5405.jp2 (AJC 5400) jp2h/res/resc payload is VRN 600, VRD 254, HRN 600, HRD 254, VRE 4, HRE 4. Resolution is (600/254)*10^4 = 23,622.05 pixels per metre, i.e. 600 dpi horizontally and vertically, matching 5403.jp2.",
+      "status": "tentative",
+      "rationale": "Direct Python struct unpack of resc payload.",
+      "evidence": [
+        {"source": "src-ajc-5405-jp2", "locator": "jp2h/res/resc, offset 77, size 26", "stance": "supports", "note": "resc hex 025800fe025800fe0404 = 600, 254, 600, 254, 4, 4; 600 dpi both directions."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-resc-600dpi"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5405-resc", "question": "Does 5405.jp2 resc give 600 dpi?", "basis": "claim-5405-resc-600dpi", "query": "5405.jp2 resc 600 dpi", "test": "5405.jp2 resc dump must give 600, 254, 600, 254, 4, 4; 5403 alone does not."},
+    {"id": "ajc-5405-resc-600", "question": "Is 5405.jp2 resolution 600 dpi?", "basis": "claim-5405-resc-600dpi", "query": "5405.jp2 resolution 600 dpi resc", "test": "resc dump must give 600 dpi; 5403 alone does not."},
+    {"id": "ajc-5405-jp2-resc", "question": "Does 5405.jp2 res/resc match 5403?", "basis": "claim-5405-resc-600dpi", "query": "5405.jp2 res resc 025800fe", "test": "5405.jp2 resc must match 600, 254, 600, 254, 4, 4; 5403 alone does not."}
+  ]
+}
