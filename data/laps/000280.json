@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "archivesspace-eua179-pui-search",
+  "summary": "PUI search by EUA 179 identifier did not enumerate Box 10 Folder 13. Five websearches returned only PUI home/help pages; direct PUI search and repository fetches returned HTTP 403 on 2026-12-31, with no Box 10 list shown.",
+  "searches": [
+    {"query": "archives.libraries.emory.edu search EUA 179 identifier", "outcome": "OpenCode websearch: PUI home and help only; no EUA 179 enumeration."},
+    {"query": "site:archives.libraries.emory.edu \"EUA 179\"", "outcome": "OpenCode websearch: no results."},
+    {"query": "Emory ArchivesSpace PUI EUA 179 Box 10 Folder 13", "outcome": "OpenCode websearch: PUI home/help only; no Box 10 Folder 13."},
+    {"query": "\"EUA 179\" \"Box 10\" \"Folder 13\" Emory", "outcome": "OpenCode websearch: unrelated EUA 5 Box 10 Folder 3 only; no EUA 179 Box 10 Folder 13."},
+    {"query": "archives.libraries.emory.edu repositories EUA 179", "outcome": "OpenCode websearch: PUI repositories list only; no EUA 179 resource."},
+    {"query": "https://archives.libraries.emory.edu/search?q=EUA+179&field=keyword", "outcome": "Shell Python: HTTP 403 Forbidden; no enumeration."}
+  ],
+  "sources": [
+    {"id": "src-emory-pui-search-eua179", "search": 6, "title": "ArchivesSpace Public Interface search: EUA 179", "url": "https://archives.libraries.emory.edu/search?q=EUA+179&field=keyword", "publisher": "Emory University Libraries", "published": "unknown", "family": "emory-archivesspace-pui", "type": "primary ArchivesSpace PUI search"}
+  ],
+  "records": [
+    {
+      "id": "claim-pui-eua179-403-no-box10",
+      "kind": "claim",
+      "title": "PUI EUA 179 search returns 403, no Box 10 list",
+      "date": "2026-12-31",
+      "detail": "Direct PUI search for EUA 179 and the repository resources page returned HTTP 403 on 2026-12-31. Five websearches showed no PUI enumeration of EUA 179 Box 10 Folder 13.",
+      "status": "tentative",
+      "rationale": "Direct fetch confirms 403; PUI may require a browser session or Cloudflare clearance.",
+      "evidence": [
+        {"source": "src-emory-pui-search-eua179", "locator": "HTTP status / search results", "stance": "supports", "note": "HTTP 403 Forbidden; no Box 10 Folder 13 list."},
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179, Box 10 Folder 13, dams:22907 (purl only)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-archivesspace-api-403"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "pui-eua179-box10", "question": "Does browser PUI enumerate EUA 179 Box 10?", "basis": "claim-pui-eua179-403-no-box10", "query": "archives.libraries.emory.edu PUI EUA 179 403", "test": "PUI must enumerate Box 10; 403 alone does not."},
+    {"id": "pui-eua179-403", "question": "Is PUI 403 for EUA 179 persistent?", "basis": "claim-pui-eua179-403-no-box10", "query": "PUI EUA 179 Box 10 Folder 13", "test": "A 200 PUI page must enumerate Box 10 Folder 13; 403 alone does not."},
+    {"id": "eua179-pui-enumerate", "question": "Does PUI list EUA 179 resources?", "basis": "claim-pui-eua179-403-no-box10", "query": "archives.libraries.emory.edu repositories/3 EUA 179", "test": "A repository page must list EUA 179; home alone does not."}
+  ]
+}
