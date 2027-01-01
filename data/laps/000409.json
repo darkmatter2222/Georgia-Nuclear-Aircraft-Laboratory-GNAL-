@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrl-lac147-hot-cell",
+  "summary": "No NTRL record names LAC-147 hot cell. NTRL searchResults for LAC-147 hot cell times out; websearch finds only generic hot-cell records (DE2003805993, DE2008911767), not LAC-147.",
+  "searches": [
+    {"query": "NTRL LAC-147 hot cell figure 4219253", "outcome": "OpenCode websearch: generic NTRL hot-cell records only; no LAC-147."},
+    {"query": "ntrl.ntis.gov LAC-147 hot cell", "outcome": "OpenCode websearch: NTRL hot-cell records only; no LAC-147."},
+    {"query": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=LAC-147%20hot%20cell", "outcome": "Webfetch: request timed out; no record list."},
+    {"query": "NTRL LAC-147 hot cell", "outcome": "OpenCode websearch: no LAC-147 hot-cell hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-lac147-hotcell-none",
+      "kind": "claim",
+      "title": "NTRL shows no LAC-147 hot-cell record",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for LAC-147 hot cell times out; websearch finds only generic hot-cell records (DE2003805993, DE2008911767). No NTRL record names LAC-147 hot cell and number.",
+      "status": "tentative",
+      "rationale": "Webfetch timeout plus websearch null.",
+      "evidence": [
+        {"source": "src-ntrl-lac147-search", "locator": "NTRL searchResults", "stance": "supports", "note": "No LAC-147 hot-cell record; only generic hot-cell records."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-hot-cell-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-lac147-hot-cell-record", "question": "Does NTRL name LAC-147 hot cell?", "basis": "claim-ntrl-lac147-hotcell-none", "query": "NTRL LAC-147 hot cell figure", "test": "An NTRL record must name hot cell and number; 2 unrelated hits alone do not."},
+    {"id": "ntrl-hot-cell", "question": "Does NTRL list LAC-147 hot cell?", "basis": "claim-ntrl-lac147-hotcell-none", "query": "NTRL hot cell LAC-147 record", "test": "A record must name hot cell and number; abstract alone does not."},
+    {"id": "ntrl-lac147-figure", "question": "Does NTRL show LAC-147 hot cell figure?", "basis": "claim-ntrl-lac147-hotcell-none", "query": "NTRL LAC-147 hot cell figure 4219253 record", "test": "A record must name a figure; search alone does not."}
+  ]
+}
