@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ham-middle-facingsouth",
+  "summary": "No Facing South reprint gives Ham a middle initial. The 1991 text gives only 'Mark Ham', former lab health physicist, with no middle initial.",
+  "searches": [
+    {"query": "Facing South Mark Ham middle initial", "outcome": "OpenCode websearch: Facing South text only; 'Mark Ham' with no initial."},
+    {"query": "\"Mark Ham\" \"middle initial\" Dawson Forest", "outcome": "OpenCode websearch: no middle-initial hit."},
+    {"query": "Facing South Nuclear Forest Mark Ham health physicist", "outcome": "Webfetch: 'former lab health physicist Mark Ham' — no middle initial."},
+    {"query": "Facing South Mark Ham middle", "outcome": "OpenCode websearch: no middle initial."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ham-no-middle-initial",
+      "kind": "claim",
+      "title": "No Facing South reprint gives Ham a middle initial",
+      "date": "1991-12-01",
+      "detail": "Facing South 'The Nuclear Forest' (Dec. 1, 1991) gives only 'Mark Ham', former lab health physicist, with no middle initial. No reprint found gives a middle initial.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of full article.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath section", "stance": "supports", "note": "'former lab health physicist Mark Ham' — no middle initial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-facingsouth-1991-ham-no-middle"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ham-middle-facingsouth-entry", "question": "Does any Facing South reprint give Ham a middle initial?", "basis": "claim-ham-no-middle-initial", "query": "Facing South Mark Ham initial", "test": "A reprint must give a middle initial; 1991 text alone does not."},
+    {"id": "ham-middle-initial", "question": "Does any reprint give Ham a middle initial?", "basis": "claim-ham-no-middle-initial", "query": "Mark Ham middle initial Facing South", "test": "A reprint must give a middle initial; 1991 text alone does not."},
+    {"id": "ham-initial", "question": "Is there a Mark Ham middle initial?", "basis": "claim-ham-no-middle-initial", "query": "Mark Ham initial Dawson Forest", "test": "A source must give a middle initial; 1991 text alone does not."}
+  ]
+}
