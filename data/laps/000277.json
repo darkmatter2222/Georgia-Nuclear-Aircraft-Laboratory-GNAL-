@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "pdr-prdi-50-172-sheets",
+  "summary": "No PRDI Chronological Sheet listing 50-172 in 1967 was inspected. Five searches found only the NRC PDR guide (Chronological Sheets for Docket 50 to 1977; PRDI 1967 to mid-1978) and a 1991 Title List naming 50-172 Radiation Effects Reactor; neither shows a 1967 sheet entry.",
+  "searches": [
+    {"query": "PRDI Chronological Sheets Docket 50-172 1967 Lockheed", "outcome": "OpenCode websearch: NASA/chronology results only; no PRDI sheet."},
+    {"query": "\"50-172\" \"Chronological Sheets\" 1967", "outcome": "OpenCode websearch: no Chronological Sheets result; 50-172 in 1991 Title List only."},
+    {"query": "PRDI \"Docket 50-172\" Lockheed", "outcome": "OpenCode websearch: Title List 50-172 Radiation Effects Reactor (1991) only; no 1967 sheet."},
+    {"query": "site:nrc.gov PRDI Chronological Sheets 50-172", "outcome": "OpenCode websearch: NRC PDR reference page only; no sheet contents."},
+    {"query": "\"Power Reactor Docket Information\" 50-172", "outcome": "OpenCode websearch: OSTI PRDI Nov 1978 only; no 50-172 1967 entry."}
+  ],
+  "sources": [
+    {"id": "src-osti-prdi-1978", "search": 5, "title": "Power Reactor Docket Information, Nov. 1978", "url": "https://osti.gov/biblio/6562221", "publisher": "Department of Energy", "published": "1978", "family": "osti-prdi-1978", "type": "primary PRDI record"}
+  ],
+  "records": [
+    {
+      "id": "claim-prdi-sheets-no-50-172-1967",
+      "kind": "claim",
+      "title": "No 1967 PRDI sheet for 50-172 inspected",
+      "date": "2026-12-31",
+      "detail": "The NRC PDR guide says Chronological Sheets cover Docket 50 materials to 1977 and PRDI covers Docket 50 materials 1967 to mid-1978, but no sheet listing 50-172 in 1967 was inspected. A 1991 Title List names 50-172 Radiation Effects Reactor, which does not prove a 1967 filing.",
+      "status": "tentative",
+      "rationale": "Negative result; sheet contents are PDR-held and were not consulted.",
+      "evidence": [
+        {"source": "src-nrc-pdr-ref-materials", "locator": "Indexes, retrospective indexes", "stance": "supports", "note": "Chronological Sheets Docket 50 to 1977; PRDI 1967 to mid-1978; no 50-172 sheet shown."},
+        {"source": "src-osti-prdi-1978", "locator": "OSTI record", "stance": "supports", "note": "PRDI Nov 1978 record; no 50-172 1967 entry shown."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-pdr-index-no-gnal-1967"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "prdi-sheet-50-172", "question": "Does a PRDI sheet name 50-172 in 1967?", "basis": "claim-prdi-sheets-no-50-172-1967", "query": "Chronological Sheets 50-172 1967 PDR", "test": "A sheet must list 50-172 1967; the PDR guide alone does not."},
+    {"id": "chron-sheet-50-172", "question": "Does a Chronological Sheet list 50-172?", "basis": "claim-prdi-sheets-no-50-172-1967", "query": "PRDI 50-172 1967 sheet", "test": "A sheet must list 50-172; range alone does not."},
+    {"id": "prdi-1967-50-172", "question": "Does PRDI 1967 include 50-172?", "basis": "claim-prdi-sheets-no-50-172-1967", "query": "NRC Chronological Sheets Docket 50 1967 50-172", "test": "A 1967 PRDI entry must name 50-172; the 1991 Title List alone does not."}
+  ]
+}
