@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-tm-2828-lockheed-11500ci",
+  "summary": "The 11,500 Ci Lockheed-Georgia shipment is in ORNL-TM-2807 (Oct-Nov 1969), not ORNL-TM-2828. ORNL-TM-2910 has 11,500 count 0; 2807 has it twice.",
+  "searches": [
+    {"query": "ORNL-TM-2828 11,500 Ci cesium-137 Lockheed-Georgia", "outcome": "OpenCode websearch: no 2828 11,500 Ci hit."},
+    {"query": "\"11,500 Ci\" Lockheed-Georgia ORNL-TM-2828", "outcome": "OpenCode websearch: no 2828 hit."},
+    {"query": "ORNL-TM-2828 11500 Ci", "outcome": "OpenCode websearch: no 2828 hit."},
+    {"query": "ORNL-TM-2807 11,500 Ci Lockheed", "outcome": "Shell Python pypdf: 2807 has 11,500 twice (Oct-Nov shipments); 2910 has 11,500 count 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-11500ci-in-2807-not-2828",
+      "kind": "claim",
+      "title": "11,500 Ci Lockheed shipment is in 2807, not 2828",
+      "date": "1969-12",
+      "detail": "ORNL-TM-2807 (Oct-Nov 1969) states shipments included 11,500 Ci of cesium-137 to Lockheed-Georgia Nuclear Laboratory. ORNL-TM-2910 has 11,500 count 0 and ORNL-TM-2828 text was not located, so no evidence places 11,500 Ci in 2828.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of 2807 and 2910.",
+      "evidence": [
+        {"source": "src-ornl-tm-2807", "locator": "Shipments section", "stance": "supports", "note": "11,500 Ci cesium-137 to Lockheed-Georgia (2807, Oct-Nov 1969)."},
+        {"source": "src-osti-4181138", "locator": "Full PDF grep", "stance": "supports", "note": "2910: 11,500 count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-iic-38-lockheed-cesium-no-amount"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-tm-2828-11500ci", "question": "Is 11,500 Ci in ORNL-TM-2828?", "basis": "claim-11500ci-in-2807-not-2828", "query": "ORNL-TM-2828 11,500 Ci", "test": "2828 text must state 11,500 Ci; 2807 alone does not."},
+    {"id": "ornl-tm-2828-lockheed-11500", "question": "Does 2828 state 11,500 Ci to Lockheed?", "basis": "claim-11500ci-in-2807-not-2828", "query": "ORNL-TM-2828 Lockheed 11,500", "test": "2828 text must state 11,500 Ci to Lockheed; IIC-38 alone does not."},
+    {"id": "ornl-tm-11500ci", "question": "Does ORNL-TM-2828 give 11,500 Ci?", "basis": "claim-11500ci-in-2807-not-2828", "query": "ORNL-TM-2828 11500 Ci Lockheed-Georgia", "test": "2828 text must state 11,500 Ci; 2807 alone does not."}
+  ]
+}
