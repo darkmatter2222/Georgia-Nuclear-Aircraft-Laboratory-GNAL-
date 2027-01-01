@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-goolrick-1978-byline-aug-28-467",
+  "summary": "No Goolrick byline was shown for the August 28, 1977 page 398671349. The exact site search returned no results, a quoted ID search returned only unrelated Goolrick results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "site:newspapers.com/newspage/398671349 Goolrick byline August 28 1977 Page 29", "outcome": "OpenCode websearch: no results found for the exact query."},
+    {"query": "\"Air Force Plant 67\" video discussions local blogs GNAL Dawson Forest", "outcome": "OpenCode websearch: YouTube GNAL/AFP 67 video, Wikipedia, Dawson News Mahaffey and pageant queen, North Georgia History and local blogs; public discussion only, no byline or proof."},
+    {"query": "\"398671349\" Goolrick", "outcome": "OpenCode websearch: only unrelated Goolrick results (Robert Goolrick, Fredericksburg soda fountain, Page Goolrick); no 398671349 byline."},
+    {"query": "newspapers.com/newspage/398671349 \"August 28, 1977\" Goolrick", "outcome": "OpenCode websearch: only other papers and dates (Daily Sentinel, Kansas City Star, August 1977); no Goolrick byline for 398671349."},
+    {"query": "Fetch newspapers.com/newspage/398671349 Goolrick byline 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403; no Goolrick byline shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-aug-28-468",
+      "kind": "claim",
+      "title": "No Goolrick byline shown for 398671349",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, exact searches for a Goolrick byline on Newspapers.com page 398671349 (August 28, 1977) returned no relevant result, and a direct fetch returned HTTP 403. No Goolrick byline was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display a byline, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolrick byline searches and fetch of 398671349, 2027-01-01", "stance": "supports", "note": "No Goolrick byline shown for 398671349."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-clipping-399075614-467"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-398671349-goolrick-byline", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does the August 28, 1977 page 398671349 show a Goolrick byline?", "answer": "No. Public searches on January 1, 2027 showed no Goolrick byline for page 398671349. The page ID and date alone do not prove a byline appears.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-aug-28-468"], "aliases": ["Is there a Goolrick byline on Aug 28, 1977 Page 29?"], "technical": "Exact queries combined the page ID, Goolrick, byline and August 28, 1977. Results were unrelated Goolrick people or other papers. A direct fetch returned HTTP 403, so absence is from public results, not proof the page lacks a byline."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-clipping-chester-468", "question": "Does a Chester-named clipping for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-goolrick-aug-28-468", "query": "newspapers.com clipping 399075614 Chester Goolrick May 20 1978 Chester", "test": "A clipping must be Chester-named and show Goolrick."},
+    {"id": "newspaperscom-goolrick-1977-byline-sep-468", "question": "Does a September 1977 Constitution page show a Goolrick byline?", "basis": "claim-newspaperscom-no-goolrick-aug-28-468", "query": "site:newspapers.com Goolrick byline September 1977 Atlanta Constitution page", "test": "A page must show a Goolrick byline dated September 1977."}
+  ]
+}
