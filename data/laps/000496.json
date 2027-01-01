@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-featured-495",
+  "summary": "No, no featured Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only UMW Goolrick Chester page, Chester Goolrick III obituary, Gerald Loeb Award Goolrick 1979 articles, StoryCorps, Newspapers.com homepage and explore pages, NewspaperArchive, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, New Yorker 1956 Goolrick, Newspapers.com Chester paper pages, and Goolrick's Fredericksburg soda fountain results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping featured on page, May 20 1978", "outcome": "OpenCode websearch: UMW Goolrick Chester 58986, Chester Goolrick III obituary, Gerald Loeb Award Goolrick 1979, StoryCorps, Newspapers.com homepage, Newspapers.com explore, NewspaperArchive, Robert F. Kennedy Journalism Award; no featured clipping for 399075614."},
+    {"query": "\"Dawson Forest\" nuclear video discussions local blogs fresh angle", "outcome": "OpenCode websearch: Packgoats Dawson Forest reactor blogs, Dawson County News Mahaffey, Jayntguru Dawson Forest, North Georgia Mountain Freak, Kennesaw State thesis, Georgia Almanac video, PickensProgress; public discussion only, no featured clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping featured", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Facing South May 14, 1978, New Yorker 1956, StoryCorps, Chester Goolrick III obituary, Undercover Reporting book, Browse Reports; no featured clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" featured", "outcome": "OpenCode websearch: Newspapers.com Cincinnati Post Chester Park, blog photos, Philadelphia Inquirer, Cheshire Observer, News and Reporter Chester 1954, Delaware County Daily Times Chester 1973, Chester and District Standard; no featured Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping featured", "outcome": "OpenCode websearch: Goolrick's Fredericksburg news, Washingtonian Goolrick's soda fountain, LA Times Goolrick's Pharmacy 1990, Central Rappahannock 2014-040-020, Project Gutenberg John T. Goolrick; no featured clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-featured-399075614-496",
+      "kind": "claim",
+      "title": "No featured Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a featured Chester Goolrick clipping for May 20, 1978 page 399075614 returned only UMW Goolrick Chester page, Chester Goolrick III obituary, Gerald Loeb Award Goolrick 1979 articles, StoryCorps, Newspapers.com homepage and explore pages, NewspaperArchive, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, New Yorker 1956 Goolrick, Newspapers.com Chester paper pages, and Goolrick's Fredericksburg soda fountain results. No featured clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a featured clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no featured clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-archived-399075614-495"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-featured", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as featured by its clipper among the clipper's other clippings for that issue?", "answer": "No. Searches on January 1, 2027 found no featured Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, Newspapers.com homepage and Chester paper pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-featured-399075614-496"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever featured among the clipper's other clippings for that issue?"], "technical": "The test required a clipping explicitly shown as featured for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no featured clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-bookmarked-496", "question": "Does any record show a Chester Goolrick clipping for 399075614 as bookmarked?", "basis": "claim-newspaperscom-no-chester-clipping-featured-399075614-496", "query": "newspapers.com 399075614 Chester Goolrick clipping bookmarked on page, May 20 1978", "test": "A bookmarked Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-saved-496", "question": "Does any record show a Chester Goolrick clipping for 399075614 as saved?", "basis": "claim-newspaperscom-no-chester-clipping-featured-399075614-496", "query": "newspapers.com 399075614 Chester Goolrick clipping saved, May 20 1978", "test": "A saved Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
