@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5400-caption-transcription",
+  "summary": "No separate caption file names the AJC 5400 landmark. DLG (gsu_ajc_5403), ContentDM API, IIIF v2 manifest, OAI QDC and the JP2 xml box all give only the title plus the envelope inscription and an Air Force Plant 67 / closed-1971 note. The API cdmalt field describes an 'enclosed wildlife monitoring station' but gives no proper name.",
+  "searches": [
+    {"query": "AJCN045-064d caption Dawsonville wildlife area", "outcome": "OpenCode websearch: DLG gsu_ajc_5403 only; title, no caption file or landmark."},
+    {"query": "\"AJCN045-064d\" caption", "outcome": "OpenCode websearch: no caption file; only DLG/GSU record."},
+    {"query": "\"scientists entering the\" \"wildlife area\" Dawsonville caption", "outcome": "OpenCode websearch: DLG record only; no caption beyond title."},
+    {"query": "https://dlg.usg.edu/record/gsu_ajc_5403.xml", "outcome": "Shell Python: dc:description = envelope inscription + Air Force plant number 67, closed 1971; no caption field or landmark name."},
+    {"query": "https://digitalcollections.library.gsu.edu/digital/api/singleitem/collection/ajc/id/5400", "outcome": "Shell Python: 19 fields, text=null, filename 5405.jp2; descri=envelope inscription + Plant 67 note; cdmalt='enclosed wildlife monitoring station', no proper name."},
+    {"query": "https://cdm16905.contentdm.oclc.org/oai/oai.php?verb=GetRecord&identifier=oai:cdm16905.contentdm.oclc.org:ajc/5400&metadataPrefix=oai_qdc and 5405.jp2 xml box", "outcome": "Shell Python: OAI QDC dc:description same envelope/Plant 67 text; JP2 xml box (1644 bytes) technical only, 2152x2635."}
+  ],
+  "sources": [
+    {"id": "src-dlg-ajc-5403", "search": 4, "title": "Georgia Nuclear Aircraft Laboratory's wildlife area, Dawsonville, June 23, 1960 (Digital Library of Georgia XML)", "url": "https://dlg.usg.edu/record/gsu_ajc_5403.xml", "publisher": "Digital Library of Georgia", "published": "1960-06-23", "family": "dlg-ajc-5400", "type": "primary photograph record"},
+    {"id": "src-gsu-ajc-5400-api", "search": 5, "title": "ContentDM API: AJC 5400", "url": "https://digitalcollections.library.gsu.edu/digital/api/singleitem/collection/ajc/id/5400", "publisher": "Georgia State University Library Digital Collections", "published": "1960-06-23", "family": "gsu-ajc-5400-api", "type": "primary API record"},
+    {"id": "src-gsu-ajc-5400-manifest", "search": 5, "title": "IIIF Manifest: AJC 5400 wildlife area, Dawsonville, June 23, 1960", "url": "https://digitalcollections.library.gsu.edu/iiif/2/ajc:5400/manifest.json", "publisher": "Georgia State University Library Digital Collections", "published": "1960-06-23", "family": "gsu-ajc-5400", "type": "primary IIIF manifest"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5400-caption-no-landmark",
+      "kind": "claim",
+      "title": "No caption file names the AJC 5400 landmark",
+      "date": "1960-06-23",
+      "detail": "DLG, ContentDM API, IIIF v2 manifest, OAI QDC and the JP2 xml box give only the title, the envelope inscription 'Dawsonville reactor plant life, atomic reactor', and a note that it was U.S. Air Force plant number 67, closed in 1971. The API cdmalt field describes an 'enclosed wildlife monitoring station' but names no building or landmark. No separate caption file was found.",
+      "status": "tentative",
+      "rationale": "Five inspected families agree on title/envelope/Plant 67 only; cdmalt is generic. Pixels not viewed by eye.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5403", "locator": "dc:description", "stance": "supports", "note": "Envelope inscription + Air Force Plant 67, closed 1971; no landmark name."},
+        {"source": "src-gsu-ajc-5400-api", "locator": "fields descri and cdmalt", "stance": "supports", "note": "descri=envelope + Plant 67 note; cdmalt='enclosed wildlife monitoring station', no proper name; text=null."},
+        {"source": "src-gsu-ajc-5400-manifest", "locator": "metadata Description", "stance": "supports", "note": "Envelope inscription + Plant 67 note only."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ajc-5400-landmark-unidentified-2"}]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-cdmalt-station-name", "question": "Does cdmalt 'enclosed wildlife monitoring station' name a specific structure?", "basis": "claim-ajc-5400-caption-no-landmark", "query": "AJC 5400 cdmalt enclosed wildlife monitoring station GNAL name", "test": "A source must map the station to a named building; cdmalt alone does not."},
+    {"id": "ajc-5400-plant67-landmark", "question": "Is Air Force Plant 67 the pictured landmark?", "basis": "claim-ajc-5400-caption-no-landmark", "query": "AJCN045-064d Air Force Plant 67 wildlife area landmark", "test": "A source must tie Plant 67 to the pictured structure; description note alone does not."},
+    {"id": "ajc-5400-printed-caption-finding-aid", "question": "Does a GSU finding aid give a printed caption for AJCN045-064d?", "basis": "claim-ajc-5400-caption-no-landmark", "query": "GSU AJCN045-064d finding aid caption negative envelope", "test": "Finding aid must transcribe a caption naming the landmark; DLG metadata alone does not."}
+  ]
+}
