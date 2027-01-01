@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "radiaverse-map-md-point",
+  "summary": "radiaverse.com/map.md gives no point value. The markdown map page describes the WebGL hexagon layer generically, with no H3 cell, median dose rate or date for 34.3507, -84.1424.",
+  "searches": [
+    {"query": "radiaverse.com/map.md 34.3507 dose rate", "outcome": "OpenCode websearch: Radiaverse map.md only; no point value."},
+    {"query": "\"radiaverse.com/map.md\"", "outcome": "OpenCode websearch: Radiaverse map.md only; no point."},
+    {"query": "radiaverse map.md 34.3507", "outcome": "OpenCode websearch: Radiaverse map.md only; no point."},
+    {"query": "Radiaverse map.md H3 median", "outcome": "OpenCode websearch: Radiaverse map.md generic hexagon layer only."},
+    {"query": "https://radiaverse.com/map.md", "outcome": "OpenCode webfetch: generic WebGL description; no H3 cell, median or date for 34.3507."}
+  ],
+  "sources": [
+    {"id": "src-radiaverse-mapmd", "search": 5, "title": "Map | Radiaverse (map.md)", "url": "https://radiaverse.com/map.md", "publisher": "Radiaverse", "published": "unknown", "family": "radiaverse", "type": "primary markdown map"}
+  ],
+  "records": [
+    {
+      "id": "claim-radiaverse-mapmd-no-point",
+      "kind": "claim",
+      "title": "Radiaverse map.md gives no point value",
+      "date": "2027-01-01",
+      "detail": "radiaverse.com/map.md describes the WebGL hexagon layer generically, with no H3 cell, median dose rate or date for 34.3507, -84.1424.",
+      "status": "tentative",
+      "rationale": "Direct map.md fetch; point values require WebMCP browser.",
+      "evidence": [
+        {"source": "src-radiaverse-mapmd", "locator": "map.md, all text", "stance": "supports", "note": "Generic hexagon layer; no H3 cell, median or date for 34.3507."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiaverse-browser-not-run"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-mapmd-point", "question": "Does map.md give an H3 point value?", "basis": "claim-radiaverse-mapmd-no-point", "query": "radiaverse.com/map.md 34.3507 H3", "test": "map.md must give H3 median and date; generic layer alone does not."},
+    {"id": "radiaverse-map-md", "question": "Does map.md give a point median?", "basis": "claim-radiaverse-mapmd-no-point", "query": "radiaverse map.md point", "test": "map.md must give a point median; generic description alone does not."},
+    {"id": "mapmd-point", "question": "Does map.md give a date for 34.3507?", "basis": "claim-radiaverse-mapmd-no-point", "query": "radiaverse.com/map.md H3 median", "test": "map.md must give a date; generic layer alone does not."}
+  ]
+}
