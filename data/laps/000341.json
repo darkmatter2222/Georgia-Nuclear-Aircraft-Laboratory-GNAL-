@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "geos-phillips-facility-name-post",
+  "summary": "GEOS POST Facility Name 'Phillips' returns 8 page-1 submittals, all modern (2026) stormwater/UST rows such as Phillips Residence 1047321 and PHILLIPS 66 1031744. No Dawson Forest, GNAL or radiation submittal appears.",
+  "searches": [
+    {"query": "GEOS PublicApplicationList POST Facility Name Phillips", "outcome": "OpenCode websearch: GEOS portal only; no Phillips submittal."},
+    {"query": "\"Phillips\" GEOS PublicApplicationList Dawson Forest", "outcome": "OpenCode websearch: GEOS portal only; no Dawson Forest Phillips row."},
+    {"query": "https://geos.epd.georgia.gov/GA/GEOS/Public/Client/GA_GEOS/Public/Pages/PublicApplicationList.aspx Facility Name Phillips", "outcome": "Shell Python ASP.NET POST txtFacilityName=Phillips: 8 page-1 rows, all 2026 stormwater/UST; Dawson 0, GNAL 0, Forest 0."},
+    {"query": "GEOS Phillips 1047321 Stormwater", "outcome": "OpenCode websearch: no 1047321 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-geos-phillips-8-modern",
+      "kind": "claim",
+      "title": "GEOS POST Phillips returns 8 modern rows, none Dawson Forest",
+      "date": "2026-12-22",
+      "detail": "GEOS PublicApplicationList POST with Facility Name 'Phillips' returns 8 page-1 submittals, all submitted in 2026 (stormwater and UST only), including Phillips Residence 1047321 (12/22/2026) and PHILLIPS 66 1031744 (10/15/2026). No Dawson Forest, GNAL or radiation submittal appears.",
+      "status": "tentative",
+      "rationale": "Direct ASP.NET POST with fresh ViewState; page 1 only.",
+      "evidence": [
+        {"source": "src-geos-public-portal", "locator": "POST Facility Name 'Phillips', page 1", "stance": "supports", "note": "8 rows, all 2026 stormwater/UST; Dawson 0, GNAL 0, Forest 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-geos-dawson-forest-post-wrf-only"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "geos-phillips-submittal", "question": "Does POST Facility Name Phillips return a submittal?", "basis": "claim-geos-phillips-8-modern", "query": "GEOS Phillips submittal Dawson Forest", "test": "POST must return a Phillips submittal; 8 modern rows alone do not."},
+    {"id": "geos-phillips-post", "question": "Does GEOS POST Phillips return a GNAL row?", "basis": "claim-geos-phillips-8-modern", "query": "GEOS PublicApplicationList POST Phillips GNAL", "test": "POST must return a GNAL row; modern UST rows alone do not."},
+    {"id": "geos-phillips-facility", "question": "Does GEOS index Phillips as a facility?", "basis": "claim-geos-phillips-8-modern", "query": "GEOS Phillips facility name Dawson", "test": "POST must return a Dawson facility; 8 modern rows alone do not."}
+  ]
+}
