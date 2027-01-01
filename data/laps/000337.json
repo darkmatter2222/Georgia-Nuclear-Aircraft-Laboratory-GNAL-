@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-50-172-1967-accident-q",
+  "summary": "APS q=accident with DocumentDate in 1967 returns count 0 for Docket 05000172. q=accident overall returns 14 documents, dated 1962-06-29 to 1984-12-07; none is dated 1967.",
+  "searches": [
+    {"query": "APS DocketNumber 05000172 q accident DocumentDate 1967", "outcome": "OpenCode websearch: APS guides only; no 1967 accident ML."},
+    {"query": "APS DocketNumber 05000172 q accident content true", "outcome": "Shell Python APS POST: count 14, DocumentDates 1962-06-29 to 1984-12-07; none 1967."},
+    {"query": "APS DocketNumber 05000172 q accident DocumentDate 1967 content true", "outcome": "Shell Python APS POST: count 0 with DocumentDate 1967-01-01 to 1967-12-31."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q accident DocumentDate 1967", "outcome": "Shell Python APS POST (content:true, size 300): count 0 for 1967; accident count 14 overall."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-05000172-accident-1967-zero",
+      "kind": "claim",
+      "title": "APS q=accident returns no 1967 ML for Docket 05000172",
+      "date": "1967",
+      "detail": "APS POST DocketNumber 05000172, q=accident, content:true returns 14 documents dated 1962-06-29 to 1984-12-07; adding DocumentDate 1967-01-01 to 1967-12-31 returns count 0. No 1967-dated accident ML exists under 05000172.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; content search is full-text, date filter is metadata.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search q accident + DocumentDate 1967", "stance": "supports", "note": "Count 0 for 1967; accident count 14 overall, none 1967."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-50-172-no-1960-1962-incident-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-05000172-accident-1967", "question": "Does APS q=accident return a 1967 ML for 05000172?", "basis": "claim-aps-05000172-accident-1967-zero", "query": "APS 05000172 accident DocumentDate 1967", "test": "API must return a 1967 ML; count 0 alone does not."},
+    {"id": "aps-05000172-accident-ml", "question": "Is there a 1967 accident ML under 05000172?", "basis": "claim-aps-05000172-accident-1967-zero", "query": "APS DocketNumber 05000172 accident 1967 ML", "test": "API must return a 1967 ML; 1962 Hazards Analyses alone do not."},
+    {"id": "aps-05000172-accident-q", "question": "Does q=accident return a 1967 hit?", "basis": "claim-aps-05000172-accident-1967-zero", "query": "APS 05000172 q accident 1967 content", "test": "API must return a 1967 hit; q count alone does not."}
+  ]
+}
