@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1968-index-georgia",
+  "summary": "The AEC 1968 index (PDF idx 342-361) lists no Georgia Nuclear, Dawsonville or GNAL. Georgia 1 (Medical College of Georgia), Lockheed 1 (Lockheed Missiles and Space Co., Sunnyvale).",
+  "searches": [
+    {"query": "AEC 1968 index Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: OSTI biblio only; index not shown."},
+    {"query": "\"Annual Report to Congress\" 1968 index Georgia Nuclear", "outcome": "OpenCode websearch: OSTI PDF only; no index entry."},
+    {"query": "https://osti.gov/servlets/purl/1364404 index Georgia", "outcome": "Shell Python pypdf: index PDF idx 342-361; Georgia 1, Lockheed 1."},
+    {"query": "AEC 1968 index Georgia Dawson Lockheed squashed grep", "outcome": "Shell Python: Georgia 1 (Medical College of Georgia, idx 351); Lockheed 1 (Lockheed Missiles and Space Co., Sunnyvale); Dawson 0; GNAL 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1968-index-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1968 index lists no Georgia Nuclear",
+      "date": "1968",
+      "detail": "The AEC 1968 index (PDF idx 342-361) contains one Georgia hit (Medical College of Georgia, californium-252, p. 42) and one Lockheed hit (Lockheed Missiles and Space Co., Sunnyvale, Calif., p. 378). Dawson, GNAL and Georgia Nuclear: 0.",
+      "status": "tentative",
+      "rationale": "Direct pypdf squashed grep of all index pages.",
+      "evidence": [
+        {"source": "src-aec-1968", "locator": "Index, PDF idx 342-361", "stance": "supports", "note": "Georgia 1 (Medical College of Georgia); Lockheed 1 (Sunnyvale); Dawson 0; GNAL 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1967-index-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1968-index-georgia-entry", "question": "Does the 1968 index list Georgia Nuclear?", "basis": "claim-aec-1968-index-no-gnal", "query": "AEC 1968 index Georgia Nuclear", "test": "1968 index must list GNAL; 1967 index alone does not."},
+    {"id": "aec-1968-index-gnal", "question": "Does the 1968 index list GNAL?", "basis": "claim-aec-1968-index-no-gnal", "query": "AEC 1968 index GNAL Dawsonville", "test": "1968 index must list GNAL; Georgia hit alone does not."},
+    {"id": "aec-1968-index-lockheed", "question": "Does the 1968 index list Lockheed GNAL?", "basis": "claim-aec-1968-index-no-gnal", "query": "AEC 1968 index Lockheed Dawsonville", "test": "1968 index must list Lockheed GNAL; Sunnyvale alone does not."}
+  ]
+}
