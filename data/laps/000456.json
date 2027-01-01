@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-goolrick-search-term-455",
+  "summary": "No OCR search hit dated May 14, 1978 for Goolrick was shown. Searches returned only Chester Goolrick bylines from 1979 and other-dated Constitution pages; a 1978 paper 406 search fetch loaded as 0 matches behind a free-trial gate.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Newspapers.com OCR Goolrick 1978 Atlanta Constitution May", "outcome": "OpenCode websearch: NYU Undercover records for Chester Goolrick, December 3, 1979, and paper 406 overview; no 1978 Goolrick OCR hit."},
+    {"query": "\"Dawson Forest\" nuclear video blog GNAL discussion", "outcome": "OpenCode websearch: YouTube 1959 film, Dawson News Mahaffey and local blogs; public discussion only, no OCR hit or proof."},
+    {"query": "site:newspapers.com/newspage Goolrick \"Atlanta Constitution\"", "outcome": "OpenCode websearch: only other-dated pages (26848870, 400300806, 397915991); no Goolrick hit dated 1978."},
+    {"query": "Fetch newspapers.com/search/results Goolrick 1978 paper 406 2027-01-01", "outcome": "OpenCode webfetch: search loaded as 0 matches behind a free-trial gate; no Goolrick 1978 result shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-ocr-goolrick-1978-456",
+      "kind": "claim",
+      "title": "No OCR Goolrick hit dated May 14, 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, OCR searches for Goolrick in the Atlanta Constitution returned only a December 3, 1979 byline and other-dated pages, and a 1978 paper 406 search fetch showed 0 matches behind a trial gate. No hit dated May 14, 1978 was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; OCR may misread the name and a signed-in search may return hits, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolrick OCR searches and search fetch, 2027-01-01", "stance": "supports", "note": "No May 14, 1978 Goolrick OCR hit shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-neighbour-may-14-455"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-ocr-goolrick-1978", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does Newspapers.com OCR search find Goolrick in 1978?", "answer": "No. Public OCR searches on January 1, 2027 found no Goolrick hit dated May 14, 1978. A name hit alone would not prove the front page, and none was displayed for that date.", "verdict": "Documented", "records": ["claim-newspaperscom-no-ocr-goolrick-1978-456"], "aliases": ["Is Goolrick in the Newspapers.com OCR for May 14, 1978?"], "technical": "OCR indexes each scanned page, but older pages may misread words. The checks compared returned hits by paper, date and name; all were other dates. This establishes absence from public results, not absence from a signed-in search."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-may-14-page-456", "question": "Does any Newspapers.com page show May 14, 1978 front page?", "basis": "claim-newspaperscom-no-ocr-goolrick-1978-456", "query": "Newspapers.com May 14 1978 Atlanta Constitution front page Goolrick", "test": "A page must be dated May 14, 1978 and show the front page; a report of it does not."},
+    {"id": "newspaperscom-406-goolrick-spelling-456", "question": "Does OCR find Goolrick under another spelling in 1978?", "basis": "claim-newspaperscom-no-ocr-goolrick-1978-456", "query": "newspapers.com Goolrick OR Goolric OR Goolrick 1978 Atlanta Constitution OCR spelling", "test": "A variant hit must be dated May 14, 1978; a 1979 byline does not."}
+  ]
+}
