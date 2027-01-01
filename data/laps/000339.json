@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-ml20127f309-cs137-context",
+  "summary": "ML20127F309 content field (64,933 characters) has Cs-137 count 0 and cesium count 0. The single '137' is a coordinate (137:23), not an isotope; the flyover text says the detector was set for cobalt-60.",
+  "searches": [
+    {"query": "ML20127F309 Cs-137 flyover survey Dawsonville 1978", "outcome": "OpenCode websearch: no ML20127F309 text; GNAL history only."},
+    {"query": "\"ML20127F309\" Cs-137", "outcome": "OpenCode websearch: no ML20127F309 hit."},
+    {"query": "https://adams-search.nrc.gov/api/search/ML20127F309", "outcome": "Shell Python APS GET: content 64,933 chars; Cs-137 0, cesium 0, '137' 1 (coordinate 137:23); detector set for cobalt-60."},
+    {"query": "ML20127F309 cesium cobalt-60 flyover", "outcome": "OpenCode websearch: no ML20127F309 hit."}
+  ],
+  "sources": [
+    {"id": "src-aps-ml20127f309-339", "search": 3, "title": "APS API document ML20127F309, flyover survey briefing 1978-11-30", "url": "https://adams-search.nrc.gov/api/search/ML20127F309", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1978-11-30", "family": "adams-aps", "type": "primary API JSON full text"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml20127f309-cs137-zero",
+      "kind": "claim",
+      "title": "ML20127F309 content names no Cs-137",
+      "date": "1978-11-30",
+      "detail": "ML20127F309 (1978-11-30, flyover survey briefing) content field has Cs-137 count 0 and cesium count 0; the only '137' is a coordinate. The text states the detector was set for cobalt-60.",
+      "status": "tentative",
+      "rationale": "Direct APS API GET content field; OCR of scanned pages may miss a printed Cs-137.",
+      "evidence": [
+        {"source": "src-aps-ml20127f309-339", "locator": "document.content grep", "stance": "supports", "note": "Cs-137 0, cesium 0; '137' 1 as coordinate 137:23; detector set for cobalt-60."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-50-172-cesium-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml20127f309-cs137", "question": "Does ML20127F309 name Cs-137?", "basis": "claim-ml20127f309-cs137-zero", "query": "ML20127F309 Cs-137 context", "test": "Full text must quote Cs-137; q count alone does not."},
+    {"id": "ml20127f309-cesium", "question": "Does ML20127F309 name cesium?", "basis": "claim-ml20127f309-cs137-zero", "query": "ML20127F309 cesium flyover", "test": "Full text must name cesium; q count alone does not."},
+    {"id": "ml20127f309-cs137-context", "question": "Where does Cs-137 occur in ML20127F309?", "basis": "claim-ml20127f309-cs137-zero", "query": "ML20127F309 Cs-137 Dawsonville flyover", "test": "Full text must quote Cs-137 in context; '137' coordinate alone does not."}
+  ]
+}
