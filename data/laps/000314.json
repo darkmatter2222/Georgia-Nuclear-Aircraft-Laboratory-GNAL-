@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "acrs-1959-ml25133-hot-cell",
+  "summary": "ML25133A258 still names no hot cell or building number. Full PDF grep (lap 244) gave building 0, hot cell 0; re-fetch 2027-01-01 returned HTTP 403, confirming the prior grep remains the only full-text evidence.",
+  "searches": [
+    {"query": "ML25133A258 hot cell building number grep", "outcome": "OpenCode websearch: hot-cell guides only; no ML25133A258 hit."},
+    {"query": "\"ML25133A258\" hot cell", "outcome": "OpenCode websearch: no ML25133A258 hot cell hit."},
+    {"query": "\"ML25133A258\" building number", "outcome": "OpenCode websearch: building-number guides only; no ML25133A258 hit."},
+    {"query": "ML25133A258 hot cell building", "outcome": "OpenCode websearch: hot-cell guides only; no ML25133A258 hit."},
+    {"query": "https://www.nrc.gov/docs/ML2513/ML25133A258.pdf hot cell grep", "outcome": "Shell Python urllib: HTTP 403 Forbidden (3 attempts); prior grep building 0, hot cell 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ml25133-hot-cell-number-zero",
+      "kind": "claim",
+      "title": "ML25133A258 names no hot cell or building number",
+      "date": "1959-07-25",
+      "detail": "Full ML25133A258 PDF grep gave building 0 and hot cell 0; LAC 147 appears only in References. Re-fetch on 2027-01-01 returned HTTP 403, so no new hot cell or building number was shown.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep in lap 244; re-fetch 403 confirms prior counts remain.",
+      "evidence": [
+        {"source": "src-nrc-ml25133a258", "locator": "full text, pypdf grep", "stance": "supports", "note": "building 0, hot cell 0, LAC 4, 147 1; LAC 147 only in References."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ml25133a258-grep"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml25133-hot-cell", "question": "Does ML25133A258 name a hot cell?", "basis": "claim-ml25133-hot-cell-number-zero", "query": "ML25133A258 hot cell grep 403", "test": "Full PDF grep must show hot cell; 0 alone does not."},
+    {"id": "ml25133-building-number", "question": "Does ML25133A258 name a building number?", "basis": "claim-ml25133-hot-cell-number-zero", "query": "ML25133A258 building number 403", "test": "Full PDF grep must show a number; 0 alone does not."},
+    {"id": "acrs-ml25133-hot-cell", "question": "Does ML25133A258 name a hot cell building?", "basis": "claim-ml25133-hot-cell-number-zero", "query": "ML25133A258 hot cell building 1959", "test": "Full PDF grep must show hot cell building; 403 alone does not."}
+  ]
+}
