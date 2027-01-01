@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "times-1991-reel",
+  "summary": "No PINES catalog entry names a 1991 Gainesville Times reel. Sources give only microfilm from 1947 at Hall County Library, with no 1991 reel number.",
+  "searches": [
+    {"query": "Gainesville Times microfilm 1991 reel Hall County", "outcome": "OpenCode websearch: microfilm from 1947 at Hall County only; no 1991 reel."},
+    {"query": "\"Gainesville Times\" microfilm 1991 PINES", "outcome": "OpenCode websearch: PINES catalog guide only; no 1991 reel."},
+    {"query": "Hall County Library PINES Gainesville Times microfilm 1991", "outcome": "OpenCode websearch: microfilm late 1800s through current day (sporadically); no 1991 reel."},
+    {"query": "Gainesville Times 1991 reel", "outcome": "OpenCode websearch: no 1991 reel hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-times-1991-reel-none",
+      "kind": "claim",
+      "title": "No PINES entry names a 1991 Times reel",
+      "date": "2027-01-01",
+      "detail": "Web searches find only that The Times microfilm dating to 1947 is at Hall County Library and that Hall County microfilm runs late 1800s through current day (sporadically). No catalog entry names a 1991 reel.",
+      "status": "tentative",
+      "rationale": "Websearch null result only.",
+      "evidence": [
+        {"source": "src-gainesville-times-faq-2026", "locator": "How can I view old newspapers?", "stance": "supports", "note": "Microfilm dating to 1947 founding; no 1991 reel number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-times-1991-microfilm-hall-county"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "times-1991-reel-entry", "question": "Does a PINES entry name a 1991 Times reel?", "basis": "claim-times-1991-reel-none", "query": "PINES Gainesville Times 1991 reel", "test": "A catalog entry must name 1991; 1947 range alone does not."},
+    {"id": "times-reel-1991", "question": "Does PINES list a 1991 Times reel?", "basis": "claim-times-1991-reel-none", "query": "PINES Times 1991 reel Hall County", "test": "A catalog entry must name 1991; guide alone does not."},
+    {"id": "times-1991-pines", "question": "Does PINES name 1991 Times microfilm?", "basis": "claim-times-1991-reel-none", "query": "PINES Gainesville Times microfilm 1991", "test": "PINES must list 1991; 1947 range alone does not."}
+  ]
+}
