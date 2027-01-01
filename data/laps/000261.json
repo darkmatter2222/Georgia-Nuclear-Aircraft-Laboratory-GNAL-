@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac147-date-discrepancy",
+  "summary": "No primary record explains the two dates. OSTI API gives a single publication_date 1960-10-31, format Pages: 271, NSA-14-004089, with no revision or issue statement. ACRS ML25133A258 cites LAC 147 only in References as the Hazards Summary Report, 15 January 1958, with no 1960 date. OSTI title search returns only 4219253.",
+  "searches": [
+    {"query": "LAC-147 15 January 1958 31 October 1960 Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: OSTI biblio only; no record explaining both dates."},
+    {"query": "\"LAC-147\" \"31 October 1960\"", "outcome": "OpenCode websearch: no LAC-147 result."},
+    {"query": "\"LAC 147\" \"15 January 1958\" revised 1960", "outcome": "OpenCode websearch: no revised/1960 LAC 147 result."},
+    {"query": "https://www.osti.gov/api/v1/records/4219253 publication_date NSA-14-004089", "outcome": "Shell Python: publication_date 1960-10-31T00:00:00Z only; format Pages: 271; NSA-14-004089; no revision, issue or 1958 date."},
+    {"query": "\"NSA-14-004089\" LAC-147", "outcome": "OpenCode websearch: no NSA-14-004089 result."},
+    {"query": "https://www.osti.gov/api/v1/records?title=RADIATION%20EFFECTS%20REACTOR%20SAFEGUARDS", "outcome": "Shell Python: only OSTI 4219253, 1960-10-31."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-lac147-date-unexplained",
+      "kind": "claim",
+      "title": "No primary record explains LAC-147 1958 vs 1960 dates",
+      "date": "1960-10-31",
+      "detail": "OSTI API record 4219253 gives only publication_date 1960-10-31 (format Pages: 271, NSA-14-004089, no revision or 1958 date). ACRS ML25133A258 cites LAC 147 only in References as the Hazards Summary Report, 15 January 1958, with no 1960 date. No primary record states a revision, reissue or second issue linking the two dates.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API and ACRS PDF evidence; full LAC-147 text not retrieved, so a title-page revision statement cannot be excluded.",
+      "evidence": [
+        {"source": "src-osti-4219253-api", "locator": "publication_date, format, nsa_number", "stance": "supports", "note": "1960-10-31 only; Pages: 271; NSA-14-004089; no revision or 1958 date."},
+        {"source": "src-nrc-ml25133a258", "locator": "full text, pypdf grep, References", "stance": "supports", "note": "LAC 147 only in References as Hazards Summary Report, 15 January 1958."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-osti-api-lac147-only"}]
+    }
+  ],
+  "next": [
+    {"id": "lac147-title-page-date", "question": "Does the LAC-147 title page give 1958 or 1960?", "basis": "claim-lac147-date-unexplained", "query": "LAC-147 Radiation Effects Reactor Safeguards title page date 1958 1960", "test": "Title page must state a date; OSTI/ACRS metadata alone does not."},
+    {"id": "lac147-nsa14-abstract-date", "question": "Does NSA-14 abstract give a 1960 publication date?", "basis": "claim-lac147-date-unexplained", "query": "NSA-14-004089 Radiation Effects Reactor Safeguards abstract date", "test": "NSA abstract must give publication date; OSTI NSA number alone does not."},
+    {"id": "lac147-acrs-1960-lac147-date", "question": "Does any ACRS letter cite LAC 147 with a 1960 date?", "basis": "claim-lac147-date-unexplained", "query": "ACRS LAC 147 Radiation Effects Reactor Safeguards 1960 date", "test": "ACRS letter must cite LAC 147 with a 1960 date; 1958 citations alone do not."}
+  ]
+}
