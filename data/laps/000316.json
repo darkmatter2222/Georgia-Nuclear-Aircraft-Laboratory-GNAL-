@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "tornado-date-section-i-context",
+  "summary": "Section I context gives no tornado date. Printed pp. I-3 to I-10 contain the tornado sentence on I-5 only; no year, month or day is given in Section I.",
+  "searches": [
+    {"query": "DLG Section I cooling-off area tornado date 1977 1978", "outcome": "OpenCode websearch: DLG Section I only; no tornado date."},
+    {"query": "\"cooling-off area\" tornado Dawson Forest 1977", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "\"scattered a drum\" tornado Dawson Forest date", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "Dawson Forest tornado drum 1978 cooling-off", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "DLG Section I tornado 1977", "outcome": "OpenCode websearch: DLG Section I only; no date."},
+    {"query": "Shell Python pypdf Section I pp. I-3 to I-10 tornado date", "outcome": "Shell Python pypdf: pp. I-3 to I-10, tornado only on I-5, no date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-section-i-tornado-no-date-context",
+      "kind": "claim",
+      "title": "Section I context gives no tornado date",
+      "date": "2002",
+      "detail": "Section I pp. I-3 to I-10 contain the tornado sentence on I-5 only; no year, month or day is given for the tornado in Section I context.",
+      "status": "tentative",
+      "rationale": "Direct pypdf extraction of Section I; date could be in another section.",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, pp. I-3 to I-10", "stance": "supports", "note": "Tornado only on I-5; no date in Section I."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-section-i-tornado-sentence-no-date"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "tornado-date-i5", "question": "Does I-5 context date the tornado?", "basis": "claim-section-i-tornado-no-date-context", "query": "DLG 2000-2002 tornado date", "test": "Section I must give a date; I-5 sentence alone does not."},
+    {"id": "tornado-section-i-date", "question": "Does Section I date the tornado?", "basis": "claim-section-i-tornado-no-date-context", "query": "Section I tornado date", "test": "Section I must give a date; context alone does not."},
+    {"id": "section-i-tornado-date", "question": "Does any Section I page date the tornado?", "basis": "claim-section-i-tornado-no-date-context", "query": "DLG Section I tornado 1977 1978", "test": "A page must give a date; pp. I-3 to I-10 alone do not."}
+  ]
+}
