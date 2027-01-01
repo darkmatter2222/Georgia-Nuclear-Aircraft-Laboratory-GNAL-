@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "hall-pines-times-1991",
+  "summary": "PINES catalog shows no 1991 Gainesville Times microfilm entry. The PINES results page returns only a redirect stub; websearch gives only the 1947 microfilm start.",
+  "searches": [
+    {"query": "Hall County Library PINES catalog Times microfilm 1991", "outcome": "OpenCode websearch: PINES guide only; no 1991 entry."},
+    {"query": "PINES Gainesville Times microfilm dates", "outcome": "OpenCode websearch: no 1991 entry."},
+    {"query": "https://gapines.org/eg/opac/results?query=Gainesville+Times&locg=156", "outcome": "Shell Python: 200, 373 bytes redirect stub; 1991 count 0."},
+    {"query": "PINES Times microfilm 1991 Hall County", "outcome": "OpenCode websearch: no 1991 entry."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-pines-times-1991-none",
+      "kind": "claim",
+      "title": "PINES shows no 1991 Times microfilm entry",
+      "date": "2027-01-01",
+      "detail": "PINES /eg/opac/results for Gainesville Times returns only a 373-byte redirect stub with 1991 count 0. Websearch gives only microfilm from 1947; no 1991 entry or dates were listed.",
+      "status": "tentative",
+      "rationale": "Direct PINES fetch plus websearch; JS catalog not enumerated.",
+      "evidence": [
+        {"source": "src-gainesville-times-faq-2026", "locator": "How can I view old newspapers?", "stance": "supports", "note": "Microfilm dating to 1947; no 1991 entry."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-times-1991-microfilm-hall-county"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "hall-pines-times-1991-entry", "question": "What does PINES list for The Times microfilm?", "basis": "claim-pines-times-1991-none", "query": "PINES catalog Times microfilm dates", "test": "PINES must list The Times microfilm with dates; guide alone does not."},
+    {"id": "pines-times-1991", "question": "Does PINES list 1991 Times microfilm?", "basis": "claim-pines-times-1991-none", "query": "PINES Times microfilm 1991 dates", "test": "PINES must list 1991; redirect stub alone does not."},
+    {"id": "pines-1991-times", "question": "Does PINES give 1991 Times dates?", "basis": "claim-pines-times-1991-none", "query": "PINES Gainesville Times 1991 dates", "test": "PINES must give 1991 dates; 1947 range alone does not."}
+  ]
+}
