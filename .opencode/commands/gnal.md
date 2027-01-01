@@ -1,4 +1,9 @@
 ---
-description: Research and publish one GNAL lap
+description: Research one GNAL lap, synchronize main, publish and verify live Pages
 ---
-Read goal.md and AGENTS.md. Execute exactly one full research lap including live searches, verification, hub rebuild and verified push. Report the resulting commit, uncertainties and next lead.
+Read goal.md, AGENTS.md and FORMAT.md. Run exactly one lap. Start with
+`python tools/gnal.py start`. After research and review, run
+`python tools/gnal.py ship`. Follow AGENTS.md to reconcile concurrent edits
+and repair failed deployments. Resume an interrupted deployment with
+`python tools/gnal.py verify` before new work. Report the published SHA,
+Pages run URL, live journal link, uncertainties and next lead.

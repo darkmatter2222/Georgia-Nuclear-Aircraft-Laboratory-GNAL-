@@ -175,10 +175,16 @@ def push():
 
 
 def main(action):
-    if action in ('start','publish','retry'):
+    import ship
+    if action in ('publish', 'ship'):
+        return ship.ship()
+    if action == 'verify' or (action == 'retry' and ship.RECEIPT.exists()):
+        return ship.verify()
+    if action == 'start' and ship.RECEIPT.exists():
+        ship.verify()
+    if action in ('start','retry'):
         branch()
-        if action != 'publish':
-            clean()
+        clean()
         git('fetch', 'origin', 'main')
         remote = git('rev-parse', 'FETCH_HEAD')
         if action == 'start':
@@ -189,7 +195,8 @@ def main(action):
                       re.fullmatch('GNAL lap [0-9]{6}', git('log','-1','--format=%s')),
                       'Expected one pending lap on top of origin/main')
             archive()
-            return push()
+            push()
+            return ship.verify()
         check(remote == git('rev-parse','HEAD'), 'Diverged or unpublished lap')
     data, assets = archive()
     laps = data['laps']
@@ -198,26 +205,15 @@ def main(action):
         for lap in laps[-3:]:
             print(lap['number'], lap['summary'])
         print(json.dumps(data['queue'][:10], indent=2, ensure_ascii=False))
-    elif action in ('build','publish'):
+    elif action == 'build':
         build(data)
-        if action == 'publish':
-            check(laps and not git('diff','--cached','--name-only'), 'Need one unstaged lap')
-            path = 'data/laps/%06d.json' % len(laps)
-            new = set(git('ls-files','--others','--exclude-standard').splitlines())
-            changed = set(git('diff','--name-only').splitlines())
-            current = {r['image'] for r in laps[-1]['records'] if 'image' in r}
-            check(path in new and new <= {path} | (assets & current) and changed == {'index.html'},
-                  'Expected a new lap, its images and regenerated hub only')
-            git('add','--','index.html',*sorted(new))
-            git('commit','-m','GNAL lap %06d' % len(laps))
-            push()
     print(len(laps), 'laps;', len(data['queue']), 'open leads')
 
 
 if __name__ == '__main__':
     os.chdir(ROOT)
     parser = argparse.ArgumentParser()
-    parser.add_argument('action', choices=['start','queue','check','build','publish','retry'])
+    parser.add_argument('action', choices=['start','queue','check','build','ship','verify','publish','retry'])
     try:
         main(parser.parse_args().action)
     except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as error:

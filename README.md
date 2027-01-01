@@ -38,8 +38,8 @@ If your GO controller already repeats, let it own the loop. Otherwise try
 operation. The supervisor calls `opencode run` once per lap with a five-minute
 pause between successful laps. Use `--delay 600` to change the pause or
 `--launcher opencode-all.bat` for a wrapper that forwards run arguments.
-Use Ctrl+C to stop. Only run one controller. The supervisor stops on a failed
-command, missing commit, unverified push or exhausted queue. It does not
+Use Ctrl+C to stop. Run one controller per checkout. Multiple independent checkouts can share main. The supervisor stops on a failed
+command, missing commit, unverified deployment or exhausted queue. It does not
 install a background service, grant permissions or supply search credentials.
 
 ## Research priorities
@@ -75,13 +75,22 @@ python tools/gnal.py start
 python tools/gnal.py check
 python tools/gnal.py build
 # Review the generated hub and new files before publishing.
-python tools/gnal.py publish
+python tools/gnal.py ship
 ```
 
-Publish rebuilds the hub, checks the file set, commits and pushes to main,
-then verifies the remote SHA. After an interrupted push inspect git status
-and run `python tools/gnal.py retry` for a clean pending lap. Resolve any
-divergence before resuming. Never force push. Run the offline suite with
+`ship` (also `publish`) fetches current main into an isolated build, assigns
+the next available number, generates and audits the site, commits only the lap,
+its new images and the hub, then pushes normally. It retries up to four total
+attempts if main advances. After the push it fast-forwards the original checkout
+and verifies GitHub Actions plus the live revision, homepage, sitemap and journal.
+Use a full clone and one writer per checkout. GitHub CLI authentication is
+recommended for API limits and required for CLI reruns.
+
+Run `python tools/gnal.py verify` to resume deployment checks without pushing.
+The pending receipt and draft backup stay under ignored .scratch/. A failed
+check blocks new laps. Follow [AGENTS.md](AGENTS.md) for conflict resolution
+and deployment repairs. Use `retry` only for a legacy pending local commit.
+Never force push. Run the offline suite with
 `python -m unittest discover -s tests`.
 
 Validation checks structure and evidence counts. Historical interpretation,

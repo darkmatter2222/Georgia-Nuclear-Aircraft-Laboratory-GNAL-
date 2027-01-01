@@ -35,8 +35,11 @@ jobs:
           python3 tools/gnal.py build
           python3 tools/publish_site.py
           python3 tools/check_site.py
+          git rev-parse HEAD > _site/revision.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify public revision, homepage, sitemap and latest journal
+        run: python3 tools/live.py
