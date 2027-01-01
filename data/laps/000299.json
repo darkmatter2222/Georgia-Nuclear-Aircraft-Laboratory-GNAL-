@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "gfc-base-map-ocr",
+  "summary": "No OCR of the GFC base map was possible. The Basic Features Map page returns HTTP 403 (image/jpeg) via Python and webfetch; no image was downloaded, so no restricted/GNAL label was OCR'd. Five searches found only the map link.",
+  "searches": [
+    {"query": "Dawson Forest Basic Features Map OCR restricted GNAL", "outcome": "OpenCode websearch: GFC map link only; no restricted label."},
+    {"query": "\"Dawson Forest Basic Features Map\" restricted", "outcome": "OpenCode websearch: GFC map link only."},
+    {"query": "gatrees.org Dawson Forest Basic Features Map restricted", "outcome": "OpenCode websearch: GFC resources list only."},
+    {"query": "Dawson Forest Basic Features Map GNAL OCR", "outcome": "OpenCode websearch: GFC map link only."},
+    {"query": "\"Dawson Forest Basic Features Map\" image", "outcome": "OpenCode websearch: GFC map link only; no image text."},
+    {"query": "https://gatrees.org/resources/dawson-forest-basic-features-map/ OCR", "outcome": "Shell Python: HTTP 403 Forbidden, image/jpeg; no image downloaded, no OCR."}
+  ],
+  "sources": [
+    {"id": "src-gfc-basic-features-map", "search": 6, "title": "Dawson Forest Basic Features Map", "url": "https://gatrees.org/resources/dawson-forest-basic-features-map/", "publisher": "Georgia Forestry Commission", "published": "unknown", "family": "gfc-basic-features-map", "type": "primary GFC map image"}
+  ],
+  "records": [
+    {
+      "id": "claim-gfc-map-ocr-403-no-restricted",
+      "kind": "claim",
+      "title": "GFC base map OCR blocked by HTTP 403",
+      "date": "2026-12-31",
+      "detail": "The Dawson Forest Basic Features Map page returned HTTP 403 (image/jpeg) via Python and webfetch; no image was downloaded, so no restricted/GNAL label was OCR'd.",
+      "status": "tentative",
+      "rationale": "Direct fetch confirms 403; Cloudflare may require a browser session.",
+      "evidence": [
+        {"source": "src-gfc-basic-features-map", "locator": "HTTP status / image type", "stance": "supports", "note": "HTTP 403, image/jpeg; no OCR text."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-gfc-base-map-no-restricted-polygon"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "gfc-base-map-ocr-403", "question": "Does a browser fetch return the GFC map image?", "basis": "claim-gfc-map-ocr-403-no-restricted", "query": "GFC Basic Features Map OCR restricted", "test": "A downloaded image must OCR restricted/GNAL; 403 alone does not."},
+    {"id": "gfc-map-restricted-ocr", "question": "Does OCR name restricted on the GFC map?", "basis": "claim-gfc-map-ocr-403-no-restricted", "query": "Dawson Forest Basic Features Map 403", "test": "OCR must name restricted; 403 alone does not."},
+    {"id": "gfc-basic-features-ocr", "question": "Does the GFC map label GNAL?", "basis": "claim-gfc-map-ocr-403-no-restricted", "query": "Dawson Forest Basic Features Map GNAL label", "test": "OCR must name GNAL; link alone does not."}
+  ]
+}
