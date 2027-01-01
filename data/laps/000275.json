@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "iaea-570-shutdate-rrdb-history",
+  "summary": "RRDB history still gives no 570 shutDate. Direct API fetches on 2026-12-31 show both getreactorlistdetails (US0179) and getlistofreactors for rreactorId 570 with shutDate null, shutPlanDate null, doneYear null and status DECOMMISSIONED; no history endpoint or 1971 shutDate was found in six searches.",
+  "searches": [
+    {"query": "RRDB 570 US0179 history shutDate 1971", "outcome": "OpenCode websearch: RRDB API shutDate null snippets; no history or 1971 date."},
+    {"query": "\"US0179\" shutDate history", "outcome": "OpenCode websearch: RRDB API shutDate null; no history."},
+    {"query": "RRDB 570 history Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: OSTI 1958 operating history and Reactor Atlas Decommissioned only; no shutDate."},
+    {"query": "site:nucleus.iaea.org rrdb 570 history", "outcome": "OpenCode websearch: RRDB home and API only; no history page."},
+    {"query": "IAEA RRDB reactor 570 US0179 shutDate 1971", "outcome": "OpenCode websearch: RRDB API shutDate null; no 1971 shutDate."},
+    {"query": "\"Lockheed Critical Experiment Reactor\" \"shutDate\"", "outcome": "OpenCode websearch: RRDB API shutDate null; no history endpoint."}
+  ],
+  "sources": [
+    {"id": "src-iaea-rrdb-list-570", "search": 6, "title": "IAEA RRDB API: reactorListSearch/getlistofreactors, reactor 570", "url": "https://nucleus.iaea.org/rrdb/api/reactorListSearch/getlistofreactors", "publisher": "International Atomic Energy Agency", "published": "unknown", "family": "iaea-rrdb-original", "type": "primary database API"}
+  ],
+  "records": [
+    {
+      "id": "claim-rrdb-570-history-no-shutdate",
+      "kind": "claim",
+      "title": "RRDB history gives no 570 shutDate",
+      "date": "2026-12-31",
+      "detail": "On 2026-12-31 both RRDB API endpoints for rreactorId 570 (Lockheed Critical Experiment Reactor, US0179) gave shutDate null and shutPlanDate null; getreactorlistdetails also gave doneYear null and status DECOMMISSIONED, with constDate 1958-04-09 and critDate 1958-06-09. No RRDB history endpoint or 1971 shutDate was found.",
+      "status": "tentative",
+      "rationale": "Direct API fetch confirms null shutDate in both endpoints; a separate RRDB history view could still set a date.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "getreactorlistdetails, rreactorId 570 / US0179", "stance": "supports", "note": "shutDate null, shutPlanDate null, doneYear null, DECOMMISSIONED, critDate 1958-06-09."},
+        {"source": "src-iaea-rrdb-list-570", "locator": "getlistofreactors, rreactorId 570", "stance": "supports", "note": "shutDate null, shutPlanDate null, DECOMMISSIONED, critDate 1958-06-09."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-570-decommissioned-1971-general"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-history-endpoint", "question": "Does RRDB expose a history endpoint for 570?", "basis": "claim-rrdb-570-history-no-shutdate", "query": "RRDB getlistofreactors 570 US0179 shutDate", "test": "A history endpoint must set shutDate; list endpoints alone do not."},
+    {"id": "rrdb-570-shutdate-1971", "question": "Does any RRDB mirror set 570 shutDate to 1971?", "basis": "claim-rrdb-570-history-no-shutdate", "query": "RRDB 570 shutDate 1971 mirror history", "test": "A mirror must set shutDate 1971; null API alone does not."},
+    {"id": "rrdb-570-done-year", "question": "Does RRDB set doneYear for 570?", "basis": "claim-rrdb-570-history-no-shutdate", "query": "IAEA RRDB history endpoint 570", "test": "A record must set doneYear; null doneYear alone does not."}
+  ]
+}
