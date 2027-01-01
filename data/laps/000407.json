@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "times-1991-microfilm-gap",
+  "summary": "No reel list shows 1991 completeness. Sources give only microfilm from 1947 at Hall County Library, with no 1991 reel number or gap list.",
+  "searches": [
+    {"query": "Gainesville Times 1991 microfilm reel number", "outcome": "OpenCode websearch: microfilm from 1947 only; no 1991 reel number."},
+    {"query": "\"Gainesville Times\" 1991 microfilm reel", "outcome": "OpenCode websearch: no 1991 reel hit."},
+    {"query": "Hall County Library Gainesville Times microfilm 1991 completeness", "outcome": "OpenCode websearch: microfilm late 1800s through current day (sporadically); no 1991 completeness."},
+    {"query": "Gainesville Times 1991 microfilm reel list", "outcome": "OpenCode websearch: no reel list."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-times-1991-reel-list-none",
+      "kind": "claim",
+      "title": "No 1991 Times reel list found",
+      "date": "2027-01-01",
+      "detail": "Web searches find only that The Times microfilm dating to 1947 is at Hall County Library and that Hall County microfilm runs late 1800s through current day (sporadically). No reel list shows 1991 completeness.",
+      "status": "tentative",
+      "rationale": "Websearch null result only.",
+      "evidence": [
+        {"source": "src-gainesville-times-faq-2026", "locator": "How can I view old newspapers?", "stance": "supports", "note": "Microfilm dating to 1947; no 1991 reel list."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-times-1991-microfilm-hall-county"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "times-1991-microfilm-gap-entry", "question": "Are any 1991 Times issues missing?", "basis": "claim-times-1991-reel-list-none", "query": "Gainesville Times 1991 microfilm missing", "test": "A reel list must show 1991 completeness; a start date alone does not."},
+    {"id": "times-1991-gap", "question": "Does a reel list show 1991 gaps?", "basis": "claim-times-1991-reel-list-none", "query": "Gainesville Times 1991 reel list gaps", "test": "A reel list must show 1991 completeness; 1947 range alone does not."},
+    {"id": "times-1991-reel-list", "question": "Does a reel list name 1991?", "basis": "claim-times-1991-reel-list-none", "query": "Gainesville Times 1991 reel list Hall County", "test": "A reel list must show 1991 completeness; start date alone does not."}
+  ]
+}
