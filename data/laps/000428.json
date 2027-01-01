@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "mark-ham-middle-name",
+  "summary": "Four searches for a primary record giving Mark Ham a middle name return only 'Mark Ham' in Facing South and unrelated Mark Kirkpatrick / Mark Hamill hits. No middle name or initial was found.",
+  "searches": [
+    {"query": "Kirkpatrick Mark Ham middle name", "outcome": "OpenCode websearch: Mark A. Kirkpatrick (geneticist) and Mark Hamill only; no GNAL Ham."},
+    {"query": "\"Mark Ham\" health physicist Dawson Forest middle name", "outcome": "OpenCode websearch: Facing South 'Nuclear Forest' gives 'Mark Ham' only; no middle name."},
+    {"query": "\"Mark Ham\" GNAL health physicist full name", "outcome": "OpenCode websearch: Facing South gives 'Mark Ham' only; no full name."},
+    {"query": "\"Mark Ham\" Lockheed Georgia Nuclear Aircraft Laboratory", "outcome": "OpenCode websearch: Facing South and general GNAL pages give 'Mark Ham' only; no middle name."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ham-kirkpatrick-no-middle",
+      "kind": "claim",
+      "title": "No primary record gives Mark Ham a middle name",
+      "date": "2027-01-01",
+      "detail": "Searches including 'Kirkpatrick Mark Ham middle name' return only 'Mark Ham' as former lab health physicist in Facing South 'Nuclear Forest' (1 Dec 1991), with no middle name or initial. Other hits are unrelated Mark Kirkpatrick and Mark Hamill.",
+      "status": "tentative",
+      "rationale": "Four focused searches; only Facing South names the GNAL health physicist, as 'Mark Ham'.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, Mark Ham paragraph", "stance": "supports", "note": "Only 'Mark Ham'; no middle name or initial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-facingsouth-1991-ham-no-middle"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "mark-ham-middle-name-entry", "question": "Does a primary record give Mark Ham a middle name?", "basis": "claim-ham-kirkpatrick-no-middle", "query": "Mark Ham health physicist middle name primary", "test": "A primary record must give a middle name; Facing South alone does not."},
+    {"id": "ham-kirkpatrick-primary", "question": "Does Kirkpatrick name Ham's middle name?", "basis": "claim-ham-kirkpatrick-no-middle", "query": "Kirkpatrick Mark Ham Dawson Forest", "test": "A Kirkpatrick record must give a middle name; geneticist Kirkpatrick alone does not."},
+    {"id": "ham-middle-primary-428", "question": "Is there a primary Ham record with a middle name?", "basis": "claim-ham-kirkpatrick-no-middle", "query": "\"Mark Ham\" middle initial health physicist", "test": "A primary record must give a middle name or initial; 'Mark Ham' alone does not."}
+  ]
+}
