@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-240p",
+  "summary": "With node v22.18.0 as JS runtime, yt-dlp --list-formats shows format 133 and 18 at 240x180 (144p), sb1 48x27 and sb0 60x45; no 426x240 format appears.",
+  "searches": [
+    {"query": "yt-dlp urGYMs0-UcM 240p 133", "outcome": "OpenCode websearch: yt-dlp guides only; no 240p for urGYMs0-UcM."},
+    {"query": "yt-dlp --list-formats urGYMs0-UcM 240p", "outcome": "Shell Python yt-dlp --list-formats --js-runtimes node: 133 and 18 are 240x180; no 426x240."},
+    {"query": "yt-dlp --js-runtimes node urGYMs0-UcM 133", "outcome": "Shell: node v22.18.0; format 133 = 240x180, 144p."},
+    {"query": "urGYMs0-UcM 426x240 format", "outcome": "OpenCode websearch: no 426x240 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-133-240x180-node",
+      "kind": "claim",
+      "title": "With JS runtime, format 133 is 240x180, not 426x240",
+      "date": "2027-01-01",
+      "detail": "yt-dlp --list-formats --js-runtimes node (node v22.18.0) for urGYMs0-UcM lists format 133 mp4 at 240x180 (144p) and format 18 at 240x180; sb1 is 48x27 and sb0 is 60x45. No 426x240 format appears.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp --list-formats with JS runtime.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp --list-formats --js-runtimes node, formats 133/18", "stance": "supports", "note": "133 and 18 are 240x180; no 426x240."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-no-240p-format"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-426x240-node", "question": "Does any format reach 426x240?", "basis": "claim-67567-133-240x180-node", "query": "yt-dlp --list-formats urGYMs0-UcM 426x240", "test": "A 426x240 format must appear; 240x180 alone does not."},
+    {"id": "film-133-240x180-node", "question": "Does format 133 download with a JS runtime?", "basis": "claim-67567-133-240x180-node", "query": "yt-dlp -f 133 --js-runtimes node urGYMs0-UcM", "test": "A 200 download must return a file; 240x180 listing alone does not."},
+    {"id": "film-67567-240p-entry", "question": "Does a JS runtime expose a 240p format?", "basis": "claim-67567-133-240x180-node", "query": "yt-dlp urGYMs0-UcM 240p node", "test": "A 426x240 format must appear; 240x180 alone does not."}
+  ]
+}
