@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "srs-80w-unit",
+  "summary": "Four searches return only Reactor Atlas (80 W Lockheed Critical Experiment Reactor at Dawsonville, first critical 1958) and generic SRS five-reactor pages. No SRS record names the 80 W Critical Experiment unit.",
+  "searches": [
+    {"query": "SRS 80 watt Lockheed Critical Experiment", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville 80 W only; no SRS record."},
+    {"query": "\"80 watt\" SRS Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: SNAP/Atomics critical experiments only; no SRS 80 W unit."},
+    {"query": "site:srs.gov Lockheed Critical Experiment 80 watt", "outcome": "OpenCode websearch: SRS critical-mass paper only; no 80 W unit."},
+    {"query": "\"Critical Experiment\" 80 W Savannah River Site Lockheed", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville only; no Savannah SRS record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-srs-80w-unit-436-none",
+      "kind": "claim",
+      "title": "No SRS record names the 80 W Critical Experiment unit",
+      "date": "2027-01-01",
+      "detail": "Four searches return only Reactor Atlas: Lockheed Critical Experiment Reactor, Dawsonville, GA, 80 W, first critical 1958, decommissioned. SRS pages list only the five production reactors; no SRS record names the 80 W Critical Experiment unit.",
+      "status": "tentative",
+      "rationale": "Direct websearch of SRS and quoted 80 W queries; only Reactor Atlas names 80 W.",
+      "evidence": [
+        {"source": "src-reactoratlas-cer", "locator": "Lockheed Critical Experiment Reactor, Dawsonville", "stance": "supports", "note": "80 W at Dawsonville; no SRS record names it."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-srs-no-80w-unit"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "srs-80w-unit-entry", "question": "Does SRS name the 80 W Critical Experiment unit?", "basis": "claim-srs-80w-unit-436-none", "query": "SRS 80 W Critical Experiment unit record", "test": "An SRS record must name the unit; Facing South 10 MW alone does not."},
+    {"id": "srs-80w-unit-436", "question": "Does an SRS record name the 80 W unit?", "basis": "claim-srs-80w-unit-436-none", "query": "SRS record 80 watt Critical Experiment", "test": "An SRS record must name the unit; Dawsonville alone does not."},
+    {"id": "srs-80w-critical-436", "question": "Does SRS name the Critical Experiment 80 W unit?", "basis": "claim-srs-80w-unit-436-none", "query": "Savannah River Site Critical Experiment 80 W", "test": "An SRS record must name the unit; Reactor Atlas alone does not."}
+  ]
+}
