@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "phillips-t-roland-osti",
+  "summary": "OSTI q=Phillips Dawson Forest with 1976 dates returns X-Total-Count 11; first 4 are LA-6624, BNL-50501, CONF-750525-P2, UCRL-13709 — none Phillips Dawson Forest 1976.",
+  "searches": [
+    {"query": "OSTI Phillips Dawson Forest 1976 author", "outcome": "OpenCode websearch: OSTI API docs only; no Dawson record."},
+    {"query": "OSTI API q Phillips Dawson Forest 1976", "outcome": "Shell Python OSTI API: X-Total-Count 11; first 4 none Phillips Dawson."},
+    {"query": "https://www.osti.gov/api/v1/records?q=Phillips+Dawson+Forest&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "outcome": "Shell Python OSTI API: X-Total-Count 11; first 4 LA-6624, BNL-50501, CONF-750525-P2, UCRL-13709."},
+    {"query": "OSTI Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: no Dawson hit."}
+  ],
+  "sources": [
+    {"id": "src-osti-phillips-dawson-424", "search": 3, "title": "OSTI API v1 q=Phillips Dawson Forest, 1976 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?q=Phillips+Dawson+Forest&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-phillips-dawson", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-phillips-dawson-1976-none",
+      "kind": "claim",
+      "title": "OSTI Phillips Dawson Forest 1976 returns no Dawson record",
+      "date": "1976",
+      "detail": "OSTI API q=Phillips Dawson Forest with 1976 dates returns X-Total-Count 11; first 4 records are LA-6624, BNL-50501, CONF-750525-P2 and UCRL-13709. None is a Phillips Dawson Forest 1976 record.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON; first 4 only.",
+      "evidence": [
+        {"source": "src-osti-phillips-dawson-424", "locator": "X-Total-Count / first 4", "stance": "supports", "note": "Count 11; first 4 none Phillips Dawson."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-author-phillips-t-roland-no-1976"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "phillips-t-roland-osti-entry", "question": "Is Phillips 1976 in OSTI under another author form?", "basis": "claim-osti-phillips-dawson-1976-none", "query": "OSTI Phillips Dawson Forest 1976 author form", "test": "API must return a Dawson 1976 record; author search alone does not."},
+    {"id": "phillips-1976-osti", "question": "Does OSTI return Phillips 1976?", "basis": "claim-osti-phillips-dawson-1976-none", "query": "OSTI Phillips 1976 Dawson", "test": "API must return a Dawson record; count 11 alone does not."},
+    {"id": "osti-phillips-dawson-entry", "question": "Does OSTI list Phillips Dawson 1976?", "basis": "claim-osti-phillips-dawson-1976-none", "query": "OSTI Phillips Dawson 1976 record", "test": "API must return a Dawson record; first 4 alone do not."}
+  ]
+}
