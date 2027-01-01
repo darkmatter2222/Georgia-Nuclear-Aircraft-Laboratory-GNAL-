@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-01",
+  "lead": "google-books-cef",
+  "summary": "No Google Books CEF snippet states a transfer date. SearchWithinVolume for ISBN 9781681774213 with q=CEF returned JSON number_of_results 0, and SearchWithinVolume2 returned only the 91,958-byte shell whose three CEF strings are URL parameters, not snippet text. Websearches found only bibliographic and TOC material, no CEF date.",
+  "communitySearch": 3,
+  "searches": [
+    {"query": "Google Books SearchWithinVolume Atomic Adventures CEF", "outcome": "OpenCode websearch: Google Books About page for Atomic Adventures (ISBN 9781681774213) and API docs; no CEF snippet or date."},
+    {"query": "\"Atomic Adventures\" Mahaffey CEF Georgia Nuclear Aircraft Laboratory transfer", "outcome": "OpenCode websearch: Dawson News and Pickens Progress on Mahaffey and GNAL; no CEF transfer date."},
+    {"query": "site:reddit.com GNAL Georgia Nuclear Aircraft Laboratory", "outcome": "OpenCode websearch: Reddit r/Georgia, r/abandoned and r/Radiacode threads ask about GNAL and Dawson Forest; public questions only, no CEF date or proof."},
+    {"query": "Google Books 9781681774213 CEF snippet", "outcome": "OpenCode websearch: Google Books API and Dynamic Links docs; CEF hits were unrelated CEF Books and CEF guidelines, no Atomic Adventures snippet."},
+    {"query": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume&q=CEF", "outcome": "Shell Python GET: HTTP 200, 52-byte application/json {\"number_of_results\":0,\"search_query_escaped\":\"CEF\"}; no snippet."},
+    {"query": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume2&q=CEF&hl=en", "outcome": "Shell Python GET (same URL without hl=en): HTTP 200, 91,958-byte text/html shell; three CEF strings only in URL parameters, no snippet or transfer text."}
+  ],
+  "sources": [
+    {"id": "src-google-books-searchwithinvolume-cef", "search": 5, "title": "Google Books SearchWithinVolume: Atomic Adventures, ISBN 9781681774213, q=CEF", "url": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume&q=CEF", "publisher": "Google Books", "published": "unknown", "family": "google-books-atomic-adventures", "type": "primary Google Books preview"}
+  ],
+  "records": [
+    {
+      "id": "claim-google-books-cef-searchwithinvolume-no-snippet-450",
+      "kind": "claim",
+      "title": "Google Books CEF search shows no snippet for Atomic Adventures",
+      "date": "2027-01-01",
+      "detail": "Google Books SearchWithinVolume for ISBN 9781681774213 with q=CEF returned number_of_results 0, and SearchWithinVolume2 returned only the 91,958-byte shell, whose CEF strings occur only in URL parameters. No snippet states a Critical Experiment Facility transfer date; this is a negative preview result, not proof the printed Chapter 2 lacks a date.",
+      "status": "tentative",
+      "rationale": "Direct JSON and shell fetches on 2027-01-01; the JSON endpoint distinguishes zero hits from the shell, but a logged-in or full-view preview could differ.",
+      "evidence": [
+        {"source": "src-google-books-searchwithinvolume-cef", "locator": "SearchWithinVolume, q=CEF", "stance": "supports", "note": "52-byte JSON, number_of_results 0; no snippet."},
+        {"source": "src-google-books-atomic-adventures", "locator": "SearchWithinVolume2, q=CEF", "stance": "supports", "note": "91,958-byte shell; CEF only in URL parameters, no snippet or date."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-google-books-ch2-no-cef-date"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "google-books-cef-snippet", "revision": 1, "topic": "Reactors", "question": "Does Google Books CEF search show a snippet?", "answer": "No. On 2027-01-01, Google Books SearchWithinVolume for Atomic Adventures (ISBN 9781681774213) with q=CEF returned zero results, and SearchWithinVolume2 returned only the preview shell. No snippet stated a Critical Experiment Facility transfer date.", "verdict": "Documented", "records": ["claim-google-books-cef-searchwithinvolume-no-snippet-450"], "aliases": ["Does Google Books show a CEF snippet in Atomic Adventures?"]}
+  ],
+  "next": [
+    {"id": "google-books-cef-2018-edition", "question": "Does the 2018 edition SearchWithinVolume show a CEF snippet?", "basis": "claim-google-books-cef-searchwithinvolume-no-snippet-450", "query": "Google Books SearchWithinVolume Atomic Adventures 2018 edition CEF", "test": "A snippet must state a CEF transfer date; the 2017 zero-result JSON alone does not."},
+    {"id": "google-books-cef-lowercase", "question": "Does lowercase cef return a snippet?", "basis": "claim-google-books-cef-searchwithinvolume-no-snippet-450", "query": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume&q=cef&hl=en", "test": "A snippet must state a CEF transfer date; uppercase zero results alone does not."},
+    {"id": "google-books-critical-experiment-facility", "question": "Does a full-phrase search show a CEF transfer date?", "basis": "claim-google-books-cef-searchwithinvolume-no-snippet-450", "query": "Google Books SearchWithinVolume Atomic Adventures \"Critical Experiment Facility\"", "test": "A snippet must state a transfer date; a phrase hit alone does not."}
+  ]
+}
