@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-phillips-1976-scan",
+  "summary": "DLG fulltext 'Dawson Forest radiation survey 1976' returns 2,445 broad hits; first hits are Georgia Forestry Commission 1976 issues, no Phillips methods scan.",
+  "searches": [
+    {"query": "DLG Dawson Forest radiation survey 1976 scan", "outcome": "OpenCode websearch: DLG API guide only; no Phillips scan."},
+    {"query": "DLG fulltext Dawson Forest radiation survey 1976", "outcome": "Shell Python DLG API: total 2,445; first hits Georgia forestry Vol. 29 (1976), System Summary 1976; no Phillips."},
+    {"query": "https://dlg.usg.edu/records.json?q=Dawson+Forest+radiation+survey+1976&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: total 2,445 broad hits; no Phillips methods scan."},
+    {"query": "DLG Phillips 1976 scan", "outcome": "OpenCode websearch: no Phillips scan hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-1976-scan-no-phillips",
+      "kind": "claim",
+      "title": "No Phillips 1976 scan in DLG fulltext",
+      "date": "1976",
+      "detail": "DLG fulltext 'Dawson Forest radiation survey 1976' returns 2,445 broad hits; first hits are Georgia Forestry Commission 1976 issues and a 1976 System Summary. No Phillips methods scan was shown.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; broad fulltext only.",
+      "evidence": [
+        {"source": "src-dlg-phillips-methods-fulltext", "locator": "response.pages.total_count", "stance": "supports", "note": "Total 2,445 broad hits; no Phillips methods scan in first hits."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-phillips-methods-scan"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-1976-scan-entry", "question": "Is a Phillips 1976 scan in DLG?", "basis": "claim-dlg-1976-scan-no-phillips", "query": "DLG Phillips 1976 scan Dawson Forest", "test": "A scan must show Phillips methods; title search alone does not."},
+    {"id": "dlg-1976-scan", "question": "Does DLG hold a 1976 Phillips scan?", "basis": "claim-dlg-1976-scan-no-phillips", "query": "DLG 1976 Phillips scan Dawson Forest", "test": "A scan must show Phillips methods; 2,445 hits alone do not."},
+    {"id": "dlg-scan-phillips", "question": "Does any DLG scan show Phillips methods?", "basis": "claim-dlg-1976-scan-no-phillips", "query": "DLG scan Phillips methods 1976", "test": "A scan must show Phillips methods; fulltext alone does not."}
+  ]
+}
