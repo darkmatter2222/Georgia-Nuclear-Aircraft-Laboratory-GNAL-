@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "osti-author-phillips-1976",
+  "summary": "OSTI author=Phillips, T. with 1976 dates returns X-Total-Count 16 (T E, T L, R J.N. Phillips); none is a 1976 Dawson record.",
+  "searches": [
+    {"query": "OSTI API author Phillips T. 1976", "outcome": "OpenCode websearch: OSTI API docs only; no Dawson record."},
+    {"query": "OSTI API author=Phillips, T. 1976", "outcome": "Shell Python OSTI API: X-Total-Count 16; authors Phillips, T E / T L / R J.N.; none Dawson."},
+    {"query": "https://www.osti.gov/api/v1/records?author=Phillips%2C+T.&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "outcome": "Shell Python OSTI API: X-Total-Count 16; no Dawson record."},
+    {"query": "OSTI Phillips T. Dawson 1976", "outcome": "OpenCode websearch: no Dawson hit."}
+  ],
+  "sources": [
+    {"id": "src-osti-author-phillips-t-410", "search": 3, "title": "OSTI API v1 author=Phillips, T., 1976 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?author=Phillips%2C+T.&rows=20&publication_date_start=01/01/1976&publication_date_end=12/31/1976", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-author-phillips", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-phillips-t-1976-no-dawson",
+      "kind": "claim",
+      "title": "OSTI author Phillips, T. 1976 returns no Dawson record",
+      "date": "1976",
+      "detail": "OSTI API author=Phillips, T. with 1976 dates returns X-Total-Count 16; authors are Phillips, T E, T L and R J.N. None is a 1976 Dawson record.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-author-phillips-t-410", "locator": "X-Total-Count / results", "stance": "supports", "note": "Count 16; authors T E / T L / R J.N.; none Dawson."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-author-phillips-t-roland-no-1976"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "osti-author-phillips-1976-entry", "question": "Does OSTI author Phillips T. return a 1976 Dawson record?", "basis": "claim-osti-phillips-t-1976-no-dawson", "query": "OSTI author Phillips T. Dawson 1976", "test": "API must return a 1976 Dawson record; 16 records alone do not."},
+    {"id": "osti-phillips-t-1976", "question": "Does OSTI return a 1976 Dawson Phillips record?", "basis": "claim-osti-phillips-t-1976-no-dawson", "query": "OSTI Phillips T. 1976 Dawson", "test": "API must return a Dawson record; author search alone does not."},
+    {"id": "osti-phillips-dawson", "question": "Does OSTI index Phillips Dawson 1976?", "basis": "claim-osti-phillips-t-1976-no-dawson", "query": "OSTI Phillips Dawson 1976", "test": "API must return a Dawson record; 16 records alone do not."}
+  ]
+}
