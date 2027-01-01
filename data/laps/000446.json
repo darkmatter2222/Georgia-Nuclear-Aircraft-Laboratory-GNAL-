@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "jo-s2m-serial",
+  "summary": "Jo's post gives no S2m serial. Six searches — starting with the queued query — found only the Facebook post naming Model S2m and 0.350 microSv/h on 7/6/2025, plus unrelated S2m results; none gave a serial number. A direct fetch of the post URL returned no output this lap, so the post text itself was not re-inspected; the no-serial finding rests on the indexed searches and the earlier lap 000006 inspection.",
+  "searches": [
+    {"query": "Warren Jo S2m serial number 0.350", "outcome": "OpenCode websearch: aircraft, trademark and clock serial results; no Jo S2m serial."},
+    {"query": "\"0.350\" microSv/h S2m Dawson Forest Jo", "outcome": "OpenCode websearch: OpenRadiation and Narita 0.350 readings; no Dawson Forest S2m serial."},
+    {"query": "site:facebook.com Jo \"S2m\" Dawson Forest 0.350", "outcome": "OpenCode websearch: unrelated S2M pages and groups; no Jo Dawson Forest post with a serial."},
+    {"query": "\"Dawson Forest City of Atlanta Tract\" \"S2m\" 0.350", "outcome": "OpenCode websearch: Georgia Forestry Commission tract page only; no S2m serial."},
+    {"query": "https://www.facebook.com/WildlifeResourcesDivisionGADNR/posts/while-hiking-and-surveying-within-the-dawson-forest-city-of-atlanta-tract-specif/1148411380654392", "outcome": "OpenCode webfetch: no output returned; post text not directly inspected this lap."},
+    {"query": "\"1148411380654392\" S2m serial", "outcome": "OpenCode websearch: Russian S2M magnetic-suspension system only; no serial for Jo's unit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-jo-post-no-s2m-serial-446",
+      "kind": "claim",
+      "title": "Jo's post gives no S2m serial number",
+      "date": "2027-01-01",
+      "detail": "Six searches found no serial number for Jo's Better Geiger Model S2m. The post as indexed names Model S2m and a peak of 0.350 microSv/h on 7/6/2025, but no serial; model and reading alone do not satisfy the test. This is a negative search result, not proof the post or its comments never gave a serial.",
+      "status": "tentative",
+      "rationale": "Indexed searches and the lap 000006 post inspection agree on model and reading with no serial; the direct fetch this lap returned no output, so a serial in unindexed post text or comments remains possible.",
+      "evidence": [
+        {"source": "src-gadnr-facebook-2025", "locator": "Field Observation — Dawson Forest (Former GNAL Site)", "stance": "supports", "note": "Model S2m, 0.350 microSv/h, 7/6/2025; no serial number stated."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-better-geiger-no-s2m-serial"}],
+      "publication": "journal"
+    }
+  ],
+  "next": [
+    {"id": "jo-post-comments-serial", "question": "Does a comment on Jo's post give the S2m serial?", "basis": "claim-jo-post-no-s2m-serial-446", "query": "Facebook 1148411380654392 comments S2m serial number", "test": "A comment must give a serial number; post text alone does not."},
+    {"id": "jo-post-photo-serial", "question": "Does a photo in Jo's post show a serial plate?", "basis": "claim-jo-post-no-s2m-serial-446", "query": "\"1148411380654392\" photo serial plate Better Geiger", "test": "A photo must legibly show a serial plate; the post caption alone does not."},
+    {"id": "s2m-manual-serial-location", "question": "Does the S2m manual state where the serial is printed?", "basis": "claim-jo-post-no-s2m-serial-446", "query": "Better Geiger S2m manual serial number location", "test": "A manual must name the serial's location; a product page alone does not."}
+  ]
+}
