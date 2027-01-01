@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-goolrick-1978-byline-oct-17-465",
+  "summary": "No Goolrick byline was shown for the October 17, 1978 page 398908130. The exact site search returned no results, a quoted ID search returned only unrelated Goolrick results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "site:newspapers.com/newspage/398908130 Goolrick byline October 17 1978 Page 29", "outcome": "OpenCode websearch: no results found for the exact query."},
+    {"query": "\"Dawson Forest\" nuclear public forums Reddit GNAL fresh angle", "outcome": "OpenCode websearch: Reddit r/Georgia, r/abandoned, r/Atlanta GNAL threads, Dawson News Mahaffey and Rocketry Forum; public discussion only, no byline or proof."},
+    {"query": "\"398908130\" Goolrick", "outcome": "OpenCode websearch: only unrelated Goolrick results (Fredericksburg soda fountain, Robert Goolrick, Page Goolrick); no 398908130 byline."},
+    {"query": "newspapers.com/newspage/398908130 \"October 17, 1978\" Goolrick", "outcome": "OpenCode websearch: only other papers and dates (Library of Congress, The Reporter Oct 15, 1978, Daily Reflector); no Goolrick byline for 398908130."},
+    {"query": "Fetch newspapers.com/newspage/398908130 Goolrick byline 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403; no Goolrick byline shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-oct-17-466",
+      "kind": "claim",
+      "title": "No Goolrick byline shown for 398908130",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, exact searches for a Goolrick byline on Newspapers.com page 398908130 (October 17, 1978) returned no relevant result, and a direct fetch returned HTTP 403. No Goolrick byline was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display a byline, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolrick byline searches and fetch of 398908130, 2027-01-01", "stance": "supports", "note": "No Goolrick byline shown for 398908130."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-thumbnail-399075614-465"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-398908130-goolrick-byline", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does the October 17, 1978 page 398908130 show a Goolrick byline?", "answer": "No. Public searches on January 1, 2027 showed no Goolrick byline for page 398908130. The page ID and date alone do not prove a byline appears.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-oct-17-466"], "aliases": ["Is there a Goolrick byline on Oct 17, 1978 Page 29?"], "technical": "Exact queries combined the page ID, Goolrick, byline and October 17, 1978. Results were unrelated Goolrick people or other papers. A direct fetch returned HTTP 403, so absence is from public results, not proof the page lacks a byline."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-399075614-clipping-466", "question": "Does a clipping for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-goolrick-oct-17-466", "query": "newspapers.com clipping 399075614 Goolrick May 20 1978 Page 29 Chester", "test": "A clipping must show Goolrick; byline absence alone does not."},
+    {"id": "newspaperscom-goolrick-1978-byline-aug-28-466", "question": "Does the August 28, 1977 page 398671349 show a Goolrick byline?", "basis": "claim-newspaperscom-no-goolrick-oct-17-466", "query": "site:newspapers.com/newspage/398671349 Goolrick byline August 28 1977 page", "test": "The page must show a Goolrick byline dated August 28, 1977."}
+  ]
+}
