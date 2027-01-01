@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "worldcat-api-turnstile-lac147",
+  "summary": "WorldCat /api/search still returns 403 Turnstile-required on 2027-01-01. Three retries give HTTP 403 with body {\"turnstile_required\":true,\"reason\":\"missing\"}; no resultCount or holding library is returned.",
+  "searches": [
+    {"query": "WorldCat API search ti RADIATION EFFECTS REACTOR SAFEGUARDS Turnstile resultCount", "outcome": "OpenCode websearch: WorldCat Search API docs only; no LAC-147 resultCount."},
+    {"query": "search.worldcat.org/api/search resultCount Turnstile", "outcome": "OpenCode websearch: no results."},
+    {"query": "https://search.worldcat.org/api/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS&limit=10&offset=1", "outcome": "Shell Python: HTTP 403, body turnstile_required true, reason missing; no resultCount."}
+  ],
+  "sources": [
+    {"id": "src-worldcat-api-lac147-328", "search": 3, "title": "WorldCat /api/search: ti RADIATION EFFECTS REACTOR SAFEGUARDS", "url": "https://search.worldcat.org/api/search?q=ti%3ARADIATION+EFFECTS+REACTOR+SAFEGUARDS&limit=10&offset=1", "publisher": "OCLC WorldCat", "published": "2027-01-01", "family": "worldcat", "type": "primary catalogue API"}
+  ],
+  "records": [
+    {
+      "id": "claim-worldcat-api-403-turnstile-328",
+      "kind": "claim",
+      "title": "WorldCat /api/search still 403 Turnstile on 2027-01-01",
+      "date": "2027-01-01",
+      "detail": "WorldCat /api/search for ti:RADIATION EFFECTS REACTOR SAFEGUARDS returns HTTP 403 with turnstile_required true, turnstile_mode managed, site_key 0x4AAAAAACjYQdVfkXLPY8wE, reason missing. No resultCount and no holding library were returned.",
+      "status": "tentative",
+      "rationale": "Direct Python fetch, three retries; Turnstile token not supplied.",
+      "evidence": [
+        {"source": "src-worldcat-api-lac147-328", "locator": "HTTP 403 JSON body", "stance": "supports", "note": "turnstile_required true, reason missing; no resultCount."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-no-lac147-holding"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-api-resultcount", "question": "Does WorldCat /api/search give resultCount after Turnstile?", "basis": "claim-worldcat-api-403-turnstile-328", "query": "WorldCat /api/search resultCount RADIATION EFFECTS REACTOR SAFEGUARDS", "test": "API JSON must give resultCount; 403 alone does not."},
+    {"id": "worldcat-api-holding", "question": "Does WorldCat /api/search name a holding library?", "basis": "claim-worldcat-api-403-turnstile-328", "query": "WorldCat /api/search holding RADIATION EFFECTS REACTOR SAFEGUARDS", "test": "API JSON must name a holding library; 403 alone does not."},
+    {"id": "worldcat-api-after-turnstile", "question": "Does /api/search return results after Turnstile verification?", "basis": "claim-worldcat-api-403-turnstile-328", "query": "WorldCat api search Turnstile verified resultCount", "test": "API JSON must return results; turnstile_required true alone does not."}
+  ]
+}
