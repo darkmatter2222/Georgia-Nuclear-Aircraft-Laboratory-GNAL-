@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "lead": "rg88-finding-aid",
+  "summary": "No finding aid enumerates 0405-03-001 boxes under another number. Searches return only the retention schedule (description and Permanent retention) and Archon 403s. The nearest alternate-number candidate, RG 88 series 088-01-001, is the Environmental Protection Division Director's Subject Files, not Environmental Surveillance Around Nuclear Facilities, so it does not satisfy the test.",
+  "searches": [
+    {"query": "Georgia Archives Environmental Surveillance Nuclear Facilities finding aid", "outcome": "OpenCode websearch: retention schedule entry 0405-03-001 only; Archon home; no box enumeration."},
+    {"query": "\"Environmental Surveillance Around Nuclear Facilities\" Georgia Archives boxes", "outcome": "OpenCode websearch: retention schedule only; no boxes or dates."},
+    {"query": "site:georgiaarchives.as.atlas-sys.com \"Environmental Surveillance\" Nuclear Facilities", "outcome": "OpenCode websearch: Archon collections for other series (e.g. 265-01-008, 088-04-031); no 0405-03-001 resource."},
+    {"query": "\"0405-03-001\" Georgia Archives finding aid", "outcome": "OpenCode websearch: retention schedule only; no finding aid."},
+    {"query": "\"088-01-001\" Environmental Protection Division Georgia Archives boxes", "outcome": "OpenCode websearch (deliberate disproof): PDI 088-01-001 is Director's Subject Files, not surveillance."},
+    {"query": "https://georgiaarchives.as.atlas-sys.com/repositories/2/resources?q=0405-03-001", "outcome": "Shell Python fetch: HTTP 403 Forbidden for both /repositories/resources and /repositories/2/resources URLs; no enumeration."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-0405-001-no-alt-number-finding-aid-445",
+      "kind": "claim",
+      "title": "No alternate-number finding aid enumerates 0405-03-001 boxes",
+      "date": "2027-01-01",
+      "detail": "Six searches found no finding aid enumerating 0405-03-001 (Environmental Surveillance Around Nuclear Facilities Files) boxes or dates under another number. The retention schedule gives only a description and Permanent retention, and direct Archon fetches returned HTTP 403. This is a negative search result, not proof no such finding aid exists.",
+      "status": "tentative",
+      "rationale": "Direct schedule fetch and Archon 403 confirm the limits; a finding aid under a different series number could still exist.",
+      "evidence": [
+        {"source": "src-ga-archives-0405-001", "locator": "0405-03-001 entry", "stance": "supports", "note": "Description and Permanent retention only; no boxes or dates."},
+        {"source": "src-ga-archon-0405-001", "locator": "HTTP status / search results", "stance": "supports", "note": "HTTP 403; no box enumeration."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-no-finding-aid-0405-001"}],
+      "publication": "journal"
+    },
+    {
+      "id": "claim-088-01-001-director-subject-files",
+      "kind": "claim",
+      "title": "088-01-001 is Director's Subject Files, not surveillance",
+      "date": "unknown",
+      "detail": "Georgia Archives PDI 088-01-001 covers Environmental Protection Division Director's Subject Files (Record Group 88, Sub-Group 1, Series 1), with folder labels for 1965-1984. It does not describe Environmental Surveillance Around Nuclear Facilities Files and is therefore not an alternate-number finding aid for 0405-03-001.",
+      "status": "tentative",
+      "rationale": "Single primary inventory family inspected in full; its series title and contents are explicit.",
+      "evidence": [
+        {"source": "src-ga-archives-rg88-001", "locator": "Header and Description of Series and Its Contents", "stance": "supports", "note": "Series 1, Director's Subject Files; contents are committee minutes, correspondence and speeches, not surveillance files."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-0405-001-no-alt-number-finding-aid-445"}],
+      "publication": "journal"
+    }
+  ],
+  "next": [
+    {"id": "rg88-archon-api-0405", "question": "Does the Archon API enumerate 0405-03-001 boxes?", "basis": "claim-0405-001-no-alt-number-finding-aid-445", "query": "Georgia Archives Archon API 0405-03-001 boxes", "test": "An API record must enumerate boxes; 403 HTML alone does not."},
+    {"id": "rg88-pdi-0405-series", "question": "Is there a PDI for RG 0405 surveillance series?", "basis": "claim-088-01-001-director-subject-files", "query": "Georgia Archives PDI RG0405 Environmental Surveillance inventory", "test": "A PDI must name the surveillance series and boxes; 088-01-001 alone does not."},
+    {"id": "rg88-088-surveillance-series", "question": "Which RG 88 series holds environmental surveillance files?", "basis": "claim-088-01-001-director-subject-files", "query": "Georgia Archives Record Group 88 environmental surveillance series identifier", "test": "A series identifier must be surveillance-specific; Director's Subject Files alone does not."}
+  ]
+}
