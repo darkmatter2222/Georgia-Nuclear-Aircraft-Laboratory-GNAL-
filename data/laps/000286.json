@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "aps-appendix-a-content-search",
+  "summary": "No APS content search returned an Appendix A hot cell ML for 05000172. Five websearches found only APS guides; direct POST to adams-search.nrc.gov/api/search returned HTTP 400 for tested bodies, so no content ML was shown.",
+  "searches": [
+    {"query": "APS API content search Appendix A hot cell 05000172", "outcome": "OpenCode websearch: APS API guide only; no Appendix A hot cell ML."},
+    {"query": "\"05000172\" \"Appendix A\" \"hot cell\"", "outcome": "OpenCode websearch: unrelated Appendix A hot-cell reports only."},
+    {"query": "adams-search.nrc.gov 05000172 Appendix A hot cell", "outcome": "OpenCode websearch: APS homepage only."},
+    {"query": "APS \"hot cell\" \"50-172\" Appendix A", "outcome": "OpenCode websearch: unrelated hot-cell Appendix A only."},
+    {"query": "site:adams-search.nrc.gov 05000172 hot cell Appendix", "outcome": "OpenCode websearch: APS homepage only."},
+    {"query": "https://adams-search.nrc.gov/api/search Appendix A hot cell 05000172", "outcome": "Shell Python POST: HTTP 400 Bad Request for tested bodies; no content ML shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-content-no-appendix-a-hot-cell",
+      "kind": "claim",
+      "title": "APS content search shows no Appendix A hot cell ML",
+      "date": "2026-12-31",
+      "detail": "No APS content search returned an Appendix A hot cell ML for Docket 05000172. Direct POST to adams-search.nrc.gov/api/search returned HTTP 400 for tested bodies; websearches found only APS guides and unrelated hot-cell Appendix A reports.",
+      "status": "tentative",
+      "rationale": "Negative result; APS API may now require a subscription key, so a correct body could return an ML.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search, HTTP 400", "stance": "supports", "note": "HTTP 400; no Appendix A hot cell ML shown."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-appendix-a-no-tech-specs"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-appendix-a-hot-cell", "question": "Does a keyed APS API return Appendix A hot cell?", "basis": "claim-aps-content-no-appendix-a-hot-cell", "query": "APS API content 05000172 hot cell", "test": "A keyed API query must return an ML; HTTP 400 alone does not."},
+    {"id": "aps-05000172-content", "question": "Does APS content search 05000172 return hot cell?", "basis": "claim-aps-content-no-appendix-a-hot-cell", "query": "APS content search Appendix A hot cell", "test": "Content search must return an ML; guides alone do not."},
+    {"id": "aps-content-hot-cell", "question": "Does APS index hot cell in 05000172 content?", "basis": "claim-aps-content-no-appendix-a-hot-cell", "query": "adams-search 05000172 hot cell content", "test": "A content hit must name hot cell; homepage alone does not."}
+  ]
+}
