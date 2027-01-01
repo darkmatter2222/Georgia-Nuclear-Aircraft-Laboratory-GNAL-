@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-shared-492",
+  "summary": "No, no shared Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Chester Goolrick III obituary, VMI Institute Report, Newspapers.com welcome and May 20, 1978 other-paper pages, ThoughtCo and Knox County Library clipping guides, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South May 14, 1978 Goolrick story, Central Rappahannock and Georgetown Goolrick records and unrelated Newspapers.com pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping shared, May 20 1978", "outcome": "OpenCode websearch: Chester Goolrick III obituary, VMI Institute Report, Newspapers.com welcome, Latrobe Bulletin and San Francisco Chronicle May 20, 1978 pages, ThoughtCo clipping guide, Knox County Library; no shared clipping for 399075614."},
+    {"query": "\"Air Force Plant 67\" local news reader questions fresh angle", "outcome": "OpenCode websearch: Unfamiliar Land, Wikipedia GNAL, PickensProgress, Explore Helen, North Georgia Mountain Ramblings, Vanguard, AdvRider; public discussion only, no shared clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping shared", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, New Yorker 1956, StoryCorps, Undercover Reporting book, Central Rappahannock Beck 2004-019-014; no shared clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" shared", "outcome": "OpenCode websearch: Newspapers.com Free Lance-Star Lineage and 1986, jjgoolsk and gillrick profiles, Chester G. Odell and Doris Rude articles, Newspapers.com blog on clip/save/share, gooch_sheila profile; no shared Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping shared", "outcome": "OpenCode websearch: Georgetown Goolrick Chester B. Box 33 Folder 51, Central Rappahannock Barnick 2014-040-020, Goolricks news, VMI Institute Report, Project Gutenberg John T. Goolrick, Page Goolrick, Goodreads Robert Goolrick; no shared clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-shared-399075614-493",
+      "kind": "claim",
+      "title": "No shared Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a shared Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Chester Goolrick III obituary, VMI Institute Report, Newspapers.com welcome and May 20, 1978 other-paper pages, ThoughtCo and Knox County Library clipping guides, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South May 14, 1978 Goolrick story, Central Rappahannock and Georgetown Goolrick records and unrelated Newspapers.com pages. No shared clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a shared clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no shared clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-private-399075614-492"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-shared", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as shared by its clipper with other members?", "answer": "No. Searches on January 1, 2027 found no shared Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, Newspapers.com welcome and other-paper pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick records.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-shared-399075614-493"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever shared with others?"], "technical": "The test required a clipping explicitly shown as shared for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no shared clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-hidden-493", "question": "Does any record show a Chester Goolrick clipping for 399075614 as hidden?", "basis": "claim-newspaperscom-no-chester-clipping-shared-399075614-493", "query": "newspapers.com 399075614 Chester Goolrick clipping hidden on page, May 20 1978", "test": "A hidden Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-archived-493", "question": "Does any record show a Chester Goolrick clipping for 399075614 as archived?", "basis": "claim-newspaperscom-no-chester-clipping-shared-399075614-493", "query": "newspapers.com 399075614 Chester Goolrick clipping archived, May 20 1978", "test": "An archived Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
