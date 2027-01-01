@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "atcor-osti-1972-elmwood",
+  "summary": "OSTI q=Elmwood in 1972 returns X-Total-Count 0; q=Elmwood Atcor in 1972 also returns 0. No Atcor record was returned.",
+  "searches": [
+    {"query": "OSTI API q Elmwood 1972 Atcor", "outcome": "OpenCode websearch: OSTI API docs only; no Elmwood record."},
+    {"query": "OSTI API q=Elmwood 1972", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "https://www.osti.gov/api/v1/records?q=Elmwood&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "OSTI q Elmwood 1972 Atcor record", "outcome": "OpenCode websearch: no Atcor record."}
+  ],
+  "sources": [
+    {"id": "src-osti-elmwood-1972", "search": 3, "title": "OSTI API v1 q=Elmwood, 1972 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?q=Elmwood&rows=20&publication_date_start=01/01/1972&publication_date_end=12/31/1972", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-atcor-1972", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-atcor-osti-elmwood-1972-0",
+      "kind": "claim",
+      "title": "OSTI q=Elmwood 1972 returns 0",
+      "date": "1972",
+      "detail": "OSTI API q=Elmwood with publication_date_start 01/01/1972 and publication_date_end 12/31/1972, rows=20, returns X-Total-Count 0. q=Elmwood Atcor with the same dates also returns 0.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-elmwood-1972", "locator": "X-Total-Count", "stance": "supports", "note": "q=Elmwood 1972 count 0; Elmwood Atcor count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-atcor-osti-1972-filter-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "atcor-osti-elmwood", "question": "Does OSTI q=Elmwood 1972 return Atcor?", "basis": "claim-atcor-osti-elmwood-1972-0", "query": "OSTI q Elmwood Atcor 1972", "test": "q=Elmwood 1972 must return an Atcor record; count 0 alone does not."},
+    {"id": "atcor-elmwood-1972", "question": "Does Elmwood 1972 return Atcor?", "basis": "claim-atcor-osti-elmwood-1972-0", "query": "OSTI Elmwood 1972 Atcor", "test": "API must return an Atcor record; count 0 alone does not."},
+    {"id": "elmwood-1972-atcor", "question": "Does OSTI list Elmwood Atcor in 1972?", "basis": "claim-atcor-osti-elmwood-1972-0", "query": "OSTI Elmwood Atcor 1972 record", "test": "API must list an Atcor record; q=Atcor alone does not."}
+  ]
+}
