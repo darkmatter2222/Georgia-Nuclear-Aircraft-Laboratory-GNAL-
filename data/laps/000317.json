@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "rrdb-570-shutdate-entel",
+  "summary": "ENTEL sets no 570 shutDate. ENTEL reactors.json for research-gnal-lockheed-critical-experiment-reactor gives shutdown null, terminated null, started 1958-06-09, status decommissioned.",
+  "searches": [
+    {"query": "ENTEL Lockheed Critical Experiment Reactor shutDate", "outcome": "OpenCode websearch: ENTEL atlas only; no shutDate."},
+    {"query": "ENTEL \"Lockheed Critical Experiment Reactor\"", "outcome": "OpenCode websearch: ENTEL atlas only; no shutDate."},
+    {"query": "getentel.com Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: ENTEL atlas only; no shutDate."},
+    {"query": "ENTEL US0179 shutDate", "outcome": "OpenCode websearch: ENTEL atlas only; no shutDate."},
+    {"query": "https://getentel.com/reactors.json Lockheed Critical Experiment Reactor", "outcome": "Shell Python: research-gnal-lockheed-critical-experiment-reactor shutdown null, terminated null, started 1958-06-09."}
+  ],
+  "sources": [
+    {"id": "src-entel-reactors-json", "search": 5, "title": "ENTEL reactors.json: Lockheed Critical Experiment Reactor", "url": "https://getentel.com/reactors.json", "publisher": "ENTEL", "published": "2026-12-30", "family": "entel", "type": "primary ENTEL JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-entel-570-shutdown-null",
+      "kind": "claim",
+      "title": "ENTEL sets no 570 shutDate",
+      "date": "2027-01-01",
+      "detail": "ENTEL reactors.json for research-gnal-lockheed-critical-experiment-reactor gives shutdown null, terminated null, started 1958-06-09, status decommissioned, iaea_id 570. No shutDate was set.",
+      "status": "tentative",
+      "rationale": "Direct ENTEL JSON fetch; ENTEL adds dates only once a dated source confirms them.",
+      "evidence": [
+        {"source": "src-entel-reactors-json", "locator": "research-gnal-lockheed-critical-experiment-reactor", "stance": "supports", "note": "shutdown null, terminated null, started 1958-06-09, decommissioned."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-570-mirror-no-shutdate"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "entel-570-shutdate", "question": "Does ENTEL set a 570 shutDate?", "basis": "claim-entel-570-shutdown-null", "query": "ENTEL reactors.json 570 shutdown", "test": "ENTEL must set a date; null alone does not."},
+    {"id": "entel-570-shutdown", "question": "Does ENTEL set 570 shutdown?", "basis": "claim-entel-570-shutdown-null", "query": "ENTEL Lockheed Critical Experiment Reactor shutdown", "test": "ENTEL must set shutdown; decommissioned alone does not."},
+    {"id": "rrdb-570-entel", "question": "Does ENTEL give 570 a shutDate?", "basis": "claim-entel-570-shutdown-null", "query": "ENTEL 570 shutDate US0179", "test": "ENTEL must set a date; started alone does not."}
+  ]
+}
