@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ia-ch2-access-restricted",
+  "summary": "IA metadata for atomicadventures0000maha gives access-restricted-item true with no expiry date; lending, borrow and access-restricted-circulating are absent.",
+  "searches": [
+    {"query": "archive.org atomicadventures0000maha access-restricted cesium", "outcome": "OpenCode websearch: IA borrow record only; no expiry date."},
+    {"query": "archive.org atomicadventures0000maha access-restricted-item expiry", "outcome": "OpenCode websearch: no expiry hit."},
+    {"query": "https://archive.org/metadata/atomicadventures0000maha", "outcome": "Shell Python: access-restricted-item true; lending, borrow, access-restricted-circulating absent; date 2017."},
+    {"query": "atomicadventures0000maha access-restricted expiry", "outcome": "OpenCode websearch: no expiry date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ia-no-expiry-date",
+      "kind": "claim",
+      "title": "IA metadata gives no access-restriction expiry",
+      "date": "2027-01-01",
+      "detail": "Internet Archive metadata for atomicadventures0000maha sets access-restricted-item true (2017, Pegasus Books) with no expiry date; lending, borrow and access-restricted-circulating fields are absent.",
+      "status": "tentative",
+      "rationale": "Direct IA metadata JSON fetch.",
+      "evidence": [
+        {"source": "src-ia-atomic-adventures-metadata", "locator": "metadata access-restricted-item", "stance": "supports", "note": "access-restricted-item true; no expiry date."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ia-ch2-cesium-grep-401"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ia-ch2-access-restricted-expiry", "question": "When does IA access-restriction expire?", "basis": "claim-ia-no-expiry-date", "query": "atomicadventures0000maha access-restriction expiry date", "test": "Metadata must give an expiry date; access-restricted true alone does not."},
+    {"id": "ia-access-expiry", "question": "Does IA metadata give an expiry?", "basis": "claim-ia-no-expiry-date", "query": "archive.org atomicadventures0000maha expiry", "test": "Metadata must give an expiry date; true alone does not."},
+    {"id": "ia-atomicadventures-expiry", "question": "When does atomicadventures0000maha restriction expire?", "basis": "claim-ia-no-expiry-date", "query": "atomicadventures0000maha expiry date", "test": "Metadata must give an expiry date; 2017 alone does not."}
+  ]
+}
