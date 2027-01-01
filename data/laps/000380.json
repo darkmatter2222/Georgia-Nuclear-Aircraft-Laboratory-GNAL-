@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrs-api-post-json",
+  "summary": "POST JSON to NTRS API still times out. POST to /api/citations/search and /api/citations with q=CERF, page size 5 times out at 30s (WinError 10060); no stats.total or CERF record.",
+  "searches": [
+    {"query": "NTRS API POST citations search CERF page size 5 JSON", "outcome": "OpenCode websearch: NTRS API examples only; no CERF record."},
+    {"query": "NTRS API POST CERF JSON", "outcome": "Shell Python POST: /api/citations/search WinError 10060 timeout at 30s."},
+    {"query": "https://ntrs.nasa.gov/api/citations/search POST CERF", "outcome": "Shell Python POST: WinError 10060 timeout; no stats.total."},
+    {"query": "NTRS POST JSON CERF stats.total", "outcome": "Shell Python POST /api/citations: WinError 10060 timeout; no stats.total."}
+  ],
+  "sources": [
+    {"id": "src-ntrs-api-post-380", "search": 3, "title": "NTRS API POST citations/search, q=CERF, page size 5", "url": "https://ntrs.nasa.gov/api/citations/search", "publisher": "NASA Technical Reports Server", "published": "2027-01-01", "family": "ntrs", "type": "primary API POST"}
+  ],
+  "records": [
+    {
+      "id": "claim-ntrs-post-json-timeout",
+      "kind": "claim",
+      "title": "NTRS POST JSON still times out, no CERF record",
+      "date": "2027-01-01",
+      "detail": "POST JSON (q=CERF, page size 5) to /api/citations/search and /api/citations times out at 30s (WinError 10060). No stats.total and no CERF record was returned.",
+      "status": "tentative",
+      "rationale": "Direct POST; host may be down from this network.",
+      "evidence": [
+        {"source": "src-ntrs-api-post-380", "locator": "POST timeout", "stance": "supports", "note": "WinError 10060 at 30s; no stats.total, no CERF record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrs-api-120s-timeout"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrs-api-post", "question": "Does POST JSON to NTRS API return CERF?", "basis": "claim-ntrs-post-json-timeout", "query": "NTRS API POST CERF", "test": "POST JSON must return stats.total and a CERF record; timeout alone does not."},
+    {"id": "ntrs-post-cerf", "question": "Does NTRS POST return a CERF record?", "basis": "claim-ntrs-post-json-timeout", "query": "NTRS POST CERF record", "test": "POST must return a CERF record; timeout alone does not."},
+    {"id": "ntrs-post-json", "question": "Does NTRS POST JSON return stats.total?", "basis": "claim-ntrs-post-json-timeout", "query": "NTRS POST JSON stats.total CERF", "test": "POST must return stats.total; timeout alone does not."}
+  ]
+}
