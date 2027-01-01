@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-plan-storyboard",
+  "summary": "No plan tile found in storyboard sb0. yt-dlp sb0 (2 slides, 60x45 tiles, 5s interval, 00:00:00-00:11:02) OCR'd upscaled 4x with Tesseract: 0 hits for plan, map, drawing or a date (1957-1959) in all 134 tiles.",
+  "searches": [
+    {
+      "query": "urGYMs0-UcM storyboard plan tile OCR",
+      "outcome": "OpenCode websearch: storyboard guides only; no plan frame."
+    },
+    {
+      "query": "urGYMs0-UcM storyboard site plan",
+      "outcome": "OpenCode websearch: storyboard guides only; no plan."
+    },
+    {
+      "query": "urGYMs0-UcM storyboard plan map drawing",
+      "outcome": "OpenCode websearch: storyboard guides only; no plan."
+    },
+    {
+      "query": "YouTube storyboard sb0 urGYMs0-UcM plan",
+      "outcome": "OpenCode websearch: storyboard guides only; no plan."
+    },
+    {
+      "query": "python -m yt_dlp -f sb0 urGYMs0-UcM plan OCR",
+      "outcome": "Shell Python: sb0 mhtml 76,944 bytes, Slide 1 00:00:00-00:08:14, Slide 2 00:08:14-00:11:02."
+    },
+    {
+      "query": "Tesseract OCR sb0 tiles plan map drawing",
+      "outcome": "Shell Python: 134 tiles OCR'd upscaled 4x; plan/map/drawing/date hits 0."
+    }
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-storyboard-no-plan-ocr",
+      "kind": "claim",
+      "title": "67567 storyboard OCR shows no plan",
+      "date": "2026-12-31",
+      "detail": "yt-dlp sb0 storyboard (2 slides, 60x45 tiles, 5s interval, 00:00:00-00:11:02) OCR'd upscaled 4x found 0 hits for plan, map, drawing or a 1957-1959 date in all 134 tiles. No dated plan frame was identified.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download and Tesseract OCR; 60x45 tiles may hide small plan labels.",
+      "evidence": [
+        {
+          "source": "src-youtube-67567",
+          "locator": "Storyboard sb0, Slide 1-2, 134 tiles, 5s interval",
+          "stance": "supports",
+          "note": "Plan/map/drawing/date hits 0; no dated plan frame."
+        }
+      ],
+      "links": [
+        {
+          "relation": "supports",
+          "target": "claim-67567-no-plan-frame-captions"
+        }
+      ]
+    }
+  ],
+  "next": [
+    {
+      "id": "film-67567-storyboard-plan",
+      "question": "Does a higher-resolution storyboard show a plan?",
+      "basis": "claim-67567-storyboard-no-plan-ocr",
+      "query": "urGYMs0-UcM sb0 plan OCR",
+      "test": "A higher-resolution tile must show a plan; 60x45 OCR alone does not."
+    },
+    {
+      "id": "film-67567-plan-sb0",
+      "question": "Does sb0 show a dated plan visually?",
+      "basis": "claim-67567-storyboard-no-plan-ocr",
+      "query": "urGYMs0-UcM storyboard plan visual 1959",
+      "test": "A tile must show a dated plan visually; OCR alone does not."
+    },
+    {
+      "id": "film-sb0-plan-ocr",
+      "question": "Does sb1 or sb2 OCR show a plan?",
+      "basis": "claim-67567-storyboard-no-plan-ocr",
+      "query": "urGYMs0-UcM sb1 sb2 plan OCR",
+      "test": "A sb1/sb2 tile must show a plan; sb0 alone does not."
+    }
+  ]
+}
