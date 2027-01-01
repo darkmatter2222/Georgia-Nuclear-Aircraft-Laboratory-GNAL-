@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "docket-05000172-1967-ml",
+  "summary": "No 1967 ML for Lockheed 671017 under another docket. APS POST for q '671017 Lockheed' with DocumentDate in 1967 returned count 0; unfiltered it returned 3 hits, earliest ML20092L958 dated 1968-05-16 under Docket 05000172. A 1967 DocumentDate search for 671017 alone returned 15 hits, all under other dockets (e.g. 05000289) and none a Lockheed 671017 ML.",
+  "searches": [
+    {"query": "APS 671017 Lockheed ML 1967", "outcome": "OpenCode websearch: NARA 671017 firing-date record and unrelated Lockheed 1967 hits; no ML."},
+    {"query": "https://adams-search.nrc.gov/api/search q 671017 Lockheed DocumentDate 1967 filters anyFilters", "outcome": "Shell Python POST: count 0 for 1967; unfiltered count 3, earliest ML20092L958, 1968-05-16, Docket 05000172."},
+    {"query": "\"671017\" Lockheed ML 1967 NRC", "outcome": "OpenCode websearch: NARA 671017 firing-date record and unrelated Lockheed 1967 hits; no ML."},
+    {"query": "https://adams-search.nrc.gov/api/search q 671017 DocumentDate 1967 filters anyFilters", "outcome": "Shell Python POST: count 15 in 1967, all other dockets (e.g. 05000289); none a Lockheed 671017 ML."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-671017-lockheed-no-1967-ml-449",
+      "kind": "claim",
+      "title": "No 1967 ML for Lockheed 671017 under another docket",
+      "date": "2027-01-01",
+      "detail": "APS POST for q '671017 Lockheed' with DocumentDate in calendar 1967 returned count 0. Unfiltered, the same query returned 3 hits, earliest ML20092L958 dated 1968-05-16 under Docket 05000172. A 1967 DocumentDate search for 671017 alone returned 15 hits under other dockets, none a Lockheed 671017 ML. This is a negative APS result, not proof no 1967 letter exists under another accession or title.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON with the documented filters/anyFilters shape; 671017 in a 1968 title alone does not satisfy the 1967 test.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search, q 671017 Lockheed, DocumentDate 1967", "stance": "supports", "note": "Count 0 in 1967; unfiltered earliest ML20092L958, 1968-05-16, Docket 05000172."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-aps-api-05000172-1967-no-ml"}],
+      "publication": "journal"
+    }
+  ],
+  "next": [
+    {"id": "lockheed-671017-accession-1967", "question": "Does an ML1967 accession cite 671017 Lockheed?", "basis": "claim-671017-lockheed-no-1967-ml-449", "query": "APS AccessionNumber ML1967 Lockheed 671017", "test": "An ML1967 accession must cite 671017 Lockheed; a 1968 title alone does not."},
+    {"id": "lockheed-671017-title-1967", "question": "Does a 1967 title mention Lockheed 671017?", "basis": "claim-671017-lockheed-no-1967-ml-449", "query": "APS DocumentTitle Lockheed 671017 1967", "test": "A 1967 title must mention Lockheed 671017; DocumentDate alone does not."},
+    {"id": "lockheed-671017-docket-05000289", "question": "Is 671017 under Docket 05000289 a Lockheed hit?", "basis": "claim-671017-lockheed-no-1967-ml-449", "query": "APS 671017 DocketNumber 05000289 Lockheed", "test": "A 05000289 hit must name Lockheed; 671017 alone does not."}
+  ]
+}
