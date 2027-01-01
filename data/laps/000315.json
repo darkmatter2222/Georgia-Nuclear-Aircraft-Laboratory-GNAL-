@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5404-dlg-coverage-which-point",
+  "summary": "Neither DLG coverage point is tied to the pictured structure. 34.42121, -84.11908 is Dawsonville town centre (GeoNames/GN), and 34.4443, -84.17064 is Dawson County; no source ties either to the AJC 5404 landmark.",
+  "searches": [
+    {"query": "gsu_ajc_5404 coverage 34.42121 -84.11908 Dawsonville", "outcome": "OpenCode websearch: DLG record only; 34.42121 is Dawsonville town."},
+    {"query": "\"gsu_ajc_5404\" 34.42121", "outcome": "OpenCode websearch: DLG record only; no landmark tie."},
+    {"query": "\"34.42121\" \"-84.11908\" Dawsonville", "outcome": "OpenCode websearch: GeoNames Dawsonville town centre; no landmark."},
+    {"query": "gsu_ajc_5404 34.4443 -84.17064", "outcome": "OpenCode websearch: DLG record only; 34.4443 is Dawson County."},
+    {"query": "https://dlg.usg.edu/record/gsu_ajc_5404", "outcome": "OpenCode webfetch: Location fields Dawson County 34.4443, -84.17064 and Dawsonville 34.42121, -84.11908; no landmark tie."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-coverage-dawsonville-point",
+      "kind": "claim",
+      "title": "DLG coverage points name no landmark",
+      "date": "1960-06-23",
+      "detail": "DLG Location fields give Dawson County 34.4443, -84.17064 and Dawsonville 34.42121, -84.11908. The Dawsonville point is the town centre; neither point is tied to the pictured structure.",
+      "status": "tentative",
+      "rationale": "Direct DLG fetch; coverage points are county/town, not landmark.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5404", "locator": "Location fields", "stance": "supports", "note": "Dawson County 34.4443, -84.17064; Dawsonville 34.42121, -84.11908; no landmark tie."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-caption-no-landmark"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-coverage-point", "question": "Does any source tie 34.4443 to the landmark?", "basis": "claim-ajc-5404-coverage-dawsonville-point", "query": "gsu_ajc_5404 coverage Dawsonville 34.42121", "test": "A source must tie a point to the landmark; DLG alone does not."},
+    {"id": "ajc-5404-dawsonville-point", "question": "Does any source tie 34.42121 to the landmark?", "basis": "claim-ajc-5404-coverage-dawsonville-point", "query": "DLG gsu_ajc_5404 location Dawsonville", "test": "A source must tie a point to the landmark; town centre alone does not."},
+    {"id": "dlg-5404-coverage", "question": "Does DLG tie either point to the landmark?", "basis": "claim-ajc-5404-coverage-dawsonville-point", "query": "gsu_ajc_5404 34.4443", "test": "DLG must tie a point to the landmark; county/town alone does not."}
+  ]
+}
