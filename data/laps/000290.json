@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "ml6505200080-app-a",
+  "summary": "Title List 6505200080 App A lists no hot cell document or number. Vol. 7 No. 5 (IA djvu.txt) entry 6505200080 says only 'Forwards documents listed in App A' for a 1967 hot cell FOIA response (Felton, 84/10/25); App A contents are not printed in the Title List.",
+  "searches": [
+    {"query": "6505200080 App A 1967 hot cell Georgia Nuclear documents", "outcome": "OpenCode websearch: Title List Vol 7 No 5 only; 'Forwards documents listed in App A', no contents."},
+    {"query": "\"6505200080\" \"App A\" hot cell", "outcome": "OpenCode websearch: Title List Vol 7 No 5 only; no App A contents."},
+    {"query": "\"6505200080\" Title List hot cell", "outcome": "OpenCode websearch: Title List Vol 7 No 5 only."},
+    {"query": "site:nrc.gov 6505200080 App A", "outcome": "OpenCode websearch: no NRC App A contents."},
+    {"query": "6505200080 Georgia Nuclear hot cell 1967", "outcome": "OpenCode websearch: Title List Vol 7 No 5 only."},
+    {"query": "https://archive.org/download/in.ernet.dli.2015.165473/2015.165473.Title-List-Of-Documents-Made-Publicly-Available-Vol7-No5_djvu.txt 6505200080", "outcome": "Shell Python djvu.txt grep: entry 6505200080 'Forwards documents listed in App A'; no App A contents or number."}
+  ],
+  "sources": [
+    {"id": "src-titlelist-vol7-no5", "search": 6, "title": "Title List of Documents Made Publicly Available, Vol. 7 No. 5", "url": "https://archive.org/download/in.ernet.dli.2015.165473/2015.165473.Title-List-Of-Documents-Made-Publicly-Available-Vol7-No5_djvu.txt", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1984", "family": "title-list-vol7", "type": "primary Title List djvu.txt"}
+  ],
+  "records": [
+    {
+      "id": "claim-titlelist-6505200080-appa-no-contents",
+      "kind": "claim",
+      "title": "Title List 6505200080 App A contents not printed",
+      "date": "2026-12-31",
+      "detail": "Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25) forwards documents listed in App A for the 1967 hot cell FOIA response, but the Title List prints no App A contents, hot cell document or building number.",
+      "status": "tentative",
+      "rationale": "Direct djvu.txt grep; App A itself not inspected.",
+      "evidence": [
+        {"source": "src-titlelist-vol7-no5", "locator": "P. Operating license stage, 6505200080", "stance": "supports", "note": "Forwards documents listed in App A; no contents or number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ml-r86-appendix-a-no-hot-cell-number"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml6505200080-contents", "question": "Does the 6505200080 letter list App A documents?", "basis": "claim-titlelist-6505200080-appa-no-contents", "query": "Title List Vol 7 No 5 6505200080 App A contents", "test": "The letter must list App A documents; Title List alone does not."},
+    {"id": "appa-6505200080", "question": "Does App A name a hot cell document?", "basis": "claim-titlelist-6505200080-appa-no-contents", "query": "6505200080 App A documents list", "test": "App A must name a hot cell document; Title List alone does not."},
+    {"id": "titlelist-appa-contents", "question": "Does any Title List print App A contents?", "basis": "claim-titlelist-6505200080-appa-no-contents", "query": "Title List 6505200080 App A hot cell document number", "test": "A Title List must print contents; Vol 7 No 5 alone does not."}
+  ]
+}
