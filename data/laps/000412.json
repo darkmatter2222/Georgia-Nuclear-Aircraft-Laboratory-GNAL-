@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-content-hot-cell",
+  "summary": "APS content search q=hot cell for Docket 05000172 returns 15 MLs, including ML20092L280 (1963-09-26) and ML20127F309 (1978-11-30).",
+  "searches": [
+    {"query": "adams-search 05000172 hot cell content", "outcome": "OpenCode websearch: APS guides only; no ML."},
+    {"query": "APS DocketNumber 05000172 q hot cell size 300", "outcome": "Shell Python APS POST: count 15."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q hot cell", "outcome": "Shell Python APS POST (content:true, size 300): count 15."},
+    {"query": "APS 05000172 hot cell content 15", "outcome": "OpenCode websearch: no ML."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-hotcell-15",
+      "kind": "claim",
+      "title": "APS indexes hot cell in 15 Docket 05000172 MLs",
+      "date": "2027-01-01",
+      "detail": "APS POST DocketNumber 05000172, q=hot cell, content:true returns count 15, including ML20092L280 (1963-09-26) and ML20127F309 (1978-11-30).",
+      "status": "tentative",
+      "rationale": "Direct APS JSON.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search q hot cell, DocketNumber 05000172", "stance": "supports", "note": "Count 15; includes ML20092L280 and ML20127F309."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-content-no-appendix-a-hot-cell"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-content-hot-cell-entry", "question": "Does APS index hot cell in 05000172 content?", "basis": "claim-aps-hotcell-15", "query": "APS hot cell 05000172 content", "test": "A content hit must name hot cell; homepage alone does not."},
+    {"id": "aps-hotcell-15", "question": "Does APS return 15 hot-cell MLs?", "basis": "claim-aps-hotcell-15", "query": "APS 05000172 hot cell 15 MLs", "test": "API must return 15 MLs; count alone does not."},
+    {"id": "aps-hot-cell-05000172", "question": "Does APS index hot cell for 05000172?", "basis": "claim-aps-hotcell-15", "query": "adams-search hot cell 05000172", "test": "A content hit must name hot cell; homepage alone does not."}
+  ]
+}
