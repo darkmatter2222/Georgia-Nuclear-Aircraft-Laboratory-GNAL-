@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "purl-creator-849t1g1kj4",
+  "summary": "Blacklight JSON for 849t1g1kj4-cor has no creator field. Attributes list title, date, format, genre, subjects, identifiers and holding repository only.",
+  "searches": [
+    {"query": "Emory purl 849t1g1kj4 Creator field", "outcome": "OpenCode websearch: purl HTML only; no Creator."},
+    {"query": "Blacklight JSON 849t1g1kj4 creator", "outcome": "OpenCode websearch: no JSON creator."},
+    {"query": "https://digital.library.emory.edu/catalog/849t1g1kj4-cor.json", "outcome": "Shell Python: 200 JSON, 5,561 bytes; attributes have no creator key."},
+    {"query": "Emory 849t1g1kj4 Creator", "outcome": "OpenCode websearch: no Creator hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-blacklight-849t1g1kj4-no-creator",
+      "kind": "claim",
+      "title": "Blacklight JSON names no creator for 849t1g1kj4",
+      "date": "2027-01-01",
+      "detail": "Blacklight JSON for 849t1g1kj4-cor (5,561 bytes) lists attributes title, date created, format, genre, subjects, identifiers, institution, holding repository, call number and rights, with no creator field.",
+      "status": "tentative",
+      "rationale": "Direct Blacklight JSON fetch.",
+      "evidence": [
+        {"source": "src-emory-blacklight-849t1g1kj4", "locator": "data.attributes keys", "stance": "supports", "note": "No creator key among 17 attribute keys."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-purl-849t1g1kj4-no-creator"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "purl-creator-849t1g1kj4-json", "question": "Does Blacklight JSON name a creator?", "basis": "claim-blacklight-849t1g1kj4-no-creator", "query": "Blacklight 849t1g1kj4 creator JSON", "test": "JSON must name a creator; purl HTML alone does not."},
+    {"id": "blacklight-creator-849t1g1kj4", "question": "Does Blacklight name a creator for 849t1g1kj4?", "basis": "claim-blacklight-849t1g1kj4-no-creator", "query": "Emory Blacklight 849t1g1kj4 creator", "test": "JSON must name a creator; attributes alone do not."},
+    {"id": "purl-creator", "question": "Does Emory JSON name a creator?", "basis": "claim-blacklight-849t1g1kj4-no-creator", "query": "Emory 849t1g1kj4 creator JSON", "test": "JSON must name a creator; purl alone does not."}
+  ]
+}
