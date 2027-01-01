@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-visibility-488",
+  "summary": "No, no visibility for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Facing South May 14, 1978 Goolrick story, Knox County Library and ProQuest clipping-publicity guidance, NYU Undercover Reporting 1979 articles, StoryCorps, Chester Goolrick III obituary, Newspapers.com homepage and unrelated Goolrick and clipping-plane results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping visibility, May 20 1978", "outcome": "OpenCode websearch: Facing South May 14, 1978 Goolrick story, Knox County Library (clips public by default), ProQuest LibGuides, Newspapers.com homepage/search/welcome, Genealogy Explained, Wikipedia talk; no visibility for 399075614."},
+    {"query": "\"Dawsonville\" Lockheed reactor local news reader questions fresh angle", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen articles, Facing South, Gainesville Times, CL reservoir, Vanguard, Kennesaw State thesis; public discussion only, no visibility or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping visibility", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, StoryCorps, New Yorker 1956, Undercover Reporting book, Facing South, Chester Goolrick III obituary, RFK Award; no visibility for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" visibility", "outcome": "OpenCode websearch: Newspapers.com Lineage, publications list, blog obituary tips, jjgoolsk profile, Delaware County Daily Times Chester, Chester and District Standard; no Chester Goolrick visibility for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping visibility", "outcome": "OpenCode websearch: Page Goolrick, McNeel clipping-plane, Fredericksburg Free Press Goolrick, Chaos/Rhino clipping-plane forums; no clipping visibility for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-visibility-399075614-489",
+      "kind": "claim",
+      "title": "No clipping visibility shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for visibility of a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Facing South May 14, 1978 Goolrick story, Knox County Library and ProQuest clipping-publicity guidance, NYU Undercover Reporting 1979 articles, StoryCorps, Chester Goolrick III obituary, Newspapers.com homepage and unrelated Goolrick and clipping-plane results. No visibility for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show clipping visibility, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no clipping visibility naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-source-399075614-488"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-visibility", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show whether a Chester Goolrick clipping for 399075614 is public?", "answer": "No. Searches on January 1, 2027 found no visibility shown for a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Facing South, NYU Undercover Reporting 1979 articles, StoryCorps, Chester Goolrick obituary and unrelated clipping-publicity guidance.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-visibility-399075614-489"], "aliases": ["Is the Chester Goolrick clipping from the May 20, 1978 page 399075614 shown as public, private or shared, if any record states its visibility?"], "technical": "The test required a public, private or shared visibility tied to 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general clipping-publicity guidance. This establishes no visibility was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-edited-489", "question": "Does any record show when a Chester Goolrick clipping for 399075614 was edited?", "basis": "claim-newspaperscom-no-chester-clipping-visibility-399075614-489", "query": "newspapers.com 399075614 Chester Goolrick clipping edited, May 20 1978", "test": "A clipping edited date must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-399075614-chester-clipping-public-489", "question": "Does any record show a Chester Goolrick clipping for 399075614 as public?", "basis": "claim-newspaperscom-no-chester-clipping-visibility-399075614-489", "query": "newspapers.com 399075614 Chester Goolrick clipping public May 20 1978", "test": "A public Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
