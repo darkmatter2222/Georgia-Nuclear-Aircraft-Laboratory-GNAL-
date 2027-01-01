@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "afr-87-5-1957-afp67",
+  "summary": "No 1957 AFR 87-5 edition was found. Air Force Base uploads list AFR 87-5 only in 1955, 1962 and 1973 editions; no 1957 edition lists AFP 67.",
+  "searches": [
+    {"query": "AFR 87-5 1957 AFP 67 Dawsonville", "outcome": "OpenCode websearch: AFR 87-5 1955/1962/1973 only; no 1957 edition."},
+    {"query": "\"AFR 87-5\" 1957 \"Air Force Plant 67\"", "outcome": "OpenCode websearch: AFR 87-5 1955/1962/1973 only."},
+    {"query": "AFR 87-5 1957 Dawsonville", "outcome": "OpenCode websearch: AFR 87-5 1955/1962/1973 only."},
+    {"query": "Air Force Regulation 87-5 1957 AFP 67", "outcome": "OpenCode websearch: AFR 87-5 1955/1962/1973 only."},
+    {"query": "https://www.airforcebase.net/uploads/uploads.html AFR 87-5 1957", "outcome": "Shell Python: uploads list AFR 87-5 19550923, 19620302, 19730215 only; no 1957 edition."}
+  ],
+  "sources": [
+    {"id": "src-airforcebase-uploads", "search": 5, "title": "Uploads: Reference Documents - Scott's USAF Installations Page", "url": "https://www.airforcebase.net/uploads/uploads.html", "publisher": "Scott's USAF Installations Page", "published": "unknown", "family": "airforcebase-uploads", "type": "primary uploads list"}
+  ],
+  "records": [
+    {
+      "id": "claim-afr-87-5-1957-no-edition",
+      "kind": "claim",
+      "title": "No 1957 AFR 87-5 edition found",
+      "date": "2027-01-01",
+      "detail": "Air Force Base uploads list AFR 87-5 only in 1955, 1962 and 1973 editions. No 1957 edition lists AFP 67.",
+      "status": "tentative",
+      "rationale": "Direct uploads list fetch; a 1957 edition could be under another host.",
+      "evidence": [
+        {"source": "src-airforcebase-uploads", "locator": "AFR 87-5 entries", "stance": "supports", "note": "19550923, 19620302, 19730215 only; no 1957."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-afr-87-5-no-afp67"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "afr-87-5-1957", "question": "Does a 1957 AFR 87-5 exist?", "basis": "claim-afr-87-5-1957-no-edition", "query": "AFR 87-5 1957 edition", "test": "A 1957 edition must list AFP 67; uploads list alone does not."},
+    {"id": "afr-87-5-1957-edition", "question": "Does a 1957 AFR 87-5 list AFP 67?", "basis": "claim-afr-87-5-1957-no-edition", "query": "Air Force Regulation 87-5 1957", "test": "A 1957 edition must list AFP 67; 1955 alone does not."},
+    {"id": "afr1957-afp67", "question": "Does AFR 87-5 1957 name AFP 67?", "basis": "claim-afr-87-5-1957-no-edition", "query": "AFR 87-5 1957 AFP 67", "test": "A 1957 edition must name AFP 67; uploads list alone does not."}
+  ]
+}
