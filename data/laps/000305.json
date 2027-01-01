@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "rg326-catalog-dawsonville",
+  "summary": "RG 326 Dawsonville search returns 0 hits. Proxy v3 recordGroupNumber=326 + q=Dawsonville returned total 0 (Dawson and Georgia Nuclear also 0 in this run); no GNAL hit was named.",
+  "searches": [
+    {"query": "catalog.archives.gov proxy v3 recordGroupNumber 326 Dawsonville", "outcome": "OpenCode websearch: Catalog API docs only; no GNAL hit."},
+    {"query": "catalog.archives.gov recordGroupNumber 326 Dawsonville GNAL", "outcome": "OpenCode websearch: RG 326 Atomic Energy Commission only; no GNAL."},
+    {"query": "site:catalog.archives.gov RG 326 Dawsonville", "outcome": "OpenCode websearch: Dawson County Courthouse only; no GNAL."},
+    {"query": "NARA Catalog 326 Dawsonville Georgia Nuclear", "outcome": "OpenCode websearch: RG 326 Atomic Energy Commission only."},
+    {"query": "https://catalog.archives.gov/proxy/v3/records/search?recordGroupNumber=326&q=Dawsonville", "outcome": "Shell Python: hits.total.value 0; Dawson and Georgia Nuclear also 0."}
+  ],
+  "sources": [
+    {"id": "src-nara-326-dawsonville", "search": 5, "title": "NARA Catalog proxy v3: recordGroupNumber 326, q=Dawsonville", "url": "https://catalog.archives.gov/proxy/v3/records/search?recordGroupNumber=326&q=Dawsonville", "publisher": "National Archives", "published": "2027-01-01", "family": "nara-rg326", "type": "primary catalog API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-rg326-dawsonville-zero",
+      "kind": "claim",
+      "title": "RG 326 Dawsonville search returns 0 hits",
+      "date": "2027-01-01",
+      "detail": "Proxy v3 recordGroupNumber=326 + q=Dawsonville returned hits.total.value 0; q=Dawson and q=Georgia Nuclear also returned 0 in this run. No GNAL hit was named.",
+      "status": "tentative",
+      "rationale": "Direct proxy v3 JSON; catalog q may match metadata not scope text.",
+      "evidence": [
+        {"source": "src-nara-326-dawsonville", "locator": "body.hits.total.value", "stance": "supports", "note": "Total 0 for Dawsonville; Dawson and Georgia Nuclear also 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rg326-catalog-no-gnal-series"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rg326-dawsonville", "question": "Does RG 326 Dawsonville return a GNAL hit?", "basis": "claim-rg326-dawsonville-zero", "query": "RG 326 Dawsonville GNAL", "test": "A hit must name GNAL; total 0 alone does not."},
+    {"id": "rg326-326-dawsonville", "question": "Does proxy v3 326 return Dawsonville?", "basis": "claim-rg326-dawsonville-zero", "query": "catalog 326 Dawsonville", "test": "A hit must name GNAL; total 0 alone does not."},
+    {"id": "dawsonville-rg326", "question": "Does RG 326 name Dawsonville GNAL?", "basis": "claim-rg326-dawsonville-zero", "query": "NARA RG 326 Dawsonville GNAL series", "test": "A series must name GNAL; total 0 alone does not."}
+  ]
+}
