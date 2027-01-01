@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "f3692-5-eua179",
+  "summary": "No EUA 179 finding aid defines F3692. Web searches return only unrelated F3692 products and Emory finding-aid guides; no EUA 179 F3692 definition.",
+  "searches": [
+    {"query": "EUA 179 F3692-5", "outcome": "OpenCode websearch: unrelated F3692 products only; no EUA 179 definition."},
+    {"query": "\"EUA 179\" \"F3692\"", "outcome": "OpenCode websearch: unrelated F3692 products only; no EUA 179 hit."},
+    {"query": "Emory EUA 179 finding aid F3692", "outcome": "OpenCode websearch: Emory finding-aid guides only; no F3692 definition."},
+    {"query": "EUA 179 finding aid F3692-5", "outcome": "OpenCode websearch: no EUA 179 F3692-5 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-eua179-no-f3692-definition",
+      "kind": "claim",
+      "title": "No EUA 179 finding aid defines F3692",
+      "date": "2027-01-01",
+      "detail": "Web searches for EUA 179 and F3692/F3692-5 return no finding aid defining F3692. Only unrelated F3692 products and Emory finding-aid guides appear.",
+      "status": "tentative",
+      "rationale": "Websearch null result only; PUI 403 may hide a definition.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179 Box 10 Folder 13; websearches find no F3692 definition."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-f3692-5-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "eua179-f3692", "question": "Does the EUA 179 finding aid define F3692?", "basis": "claim-eua179-no-f3692-definition", "query": "EUA 179 finding aid F3692", "test": "A finding aid must define F3692; the purl alone does not."},
+    {"id": "eua179-f3692-5", "question": "Does EUA 179 define F3692-5?", "basis": "claim-eua179-no-f3692-definition", "query": "EUA 179 F3692-5 definition", "test": "A finding aid must define F3692-5; null search alone does not."},
+    {"id": "eua179-definition", "question": "Does any EUA 179 source define F3692?", "basis": "claim-eua179-no-f3692-definition", "query": "EUA 179 F3692 definition Emory", "test": "A source must define F3692; purl alone does not."}
+  ]
+}
