@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-ml20127e804-cesium137-context",
+  "summary": "ML20127E804 full text names cesium 137 once: Dewar said 'about 80,000 curies each of cobalt 60 and cesium 137 are on hand under a State of Georgia license' for Lockheed-Georgia facilities at Dawsonville other than the RER, in the 1970-10-02 Special Insp Rept 50-172/70-02.",
+  "searches": [
+    {"query": "ML20127E804 cesium-137 Inspection Report 50-172/70-02", "outcome": "OpenCode websearch: no ML20127E804 text; unrelated cesium-137 reports."},
+    {"query": "\"ML20127E804\" cesium-137", "outcome": "OpenCode websearch: no ML20127E804 hit."},
+    {"query": "https://adams-search.nrc.gov/api/search/ML20127E804", "outcome": "Shell Python APS GET: content field, cesium count 1; 'about 80,000 curies each of cobalt 60 and cesium 137 are on hand under a State of Georgia license.'"},
+    {"query": "ML20127E804 cesium 137 80000 curies", "outcome": "OpenCode websearch: no ML20127E804 hit."}
+  ],
+  "sources": [
+    {"id": "src-aps-ml20127e804-332", "search": 3, "title": "APS API document ML20127E804, Special Insp Rept 50-172/70-02", "url": "https://adams-search.nrc.gov/api/search/ML20127E804", "publisher": "U.S. Nuclear Regulatory Commission", "published": "1970-10-02", "family": "adams-aps", "type": "primary API JSON full text"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml20127e804-cesium137-context",
+      "kind": "claim",
+      "title": "ML20127E804: 80,000 curies cesium 137 on hand under Georgia license",
+      "date": "1970-10-02",
+      "detail": "In ML20127E804 (Special Insp Rept 50-172/70-02, 1970-10-02), Dewar said about 80,000 curies each of cobalt 60 and cesium 137 were on hand under a State of Georgia license for Lockheed-Georgia facilities at Dawsonville other than the RER. 'cesium' occurs once in the content field.",
+      "status": "tentative",
+      "rationale": "Direct APS API GET content field; single family.",
+      "evidence": [
+        {"source": "src-aps-ml20127e804-332", "locator": "document.content, cesium occurrence", "stance": "supports", "note": "Quote: about 80,000 curies each of cobalt 60 and cesium 137 on hand under a State of Georgia license."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-50-172-cesium-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml20127e804-cesium137", "question": "Where does cesium-137 occur in ML20127E804?", "basis": "claim-ml20127e804-cesium137-context", "query": "ML20127E804 cesium 137 context Dawsonville", "test": "Full text must quote cesium 137 in context; q count alone does not."},
+    {"id": "ml20127e804-cesium-context", "question": "What is the cesium 137 context in ML20127E804?", "basis": "claim-ml20127e804-cesium137-context", "query": "ML20127E804 Dewar cesium 137 Georgia license", "test": "Content must quote Dewar and the Georgia license; title alone does not."},
+    {"id": "ml20127e804-80000-curies", "question": "Is 80,000 curies cesium 137 stated in ML20127E804?", "basis": "claim-ml20127e804-cesium137-context", "query": "ML20127E804 80000 curies cesium 137", "test": "Content must state 80,000 curies; q count alone does not."}
+  ]
+}
