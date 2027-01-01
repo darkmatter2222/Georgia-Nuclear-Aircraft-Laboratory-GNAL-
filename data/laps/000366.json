@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac147-acrs-1960-lac147-date",
+  "summary": "No ACRS letter cites LAC 147 with a 1960 date. The 1960 ACRS letter ML25161A106 (12/10/1960) has 147 count 0 and LAC count 0; ACRS cites LAC 147 only as 15 January 1958.",
+  "searches": [
+    {"query": "ACRS LAC 147 Radiation Effects Reactor Safeguards 1960 date", "outcome": "OpenCode websearch: ACRS cites LAC-147 as 15 January 1958; no 1960 LAC 147 date."},
+    {"query": "\"LAC 147\" \"1960\" ACRS Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: ACRS 1958 citations only."},
+    {"query": "ML25161A106 LAC 147 1960", "outcome": "Shell Python pypdf: 147 count 0, LAC count 0 in 1960 ACRS letter."},
+    {"query": "ACRS 1960 LAC 147 1958", "outcome": "OpenCode websearch: ACRS 1958/1959 letters cite LAC 147 as 15 January 1958."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-acrs-1960-no-lac147-date",
+      "kind": "claim",
+      "title": "No ACRS letter cites LAC 147 with a 1960 date",
+      "date": "1960-12-10",
+      "detail": "ML25161A106 (ACRS, 12/10/1960) has 147 count 0 and LAC count 0. ACRS letters cite LAC 147 as Radiation Effects Reactor Safeguards, Hazards Summary Report, 15 January 1958.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of ML25161A106 plus websearch.",
+      "evidence": [
+        {"source": "src-nrc-ml25161a106", "locator": "full text grep", "stance": "supports", "note": "147 count 0, LAC count 0 in 1960 letter."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac147-date-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "acrs-1960-lac147-date", "question": "Does any ACRS letter cite LAC 147 with a 1960 date?", "basis": "claim-acrs-1960-no-lac147-date", "query": "ACRS LAC 147 1960 date", "test": "ACRS letter must cite LAC 147 with a 1960 date; 1958 citations alone do not."},
+    {"id": "acrs-lac147-1960", "question": "Does ACRS cite LAC 147 in 1960?", "basis": "claim-acrs-1960-no-lac147-date", "query": "ACRS LAC 147 1960", "test": "ACRS letter must cite LAC 147; ML25161A106 147 count 0 alone does not."},
+    {"id": "acrs-1960-147", "question": "Does a 1960 ACRS letter mention 147?", "basis": "claim-acrs-1960-no-lac147-date", "query": "ACRS 1960 147 Radiation Effects", "test": "1960 letter must mention 147; 1958 citation alone does not."}
+  ]
+}
