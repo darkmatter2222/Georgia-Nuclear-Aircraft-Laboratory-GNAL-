@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "prdi-sheet-50-172",
+  "summary": "No PRDI sheet naming 50-172 in 1967 was found. Searches return only the NRC PDR guide (Chronological Sheets to 1977; PRDI 1967 to mid-1978) with no 50-172 sheet entry.",
+  "searches": [
+    {"query": "Chronological Sheets 50-172 1967 PDR", "outcome": "OpenCode websearch: NRC PDR guide only; no 50-172 sheet."},
+    {"query": "\"Chronological Sheets\" \"50-172\" 1967", "outcome": "OpenCode websearch: no Chronological Sheets result."},
+    {"query": "NRC PRDI 50-172 1967 Chronological Sheet", "outcome": "OpenCode websearch: PDR guide only; no sheet."},
+    {"query": "PRDI sheet 50-172 1967", "outcome": "OpenCode websearch: no 50-172 sheet."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-prdi-sheet-50-172-1967-none",
+      "kind": "claim",
+      "title": "No PRDI sheet names 50-172 in 1967",
+      "date": "2027-01-01",
+      "detail": "Web searches find only the NRC PDR guide stating Chronological Sheets cover Docket 50 to 1977 and PRDI covers 1967 to mid-1978. No sheet listing 50-172 in 1967 was inspected.",
+      "status": "tentative",
+      "rationale": "Negative websearch result; sheet contents are PDR-held.",
+      "evidence": [
+        {"source": "src-nrc-pdr-ref-materials", "locator": "Indexes, retrospective indexes", "stance": "supports", "note": "Chronological Sheets Docket 50 to 1977; PRDI 1967 to mid-1978; no 50-172 sheet shown."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-prdi-sheets-no-50-172-1967"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "prdi-sheet-50-172-1967", "question": "Does a PRDI sheet name 50-172 in 1967?", "basis": "claim-prdi-sheet-50-172-1967-none", "query": "PRDI sheet 50-172 1967 PDR", "test": "A sheet must list 50-172 1967; PDR guide alone does not."},
+    {"id": "prdi-50-172-sheet", "question": "Does a PRDI sheet list 50-172?", "basis": "claim-prdi-sheet-50-172-1967-none", "query": "PRDI 50-172 sheet 1967", "test": "A sheet must list 50-172; range alone does not."},
+    {"id": "chron-sheet-50-172-1967", "question": "Does a Chronological Sheet list 50-172 in 1967?", "basis": "claim-prdi-sheet-50-172-1967-none", "query": "Chronological Sheet 50-172 1967", "test": "A sheet must list 50-172 1967; guide alone does not."}
+  ]
+}
