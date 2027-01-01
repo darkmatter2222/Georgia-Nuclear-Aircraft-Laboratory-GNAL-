@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "lead": "ajc-5404-jp2-resc-values",
+  "summary": "5403.jp2 res/resc payload is 600, 254, 600, 254, 4, 4 (VRN/VRD/HRN/HRD/VRE/HRE). That is (600/254)*10^4 = 23,622.05 pixels per metre = 600 dpi horizontally and vertically.",
+  "searches": [
+    {"query": "5403.jp2 resc resolution values dpi", "outcome": "OpenCode websearch: JP2 resc format only; no 5403.jp2 dump."},
+    {"query": "JP2 resc box numerator denominator exponent resolution format", "outcome": "OpenCode websearch: resc fields are numerator, denominator and exponent-base-10."},
+    {"query": "https://cdm16905.contentdm.oclc.org/utils/getfile/collection/ajc/id/5404/filename/5403.jp2 res resc offset 77", "outcome": "Shell Python box parse: res box at offset 77, size 26, resc payload hex 025800fe025800fe0404."},
+    {"query": "PIL Jpeg2KImagePlugin resc vrcn vrcd hrcn hrcd vrce hrce", "outcome": "OpenCode webfetch: PIL reads resc as >HHHHBB (vrcn, vrcd, hrcn, hrcd, vrce, hrce) and dpi = (254*num*10^exp)/(10000*denom)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-resc-600dpi",
+      "kind": "claim",
+      "title": "5403.jp2 resc is 600 dpi both directions",
+      "date": "2013-07-18",
+      "detail": "5403.jp2 jp2h/res/resc payload is VRN 600, VRD 254, HRN 600, HRD 254, VRE 4, HRE 4. Resolution is (600/254)*10^4 = 23,622.05 pixels per metre, i.e. 600 dpi horizontally and vertically.",
+      "status": "tentative",
+      "rationale": "Direct Python struct unpack of resc payload, field order verified against PIL source.",
+      "evidence": [
+        {"source": "src-ajc-5403-jp2", "locator": "jp2h/res/resc, offset 77, size 26", "stance": "supports", "note": "resc hex 025800fe025800fe0404 = 600, 254, 600, 254, 4, 4; 600 dpi both directions."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ajc-5404-jp2h-subboxes"}]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-jp2-resc-5400-compare", "question": "Does 5405.jp2 resc also give 600 dpi?", "basis": "claim-ajc-5404-resc-600dpi", "query": "5405.jp2 resc resolution values dpi", "test": "5405.jp2 resc dump must give its own numerator/denominator/exponent; 5403 alone does not."},
+    {"id": "ajc-5404-jp2-resd-absent", "question": "Is resd absent in 5403.jp2?", "basis": "claim-ajc-5404-resc-600dpi", "query": "5403.jp2 resd box absent resc only", "test": "Box dump must show res contains resc only; resc values alone do not."}
+  ]
+}
