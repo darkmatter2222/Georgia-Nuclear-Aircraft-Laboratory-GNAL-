@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-phillips-methods-fulltext",
+  "summary": "DLG fulltext 'Phillips methods Dawson Forest 1976' returns 3,776 broad hits (1976 annual report, Douglas R. Phillips biomass, textbook list); no Phillips methods text.",
+  "searches": [
+    {"query": "DLG Phillips methods Dawson Forest 1976", "outcome": "OpenCode websearch: DLG API guide only; no methods record."},
+    {"query": "DLG fulltext Phillips methods Dawson Forest 1976", "outcome": "Shell Python DLG API: total 3,776 broad hits; first hits 1976 annual report, Douglas R. Phillips biomass, textbook list."},
+    {"query": "https://dlg.usg.edu/records.json?q=Phillips+methods+Dawson+Forest+1976&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: total 3,776; no Phillips methods text."},
+    {"query": "DLG Phillips methods Dawson Forest", "outcome": "OpenCode websearch: no Phillips methods text."}
+  ],
+  "sources": [
+    {"id": "src-dlg-phillips-methods-fulltext", "search": 3, "title": "DLG API fulltext: Phillips methods Dawson Forest 1976", "url": "https://dlg.usg.edu/records.json?q=Phillips+methods+Dawson+Forest+1976&search_field=fulltext&api_version=2", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-methods-fulltext-no",
+      "kind": "claim",
+      "title": "DLG fulltext returns no Phillips methods text",
+      "date": "2027-01-01",
+      "detail": "DLG fulltext 'Phillips methods Dawson Forest 1976' returns 3,776 broad hits; first hits are a 1976 annual report, Douglas R. Phillips biomass procedures and a textbook list. No Phillips methods text was shown.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; broad fulltext only.",
+      "evidence": [
+        {"source": "src-dlg-phillips-methods-fulltext", "locator": "response.pages.total_count", "stance": "supports", "note": "Total 3,776 broad hits; no Phillips methods text in first hits."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-phillips-methods-scan"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-methods-fulltext-record", "question": "Does DLG fulltext return Phillips methods text?", "basis": "claim-dlg-phillips-methods-fulltext-no", "query": "DLG fulltext Phillips methods Dawson Forest", "test": "A record must show methods text; broad hits alone do not."},
+    {"id": "dlg-phillips-methods-text", "question": "Does DLG return Phillips methods text?", "basis": "claim-dlg-phillips-methods-fulltext-no", "query": "DLG Phillips methods text Dawson Forest", "test": "A record must show methods text; 3,776 hits alone do not."},
+    {"id": "dlg-methods-phillips", "question": "Does DLG name Phillips methods?", "basis": "claim-dlg-phillips-methods-fulltext-no", "query": "DLG Phillips methods", "test": "A record must show methods text; broad hits alone do not."}
+  ]
+}
