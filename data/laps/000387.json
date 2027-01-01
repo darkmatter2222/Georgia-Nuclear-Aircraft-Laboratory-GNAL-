@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "rrdb-570-history-endpoint",
+  "summary": "RRDB exposes no history endpoint for 570. getreactorhistory, gethistory and getreactorListHistory return SPA HTML (200, 45,613 bytes), not JSON; getreactorlistdetails still gives shutDate null, shutPlanDate null, doneYear null.",
+  "searches": [
+    {"query": "RRDB getlistofreactors 570 US0179 shutDate", "outcome": "OpenCode websearch: RRDB API shutDate null; no history endpoint."},
+    {"query": "RRDB getreactorhistory 570", "outcome": "Shell Python: getreactorhistory returns SPA HTML 200, not JSON."},
+    {"query": "https://nucleus.iaea.org/rrdb/api/reactorListSearch/getreactorhistory?rreactorId=570", "outcome": "Shell Python: 200 text/html 45,613 bytes; gethistory and getreactorListHistory same."},
+    {"query": "RRDB history endpoint 570 shutDate", "outcome": "Shell Python getreactorlistdetails: shutDate null, shutPlanDate null, doneYear null."}
+  ],
+  "sources": [
+    {"id": "src-rrdb-570-history-387", "search": 3, "title": "IAEA RRDB API: getreactorhistory, rreactorId 570", "url": "https://nucleus.iaea.org/rrdb/api/reactorListSearch/getreactorhistory?rreactorId=570", "publisher": "International Atomic Energy Agency", "published": "2027-01-01", "family": "iaea-rrdb-original", "type": "primary database API"}
+  ],
+  "records": [
+    {
+      "id": "claim-rrdb-570-no-history-endpoint",
+      "kind": "claim",
+      "title": "RRDB exposes no history endpoint for 570",
+      "date": "2027-01-01",
+      "detail": "RRDB getreactorhistory, gethistory and getreactorListHistory for rreactorId 570 return SPA HTML, not JSON. getreactorlistdetails still gives shutDate null, shutPlanDate null and doneYear null.",
+      "status": "tentative",
+      "rationale": "Direct RRDB API fetch.",
+      "evidence": [
+        {"source": "src-rrdb-570-history-387", "locator": "getreactorhistory HTTP 200 text/html", "stance": "supports", "note": "SPA HTML 45,613 bytes; no JSON shutDate."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rrdb-570-history-no-shutdate"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-history", "question": "Does RRDB expose a history endpoint for 570?", "basis": "claim-rrdb-570-no-history-endpoint", "query": "RRDB history endpoint 570", "test": "A history endpoint must set shutDate; HTML alone does not."},
+    {"id": "rrdb-570-endpoint", "question": "Does RRDB have a 570 history API?", "basis": "claim-rrdb-570-no-history-endpoint", "query": "RRDB API history 570", "test": "API must return JSON shutDate; HTML alone does not."},
+    {"id": "rrdb-570-history-api", "question": "Does RRDB history API set shutDate?", "basis": "claim-rrdb-570-no-history-endpoint", "query": "RRDB getreactorhistory 570 JSON", "test": "API must return JSON with shutDate; HTML alone does not."}
+  ]
+}
