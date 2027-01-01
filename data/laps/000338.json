@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "cerf-1994-part4-rer-power",
+  "summary": "Part IV of the 1994 edition lists Radiation Effects Reactor power. Printed p. 38 (PDF idx 56) RER row (Dawsonville, GA, [50-172], initial criticality 58 00, shutdown 70 00) gives Authorized power 3,000 kW(t) and MD capacity netMW(e) 0.",
+  "searches": [
+    {"query": "Nuclear Reactors Built 1994 Radiation Effects Reactor power megawatt", "outcome": "OpenCode websearch: 1994 PDF only; RER power values in snippet garbled."},
+    {"query": "\"Radiation Effects Reactor\" \"3,000\" Dawsonville 1994", "outcome": "OpenCode websearch: 1994 PDF only; no clean power alignment."},
+    {"query": "digital.library.unt.edu metadc794755 Radiation Effects Reactor 3,000", "outcome": "OpenCode websearch: 1994 PDF only."},
+    {"query": "https://digital.library.unt.edu/ark:/67531/metadc794755/m2/1/high_res_d/97110.pdf", "outcome": "Shell Python pypdf: RER row present on PDF idx 56; visitor dump needed for column alignment."},
+    {"query": "97110.pdf page 56 RER 3,000 Authorized power", "outcome": "Shell Python PyMuPDF words: RER row y291 x268=3,000 (Authorized power kW(t)), x288=0 (MD capacity netMW(e)); header Authorized power kW(t) at x269."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cerf-1994-part4-rer-3000",
+      "kind": "claim",
+      "title": "1994 Part IV RER row: Authorized power 3,000 kW(t)",
+      "date": "1994-12-31",
+      "detail": "Part IV, printed p. 38, Radiation Effects Reactor (NRC), Dawsonville, GA [50-172], initial criticality 58 00, shutdown 70 00, gives Authorized power 3,000 kW(t) and MD capacity netMW(e) 0. The licensed-power kW(t) column is blank on the row.",
+      "status": "tentative",
+      "rationale": "Direct PyMuPDF word-position dump; header alignment from y119-137.",
+      "evidence": [
+        {"source": "src-nuclear-reactors-1994", "locator": "Part IV, printed p. 38, RER row y291", "stance": "supports", "note": "x268=3,000 under Authorized power kW(t); x288=0 under MD capacity netMW(e)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cerf-1994-comment-blank-no-power"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "cerf-1994-part4-power", "question": "Does Part IV give RER power?", "basis": "claim-cerf-1994-part4-rer-3000", "query": "Nuclear Reactors Built 1994 Part IV RER power", "test": "Part IV row must give RER power; Part V blank alone does not."},
+    {"id": "cerf-1994-rer-3000", "question": "Is RER Authorized power 3,000 kW(t)?", "basis": "claim-cerf-1994-part4-rer-3000", "query": "97110.pdf RER 3,000 kW(t) Dawsonville", "test": "Row must give 3,000 kW(t); snippet alone does not."},
+    {"id": "cerf-1994-part4-rer", "question": "Does Part IV list RER?", "basis": "claim-cerf-1994-part4-rer-3000", "query": "Nuclear Reactors Built 1994 Part IV Radiation Effects Reactor", "test": "Part IV must list RER; Part V alone does not."}
+  ]
+}
