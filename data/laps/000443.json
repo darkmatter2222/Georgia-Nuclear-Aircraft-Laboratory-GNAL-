@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "savannah-80w-srs",
+  "summary": "Four searches return only generic SRS five-reactor pages and NukeWorker RRDB lists (no 80 W). No SRS record gives a Savannah site for the 80 W unit.",
+  "searches": [
+    {"query": "80 W Savannah River Site record", "outcome": "OpenCode websearch: SRS five-reactor and EPA pages; no 80 W unit."},
+    {"query": "\"80 W\" \"Savannah River Site\" record Lockheed", "outcome": "OpenCode websearch: SRS five-reactor pages; no 80 W unit."},
+    {"query": "Savannah River Site 80 watt reactor site record", "outcome": "OpenCode websearch: SRS five-reactor pages; no 80 W unit."},
+    {"query": "site:srs.gov \"80 W\" Lockheed", "outcome": "OpenCode websearch: SRS Lockheed Martin subcontractor pages; no 80 W unit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-savannah-80w-srs-443-none",
+      "kind": "claim",
+      "title": "No SRS record gives a Savannah site for 80 W",
+      "date": "2027-01-01",
+      "detail": "Four searches return only generic SRS five-reactor records and NukeWorker RRDB lists. No SRS record gives a Savannah site for the 80 W Lockheed Critical Experiment Reactor.",
+      "status": "tentative",
+      "rationale": "Direct websearch; a Savannah record could be under a different name.",
+      "evidence": [
+        {"source": "src-reactoratlas-cer", "locator": "Lockheed Critical Experiment Reactor, Dawsonville", "stance": "supports", "note": "80 W at Dawsonville; no SRS Savannah site."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-srs-no-80w-unit"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "savannah-80w-srs-entry", "question": "Does an SRS record give a Savannah site for 80 W?", "basis": "claim-savannah-80w-srs-443-none", "query": "SRS record Savannah site 80 W entry", "test": "A record must give a site; Vanguard alone does not."},
+    {"id": "savannah-80w-443", "question": "Does an SRS record give a Savannah site?", "basis": "claim-savannah-80w-srs-443-none", "query": "80 W Savannah River Site record 443", "test": "A record must give a site; Reactor Atlas alone does not."},
+    {"id": "savannah-80w-srs-site-443", "question": "Is there an SRS Savannah site for 80 W?", "basis": "claim-savannah-80w-srs-443-none", "query": "\"80 W\" Savannah River Site SRS site", "test": "A record must give a site; five-reactor pages alone do not."}
+  ]
+}
