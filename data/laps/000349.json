@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "r86-aps-tech-specs-ml",
+  "summary": "The R-86 technical specifications ML is ML20092L280 (1963-09-26, 'Forwards Tech Specs for radiation effects facility'). APS q=Tech Specs for Docket 05000172 returns 7 documents; ML20092L280 is the earliest and only 'Forwards Tech Specs' ML.",
+  "searches": [
+    {"query": "APS DocketNumber 05000172 q technical specifications ML20092", "outcome": "OpenCode websearch: APS guides only; no ML."},
+    {"query": "APS DocketNumber 05000172 q Tech Specs content false", "outcome": "Shell Python APS POST: count 7; ML20092L280 1963-09-26 'Forwards Tech Specs for radiation effects facility.'"},
+    {"query": "APS DocketNumber 05000172 q technical specifications content true", "outcome": "Shell Python APS POST: count 63; ML20092L280 among them."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q Tech Specs", "outcome": "Shell Python APS POST: ML20092L280 is the earliest 'Forwards Tech Specs' ML."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-tech-specs-ml20092l280",
+      "kind": "claim",
+      "title": "R-86 technical specifications ML is ML20092L280",
+      "date": "1963-09-26",
+      "detail": "APS DocketNumber 05000172, q=Tech Specs returns ML20092L280 (1963-09-26), titled 'Forwards Tech Specs for radiation effects facility.' It is the earliest and only 'Forwards Tech Specs' ML in the 7 hits.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; single family.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search q Tech Specs, DocketNumber 05000172", "stance": "supports", "note": "ML20092L280 1963-09-26 'Forwards Tech Specs for radiation effects facility.'; count 7."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-r86-aps-anonymous-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "r86-tech-specs-ml", "question": "Which R-86 ML is the technical specifications?", "basis": "claim-r86-tech-specs-ml20092l280", "query": "APS DocketNumber 05000172 Tech Specs ML20092L280", "test": "API must return ML20092L280; q R-86 count alone does not."},
+    {"id": "r86-ml20092l280", "question": "Is ML20092L280 the Tech Specs ML?", "basis": "claim-r86-tech-specs-ml20092l280", "query": "ML20092L280 Tech Specs 1963", "test": "API must title ML20092L280 'Forwards Tech Specs'; count alone does not."},
+    {"id": "r86-tech-specs", "question": "Does APS return a Tech Specs ML for R-86?", "basis": "claim-r86-tech-specs-ml20092l280", "query": "APS 05000172 Tech Specs ML", "test": "API must return an ML; q count alone does not."}
+  ]
+}
