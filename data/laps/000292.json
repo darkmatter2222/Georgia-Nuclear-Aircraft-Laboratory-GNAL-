@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "s2m-better-geiger-serial",
+  "summary": "Better Geiger lists no S2m serial for Jo. The manufacturer S2 page gives price and add-ons only, no serial; five searches found only the Facebook post (Model S2m, 0.350 microSv/h) and S2/S2-Mini pages, no serial.",
+  "searches": [
+    {"query": "Better Geiger S2m serial number Dawson Forest", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "\"Better Geiger\" S2m serial Warren Jo", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "site:bettergeiger.com S2m serial number", "outcome": "OpenCode websearch: S2/S2-Mini pages only; no serial."},
+    {"query": "Better Geiger S2m serial number calibration", "outcome": "OpenCode websearch: S2 manual only; no serial."},
+    {"query": "\"S2m\" \"Warren Jo\" serial", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "https://www.bettergeiger.com/product-list/p/better-geiger-radiation-detector serial", "outcome": "OpenCode webfetch: S2 page, price and add-ons only; serial 0."}
+  ],
+  "sources": [
+    {"id": "src-better-geiger-s2", "search": 6, "title": "Better Geiger S2 product page", "url": "https://www.bettergeiger.com/product-list/p/better-geiger-radiation-detector", "publisher": "Better Geiger", "published": "unknown", "family": "better-geiger", "type": "primary manufacturer page"}
+  ],
+  "records": [
+    {
+      "id": "claim-better-geiger-no-s2m-serial",
+      "kind": "claim",
+      "title": "Better Geiger lists no S2m serial for Jo",
+      "date": "2026-12-31",
+      "detail": "The Better Geiger S2 product page gives price and add-ons only, no serial number. Five searches found only the Facebook post naming Model S2m and 0.350 microSv/h, with no serial for Jo's unit.",
+      "status": "tentative",
+      "rationale": "Direct manufacturer fetch; serial could be on the physical unit only.",
+      "evidence": [
+        {"source": "src-better-geiger-s2", "locator": "Product page, all text", "stance": "supports", "note": "Serial 0; price and add-ons only."},
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Model S2m, 0.350 microSv/h, 7/6/2025; no serial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-s2m-comments-no-serial-lab"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "better-geiger-s2m-serial", "question": "Does Better Geiger list an S2m serial?", "basis": "claim-better-geiger-no-s2m-serial", "query": "Better Geiger S2m serial Jo Dawson", "test": "A manufacturer record must give a serial; S2 page alone does not."},
+    {"id": "s2m-serial-better-geiger", "question": "Does Better Geiger give a serial for the S2m?", "basis": "claim-better-geiger-no-s2m-serial", "query": "Better Geiger serial number S2", "test": "A record must give a serial; product page alone does not."},
+    {"id": "jo-s2m-serial", "question": "Does Jo's post give a serial?", "basis": "claim-better-geiger-no-s2m-serial", "query": "Warren Jo S2m serial number 0.350", "test": "The post must give a serial; model alone does not."}
+  ]
+}
