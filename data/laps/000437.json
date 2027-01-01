@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "appa-6505200080",
+  "summary": "Four searches for App A contents return only the Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25, 'Forwards documents listed in App A'). No App A hot-cell document or number was found.",
+  "searches": [
+    {"query": "6505200080 App A documents list", "outcome": "OpenCode websearch: unrelated App A lists; no 6505200080 contents."},
+    {"query": "\"6505200080\" App A hot cell document", "outcome": "OpenCode websearch: generic hot-cell pages; no 6505200080 document."},
+    {"query": "\"6505200080\" \"App A\" Georgia Nuclear", "outcome": "OpenCode websearch: Title List Vol. 7 No. 5 entry only."},
+    {"query": "ML6505200080 App A hot cell", "outcome": "OpenCode websearch: generic hot-cell pages; no App A list."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-appa-6505200080-437-none",
+      "kind": "claim",
+      "title": "App A names no hot cell document",
+      "date": "2027-01-01",
+      "detail": "Four searches return only the Title List Vol. 7 No. 5 entry 6505200080 (Felton, 84/10/25, partial FOIA response for the 1967 hot-cell accident), which says only 'Forwards documents listed in App A'. No App A hot-cell document or building number is named.",
+      "status": "tentative",
+      "rationale": "Direct websearch; App A itself (in the 403 letter) was not inspected.",
+      "evidence": [
+        {"source": "src-titlelist-vol7-no5", "locator": "P. Operating license stage, 6505200080", "stance": "supports", "note": "'Forwards documents listed in App A'; no contents or number."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-titlelist-6505200080-appa-no-contents"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "appa-6505200080-entry", "question": "Does App A name a hot cell document?", "basis": "claim-appa-6505200080-437-none", "query": "6505200080 App A hot cell document entry", "test": "App A must name a hot cell document; Title List alone does not."},
+    {"id": "appa-hotcell-437", "question": "Does App A name a hot cell document number?", "basis": "claim-appa-6505200080-437-none", "query": "6505200080 App A hot cell number", "test": "App A must name a number; 'Forwards documents' alone does not."},
+    {"id": "appa-6505-hotcell", "question": "Is there a hot cell document in App A?", "basis": "claim-appa-6505200080-437-none", "query": "\"6505200080\" hot cell App A document", "test": "App A must name a hot cell document; Title List alone does not."}
+  ]
+}
