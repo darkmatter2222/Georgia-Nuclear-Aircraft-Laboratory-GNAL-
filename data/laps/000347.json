@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "foia-ml26097a322-docket-05000172",
+  "summary": "ML26097A322 ties FOIA-2026-000231 to Docket 50-172. Its text states the Radiation Effects Reactor and Critical Experiment Reactor were 'licensed under NRC Docket 50-172, License R-86' and that NMSS found 130 legacy documents related to Docket 50-172.",
+  "searches": [
+    {"query": "ML26097A322 Docket 05000172 License R-86", "outcome": "OpenCode websearch: no ML26097A322 text."},
+    {"query": "\"ML26097A322\" \"50-172\"", "outcome": "OpenCode websearch: no ML26097A322 hit."},
+    {"query": "ML26097A322 APS API content Docket 50-172", "outcome": "Shell Python APS GET: DocketNumber [] and LicenseNumber [], but content states 'licensed under NRC Docket 50-172, License R-86' and '130 legacy documents related to Docket 50-172'."},
+    {"query": "ML26097A322 \"Docket 50-172\"", "outcome": "OpenCode websearch: no ML26097A322 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ml26097a322-docket-50-172",
+      "kind": "claim",
+      "title": "ML26097A322 ties FOIA-2026-000231 to Docket 50-172, License R-86",
+      "date": "2026-03-24",
+      "detail": "ML26097A322 content states the Radiation Effects Reactor and Critical Experiment Reactor at GNAL were licensed under NRC Docket 50-172, License R-86, and that NMSS found 130 legacy documents related to Docket 50-172. Its APS DocketNumber and LicenseNumber fields are empty.",
+      "status": "tentative",
+      "rationale": "Direct APS API GET content field.",
+      "evidence": [
+        {"source": "src-aps-ml26097a322-333", "locator": "document.content, Docket 50-172 / R-86", "stance": "supports", "note": "Quote: licensed under NRC Docket 50-172, License R-86; 130 legacy documents related to Docket 50-172."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-foia-2026-000231-aps-mls"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml26097a322-docket", "question": "Does ML26097A322 state Docket 50-172?", "basis": "claim-ml26097a322-docket-50-172", "query": "ML26097A322 Docket 50-172 text", "test": "Content must state Docket 50-172; APS DocketNumber empty alone does not."},
+    {"id": "ml26097a322-r86", "question": "Does ML26097A322 state License R-86?", "basis": "claim-ml26097a322-docket-50-172", "query": "ML26097A322 License R-86", "test": "Content must state R-86; metadata alone does not."},
+    {"id": "ml26097a322-50-172", "question": "Does ML26097A322 tie GNAL to 50-172?", "basis": "claim-ml26097a322-docket-50-172", "query": "ML26097A322 50-172 GNAL", "test": "Content must tie GNAL to 50-172; title alone does not."}
+  ]
+}
