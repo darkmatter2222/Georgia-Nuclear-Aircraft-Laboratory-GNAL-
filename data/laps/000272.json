@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-storyboard-frames",
+  "summary": "Storyboard sb0 downloaded via yt-dlp: 2 slides, 60x45 tiles, 5s interval (Slide 1 00:00:00-00:08:14, Slide 2 00:08:14-00:11:02). Tesseract OCR of all 134 tiles (upscaled 4x) found no building number; OCR is gibberish at 60x45 and no tile reads a number like 'Building 540' reliably.",
+  "searches": [
+    {"query": "urGYMs0-UcM storyboard tiles OCR building number", "outcome": "OpenCode websearch: storyboard guides only; no frame."},
+    {"query": "YouTube storyboard spec sb3 URL player_response", "outcome": "OpenCode websearch: spec in ytInitialPlayerResponse.storyboards.playerStoryboardSpecRenderer.spec."},
+    {"query": "python -m yt_dlp -f sb0 urGYMs0-UcM", "outcome": "Shell Python: sb0 mhtml 76,944 bytes, 2 fragments, Slide 1 00:00:00-00:08:14, Slide 2 00:08:14-00:11:02; tiles 60x45, 5s interval."},
+    {"query": "Tesseract OCR sb0 tiles 60x45 building number", "outcome": "Shell Python: 134 tiles OCR'd upscaled 4x; no building number; best hits gibberish ('S48' at 295s, '2506855' at 5s)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-storyboard-no-building-number",
+      "kind": "claim",
+      "title": "67567 storyboard tiles show no building number",
+      "date": "2026-12-31",
+      "detail": "yt-dlp sb0 storyboard has 2 slides (00:00:00-00:08:14 and 00:08:14-00:11:02), 60x45 tiles at 5s intervals. Tesseract OCR of all 134 tiles found no building number; OCR at 60x45 is gibberish.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download and Tesseract OCR; tiles are only 60x45, so small on-screen labels may be illegible.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb0, Slide 1-2, 134 tiles, 5s interval", "stance": "supports", "note": "No building number OCR'd; best hits 'S48' (295s) and '2506855' (5s), both unreliable."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-67567-no-numbered-label-captions"}]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-240p-ocr", "question": "Does 240p video OCR show a building number?", "basis": "claim-67567-storyboard-no-building-number", "query": "urGYMs0-UcM 240p OCR building number frame", "test": "240p frame OCR must show a building number; 60x45 storyboard alone does not."}
+  ]
+}
