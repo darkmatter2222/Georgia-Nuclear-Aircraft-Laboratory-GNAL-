@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-storyboard-plan",
+  "summary": "Higher-resolution sb1 storyboard (480x270) OCR shows no plan. RapidOCR found 0 text boxes; sb2 format is unavailable.",
+  "searches": [
+    {"query": "urGYMs0-UcM sb0 plan OCR", "outcome": "OpenCode websearch: storyboard guides only; no plan."},
+    {"query": "urGYMs0-UcM sb1 plan OCR", "outcome": "Shell Python yt-dlp sb1: 480x270 JPEG, RapidOCR 0 boxes; no plan text."},
+    {"query": "python -m yt_dlp -f sb1 urGYMs0-UcM", "outcome": "Shell Python: sb1 mhtml 27,048 bytes, single 480x270 frame."},
+    {"query": "urGYMs0-UcM sb1 480x270 plan", "outcome": "OpenCode websearch: no plan hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-sb1-no-plan",
+      "kind": "claim",
+      "title": "sb1 storyboard shows no plan",
+      "date": "2027-01-01",
+      "detail": "yt-dlp sb1 for urGYMs0-UcM downloads a single 480x270 storyboard frame (00:00:00-00:11:02). RapidOCR found 0 text boxes; no plan was OCR'd. sb2 format is unavailable.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp sb1 download and RapidOCR.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb1, 480x270, 00:00:00-00:11:02", "stance": "supports", "note": "RapidOCR 0 boxes; no plan text."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-storyboard-no-plan-ocr"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-storyboard-plan-entry", "question": "Does a higher-resolution storyboard show a plan?", "basis": "claim-67567-sb1-no-plan", "query": "urGYMs0-UcM sb1 plan", "test": "A higher-resolution tile must show a plan; 60x45 OCR alone does not."},
+    {"id": "film-67567-sb1", "question": "Does sb1 show a plan?", "basis": "claim-67567-sb1-no-plan", "query": "urGYMs0-UcM sb1 480x270", "test": "sb1 tile must show a plan; sb0 alone does not."},
+    {"id": "film-sb1-plan", "question": "Does sb1 OCR show a plan?", "basis": "claim-67567-sb1-no-plan", "query": "urGYMs0-UcM sb1 plan OCR 480x270", "test": "sb1 OCR must show a plan; 0 boxes alone does not."}
+  ]
+}
