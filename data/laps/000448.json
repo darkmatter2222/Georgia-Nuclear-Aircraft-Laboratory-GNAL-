@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "nara-27180-r1-range",
+  "summary": "Range GET does not return 206 for -r1. Ranges bytes=0-15, bytes=0-1023 and bytes=4-11 on both -r1 and -r1-2 returned HTTP 200 text/html with no Content-Range or Accept-Ranges header, first bytes '<!doctype html><'; no 206 and no ftyp.",
+  "searches": [
+    {"query": "342-usaf-27180-r1 Range 206", "outcome": "OpenCode websearch: unrelated range, 206 and 342 results; no 27180-r1 206 hit."},
+    {"query": "https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180-r1.mp4 Range bytes=0-15 bytes=0-1023 bytes=4-11", "outcome": "Shell Python fetch: -r1 and -r1-2 all HTTP 200 text/html, no Content-Range, first bytes '<!doctype html><'; no 206, no ftyp."},
+    {"query": "\"342-usaf-27180-r1\" 206 Partial Content", "outcome": "OpenCode websearch: unrelated 206/partial results; no 27180-r1 hit."},
+    {"query": "catalog.archives.gov medialz 342-usaf-27180-r1.mp4 Range", "outcome": "OpenCode websearch: NARA RG 342 guides and other 342-USAF items; no 27180-r1 Range or 206 hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nara-27180-r1-no-206-448",
+      "kind": "claim",
+      "title": "Range GET returns 200 HTML, not 206, for -r1",
+      "date": "2027-01-01",
+      "detail": "Range requests bytes=0-15, bytes=0-1023 and bytes=4-11 on 342-usaf-27180-r1.mp4 and 342-usaf-27180-r1-2.mp4 all returned HTTP 200 text/html with no Content-Range or Accept-Ranges header and first bytes '<!doctype html><'. No 206 response and no ftyp box was returned. This is a direct probe result, not proof the MP4 is absent under another URL.",
+      "status": "tentative",
+      "rationale": "Direct Range GETs with a browser User-Agent; 200 HTML alone does not prove a video.",
+      "evidence": [
+        {"source": "src-nara-medialz-27180-r1", "locator": "Range bytes=0-15, bytes=0-1023, bytes=4-11", "stance": "supports", "note": "HTTP 200 text/html, no Content-Range; first bytes '<!doctype html><'; no 206, no ftyp."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-nara-r1-range-html"}],
+      "publication": "journal"
+    }
+  ],
+  "next": [
+    {"id": "nara-27180-r1-206-redirect", "question": "Does a redirect target return 206 for -r1?", "basis": "claim-nara-27180-r1-no-206-448", "query": "342-usaf-27180-r1.mp4 redirect Location 206", "test": "A followed redirect must return 206 with ftyp; the HTML shell alone does not."},
+    {"id": "nara-27180-r1-head", "question": "Does HEAD on -r1 advertise Accept-Ranges?", "basis": "claim-nara-27180-r1-no-206-448", "query": "342-usaf-27180-r1 HEAD Accept-Ranges", "test": "A HEAD response must advertise Accept-Ranges: bytes; 200 HTML alone does not."},
+    {"id": "nara-27180-r1-alt-path", "question": "Does an alternate medialz path return 206 for -r1?", "basis": "claim-nara-27180-r1-no-206-448", "query": "342-usaf-27180-r1 alternate medialz path 206", "test": "An alternate path must return 206 with ftyp; the mopix path alone does not."}
+  ]
+}
