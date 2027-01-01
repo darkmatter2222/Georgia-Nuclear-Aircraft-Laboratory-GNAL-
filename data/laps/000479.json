@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-title-478",
+  "summary": "No, no title for a Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com help and blog pages, StoryCorps and obituary results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 \"Chester Goolrick\" clipping title, May 20 1978", "outcome": "OpenCode websearch: only Newspapers.com help/blog pages, NYU Undercover Reporting, StoryCorps Chester Goolrick and obituary results; no clipping title for 399075614 naming Chester Goolrick."},
+    {"query": "\"Dawsonville\" Lockheed reactor historical societies oral histories GNAL fresh angle", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen articles, Kennesaw State thesis, North Georgia History, Pickens Progress, Explore Helen; public discussion only, no clipping title or proof."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" clipping", "outcome": "OpenCode websearch: only Newspapers.com help/blog and clippings pages; no Chester Goolrick clipping title for 399075614."},
+    {"query": "\"399075614\" \"Chester Goolrick\" title", "outcome": "OpenCode websearch: only StoryCorps, Undercover Reporting, obituary, New Yorker and BIA petition results; no clipping title for 399075614."},
+    {"query": "https://www.newspapers.com/image/399075614/", "outcome": "webfetch: HTTP 403; no clipping title shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-title-399075614-479",
+      "kind": "claim",
+      "title": "No clipping title shown for Chester Goolrick clipping for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a clipping title for a Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Newspapers.com help and blog pages, StoryCorps and obituary results. A direct fetch returned HTTP 403. No clipping title was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a clipping title, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches and fetch 2027-01-01", "stance": "supports", "note": "Page confirmed; no clipping title naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-date-399075614-477"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-title", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record give the title of a Chester Goolrick clipping for 399075614?", "answer": "No. Searches on January 1, 2027 found no title for a Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Newspapers.com help and blog pages, StoryCorps and obituary results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-title-399075614-479"], "aliases": ["What title, if any, names the Chester Goolrick clipping from the May 20, 1978 page 399075614?"], "technical": "The test required a clipping title tied to 399075614 and Chester Goolrick. Searches showed only other clippings and biographical results, and a direct fetch returned HTTP 403. This establishes no clipping title was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-author-name-479", "question": "Is Goolrick's September 17, 1977 article credited to Chester or C. Goolrick?", "basis": "claim-newspaperscom-no-chester-clipping-title-399075614-479", "query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" byline \"Chester\" OR \"C. Goolrick\" Atlanta Constitution", "test": "A byline form must be shown for September 17, 1977."},
+    {"id": "newspaperscom-399075614-chester-clipping-tags-479", "question": "Does any record give tags for a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-clipping-title-399075614-479", "query": "newspapers.com 399075614 \"Chester Goolrick\" clipping tags, May 20 1978", "test": "Clipping tags must be shown for 399075614 naming Chester Goolrick."}
+  ]
+}
