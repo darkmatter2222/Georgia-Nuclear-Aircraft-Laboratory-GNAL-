@@ -142,3 +142,11 @@ hand in `index.html`; change the `event` records and rebuild.
 The generated index embeds the complete JSON history, questions and queue.
 Derived lap fields number, topic and question, and record field replacedBy,
 are reserved for the builder.
+
+## Concurrent publication
+
+Use the filename printed by `start` for the local draft. The final lap number
+is assigned against current origin/main by `python tools/gnal.py ship`.
+Use stable record and source IDs in references. Avoid hardcoded future journal
+URLs. Check the published number and live link after deployment. Follow
+AGENTS.md for evidence conflicts and repairs.

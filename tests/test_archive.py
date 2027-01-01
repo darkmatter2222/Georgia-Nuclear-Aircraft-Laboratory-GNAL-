@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import gnal
 import loop
+import live
+import ship
 from unittest.mock import patch
 
 
@@ -90,9 +92,11 @@ class Archive(unittest.TestCase):
         with self.assertRaises(KeyError):
             gnal.archive()
 
-    def test_git_cycle(self):
+    @patch('live.wait')
+    def test_git_cycle(self, wait):
         git = gnal.git
         git('init','-b','main')
+        Path('.gitignore').write_text('.scratch/\n__pycache__/\n')
         git('config','user.name','Test')
         git('config','user.email','test@example.org')
         git('init','--bare','-b','main','../origin.git')
@@ -118,3 +122,85 @@ class Archive(unittest.TestCase):
             self.assertTrue(loop.cycle('opencode'))
         self.assertEqual(git('rev-parse','HEAD'),git('ls-remote','origin','main').split()[0])
         gnal.main('retry')
+
+    def shared(self):
+        git = gnal.git
+        git('init', '-b', 'main')
+        git('config', 'user.name', 'Test')
+        git('config', 'user.email', 'test@example.org')
+        Path('.gitignore').write_text('.scratch/\n__pycache__/\n')
+        git('init', '--bare', '-b', 'main', '../origin.git')
+        git('remote', 'add', 'origin', '../origin.git')
+        gnal.main('build')
+        git('add', '.')
+        git('commit', '-m', 'seed')
+        git('push', 'origin', 'main')
+        git('clone', '../origin.git', '../other')
+        self.save()
+        gnal.main('build')
+
+    def other_lap(self, same=False):
+        row = example()
+        row['summary'] = 'Independent research'
+        if not same:
+            row.update(lead='reactors', records=[], sources=[], next=[])
+            for search, query in zip(row['searches'], [gnal.read('data/questions.json')[1]['query'],
+                                                       'second agent a', 'second agent b']):
+                search['query'] = query
+        folder = Path('../other/data/laps')
+        folder.mkdir(exist_ok=True)
+        (folder/'000001.json').write_text(json.dumps(row))
+        def run(*args):
+            gnal.git('-C', '../other', *args)
+        run('add', 'data')
+        run('-c', 'user.name=Other', '-c', 'user.email=test@example.org', 'commit', '-m', 'concurrent')
+        run('push', 'origin', 'main')
+
+    @patch('live.wait')
+    def test_push_race_and_deployment_recovery(self, wait):
+        self.shared()
+        original = gnal.git
+        pushes = []
+        def race(*args):
+            if args[0] == 'push':
+                if not pushes:
+                    self.other_lap()
+                pushes.append(args)
+            return original(*args)
+        wait.side_effect = ValueError('Deployment failed')
+        with patch.object(ship, 'git', race), self.assertRaisesRegex(ValueError, 'Deployment failed'):
+            ship.ship()
+        self.assertEqual(len(pushes), 2)
+        self.assertEqual(gnal.read('data/laps/000002.json'), self.lap)
+        self.assertEqual(gnal.read('data/laps/000001.json')['lead'], 'reactors')
+        self.assertTrue(ship.RECEIPT.exists())
+        wait.side_effect = None
+        ship.verify()
+        self.assertFalse(ship.RECEIPT.exists())
+        gnal.clean()
+
+    def test_same_lead_preserves_draft(self):
+        self.shared()
+        self.other_lap(same=True)
+        head = gnal.git('rev-parse', 'HEAD')
+        with self.assertRaises(subprocess.CalledProcessError):
+            ship.ship()
+        self.assertEqual(head, gnal.git('rev-parse', 'HEAD'))
+        self.assertEqual(self.lap, gnal.read('data/laps/000001.json'))
+
+    def test_live_gate(self):
+        self.save()
+        sha = 'a' * 40
+        responses = [sha, f'Timeline href="{live.BASE}"',
+                     f'<urlset><url><loc>{live.BASE}</loc></url></urlset>',
+                     f'href="{live.BASE}journal/000001/" Synthetic test']
+        with patch('live.get', side_effect=responses), patch('live.runs', return_value=[
+                dict(head_sha=sha, html_url='run', conclusion='success')]):
+            live.wait(sha, 1)
+        with patch('live.runs', return_value=[
+                dict(head_sha=sha, html_url='run', conclusion='failure', id=123)]):
+            with self.assertRaisesRegex(ValueError, 'log-failed'):
+                live.wait(sha, 1)
+        with patch('live.get', side_effect=responses[:-1] + ['stale']):
+            with self.assertRaisesRegex(ValueError, 'journal'):
+                live.probe(sha, 1)

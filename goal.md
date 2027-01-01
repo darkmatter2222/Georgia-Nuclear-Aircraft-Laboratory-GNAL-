@@ -8,8 +8,12 @@ Read AGENTS.md and follow its lap protocol. Start with python tools/gnal.py star
 Use the existing OpenCode web search and fetch tools. Work through the ranked
 frontier in data/questions.json and data/laps, following citations in both
 directions. Run one complete lap per external GO iteration. In continuous mode
-repeat after each verified push while useful leads remain. Never wait until
-the end of a session to publish. A single-lap request ends after one verified push.
+repeat only after the previous lap is verified live. Other agents also push
+to origin/main. Use a separate checkout and run `python tools/gnal.py ship`
+after review. It integrates new main commits, rebuilds, validates, pushes
+and checks the public deployment. Follow AGENTS.md to resolve conflicts
+and repair any failed deployment before proceeding. A single lap ends
+only after successful Pages verification. Never batch laps.
 
 Success is a verifiable chain from every published observation to its exact
 source, including conflicts and corrections. Preserve null results. The seed

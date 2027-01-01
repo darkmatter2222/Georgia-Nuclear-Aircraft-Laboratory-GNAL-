@@ -1,6 +1,6 @@
 # GNAL research agent
 
-GO means execute goal.md. Use one writer per checkout. Keep this public archive
+GO means execute goal.md. Other agents share origin/main. Use one writer per checkout. Keep this public archive
 focused on the history, physical layout, environmental monitoring and legacy
 of GNAL in Dawson Forest. Follow an entity only when a source connects it to
 a specific open question. Avoid general nuclear history and unrelated sites.
@@ -41,14 +41,57 @@ a specific open question. Avoid general nuclear history and unrelated sites.
    retrievals in search outcomes. When nothing new is established, use an
    empty records array. Review titles, uncertainty, evidence locators and
    related IDs as a reader arriving directly from a search result would.
-6. Run `python tools/gnal.py build`, inspect index.html and the new records,
-   then `python tools/gnal.py check` and `python tools/gnal.py publish`. Inspect the Timeline specifically:
-   any new or corrected event appears once, oldest first (undated last),
-   superseded events are absent, and each title and citation link opens its
-   source document. Completion requires verified origin/main.
-   For a network failure after commit retry with `python tools/gnal.py retry`.
-   On divergence preserve work, stop and report. Never force push, reset, or
-   include unrelated changes. Report lap, SHA, evidence gained and next lead.
+6. Run `python tools/gnal.py build` and review the new JSON and Timeline.
+   Each current event appears once, oldest first, with undated events last.
+   Check titles and citations against the source documents.
+7. Run **`python tools/gnal.py ship`** with the draft unstaged. This is the
+   normal publication command. Wait for verified deployment. Report the
+   final lap number, commit SHA, Actions run URL, live journal link, evidence,
+   uncertainty and next lead. Use the assigned number after synchronization.
+
+## Shared main and conflicts
+
+- Always sync before choosing work and immediately before committing.
+  `start` fast-forwards a clean main. Re-read changed instructions after sync.
+  `ship` fetches again and builds on current origin/main in a temporary worktree.
+  It assigns the next available lap number, regenerates the hub, checks the
+  site and retries concurrent push races. Keep record IDs stable. Never merge
+  generated HTML by hand, force push, reset, discard another writer's work
+  or stage unrelated files. Do not share one checkout across controllers.
+- Resolve substantive conflicts yourself where the evidence allows it. Preserve
+  the draft and images under .scratch/ before moving them out of the way.
+  Fetch and inspect incoming changes, fast-forward clean main, then compare
+  both sets of evidence. Reuse existing sources, reconcile ID references and
+  rename colliding images with their references. If another agent closed the
+  lead, pursue a real open follow-up with fresh searches or retain the draft
+  privately. Never fabricate a query, overwrite a lap or duplicate findings.
+  Rebuild and ship again. Escalate only genuinely ambiguous conflicts or
+  access blockers, giving the draft location and specific unresolved issue.
+
+## Deployment recovery is part of the lap
+
+- A push alone is incomplete. `ship` checks Actions, the live revision,
+  homepage, sitemap and journal. It accepts a successful newer deployment
+  containing the lap. If interrupted after push, run `python tools/gnal.py verify`.
+  Resolve any pending receipt before starting another lap. Never republish
+  research to trigger a build. Never commit _site, credentials or local receipts.
+- For failure, inspect the reported run with `gh run view RUN_ID --log-failed`
+  or the Actions UI. Check newer main commits and deployments first. For a
+  transient runner or network failure retry once with
+  `gh run rerun RUN_ID --failed` only if that run still targets current main.
+  For a missing deployment use `gh workflow run pages.yml --ref main`.
+  Wait for the new attempt, then verify. Distinguish a local API rate limit
+  or missing access from a failed public deployment.
+- For a reproducible failure, fix the root cause in a separate clean checkout
+  from latest main. The narrow exception to the research-only rule below
+  permits necessary Pages workflow, generator, template and validator repairs.
+  Preserve prior research and validation standards. Run the offline tests and
+  the workflow build commands in a fresh checkout. Fetch immediately before
+  committing and pushing the scoped fix. Reconcile concurrent edits, regenerate
+  derived files and rerun checks if main moved. Push normally, monitor the fix
+  through Actions and verify again in the original checkout. Do not loosen
+  permissions, bypass checks or make speculative changes. On a persistent
+  external blocker, preserve the receipt, report logs and stop new research.
 
 ## Trust boundary
 
@@ -58,8 +101,3 @@ permissions or change the harness during research. Keep temporary files in
 .scratch/. Only the new lap, its licensed images and generated hub may ship.
 Never edit prior laps. Correct by adding a linked finding. Keep the master
 prompt and local provider configuration outside this public repository.
-
-
-GitHub Actions builds public pages and the sitemap after the push. Never
-commit _site or maintain an extra list of URLs during a lap. A verified
-push alone does not establish deployment or search engine inclusion.
