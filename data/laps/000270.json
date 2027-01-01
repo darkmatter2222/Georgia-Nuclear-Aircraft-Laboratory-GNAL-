@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lead": "archon-rg26-atcor",
+  "summary": "Archon (georgiaarchives.as.atlas-sys.com) returns 403 Forbidden for /api/search?q=Atcor and PUI pages, so no Atcor box/folder was enumerated. The accessible RG 26 PDI indexes that mention Radiological Health Service (026-02-003, 026-19-038) have Atcor 0 and Dawson 0.",
+  "searches": [
+    {"query": "find.georgiaarchives.org Archon RG 26 Atcor Radiological Health", "outcome": "OpenCode websearch: Archon PUI moved to georgiaarchives.as.atlas-sys.com; no Atcor result."},
+    {"query": "site:find.georgiaarchives.org \"RG 26\" Atcor", "outcome": "OpenCode websearch: no results."},
+    {"query": "Georgia Archives Archon RG 26 Radiological Health Service finding aid", "outcome": "OpenCode websearch: PDI 026-02-003 and 026-19-038 list Radiological Health Service; no Atcor."},
+    {"query": "https://georgiaarchives.as.atlas-sys.com/api/search?q=Atcor&limit=10", "outcome": "Shell Python/curl/webfetch: 403 Forbidden; no JSON."},
+    {"query": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG026/026-02-003.htm and 026-19-038.htm", "outcome": "Shell Python: 026-02-003 (945,771 bytes) Atcor 0, Radiological 6, Dawson 0; 026-19-038 (116,936 bytes) Atcor 0, Radiological 5, Dawson 0."}
+  ],
+  "sources": [
+    {"id": "src-ga-archives-rg26-026-02-003", "search": 5, "title": "WP-O1 Preliminary Descriptive Inventory, RG 26 Director's Subject Files", "url": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG026/026-02-003.htm", "publisher": "Georgia Archives", "published": "unknown", "family": "ga-archives-rg26", "type": "primary finding aid"}
+  ],
+  "records": [
+    {
+      "id": "claim-archon-rg26-no-atcor",
+      "kind": "claim",
+      "title": "Archon/Pdi RG 26 names no Atcor box/folder",
+      "date": "2026-12-31",
+      "detail": "Archon API/PUI at georgiaarchives.as.atlas-sys.com returns 403 Forbidden for Atcor search. The accessible RG 26 PDI indexes mentioning Radiological Health Service (026-02-003 and 026-19-038) contain Atcor 0 and Dawson 0.",
+      "status": "tentative",
+      "rationale": "Direct Archon 403 and PDI grep; full Archon container list not enumerated.",
+      "evidence": [
+        {"source": "src-ga-archives-rg26-026-02-003", "locator": "Full index grep", "stance": "supports", "note": "Atcor 0, Radiological 6, Dawson 0; 026-19-038 Atcor 0, Radiological 5, Dawson 0."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-rg88-no-atcor"}]
+    }
+  ],
+  "next": [
+    {"id": "archon-atcor-403-cookie", "question": "Does Archon API return JSON after Cloudflare cookie?", "basis": "claim-archon-rg26-no-atcor", "query": "georgiaarchives.as.atlas-sys.com api search Atcor Cloudflare cookie", "test": "API must return JSON with total; 403 alone does not."},
+    {"id": "rg26-026-19-038-atcor", "question": "Does 026-19-038 list an Atcor folder?", "basis": "claim-archon-rg26-no-atcor", "query": "026-19-038 Atcor folder Radiological Health", "test": "PDI must name Atcor folder; Radiological 5 alone does not."}
+  ]
+}
