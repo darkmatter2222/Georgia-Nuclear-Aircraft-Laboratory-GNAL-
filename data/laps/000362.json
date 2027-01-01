@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "yale-speth-nrdc-phillips",
+  "summary": "Yale Speth papers EAD 5888 (89 pages, MS 2068) names no Phillips, Dawson or Roland. Full grep: Phillips 0, Dawson 0, Roland 0.",
+  "searches": [
+    {"query": "Yale Speth papers 5888 Phillips Dawson Forest", "outcome": "OpenCode websearch: Yale resource 5888 only; no Phillips/Dawson entry."},
+    {"query": "\"5888\" Phillips Dawson Yale Speth", "outcome": "OpenCode websearch: no Phillips/Dawson hit."},
+    {"query": "https://ead-pdfs.library.yale.edu/5888.pdf Phillips Dawson", "outcome": "Shell Python pypdf: 89 pages; Phillips 0, Dawson 0, Roland 0."},
+    {"query": "Yale Speth 5888 Phillips", "outcome": "OpenCode websearch: no Phillips hit."}
+  ],
+  "sources": [
+    {"id": "src-yale-5888-ead", "search": 3, "title": "Guide to the James Gustave Speth Papers (MS 2068), EAD 5888", "url": "https://ead-pdfs.library.yale.edu/5888.pdf", "publisher": "Yale University Library", "published": "2019-06", "family": "yale-speth-5888", "type": "primary finding aid EAD"}
+  ],
+  "records": [
+    {
+      "id": "claim-yale-5888-no-phillips-dawson",
+      "kind": "claim",
+      "title": "Yale Speth EAD 5888 names no Phillips/Dawson",
+      "date": "2019-06",
+      "detail": "The Yale Speth papers EAD 5888 (MS 2068, 89 pages) contains Phillips 0, Dawson 0 and Roland 0. No Phillips or Dawson Forest entry appears.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full EAD; container descriptions only.",
+      "evidence": [
+        {"source": "src-yale-5888-ead", "locator": "full EAD grep, 89 pages", "stance": "supports", "note": "Phillips 0, Dawson 0, Roland 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-yale-nrdc-no-phillips-dawson"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "yale-5888-phillips", "question": "Does EAD 5888 name Phillips?", "basis": "claim-yale-5888-no-phillips-dawson", "query": "Yale 5888 Phillips", "test": "EAD 5888 must name Phillips; Phillips 0 alone does not."},
+    {"id": "yale-5888-dawson", "question": "Does EAD 5888 name Dawson?", "basis": "claim-yale-5888-no-phillips-dawson", "query": "Yale 5888 Dawson", "test": "EAD 5888 must name Dawson; Dawson 0 alone does not."},
+    {"id": "yale-speth-5888", "question": "Does Speth 5888 name Phillips or Dawson?", "basis": "claim-yale-5888-no-phillips-dawson", "query": "Yale Speth 5888 Phillips Dawson", "test": "EAD 5888 must name Phillips or Dawson; 5167 alone does not."}
+  ]
+}
