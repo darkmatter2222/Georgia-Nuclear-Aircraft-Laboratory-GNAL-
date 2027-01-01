@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-1978-goolrick",
+  "summary": "Newspapers.com paper 406 still shows no May 14 1978 issue. The queued search, a date search and a paper fetch on 2027-01-01 showed only other papers or other dates; the paper page confirms 1868-2026 coverage and 4,137,504 pages but displays no 1978 issue or Goolrick front page.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Newspapers.com 406 May 14 1978", "outcome": "OpenCode websearch: Newspapers.com pages for other papers and other dates; no Atlanta Constitution 406 issue for May 14, 1978."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" video blog Dawson Forest Goolrick", "outcome": "OpenCode websearch: YouTube documentaries and local blogs on GNAL history; public discussion only, no Newspapers.com 406 issue or proof."},
+    {"query": "site:newspapers.com/newspage \"Atlanta Constitution\" \"May 14, 1978\"", "outcome": "OpenCode websearch: Atlanta Constitution pages for April 27 and February 25, 1978; no May 14, 1978 page."},
+    {"query": "Fetch paper 406 overview 2027-01-01", "outcome": "OpenCode webfetch of https://www.newspapers.com/paper/the-atlanta-constitution/406/: paper 406, 1868-2026, 4,137,504 pages; no 1978 issue or Goolrick front page shown."},
+    {"query": "Fetch paper 406 browse tab 2027-01-01", "outcome": "OpenCode webfetch of the ?tab=browse URL: only the paper header; no date list or 1978 issue."},
+    {"query": "\"Atlanta Constitution\" \"May 14, 1978\" Goolrick front page", "outcome": "OpenCode websearch: Facing South and Unread Signal report a banner front page on May 14, 1978, but neither linked a Newspapers.com 406 issue."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-406-no-may-14-1978-452",
+      "kind": "claim",
+      "title": "Newspapers.com paper 406 shows no May 14 1978 issue",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, the queued search, a site:newspage date search and fetches of the paper 406 overview and browse tabs showed coverage of 1868-2026 (4,137,504 pages) but no May 14, 1978 issue or Goolrick front page. Secondary accounts report a front-page story that date, but the Newspapers.com issue itself was not displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetches on 2027-01-01; a subscription browse by date may display the issue, but none was shown here.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Archive Info / paper page, fetched 2027-01-01", "stance": "supports", "note": "1868-2026, 4,137,504 pages; no May 14, 1978 issue or Goolrick front page shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-1978-goolrick"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-406-may-14-1978-show", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does Newspapers.com paper 406 show the May 14, 1978 issue?", "answer": "No. The paper page shows the archive covers 1868 to 2026, but on January 1, 2027 it did not display a May 14, 1978 issue or a Goolrick front page. Other accounts say the story ran that day, but the Newspapers.com issue itself was not shown.", "verdict": "Documented", "records": ["claim-newspaperscom-406-no-may-14-1978-452"], "aliases": ["Is the May 14, 1978 Atlanta Constitution issue on Newspapers.com 406?"], "technical": "The 2027-01-01 checks tested the paper overview, browse tab, queued search and site:newspage date search. Coverage metadata (4,137,504 pages, 1868-2026) establishes archive scope only; it does not prove a specific issue is present, and no newspage ID for May 14, 1978 was returned."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-may-14-newspage-id", "question": "What is the newspage ID for Atlanta Constitution May 14 1978?", "basis": "claim-newspaperscom-406-no-may-14-1978-452", "query": "newspapers.com newpage Atlanta Constitution May 14 1978 Goolrick", "test": "A newspage ID must open the May 14, 1978 front page; paper coverage alone does not."},
+    {"id": "newspaperscom-406-clippings-goolrick", "question": "Does a Newspapers.com clipping show Goolrick May 14 1978?", "basis": "claim-newspaperscom-406-no-may-14-1978-452", "query": "Newspapers.com clipping Atlanta Constitution Goolrick 1978", "test": "A clipping must be dated May 14, 1978 and show Goolrick; a clip list alone does not."}
+  ]
+}
