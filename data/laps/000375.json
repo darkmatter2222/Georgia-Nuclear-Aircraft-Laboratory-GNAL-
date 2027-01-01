@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "archon-atcor-403-cookie",
+  "summary": "Archon API still returns 403 after a cookie-jar fetch. /api/search?q=Atcor and the home page both return HTTP 403 with no cookies set; no JSON total.",
+  "searches": [
+    {"query": "georgiaarchives.as.atlas-sys.com api search Atcor Cloudflare cookie", "outcome": "OpenCode websearch: Archon PUI only; no JSON."},
+    {"query": "georgiaarchives.as.atlas-sys.com api Atcor JSON", "outcome": "Shell Python cookie-jar: /api/search?q=Atcor HTTP 403, no cookies; home HTTP 403."},
+    {"query": "Archon api search Atcor 403", "outcome": "OpenCode websearch: no JSON total."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-archon-atcor-403-cookie",
+      "kind": "claim",
+      "title": "Archon API still 403 after cookie-jar fetch",
+      "date": "2027-01-01",
+      "detail": "Archon /api/search?q=Atcor&limit=10 and the home page return HTTP 403 with a cookie-jar opener; no cookies were set and no JSON total was returned.",
+      "status": "tentative",
+      "rationale": "Direct Python cookie-jar fetch.",
+      "evidence": [
+        {"source": "src-ga-archives-rg26-026-02-003", "locator": "Archon API fetch", "stance": "supports", "note": "HTTP 403, no cookies, no JSON total."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-archon-rg26-no-atcor"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "archon-atcor-cookie", "question": "Does Archon API return JSON after a cookie?", "basis": "claim-archon-atcor-403-cookie", "query": "Archon API Atcor cookie JSON", "test": "API must return JSON with total; 403 alone does not."},
+    {"id": "archon-atcor-json", "question": "Does Archon API return JSON for Atcor?", "basis": "claim-archon-atcor-403-cookie", "query": "georgiaarchives Archon API Atcor JSON", "test": "API must return JSON; 403 alone does not."},
+    {"id": "archon-atcor-total", "question": "Does Archon API give a total for Atcor?", "basis": "claim-archon-atcor-403-cookie", "query": "Archon Atcor total JSON", "test": "API must return total; 403 alone does not."}
+  ]
+}
