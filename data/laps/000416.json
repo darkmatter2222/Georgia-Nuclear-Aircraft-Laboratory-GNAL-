@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ntrl-4219253-hot-cell",
+  "summary": "NTRL searchResults for 4219253 returns 2 unrelated records (FDA Enforcement Report, Corporate Income Tax Returns); no hot-cell record.",
+  "searches": [
+    {"query": "NTRL hot cell LAC-147", "outcome": "OpenCode websearch: generic hot-cell records only; no 4219253."},
+    {"query": "NTRL 4219253 hot cell", "outcome": "OpenCode websearch: no 4219253 hot-cell hit."},
+    {"query": "NTRL searchResults 4219253 hot cell", "outcome": "Webfetch: 2 results (PB2010111667, PB2010107292), neither hot cell; no 4219253 record."},
+    {"query": "NTRL 4219253 record hot cell", "outcome": "OpenCode websearch: no 4219253 hot-cell hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-4219253-no-hotcell",
+      "kind": "claim",
+      "title": "NTRL 4219253 search shows no hot-cell record",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for 4219253 returns 2 unrelated records (PB2010111667 FDA Enforcement Report; PB2010107292 Corporate Income Tax Returns). No hot-cell record was listed.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of NTRL searchResults.",
+      "evidence": [
+        {"source": "src-ntrl-4219253-384", "locator": "Search Results, 1-2 of 2", "stance": "supports", "note": "2 unrelated records; no hot-cell record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-hot-cell-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ntrl-4219253-hot-cell-record", "question": "Does NTRL 4219253 record name hot cell?", "basis": "claim-ntrl-4219253-no-hotcell", "query": "NTRL 4219253 hot cell record", "test": "A record must name hot cell and number; abstract alone does not."},
+    {"id": "ntrl-4219253-record", "question": "Does NTRL list 4219253 hot cell?", "basis": "claim-ntrl-4219253-no-hotcell", "query": "NTRL 4219253 hot cell entry", "test": "A record must name hot cell; 2 unrelated records alone do not."},
+    {"id": "ntrl-4219253-hotcell", "question": "Does NTRL show 4219253 hot cell?", "basis": "claim-ntrl-4219253-no-hotcell", "query": "NTRL 4219253 hotcell", "test": "A record must name hot cell; search alone does not."}
+  ]
+}
