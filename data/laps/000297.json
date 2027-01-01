@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "film-67567-hot-cell-storyboard",
+  "summary": "No hot cell number found in storyboard sb0. yt-dlp sb0 (2 slides, 60x45 tiles, 5s interval, 00:00:00-00:11:02) OCR'd upscaled 4x: 134 tiles, no hot cell or building number; OCR is gibberish at 60x45.",
+  "searches": [
+    {"query": "urGYMs0-UcM storyboard hot cell tile OCR", "outcome": "OpenCode websearch: storyboard guides only; no hot cell number."},
+    {"query": "urGYMs0-UcM storyboard hot cell number", "outcome": "OpenCode websearch: YouTube description only; no number."},
+    {"query": "urGYMs0-UcM hot cell storyboard tile", "outcome": "OpenCode websearch: packgoats link only; no number."},
+    {"query": "YouTube storyboard urGYMs0-UcM hot cell", "outcome": "OpenCode websearch: storyboard guides only; no number."},
+    {"query": "python -m yt_dlp -f sb0 urGYMs0-UcM hot cell OCR", "outcome": "Shell Python: sb0 mhtml 76,944 bytes, Slide 1 00:00:00-00:08:14, Slide 2 00:08:14-00:11:02."},
+    {"query": "Tesseract OCR sb0 tiles hot cell number", "outcome": "Shell Python: 134 tiles OCR'd upscaled 4x; hot cell/building number 0; OCR gibberish."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-storyboard-no-hot-cell-number-ocr",
+      "kind": "claim",
+      "title": "67567 storyboard OCR shows no hot cell number",
+      "date": "2026-12-31",
+      "detail": "yt-dlp sb0 storyboard (2 slides, 60x45 tiles, 5s interval, 00:00:00-00:11:02) OCR'd upscaled 4x found no hot cell or building number in all 134 tiles. No hot cell number or interval was identified.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download and Tesseract OCR; 60x45 tiles may hide small labels.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb0, Slide 1-2, 134 tiles, 5s interval", "stance": "supports", "note": "Hot cell/building number hits 0; OCR gibberish at 60x45."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-no-hot-cell-number-captions"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-hot-cell-sb0", "question": "Does a higher-resolution storyboard show a hot cell number?", "basis": "claim-67567-storyboard-no-hot-cell-number-ocr", "query": "urGYMs0-UcM sb0 hot cell OCR", "test": "A higher-resolution tile must show a number; 60x45 OCR alone does not."},
+    {"id": "film-67567-hot-cell-ocr", "question": "Does sb0 show a hot cell number visually?", "basis": "claim-67567-storyboard-no-hot-cell-number-ocr", "query": "urGYMs0-UcM storyboard hot cell visual number", "test": "A tile must show a number visually; OCR alone does not."},
+    {"id": "sb0-hot-cell", "question": "Does sb1 or sb2 OCR show a hot cell number?", "basis": "claim-67567-storyboard-no-hot-cell-number-ocr", "query": "urGYMs0-UcM sb1 sb2 hot cell OCR", "test": "A sb1/sb2 tile must show a number; sb0 alone does not."}
+  ]
+}
