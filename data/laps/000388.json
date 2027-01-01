@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "lead": "ia-ch2-borrow-cesium",
+  "summary": "Borrowed-copy grep still blocked. djvu.txt returns HTTP 401 and metadata still sets access-restricted-item true on 2027-01-01; no Chapter 2 cesium grep was possible.",
+  "searches": [
+    {"query": "archive.org atomicadventures0000maha borrow Chapter 2 cesium", "outcome": "OpenCode websearch: IA borrow record only; no Chapter 2 cesium."},
+    {"query": "archive.org atomicadventures0000maha_djvu.txt 401", "outcome": "Shell Python: djvu.txt HTTP 401 Unauthorized; metadata access-restricted-item true."},
+    {"query": "atomicadventures0000maha borrow cesium Chapter 2", "outcome": "OpenCode websearch: borrow record only; no cesium grep."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ia-borrow-401-persistent",
+      "kind": "claim",
+      "title": "IA borrowed-copy grep still 401 on 2027-01-01",
+      "date": "2027-01-01",
+      "detail": "atomicadventures0000maha djvu.txt returns HTTP 401 and metadata sets access-restricted-item true on 2027-01-01. No Chapter 2 cesium grep was possible without a loan.",
+      "status": "tentative",
+      "rationale": "Direct IA fetch; borrow-only access.",
+      "evidence": [
+        {"source": "src-ia-atomic-adventures-metadata", "locator": "metadata access-restricted-item and djvu.txt", "stance": "supports", "note": "access-restricted-item true; djvu.txt HTTP 401."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ia-ch2-cesium-grep-401"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ia-ch2-borrow", "question": "Does a borrowed IA copy grep cesium in Chapter 2?", "basis": "claim-ia-borrow-401-persistent", "query": "archive.org atomicadventures0000maha borrowed djvu cesium", "test": "A borrowed djvu.txt must grep cesium in Chapter 2; 401 alone does not."},
+    {"id": "ia-borrow-cesium", "question": "Does borrow access grep cesium in Chapter 2?", "basis": "claim-ia-borrow-401-persistent", "query": "IA borrow atomicadventures0000maha cesium Chapter 2", "test": "Borrowed djvu.txt must grep cesium; 401 alone does not."},
+    {"id": "ia-ch2-borrowed", "question": "Does a borrowed copy show Chapter 2 cesium?", "basis": "claim-ia-borrow-401-persistent", "query": "atomicadventures0000maha borrowed Chapter 2 cesium", "test": "Borrowed copy must grep cesium; access-restricted true alone does not."}
+  ]
+}
