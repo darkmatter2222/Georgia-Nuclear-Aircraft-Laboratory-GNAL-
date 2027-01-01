@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "oclc-sru-lac147",
+  "summary": "OCLC SRU still returns HTTP 520 on 2027-01-01. bath.title search for Radiation effects reactor safeguards gives HTTP 520 on worldcat.org catalog/search and content/search, and HTTP 500 on sru.worldcat.org; no numberOfRecords, OCLC number or holding was shown.",
+  "searches": [
+    {"query": "OCLC SRU bath.title Radiation effects reactor safeguards LAC-147", "outcome": "OpenCode websearch: NRC LAC-147 references only; no SRU record."},
+    {"query": "OCLC SRU \"Radiation effects reactor safeguards\" LAC-147", "outcome": "OpenCode websearch: NRC LAC-147 references only; no SRU record."},
+    {"query": "https://www.worldcat.org/webservices/catalog/search?query=bath.title%20all%20%22Radiation%20effects%20reactor%20safeguards%22&limit=10", "outcome": "Shell Python: HTTP 520; no numberOfRecords."},
+    {"query": "https://www.worldcat.org/webservices/catalog/content/search?query=bath.title%20all%20%22Radiation%20effects%20reactor%20safeguards%22&limit=10", "outcome": "Shell Python: HTTP 520; no numberOfRecords."},
+    {"query": "https://sru.worldcat.org/search?operation=searchRetrieve&version=1.1&query=bath.title%20all%20%22Radiation%20effects%20reactor%20safeguards%22&maximumRecords=10", "outcome": "Shell Python: HTTP 500; no numberOfRecords."}
+  ],
+  "sources": [
+    {"id": "src-oclc-sru-lac147-335", "search": 3, "title": "OCLC SRU bath.title search: Radiation effects reactor safeguards", "url": "https://www.worldcat.org/webservices/catalog/search?query=bath.title%20all%20%22Radiation%20effects%20reactor%20safeguards%22&limit=10", "publisher": "OCLC WorldCat", "published": "2027-01-01", "family": "worldcat-sru", "type": "primary SRU probe"}
+  ],
+  "records": [
+    {
+      "id": "claim-sru-lac147-520",
+      "kind": "claim",
+      "title": "OCLC SRU returns 520; no LAC-147 numberOfRecords",
+      "date": "2027-01-01",
+      "detail": "SRU bath.title search for Radiation effects reactor safeguards returns HTTP 520 on worldcat.org catalog/search and content/search, and HTTP 500 on sru.worldcat.org. No numberOfRecords, OCLC number or holding library was shown.",
+      "status": "tentative",
+      "rationale": "Direct Python fetch; WSKey not supplied.",
+      "evidence": [
+        {"source": "src-oclc-sru-lac147-335", "locator": "HTTP status", "stance": "supports", "note": "HTTP 520; no numberOfRecords, OCLC number or holding."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-no-lac147-holding"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "sru-lac147-numberofrecords", "question": "Does SRU give numberOfRecords for LAC-147?", "basis": "claim-sru-lac147-520", "query": "OCLC SRU numberOfRecords Radiation effects reactor safeguards", "test": "SRU must return numberOfRecords > 0; 520 alone does not."},
+    {"id": "sru-lac147-holding", "question": "Does SRU list a LAC-147 holding?", "basis": "claim-sru-lac147-520", "query": "OCLC SRU holding Radiation effects reactor safeguards LAC-147", "test": "SRU must list a holding; 520 alone does not."},
+    {"id": "sru-lac147-record", "question": "Does SRU list a LAC-147 record?", "basis": "claim-sru-lac147-520", "query": "OCLC SRU LAC-147 record bath.title", "test": "SRU must return a record; 520 alone does not."}
+  ]
+}
