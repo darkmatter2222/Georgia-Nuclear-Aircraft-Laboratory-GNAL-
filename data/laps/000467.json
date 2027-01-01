@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-399075614-clipping-466",
+  "summary": "No clipping for page 399075614 showing Goolrick was shown. Exact searches returned only unrelated Chester, clipping and Goolrick results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com clipping 399075614 Goolrick May 20 1978 Page 29 Chester", "outcome": "OpenCode websearch: only Chester Chronicle paper, Newspapers.com clippings blog/help, and StoryCorps Allie/Chester Goolrick interview; no clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" historical society oral history GNAL Dawson Forest", "outcome": "OpenCode websearch: Dawson News Mahaffey, Pickens Progress, North Georgia History, Facing South, Digital Library of Georgia; public discussion only, no clipping or proof."},
+    {"query": "\"399075614\" clipping Goolrick", "outcome": "OpenCode websearch: only unrelated Goolrick results (Fredericksburg soda fountain, Page Goolrick, clipping.net campaigns); no 399075614 clipping."},
+    {"query": "site:newspapers.com/newspage/399075614 clipping May 20 1978", "outcome": "OpenCode websearch: no search results found."},
+    {"query": "Fetch newspapers.com/newspage/399075614 Goolrick clipping 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403; no clipping shown."},
+    {"query": "newspapers.com clip 399075614 Goolrick May 20 1978 Page 29", "outcome": "OpenCode websearch: only Newspapers.com help/blog pages on clippings; no Goolrick clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-clipping-399075614-467",
+      "kind": "claim",
+      "title": "No clipping shown for 399075614 naming Goolrick",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for a Newspapers.com clipping for page 399075614 (May 20, 1978, Page 29) naming Goolrick returned no relevant clipping, and a direct fetch returned HTTP 403. No clipping naming Goolrick was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display a clipping, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Clipping searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "No clipping naming Goolrick shown for 399075614."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-oct-17-466"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-clipping-goolrick", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does a clipping for 399075614 show Goolrick?", "answer": "No. Public searches on January 1, 2027 showed no Newspapers.com clipping for page 399075614 naming Goolrick. The page ID and date alone do not prove a clipping exists.", "verdict": "Documented", "records": ["claim-newspaperscom-no-clipping-399075614-467"], "aliases": ["Is there a Goolrick clipping on May 20, 1978 Page 29?"], "technical": "Exact queries combined the page ID, Goolrick, clipping and May 20, 1978. Results were unrelated Goolrick people, Chester Chronicle, or Newspapers.com help pages. A direct fetch returned HTTP 403, so absence is from public results, not proof the page lacks a clipping."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-1978-byline-aug-28-467", "question": "Does the August 28, 1977 page 398671349 show a Goolrick byline?", "basis": "claim-newspaperscom-no-clipping-399075614-467", "query": "site:newspapers.com/newspage/398671349 Goolrick byline August 28 1977 Page 29", "test": "The page must show a Goolrick byline dated August 28, 1977."},
+    {"id": "newspaperscom-399075614-clipping-chester-467", "question": "Does a Chester-named clipping for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-clipping-399075614-467", "query": "newspapers.com clipping 399075614 Chester Goolrick May 20 1978", "test": "A clipping must be Chester-named and show Goolrick."}
+  ]
+}
