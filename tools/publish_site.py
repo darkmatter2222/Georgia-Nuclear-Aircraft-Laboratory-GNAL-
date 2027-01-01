@@ -171,7 +171,7 @@ Historical evidence and field readings do not establish current site safety.</p>
         else:
             page(*args)
 
-    faq.render(questions, rows, sources, link, record, source, listing, emit)
+    faq.render(questions, rows, sources, link, record, source, listing, emit, data['timeline'])
     groups = defaultdict(list)
     by_topic = defaultdict(list)
     for key, row in rows.items():
@@ -209,10 +209,24 @@ Historical evidence and field readings do not establish current site safety.</p>
             body += '<h2>Questions answered here</h2>' + listing(answers)
         page((row['status'].title() + ' · ' if row['status'] != 'confirmed' else '') + row['title'], row['status'].title() + ' — ' + row['detail'], body, substantive(row))
 
+    if data['timeline']:
+        groups.setdefault('timeline', [])
     for group, keys in groups.items():
         current = group + '/'
         if group == 'timeline':
-            keys.sort(key=lambda k: rows[k]['date'])
+            entries = []
+            for entry in data['timeline']:
+                k = entry['record']
+                row = rows[k]
+                citation = next(c for c in row['evidence'] if c['stance'] == 'supports')
+                entries.append(f'<small>{e(entry["date"])} · {e(entry["category"])} · {e(row["status"])}</small>'
+                               + link(GROUPS[row['kind']]+'/'+k+'/', entry['title'])
+                               + '<p>'+e(entry['detail'])+'</p>'+external(sources[citation['source']])
+                               + ' · '+e(citation['locator']))
+            page('GNAL timeline', 'Reactor operations, photographs, monitoring and public records at Dawson Forest.',
+                 f'<p><a href="{BASE}#timeline">Search and filter the interactive timeline →</a></p>'
+                 + listing(entries))
+            continue
         else:
             keys.sort(key=lambda k: not substantive(rows[k]))
         page(group.title(), f'{len(keys)} current GNAL records in {group}.',

@@ -156,25 +156,44 @@ for (const [n, name, slug] of [
   add(a, 'span', name)
 }
 Object.keys(views).forEach((v, i) => anchor($('#views'), v, '#' + slugs[i]))
+const chronology = data.timeline.map((item) => ({
+  ...byID.get(item.record),
+  ...item,
+}))
+let category = ''
 function timeline(box, q, status) {
-  const rows = live
-    .filter(
-      (r) =>
-        r.kind === 'event' && (!status || r.status === status) && match(r, q),
-    )
-    .sort(
-      (a, b) =>
-        (a.date === 'unknown') - (b.date === 'unknown') ||
-        a.date.localeCompare(b.date),
-    )
+  const rows = chronology.filter(
+    (r) =>
+      (!status || r.status === status) &&
+      (!category || category === r.category) &&
+      (match(r, q) || match(byID.get(r.id), q)),
+  )
+  const controls = add(box, 'div')
+  controls.className = 'timeline-controls'
+  for (const name of ['', ...new Set(chronology.map((r) => r.category))]) {
+    const b = button(controls, name || 'All entries', () => {
+      category = name
+      render()
+    })
+    b.setAttribute('aria-pressed', String(category === name))
+  }
+  const dated = rows.filter((r) => r.date !== 'unknown')
+  const range = dated.length
+    ? dated[0].date.slice(0, 4) + '–' + dated.at(-1).date.slice(0, 4)
+    : ''
+  add(controls, 'small', rows.length + ' entries · ' + range)
   if (!rows.length) {
-    add(box, 'p', 'No matching events. Try another search or evidence level.')
+    add(
+      box,
+      'p',
+      'No entries match these filters. Try another category, search or evidence level.',
+    )
     return
   }
   add(
     box,
     'p',
-    'Choose a year to jump to an event. Open a title to read the original source, or explore connections to compare accounts.',
+    'Jump to a year or open a title for its source. Dates reflect the precision of the evidence. A document date marks the record, not necessarily the activity it describes.',
   )
   const years = add(box, 'div')
   years.className = 'years'
@@ -184,14 +203,17 @@ function timeline(box, q, status) {
   for (const r of rows) {
     const year = r.date === 'unknown' ? 'Undated' : r.date.slice(0, 4)
     const li = add(ol, 'li')
-    li.id = r.id
+    li.id = 'entry-' + r.id + '-' + r.date
+    li.dataset.date = r.date
     li.className = r.status
     if (!groups.has(year)) groups.set(year, li)
     add(li, 'span', year).className = 'year'
     add(
       li,
       'small',
-      r.status +
+      r.category +
+        ' · ' +
+        r.status +
         (r.date.length > 4 && r.date !== 'unknown' ? ' · ' + r.date : ''),
     )
     const cite = r.evidence.find((c) => c.stance === 'supports'),
@@ -203,6 +225,7 @@ function timeline(box, q, status) {
     add(li, 'p', r.detail)
     mapButton(li, r.id)
     button(li, 'Read assessment', () => go('record/' + r.id))
+    if (r.kind === 'photo') button(li, 'Browse photographs', () => go('photos'))
     if (r.id === 'evt-1967-hot-cell-accident')
       button(li, 'View the building in 2015', () => go('photos'))
     const d = add(li, 'details')
@@ -315,9 +338,7 @@ function graph(id, q) {
   const picker = add(tools, 'select')
   picker.setAttribute('aria-label', 'Explore a timeline event')
   add(picker, 'option', 'Jump to an event…').value = ''
-  for (const ev of live
-    .filter((r) => r.kind === 'event')
-    .sort((a, b) => a.date.localeCompare(b.date))) {
+  for (const ev of chronology) {
     const opt = add(picker, 'option', ev.date + ' · ' + ev.title)
     opt.value = ev.id
     opt.selected = ev.id === selected.id
@@ -582,7 +603,8 @@ function route() {
     view === 'record' || byID.has(view)
       ? 'Findings'
       : Object.keys(views)[slugs.indexOf(view)] ||
-        (live.some((r) => r.kind === 'event') ? 'Timeline' : 'Findings')
+        (chronology.length ? 'Timeline' : 'Findings')
+  category = ''
   focusId = id || (byID.has(view) ? view : '')
   limit = 25
   search.value = ''

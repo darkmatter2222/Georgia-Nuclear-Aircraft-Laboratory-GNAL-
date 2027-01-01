@@ -17,9 +17,19 @@ def verify():
             page.on('pageerror', lambda exc: errors.append(str(exc)))
             page.set_default_timeout(5000)
             page.goto((ROOT/'_site/index.html').as_uri())
-            expected = page.evaluate("live.filter(r=>r.kind==='event').length")
+            expected = page.evaluate('data.timeline.length')
             if expected:
                 check(page.locator('.timeline>li').count() == expected, 'Timeline mismatch')
+                check(page.evaluate('''Array.from(document.querySelectorAll('.timeline>li')).every(
+                    (li,i)=>li.dataset.date===data.timeline[i].date &&
+                    li.querySelector('h3 a[href]') && li.querySelector('.timeline-sources a[href]'))'''),
+                    'Missing citation or wrong date')
+                check(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), 'Timeline overflow')
+                for category in page.evaluate('[...new Set(data.timeline.map(x=>x.category))]'):
+                    page.locator('.timeline-controls').get_by_role('button', name=category, exact=True).click()
+                    count = page.evaluate('k=>data.timeline.filter(x=>x.category===k).length', category)
+                    check(page.locator('.timeline>li').count() == count, 'Wrong category count')
+                page.locator('.timeline-controls button').first.click()
                 page.locator('.years button').first.click()
                 page.locator('input').fill('no-match-7fd5a39b')
                 check(not page.locator('.timeline>li').count(), 'Search did not filter events')
@@ -38,6 +48,8 @@ def verify():
             page.locator('header a[href="#contribute"]').click()
             check(page.locator('#contribute a[href*="issues/new?template="]').count() == 2, 'Missing forms')
             check(page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Page overflow')
+            page.goto((ROOT/'_site/timeline/index.html').as_uri())
+            check(page.locator('main li').count() == expected, 'Static timeline mismatch')
             page.goto((ROOT/'_site/faq/index.html').as_uri())
             page.locator('#answers summary').first.click()
             page.locator('#answers .technical .refs a').first.wait_for()

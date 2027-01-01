@@ -94,7 +94,10 @@ for review. Never invent a lap or close, label or reply to issues automatically.
    access directions, current security details and personal tracks. Never infer
    isotope, exposure risk or safety from a meter spike. Use `event` for dated
    milestones (construction, commissioning, reuse, incidents, closure) so
-   they appear in the Timeline; use `claim` for undated assertions.
+   they appear in the Timeline. Review dates within source passages on every
+   lap. Follow FORMAT.md to surface field studies, photographs and significant
+   document releases. Check for duplicates before adding entries. Keep searches
+   in the journal. Never use a report date as a substitute for an incident date.
 4. Close the chosen lead by recording its ID even for a genuine negative search.
    Propose up to three distinct, falsifiable follow-ups tied to a source or
    documented gap. Give a concrete query and what would change the conclusion.

@@ -144,10 +144,11 @@ def archive():
                   follow['basis'] == 'gap', 'Invalid lead basis')
             enqueue(follow, topic, i)
         history.append(dict(lap, number=i, topic=topic, question=lead['question']))
+    import chronology
     import faq
     faq.collect(history, records)
     ranked = sorted(queue.values(), key=lambda x: (counts[x['topic']], x['born']))
-    return dict(questions=seeds, laps=history, queue=ranked), assets
+    return dict(questions=seeds, laps=history, queue=ranked, timeline=chronology.collect(records)), assets
 
 
 def build(data):

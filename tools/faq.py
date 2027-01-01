@@ -110,8 +110,11 @@ def prompt(laps):
             print('Recent discussion:', lap['searches'][lap['communitySearch']-1]['outcome'])
 
 
-def render(questions, rows, sources, link, record, source, listing, emit):
+def render(questions, rows, sources, link, record, source, listing, emit, timeline=()):
     e = escape
+    milestones = defaultdict(list)
+    for entry in timeline:
+        milestones[entry['record']].append(entry)
     cards = []
     reverse = defaultdict(list)
     for key,q in questions.items():
@@ -141,7 +144,9 @@ def render(questions, rows, sources, link, record, source, listing, emit):
                     + f'<a href="{e(s["url"])}">{e(s["title"])} ↗</a><p>{e(a["note"])}</p>'
                     + link('sources/'+s['id']+'/', 'Source record'))
             parts.append('<h3>'+record(ref)+'</h3><p>'+e(r['rationale'])+'</p>'+listing(citations))
-            dates.append((r['date'],ref))
+            for point in milestones[ref]:
+                dates.append((point['date'], ref, point['title']))
+                terms.extend([point['date'], point['title']])
         refs = '<span class="refs">' + ' '.join(
             f'<a href="{e(sources[sid]["url"])}" title="{e(sources[sid]["title"])}" '
             f'aria-label="Source {n} — {e(sources[sid]["title"])}">[{n}]</a>'
@@ -152,7 +157,11 @@ def render(questions, rows, sources, link, record, source, listing, emit):
         body = '<small>'+e(q['topic'])+' / '+e(q['verdict'])+'</small>'
         body += '<h2>In plain language</h2>'+short+'<h2>Scientific explanation</h2>'+science
         terms.append(q['technical'])
-        body += '<h2>Timeline</h2>'+listing(e(d)+' · '+record(k) for d,k in sorted(dates))
+        body += '<h2>Timeline</h2>'
+        if dates:
+            body += listing(e(d)+' · '+e(title)+'<br>'+record(k) for d,k,title in sorted(dates))
+        else:
+            body += '<p>No dated milestone has been linked to this answer yet.</p>'
         body += link('timeline/', 'Explore the full GNAL timeline →')
         body += '<h2>'+('Where sources disagree' if q['verdict']=='Disputed' else 'What the sources say')+'</h2>'
         body += ''.join(parts)

@@ -1,0 +1,233 @@
+[
+  {
+    "record": "event-rer-startup-1958",
+    "date": "1958",
+    "category": "Operations",
+    "title": "The Radiation Effects Reactor starts up",
+    "detail": "A federal reactor inventory puts startup in 1958. Other records disagree on the power rating, and the inventory does not give a day."
+  },
+  {
+    "record": "claim-lac147-1958-hazards",
+    "date": "1958-01-15",
+    "category": "Documents",
+    "title": "A safeguards report describes the proposed reactor",
+    "detail": "Advisory committee letters cite January 15 as the date of the hazards report. Other catalogs give different dates for LAC-147."
+  },
+  {
+    "record": "claim-iaea-570-confirmed",
+    "date": "1958-04-09",
+    "category": "Operations",
+    "title": "Construction date recorded for the critical assembly",
+    "detail": "The International Atomic Energy Agency lists April 9 for construction of the Lockheed Critical Experiment Reactor, a separate unit at Dawsonville."
+  },
+  {
+    "record": "claim-iaea-570-confirmed",
+    "date": "1958-06-09",
+    "category": "Operations",
+    "title": "The 80-watt assembly reaches first criticality",
+    "detail": "The IAEA dates the first self-sustaining chain reaction in this small experimental assembly to June 9. The other inventory corroborates the year."
+  },
+  {
+    "record": "claim-lac147-1958-hazards",
+    "date": "1958-08-05",
+    "category": "Documents",
+    "title": "A safety committee describes the reactor pool",
+    "detail": "An August letter describes a proposal to lower the Radiation Effects Reactor into a pool when it was idle. The letter describes the design at that stage."
+  },
+  {
+    "record": "claim-nara-film-1959",
+    "date": "1958-12-15",
+    "category": "Operations",
+    "title": "A progress film dates the first hot tests",
+    "detail": "The National Archives description of a 1959 film dates these tests to December 15, 1958. The film also documents the reactor pool, laboratory and supporting buildings."
+  },
+  {
+    "record": "claim-forest-irradiation-planned-not-proved",
+    "date": "1959",
+    "category": "Field studies",
+    "title": "Forest exposure accounts disagree on the month",
+    "detail": "Two accounts describe high-level operation in the summer of 1959. One gives June and another July. The available evidence leaves the purpose of the exposure unresolved."
+  },
+  {
+    "record": "claim-foia-1959-marking-unclassified",
+    "date": "1959-07",
+    "category": "Documents",
+    "title": "Lockheed proposes studying materials at very low temperatures",
+    "detail": "Proposal NP-33 asks how nuclear radiation affects materials at cryogenic temperatures. Its existence alone does not establish that the work took place."
+  },
+  {
+    "record": "claim-lac-critical-facility-1959",
+    "date": "1959-12-31",
+    "category": "Documents",
+    "title": "A federal inventory lists one cell and one control panel",
+    "detail": "The Atomic Energy Commission lists the Lockheed critical assembly facility in Dawsonville. The entry identifies equipment but gives no power figure."
+  },
+  {
+    "record": "photo-ajc-1960",
+    "date": "1960-06-23",
+    "category": "Photographs",
+    "title": "Charles Bennett photographs the laboratory",
+    "detail": "A June 23 negative in the Atlanta Journal-Constitution collection records the Dawsonville site. The envelope identifies the reactor, but the exact structure remains uncertain."
+  },
+  {
+    "record": "claim-ajc-5400-subject",
+    "date": "1960-06-23",
+    "category": "Photographs",
+    "title": "Scientists enter the wildlife study area",
+    "detail": "Another photograph from the same day shows scientists entering the wildlife area to monitor reactor effects, according to the archive caption."
+  },
+  {
+    "record": "claim-forest-irradiation-planned-not-proved",
+    "date": "1960-08",
+    "category": "Field studies",
+    "title": "Accounts place a second forest exposure in August",
+    "detail": "The two accounts agree on August 1960. They leave open whether the forest exposure was part of a planned experiment."
+  },
+  {
+    "record": "claim-lac147-inventory-1960",
+    "date": "1960-10-31",
+    "category": "Documents",
+    "title": "The safeguards catalog describes the laboratory buildings",
+    "detail": "The OSTI entry for LAC-147 names the reactor, operations building and Critical Experiment Facility. This catalog date cannot establish when the buildings went up."
+  },
+  {
+    "record": "claim-cotter-abstract-summers",
+    "date": "1963-08",
+    "category": "Field studies",
+    "title": "Researchers measure tree growth after exposure",
+    "detail": "A later study describes measuring stem growth in August 1963 after exposures in the summers of 1959 and 1960. Its abstract identifies Lockheed and north Georgia but does not name Dawson Forest."
+  },
+  {
+    "record": "claim-r86-tech-specs-ml20092l280",
+    "date": "1963-09-26",
+    "category": "Documents",
+    "title": "Technical specifications enter the regulatory record",
+    "detail": "The reactor docket lists a document forwarding technical specifications for the radiation effects facility. The listing dates the correspondence."
+  },
+  {
+    "record": "claim-50-172-is-rer-docket",
+    "date": "1964-07-15",
+    "category": "Documents",
+    "title": "A committee report connects the reactor to its license",
+    "detail": "A July safety review links the Radiation Effects Reactor to docket 50-172 and license R-86. Those identifiers help trace the facility through later inspection reports."
+  },
+  {
+    "record": "claim-rer-ii-planned-only",
+    "date": "1966-12-31",
+    "category": "Documents",
+    "title": "A second Radiation Effects Reactor appears in the plans",
+    "detail": "The federal inventory lists RER-II as planned. It gives no startup date or power rating and does not establish that it was built."
+  },
+  {
+    "record": "claim-hot-cell-cobalt-60-1967",
+    "date": "1967",
+    "category": "Operations",
+    "title": "Hot-cell work turns to cobalt-60",
+    "detail": "Workers used mechanical arms to encapsulate cobalt-60 for hospitals and universities. The accounts place the start of this work in 1967."
+  },
+  {
+    "record": "evt-cesium-shipment-1969",
+    "date": "1969-11",
+    "category": "Operations",
+    "title": "Oak Ridge ships cesium-137 to Lockheed-Georgia",
+    "detail": "Oak Ridge reported shipping 11,500 curies of cesium-137 sources during October and November. The shipment documents a purchase. It does not establish that GNAL produced the isotope."
+  },
+  {
+    "record": "claim-cerf-1994-part4-rer-3000",
+    "date": "1970",
+    "category": "Operations",
+    "title": "The Radiation Effects Reactor shuts down",
+    "detail": "A later federal inventory gives 1970 as the shutdown year for the main reactor. The row supplies no month. Decommissioning of the wider site followed."
+  },
+  {
+    "record": "claim-ml20127e804-cesium137-context",
+    "date": "1970-10-02",
+    "category": "Documents",
+    "title": "An inspection report describes isotope inventories",
+    "detail": "The report records an estimate of about 80,000 curies each of cobalt-60 and cesium-137 at other Lockheed facilities in Dawsonville under a state license. It distinguishes those holdings from the reactor."
+  },
+  {
+    "record": "claim-570-decommissioned-1971-general",
+    "date": "1971",
+    "category": "Operations",
+    "title": "Georgia dates site decommissioning to the end of 1971",
+    "detail": "A state surveillance report says GNAL had been decommissioned by year-end. The date the smaller critical assembly stopped operating remains uncertain."
+  },
+  {
+    "record": "claim-cer-removed-waste-1971",
+    "date": "1971",
+    "category": "Operations",
+    "title": "A later account describes removal of the smaller reactor",
+    "detail": "A 1991 article reports that Lockheed removed the second reactor as waste in 1971. The archive records a conflicting oral history, so the final disposition remains unsettled."
+  },
+  {
+    "record": "claim-corrected-claim-incomplete",
+    "date": "1972",
+    "category": "Operations",
+    "title": "Dismantling reveals contamination below the hot cell",
+    "detail": "During dismantling, an inspection found cobalt-60 in an air duct beneath the floor. That discovery challenged an earlier account that cleanup after the 1967 accident was complete."
+  },
+  {
+    "record": "reading-1976-cooling-off-8760",
+    "date": "1976",
+    "category": "Field studies",
+    "title": "A state survey identifies a localized hot spot",
+    "detail": "A later account reports a high reading at one spot in the cooling-off area. It gives no measurement height, duration or instrument. The result cannot represent the whole site."
+  },
+  {
+    "record": "evt-1976-survey-published-1978",
+    "date": "1978-05-14",
+    "category": "Documents",
+    "title": "The 1976 survey reaches the front page",
+    "detail": "More than a year after the survey, the Atlanta Constitution published Chester Goolrick’s front-page account. The date marks public reporting, separate from the fieldwork."
+  },
+  {
+    "record": "claim-cer-3mw-disputed",
+    "date": "1979-03-01",
+    "category": "Documents",
+    "title": "A published account raises a reactor identification problem",
+    "detail": "A 1979 article assigns three megawatts to the smaller reactor. Reactor inventories instead identify an 80-watt critical assembly. This is the article date, not a reactor operating date."
+  },
+  {
+    "record": "claim-table-i2-cs137-max-460",
+    "date": "1999-03-24",
+    "category": "Field studies",
+    "title": "A monitoring table records a soil and concrete measurement",
+    "detail": "The state report lists a March 24 sample near the reactor with a cesium-137 value of 460 pCi/kg dry weight. This one measurement does not identify the source of the cesium."
+  },
+  {
+    "record": "claim-gnal-soil-co60-eu152-only",
+    "date": "2004-03",
+    "category": "Documents",
+    "title": "Georgia reports on monitoring from 2000 through 2002",
+    "detail": "The report describes cobalt-60 and europium-152 in soil near the former reactor and attributes them to neutron activation. March 2004 dates the report, not the samples."
+  },
+  {
+    "record": "claim-foia-2017-00045-series",
+    "date": "2017-06-22",
+    "category": "Documents",
+    "title": "A public records release brings the 1959 proposal back into view",
+    "detail": "A Freedom of Information Act archive documents the release of the 279-page Lockheed proposal. Its release history alone cannot tell us which other documents remain classified."
+  },
+  {
+    "record": "reading-2025-dnr-peak-0350",
+    "date": "2025-07-06",
+    "category": "Field studies",
+    "title": "Georgia wildlife staff report a field reading",
+    "detail": "A field post describes a peak ground-level reading of 0.350 µSv/h near the former laboratory. It does not state the calibration or sampling duration. This is a reported observation, not a site-wide exposure estimate."
+  },
+  {
+    "record": "claim-foia-2026-000231-aps-mls",
+    "date": "2026-02-19",
+    "category": "Documents",
+    "title": "A request for the reactor docket enters the public record",
+    "detail": "The NRC index lists an incoming records request under FOIA-2026-000231. Its reference number connects the February request to the response the following month."
+  },
+  {
+    "record": "claim-foia-2026-000231-aps-mls",
+    "date": "2026-03-24",
+    "category": "Documents",
+    "title": "The NRC indexes a final response",
+    "detail": "The March 24 entry records a response to FOIA-2026-000231. The index entry alone does not establish which documents the agency released."
+  }
+]

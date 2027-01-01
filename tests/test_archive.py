@@ -44,6 +44,11 @@ class Archive(unittest.TestCase):
         for name in ('hot-cell-2015.webp', 'dawson-illustration.webp'):
             (Path('images')/name).write_bytes(b'fixture')
         self.lap = example()
+        self.lap.update(communitySearch=2, faq=[dict(
+            id='test-question', question='Did the test event occur?',
+            answer='Yes. Two synthetic sources support the test event.',
+            technical='The two fixture sources cite independent observations of the event in the test archive.',
+            topic='History', verdict='Reported', records=['ev-test'])])
 
     def save(self):
         Path('data/laps/000001.json').write_text(json.dumps(self.lap), encoding='utf8')
@@ -195,16 +200,19 @@ class Archive(unittest.TestCase):
     def test_live_gate(self):
         self.save()
         sha = 'a' * 40
-        responses = [sha, f'Timeline href="{live.BASE}"',
-                     f'<urlset><url><loc>{live.BASE}</loc></url></urlset>',
+        responses = [sha, f'Timeline href="{live.BASE}" {live.BASE}faq/ class="page-updated"',
+                     '<urlset>'+''.join(f'<url><loc>{live.BASE}{path}</loc><lastmod>2026-01-01</lastmod></url>'
+                                         for path in ('', 'faq/test/'))+'</urlset>',
+                     'id="answers"',
+                     'class="answer" class="technical" class="refs" class="refs" class="page-updated"',
                      f'href="{live.BASE}journal/000001/" Synthetic test']
         with patch('live.get', side_effect=responses), patch('live.runs', return_value=[
                 dict(head_sha=sha, html_url='run', conclusion='success')]):
-            live.wait(sha, 1)
+            live.wait(sha, 1, timeout=1)
         with patch('live.runs', return_value=[
                 dict(head_sha=sha, html_url='run', conclusion='failure', id=123)]):
             with self.assertRaisesRegex(ValueError, 'log-failed'):
-                live.wait(sha, 1)
+                live.wait(sha, 1, timeout=1)
         with patch('live.get', side_effect=responses[:-1] + ['stale']):
             with self.assertRaisesRegex(ValueError, 'journal'):
                 live.probe(sha, 1)

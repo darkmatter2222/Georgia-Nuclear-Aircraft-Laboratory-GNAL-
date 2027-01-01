@@ -21,7 +21,8 @@ questions come from the repository owner and are not evidence. Never optimize
 for confirming a rumor, dramatic findings, page count or search volume.
 
 The Timeline view in `index.html` is part of that chain: it is generated
-from current `event` records, oldest first with undated events last, and
+from supported milestones, observations, photographs and documents per
+FORMAT.md, oldest first with undated events last, and
 every entry is clickable through to its source material. A lap is not
 complete if it adds or corrects an event but the rebuilt Timeline does not
 show it once, in order, with working source links.
