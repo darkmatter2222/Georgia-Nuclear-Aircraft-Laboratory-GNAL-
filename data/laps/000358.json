@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "aec-1967-index-l",
+  "summary": "The AEC 1967 index L section (printed p. 385, PDF idx 398) lists Long Shot, Los Alamos, LOFT, Lost radioactive materials, Louisiana, Low power, Low yield, Lunar and Lung — no Lockheed under any spelling.",
+  "searches": [
+    {"query": "AEC 1967 index Lockheed L section 385", "outcome": "OpenCode websearch: OSTI biblio only; index not shown."},
+    {"query": "AEC 1967 index L section Lockheed", "outcome": "OpenCode websearch: no L-section hit."},
+    {"query": "https://osti.gov/servlets/purl/1364395 index L section 385", "outcome": "Shell Python pypdf idx 398: L entries are Long Shot, Los Alamos, LOFT, Lost radioactive materials, Louisiana, Low power, Low yield, Lunar, Lung; Lockheed 0."},
+    {"query": "AEC 1967 index Long Shot Los Alamos Lockheed", "outcome": "OpenCode websearch: no Lockheed hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-index-l-no-lockheed",
+      "kind": "claim",
+      "title": "AEC 1967 index L section lists no Lockheed",
+      "date": "1967",
+      "detail": "The index L section (printed p. 385, PDF idx 398) lists Long Shot test, Los Alamos, LOFT, Lost radioactive materials, Louisiana, Low power reactor programs, Low yield undeground events, Lunar activation analysis probe and Lung cancer. No Lockheed entry appears under any spelling.",
+      "status": "tentative",
+      "rationale": "Direct pypdf read of index L section.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Index L section, printed p. 385 (PDF idx 398)", "stance": "supports", "note": "L entries: Long Shot, Los Alamos, LOFT, Lost radioactive materials, Louisiana, Low power, Low yield, Lunar, Lung; Lockheed 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aec-1967-index-no-gnal"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-index-l-entry", "question": "Does the index L section list Lockheed?", "basis": "claim-aec-1967-index-l-no-lockheed", "query": "AEC 1967 index L Lockheed", "test": "Index L section must list Lockheed; squashed grep alone does not."},
+    {"id": "aec-1967-index-lockheed", "question": "Does the 1967 index list Lockheed?", "basis": "claim-aec-1967-index-l-no-lockheed", "query": "AEC 1967 index Lockheed", "test": "Index must list Lockheed; L-section read alone does not."},
+    {"id": "aec-1967-index-l-section", "question": "Does the L section name Lockheed?", "basis": "claim-aec-1967-index-l-no-lockheed", "query": "AEC 1967 index L section 385 Lockheed", "test": "L section must name Lockheed; p. 385 read alone does not."}
+  ]
+}
