@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-archive-fulltext",
+  "summary": "No Chapter 2 cesium grep was possible. Internet Archive metadata for atomicadventures0000maha (Mahaffey, 2017) sets access-restricted-item true, and the djvu.txt full text returned HTTP 401 on 2026-12-31; websearches found only the borrow record and Bookey summaries, with cesium-137 mentions in Chapter 9, not Chapter 2.",
+  "searches": [
+    {"query": "archive.org atomicadventures0000maha Chapter 2 cesium full text", "outcome": "OpenCode websearch: IA borrow record only; no Chapter 2 body or cesium."},
+    {"query": "\"atomicadventures0000maha\" cesium", "outcome": "OpenCode websearch: IA borrow record only; no cesium."},
+    {"query": "archive.org \"Atomic Adventures\" Mahaffey cesium Chapter 2", "outcome": "OpenCode websearch: IA borrow record and Bookey summaries; cesium-137 in Chapter 9, not Chapter 2."},
+    {"query": "\"AFP-67\" Dawson Forest \"cesium-137\" Chapter 2", "outcome": "OpenCode websearch: Bookey/Perlego TOC and summaries only; no Chapter 2 cesium."},
+    {"query": "archive.org atomicadventures0000maha_djvu.txt cesium", "outcome": "OpenCode websearch: other djvu.txt full texts only; no Atomic Adventures body."},
+    {"query": "archive.org metadata atomicadventures0000maha access-restricted", "outcome": "Shell Python: metadata access-restricted-item true; djvu.txt HTTP 401 Unauthorized; body not grepped."}
+  ],
+  "sources": [
+    {"id": "src-ia-atomic-adventures-metadata", "search": 6, "title": "Internet Archive metadata: Atomic adventures (atomicadventures0000maha)", "url": "https://archive.org/metadata/atomicadventures0000maha", "publisher": "Internet Archive", "published": "2021-12-15", "family": "internet-archive-atomic-adventures", "type": "primary IA metadata JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-ia-ch2-cesium-grep-401",
+      "kind": "claim",
+      "title": "IA Chapter 2 cesium grep blocked by HTTP 401",
+      "date": "2026-12-31",
+      "detail": "Internet Archive metadata for atomicadventures0000maha sets access-restricted-item true (363 pages, 2017), and djvu.txt returned HTTP 401 on 2026-12-31. No Chapter 2 body was grepped for cesium; websearches found cesium-137 only in Chapter 9 summaries.",
+      "status": "tentative",
+      "rationale": "Negative result; borrow-only access prevents a full-text grep without a loan.",
+      "evidence": [
+        {"source": "src-ia-atomic-adventures-metadata", "locator": "metadata access-restricted-item and files", "stance": "supports", "note": "access-restricted-item true; djvu.txt listed but HTTP 401."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-perlego-ch2-body-no-cesium"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ia-ch2-borrow-cesium", "question": "Does a borrowed IA copy grep cesium in Chapter 2?", "basis": "claim-ia-ch2-cesium-grep-401", "query": "archive.org atomicadventures0000maha borrow Chapter 2 cesium", "test": "A borrowed djvu.txt must grep cesium in Chapter 2; 401 alone does not."},
+    {"id": "ia-ch2-access-restricted", "question": "When does IA access-restriction expire for atomicadventures0000maha?", "basis": "claim-ia-ch2-cesium-grep-401", "query": "archive.org atomicadventures0000maha access-restricted cesium", "test": "Metadata must give an expiry date; access-restricted true alone does not."},
+    {"id": "ia-ch2-cesium-401", "question": "Does any unborrowed IA text file grep cesium for this identifier?", "basis": "claim-ia-ch2-cesium-grep-401", "query": "archive.org atomicadventures0000maha djvu 200 cesium", "test": "A 200 djvu.txt must grep cesium; 401 alone does not."}
+  ]
+}
