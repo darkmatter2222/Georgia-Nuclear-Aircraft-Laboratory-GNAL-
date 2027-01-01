@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "lead": "phillips-original-nrdc-yale",
+  "summary": "The Yale NRDC EAD (5167, 574 pages, MS 1965) names no Phillips/Dawson report. Dawson and Dawsonville: 0 hits. Phillips: only Conoco Phillips, Rev. Channing Phillips, Walter Phillips and Cullen Phillips. Roland: only Roland W. Betts. Georgia hits are Georgia Pacific, Georgia Tech and a Georgia court case.",
+  "searches": [
+    {"query": "Yale NRDC records container list Phillips Dawson Forest 1976", "outcome": "OpenCode websearch: Yale resource 5167 (MS 1965) only; no Phillips/Dawson entry."},
+    {"query": "Yale Library Natural Resources Defense Council records container list", "outcome": "OpenCode websearch: resource 5167, 1,164+ boxes, 1935-2015; no Phillips/Dawson."},
+    {"query": "site:archives.yale.edu NRDC records container list", "outcome": "OpenCode websearch: resource 5167 only."},
+    {"query": "https://ead-pdfs.library.yale.edu/5167.pdf Phillips Dawson Roland", "outcome": "Shell Python pypdf: 574 pages; Dawson 0, Dawsonville 0, T. Roland 0; Phillips 4 (Conoco, Channing, Walter, Cullen); Roland 1 (Roland W. Betts); Georgia 11 (Georgia Pacific, Georgia Tech, Georgia court)."},
+    {"query": "https://archives.yale.edu/api/search?q=Phillips&repo_id=12&resources[]=5167", "outcome": "Shell Python: SSL certificate expired on archives.yale.edu; EAD PDF grep used instead."}
+  ],
+  "sources": [
+    {"id": "src-yale-nrdc-5167-ead", "search": 4, "title": "Guide to the Natural Resources Defense Council Records (MS 1965), EAD 5167", "url": "https://ead-pdfs.library.yale.edu/5167.pdf", "publisher": "Yale University Library", "published": "unknown", "family": "yale-nrdc-5167", "type": "primary finding aid EAD"}
+  ],
+  "records": [
+    {
+      "id": "claim-yale-nrdc-no-phillips-dawson",
+      "kind": "claim",
+      "title": "Yale NRDC container list names no Phillips/Dawson report",
+      "date": "2026-12-31",
+      "detail": "The Yale NRDC EAD (5167, MS 1965, 574 pages) contains zero Dawson or Dawsonville hits and no T. Roland Phillips. Phillips hits are Conoco Phillips (2008), Rev. Channing Phillips (1970-1972), Walter Phillips (1984-1985) and Cullen Phillips (1974); Roland is Roland W. Betts (2000-2001).",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full EAD; container descriptions only, contents of folders not inspected.",
+      "evidence": [
+        {"source": "src-yale-nrdc-5167-ead", "locator": "full EAD grep, 574 pages", "stance": "supports", "note": "Dawson 0, Dawsonville 0, T. Roland 0; Phillips 4 unrelated; Roland 1 (Betts)."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-phillips-original-nrdc-not-found"}]
+    }
+  ],
+  "next": [
+    {"id": "yale-nrdc-5167-energy-1976", "question": "Does a 1976 energy folder in 5167 name Dawson?", "basis": "claim-yale-nrdc-no-phillips-dawson", "query": "Yale NRDC 5167 energy 1976 Dawson folder", "test": "Container list must name a 1976 Dawson folder; EAD grep alone does not."},
+    {"id": "yale-speth-nrdc-phillips", "question": "Does Speth papers 5888 name Phillips/Dawson?", "basis": "claim-yale-nrdc-no-phillips-dawson", "query": "Yale Speth papers 5888 Phillips Dawson Forest", "test": "EAD 5888 must name Phillips or Dawson; 5167 alone does not."},
+    {"id": "nrdc-1976-representative-name", "question": "Who was the 1976 NRDC representative in Facing South?", "basis": "claim-yale-nrdc-no-phillips-dawson", "query": "Facing South 1991 NRDC representative 1976 Dawson Forest name", "test": "Facing South text must name the representative; container list alone does not."}
+  ]
+}
