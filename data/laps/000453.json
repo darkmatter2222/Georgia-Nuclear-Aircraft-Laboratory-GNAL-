@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-may-14-newspage-id",
+  "summary": "No newspage ID for the May 14, 1978 Atlanta Constitution was found. Six searches returned only other dates (February 25 and April 27, 1978, July 9, 1975, September 12, 1982) or the paper 406 overview; a direct fetch of newspage 398857778 returned HTTP 429.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com newpage Atlanta Constitution May 14 1978 Goolrick", "outcome": "OpenCode websearch: newspage 399057478 (September 12, 1982), 398771161 (February 25, 1978), 398804821 (July 9, 1975) and paper 406 overview; no May 14, 1978 ID."},
+    {"query": "\"Air Force Plant 67\" Dawson Forest local news reader questions GNAL", "outcome": "OpenCode websearch: Explore Helen, AdvRider and North Georgia blogs on Air Force Plant 67; public discussion only, no newspage ID or proof."},
+    {"query": "site:newspapers.com/newspage/ \"Atlanta Constitution\" \"May 14, 1978\"", "outcome": "OpenCode websearch: newspage 398857778 (April 27, 1978) and 398771161 (February 25, 1978); no May 14, 1978 page."},
+    {"query": "\"newspage\" \"Atlanta Constitution\" \"Sunday, May 14, 1978\"", "outcome": "OpenCode websearch: no Newspapers.com May 14, 1978 newspage; only a Library of Congress microfilm record and other-dated pages."},
+    {"query": "python urllib newspapers.com/newspage/398857778 to 398900000", "outcome": "Shell Python: all 14 IDs returned HTTP 403 Forbidden without a browser session; no dates readable."},
+    {"query": "Fetch newspapers.com/newspage/398857778 2027-01-01", "outcome": "OpenCode webfetch: HTTP 429; no date or page shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-may-14-newspage-id-453",
+      "kind": "claim",
+      "title": "No newspage ID found for May 14, 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for a May 14, 1978 Atlanta Constitution newspage returned only other dates: 398857778 (April 27, 1978), 398771161 (February 25, 1978), 398804821 (July 9, 1975) and 399057478 (September 12, 1982). No ID opening the May 14, 1978 front page was shown.",
+      "status": "tentative",
+      "rationale": "Direct searches on 2027-01-01; a subscription date browse may assign an ID, but none was returned publicly.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Search results, 2027-01-01", "stance": "supports", "note": "Other-dated newspage IDs only; no May 14, 1978 ID."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-406-no-may-14-1978-452"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-may-14-1978-newspage-id", "revision": 1, "topic": "Accidents and public disclosure", "question": "Is there a known Newspapers.com newspage ID for May 14, 1978?", "answer": "No. Searches on January 1, 2027 found newspage IDs for other dates, such as April 27, 1978, but none that opens the May 14, 1978 Atlanta Constitution front page.", "verdict": "Documented", "records": ["claim-newspaperscom-no-may-14-newspage-id-453"], "aliases": ["What is the Newspapers.com page number for the Goolrick front page?"], "technical": "A newspage ID is a stable URL key for one scanned page. The checks compared returned IDs against their displayed issue dates; all were for other dates. Absence from public search results does not prove the scan is missing, only that no ID was publicly returned."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-clippings-goolrick-453", "question": "Does a Newspapers.com clipping show Goolrick May 14 1978?", "basis": "claim-newspaperscom-no-may-14-newspage-id-453", "query": "Newspapers.com clippings Goolrick May 14 1978 Atlanta", "test": "A clipping must be dated May 14, 1978 and show Goolrick; a clip list alone does not."},
+    {"id": "newspaperscom-406-neighbour-ids-1978", "question": "Do IDs neighbouring April 27 1978 open May 14 1978?", "basis": "claim-newspaperscom-no-may-14-newspage-id-453", "query": "newspapers.com/newspage 398857778 May 1978 Atlanta Constitution", "test": "A neighbouring ID must show May 14, 1978; April 27 alone does not."}
+  ]
+}
