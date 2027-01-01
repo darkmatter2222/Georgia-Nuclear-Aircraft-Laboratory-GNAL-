@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "ntrs-lac-er-cerf-api-retry",
+  "summary": "NTRS API retry with 120s timeout still times out on all four queries (CERF Lockheed Nuclear Products, LAC ER CERF, CERF, Lockheed Nuclear Products). DNS resolves to 161.40.161.143 but TCP connection times out; webfetch and curl also time out. No API JSON, no CERF LAC ER record.",
+  "searches": [
+    {"query": "NTRS API citations search CERF Lockheed Nuclear Products size 5", "outcome": "OpenCode websearch: NTRS API examples use page.size and q; no CERF LAC ER result."},
+    {"query": "NTRS API citations/search q size parameter", "outcome": "OpenCode websearch: GET https://ntrs.nasa.gov/api/citations/search?page.size=5&q=...; no CERF record."},
+    {"query": "https://ntrs.nasa.gov/api/citations/search?q=CERF+Lockheed+Nuclear+Products&page.size=5", "outcome": "Shell Python GET timeout=120: WinError 10060 timeout; no JSON."},
+    {"query": "https://ntrs.nasa.gov/api/citations/search?q=CERF&page.size=5", "outcome": "Shell Python GET timeout=120: WinError 10060 timeout; no JSON."},
+    {"query": "https://ntrs.nasa.gov/api/citations/search?q=CERF+Lockheed+Nuclear+Products&page.size=5 (webfetch)", "outcome": "OpenCode webfetch: Transport error; no JSON."},
+    {"query": "curl -I https://ntrs.nasa.gov/api/citations/search?q=CERF", "outcome": "Shell curl: Connection timed out after 20s; DNS 161.40.161.143."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrs-api-120s-timeout",
+      "kind": "claim",
+      "title": "NTRS API still times out at 120s, no CERF LAC ER record",
+      "date": "2026-12-31",
+      "detail": "NTRS API GET q=CERF Lockheed Nuclear Products, q=LAC ER CERF, q=CERF and q=Lockheed Nuclear Products (page.size=5) all timed out at 120s (WinError 10060). DNS resolves ntrs.nasa.gov to 161.40.161.143 but TCP connection times out; webfetch and curl also time out. No API JSON and no CERF LAC ER record.",
+      "status": "tentative",
+      "rationale": "Direct API retry; host may be down from this network, not necessarily a query error.",
+      "evidence": [
+        {"source": "src-tid-8200-22nd", "locator": "Part V, CERF row", "stance": "supports", "note": "CERF 1958, Lockheed, RER core configurations; no power, no NASA LAC ER report."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-ntrs-lac-er-no-cerf"}]
+    }
+  ],
+  "next": [
+    {"id": "ntrs-cerf-web-ui", "question": "Does the NTRS web UI list a CERF LAC ER record?", "basis": "claim-ntrs-api-120s-timeout", "query": "NTRS web search CERF Lockheed Nuclear Products LAC ER", "test": "Web UI must list a CERF LAC ER record; API timeout alone does not."},
+    {"id": "ntrs-api-post-json", "question": "Does POST JSON to NTRS API return CERF?", "basis": "claim-ntrs-api-120s-timeout", "query": "NTRS API POST citations search CERF page size 5 JSON", "test": "POST JSON must return stats.total and a CERF record; GET timeout alone does not."}
+  ]
+}
