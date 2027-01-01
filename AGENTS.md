@@ -144,10 +144,14 @@ for review. Never invent a lap or close, label or reply to issues automatically.
   Resolve any pending receipt before starting another lap. Never republish
   research to trigger a build. Never commit _site, credentials or local receipts.
 - For failure, inspect the reported run with `gh run view RUN_ID --log-failed`
-  or the Actions UI. Check newer main commits and deployments first. For a
-  transient runner or network failure retry once with
-  `gh run rerun RUN_ID --failed` only if that run still targets current main.
-  For a missing deployment use `gh workflow run pages.yml --ref main`.
+  or the Actions UI. Check newer main commits and deployments first. Pages
+  waits for the exact uploaded artifact and retries deployment once. Let
+  that run finish. A successful retry plus live verification is sufficient.
+  For a missing deployment or persistent artifact lookup error, dispatch
+  one fresh run with `gh workflow run pages.yml --ref main` only if no newer
+  deployment is active or already successful. Never rerun a stale revision.
+  For validation failures, fix the input and run the checks again. Never
+  bypass `ship` by pushing a draft directly or changing previous laps.
   Wait for the new attempt, then verify. Distinguish a local API rate limit
   or missing access from a failed public deployment.
 - For a reproducible failure, fix the root cause in a separate clean checkout
