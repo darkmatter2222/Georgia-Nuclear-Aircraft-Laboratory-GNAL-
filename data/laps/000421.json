@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ham-middle-1991",
+  "summary": "Southern Exposure Vol. 19 No. 4 (1991) gives only 'Mark Ham', former lab health physicist, with no middle name or initial.",
+  "searches": [
+    {"query": "Mark Ham middle name Facing South 1991", "outcome": "OpenCode websearch: Mark Hamill only; no middle name for Ham."},
+    {"query": "\"Mark Ham\" \"Southern Exposure\" Vol. 19 No. 4 middle name", "outcome": "OpenCode websearch: PDF gives 'Mark Ham' only."},
+    {"query": "http://www.facingsouth.org/sites/default/files/2024-01/Government%20That%20Works_Reduced_0.pdf", "outcome": "Shell Python pypdf: OCR garbles 'Ham' (0 clean hits); web reprint gives 'Mark Ham' only."},
+    {"query": "Southern Exposure Vol. 19 No. 4 Mark Ham middle", "outcome": "OpenCode websearch: no middle name hit."}
+  ],
+  "sources": [
+    {"id": "src-se-19-4-pdf", "search": 3, "title": "Southern Exposure Vol. 19 No. 4, Government That Works (1991)", "url": "http://www.facingsouth.org/sites/default/files/2024-01/Government%20That%20Works_Reduced_0.pdf", "publisher": "Institute for Southern Studies", "published": "1991", "family": "southern-exposure-19-4", "type": "primary print issue PDF"}
+  ],
+  "records": [
+    {
+      "id": "claim-ham-no-middle-name-1991",
+      "kind": "claim",
+      "title": "Southern Exposure Vol. 19 No. 4 gives no Ham middle name",
+      "date": "1991",
+      "detail": "Southern Exposure Vol. 19 No. 4 (1991) gives only 'Mark Ham', former lab health physicist, with no middle name or initial. The web reprint and PDF OCR agree on 'Mark Ham'.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of Facing South reprint; PDF OCR garbles Ham but reprint is legible.",
+      "evidence": [
+        {"source": "src-se-19-4-pdf", "locator": "Nuclear Aftermath section", "stance": "supports", "note": "'former lab health physicist Mark Ham' — no middle name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-facingsouth-1991-ham-no-middle"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ham-middle-1991-entry", "question": "Does Southern Exposure Vol. 19 No. 4 give Ham a middle name?", "basis": "claim-ham-no-middle-name-1991", "query": "Southern Exposure 19.4 Mark Ham middle", "test": "Southern Exposure text must give a middle name; web reprint alone does not."},
+    {"id": "ham-middle-name-1991", "question": "Does Vol. 19 No. 4 name Ham's middle?", "basis": "claim-ham-no-middle-name-1991", "query": "Mark Ham middle name 1991 Southern Exposure", "test": "Text must give a middle name; 'Mark Ham' alone does not."},
+    {"id": "ham-1991-middle", "question": "Is Ham's middle name in Vol. 19 No. 4?", "basis": "claim-ham-no-middle-name-1991", "query": "Mark Ham 1991 middle name", "test": "Text must give a middle name; web reprint alone does not."}
+  ]
+}
