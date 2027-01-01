@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "f3692-5-negative",
+  "summary": "No source calls F3692-5 a photographic negative number. Web searches return only generic 'negative' definitions and unrelated F3692 products; no F3692-5 negative-number source.",
+  "searches": [
+    {"query": "\"F3692-5\" negative", "outcome": "OpenCode websearch: generic negative definitions and F3692+ SNP only; no F3692-5 negative number."},
+    {"query": "\"F3692-5\" photographic negative", "outcome": "OpenCode websearch: photographic negative definitions only; no F3692-5 hit."},
+    {"query": "\"F3692-5\" Lullwater negative number", "outcome": "OpenCode websearch: no Lullwater F3692-5 hit."},
+    {"query": "\"F3692-5\" negative number", "outcome": "OpenCode websearch: no F3692-5 negative-number hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-f3692-5-not-negative-number",
+      "kind": "claim",
+      "title": "No source calls F3692-5 a negative number",
+      "date": "2027-01-01",
+      "detail": "Web searches for F3692-5 with negative, photographic negative and Lullwater return no source calling F3692-5 a photographic negative number. Only generic negative definitions and unrelated F3692 products appear.",
+      "status": "tentative",
+      "rationale": "Websearch null result only; OCR alone does not call it a negative number.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item", "stance": "supports", "note": "EUA 179 Box 10 Folder 13; websearches find no F3692-5 negative-number source."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-f3692-5-unexplained"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "f3692-5-negative-number", "question": "Is F3692-5 a negative number?", "basis": "claim-f3692-5-not-negative-number", "query": "F3692-5 negative number source", "test": "A source must call F3692-5 a negative number; OCR alone does not."},
+    {"id": "f3692-5-photo-negative", "question": "Is F3692-5 a photographic negative?", "basis": "claim-f3692-5-not-negative-number", "query": "F3692-5 photographic negative Emory", "test": "A source must call F3692-5 a photographic negative; null search alone does not."},
+    {"id": "f3692-5-negative-source", "question": "Does any source call F3692-5 a negative?", "basis": "claim-f3692-5-not-negative-number", "query": "F3692-5 negative Emory", "test": "A source must call F3692-5 a negative number; OCR alone does not."}
+  ]
+}
