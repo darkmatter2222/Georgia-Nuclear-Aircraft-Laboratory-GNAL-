@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac147-ntrl-hot-cell",
+  "summary": "NTRL searchResults for LAC-147 hot cell building returns 1 unrelated record (ADA204883 Waterborne Transportation Lines); no LAC-147 hot-cell building record.",
+  "searches": [
+    {"query": "NTRL LAC-147 hot cell building", "outcome": "OpenCode websearch: generic NTRL hot-cell records only; no LAC-147."},
+    {"query": "NTRL LAC-147 hot cell building searchResults", "outcome": "Webfetch searchResults: 1 result (ADA204883), neither LAC-147 nor hot cell."},
+    {"query": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults.xhtml?searchQuery=LAC-147%20hot%20cell%20building", "outcome": "Webfetch: 1 - 1 of 1 (ADA204883); no LAC-147 record."},
+    {"query": "NTRL LAC-147 building number", "outcome": "OpenCode websearch: no building-number hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ntrl-lac147-hotcell-building-none",
+      "kind": "claim",
+      "title": "NTRL shows no LAC-147 hot-cell building",
+      "date": "2027-01-01",
+      "detail": "NTRL searchResults for LAC-147 hot cell building returns 1 unrelated record (ADA204883 Waterborne Transportation Lines). No LAC-147 hot-cell building record was listed.",
+      "status": "tentative",
+      "rationale": "Direct webfetch of NTRL searchResults.",
+      "evidence": [
+        {"source": "src-ntrl-lac147-search", "locator": "Search Results, 1 - 1 of 1", "stance": "supports", "note": "1 unrelated record; no LAC-147 hot-cell building."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ntrl-no-lac147-hot-cell-figure"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac147-ntrl-hot-cell-entry", "question": "Does NTRL show LAC-147 hot cell building?", "basis": "claim-ntrl-lac147-hotcell-building-none", "query": "NTRL LAC-147 hot cell building record", "test": "A record must name a building number; search alone does not."},
+    {"id": "ntrl-lac147-building", "question": "Does NTRL name LAC-147 hot-cell building?", "basis": "claim-ntrl-lac147-hotcell-building-none", "query": "NTRL LAC-147 building", "test": "A record must name a building number; 1 unrelated record alone does not."},
+    {"id": "ntrl-hot-cell-building", "question": "Does NTRL show LAC-147 hot cell building?", "basis": "claim-ntrl-lac147-hotcell-building-none", "query": "NTRL hot cell building LAC-147", "test": "A record must name a building number; search alone does not."}
+  ]
+}
