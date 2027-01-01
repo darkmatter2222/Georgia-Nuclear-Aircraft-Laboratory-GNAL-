@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-fulltext-phillips-1976-year",
+  "summary": "DLG fulltext year queries return no 1976 Phillips report. \"T. Roland Phillips\" 1976 returns total_count 0; \"Roland Phillips\" 1976 returns 4, all Farmers and consumers market bulletins by Georgia Department of Agriculture. The f[year_facet] param is ignored by the API (total unchanged), so phrase queries were used.",
+  "searches": [
+    {"query": "DLG fulltext Phillips 1976 year facet Dawson", "outcome": "OpenCode websearch: DLG API guide only; no 1976 Phillips report."},
+    {"query": "DLG fulltext \"T. Roland Phillips\" 1976", "outcome": "Shell Python DLG API: total_count 0."},
+    {"query": "DLG fulltext \"Roland Phillips\" 1976", "outcome": "Shell Python DLG API: total_count 4, market bulletins by Georgia Department of Agriculture only."},
+    {"query": "DLG fulltext Phillips 1976 Dawson", "outcome": "Shell Python DLG API: total_count 9488, generic Dawsonville/court reports; no Phillips report."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22+1976&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: response.pages.total_count 0."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22Roland+Phillips%22+1976&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: total_count 4, market bulletins only; no Phillips report."}
+  ],
+  "sources": [
+    {"id": "src-dlg-phillips-1976-year-327", "search": 5, "title": "DLG API fulltext search: T. Roland Phillips 1976", "url": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22+1976&search_field=fulltext&api_version=2", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-1976-year-zero",
+      "kind": "claim",
+      "title": "DLG fulltext Phillips 1976 year returns no Phillips report",
+      "date": "1976",
+      "detail": "DLG API fulltext search for \"T. Roland Phillips\" 1976 returns total_count 0. \"Roland Phillips\" 1976 returns 4 records, all Farmers and consumers market bulletins by Georgia Department of Agriculture. No 1976 Phillips report was returned.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON fetched 2027-01-01; f[year_facet] param ignored, phrase queries used.",
+      "evidence": [
+        {"source": "src-dlg-phillips-1976-year-327", "locator": "response.pages.total_count", "stance": "supports", "note": "T. Roland Phillips 1976 total_count 0; Roland Phillips 1976 total_count 4, market bulletins only."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-troland-zero"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-1976-report", "question": "Does DLG return a 1976 Phillips report?", "basis": "claim-dlg-phillips-1976-year-zero", "query": "DLG Phillips 1976 report Dawson", "test": "API must return a 1976 Phillips report; phrase 0 alone does not."},
+    {"id": "dlg-phillips-1976-facet", "question": "Does DLG year facet return a 1976 Phillips record?", "basis": "claim-dlg-phillips-1976-year-zero", "query": "DLG year_facet 1976 Phillips fulltext", "test": "API must return a 1976 Phillips record; ignored facet param alone does not."},
+    {"id": "dlg-troland-phillips-1976", "question": "Does DLG index T. Roland Phillips in 1976?", "basis": "claim-dlg-phillips-1976-year-zero", "query": "DLG \"T. Roland Phillips\" 1976 Dawson", "test": "API must return a record; total_count 0 alone does not."}
+  ]
+}
