@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "emory-back-f3692-5-search",
+  "summary": "No inspected published record explains 'F3692-5'. Five web searches found no Emory/Lullwater explanation, and the IIIF manifest, Emory purl and DLG record for 849t1g1kj4-cor contain no F3692 field; the string remains only the Back-canvas OCR reading from lap 217.",
+  "searches": [
+    {"query": "Emory F3692-5 Lullwater Radiation Center", "outcome": "OpenCode websearch: Emory Lullwater clean-up and DLG train-yard records only; no F3692-5 explanation."},
+    {"query": "\"F3692-5\" Emory", "outcome": "OpenCode websearch: no Emory result; unrelated F3692 items only."},
+    {"query": "\"F3692\" Lullwater", "outcome": "OpenCode websearch: NBER f3692, fabric and SKU F3692 only; no Lullwater link."},
+    {"query": "site:emory.edu \"F3692-5\"", "outcome": "OpenCode websearch: no F3692-5 hit; unrelated Emory pages only."},
+    {"query": "Emory Curate 849t1g1kj4 F3692", "outcome": "OpenCode websearch: no F3692 result; followed by webfetch of manifest, purl and DLG record, none containing F3692."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-f3692-5-unexplained",
+      "kind": "claim",
+      "title": "No published record explains F3692-5",
+      "date": "2026-12-31",
+      "detail": "The IIIF manifest, Emory purl and DLG record for 849t1g1kj4-cor give identifiers dams:22907, EUA 179 Box 10 Folder 13 and date 1950-1970, but no F3692 or F3692-5 field. Five searches found no explanation. F3692-5 remains only the lap 217 Back-canvas OCR reading.",
+      "status": "tentative",
+      "rationale": "Negative result from inspected manifest, purl, DLG record and five searches; a finding aid or negative envelope could still explain it.",
+      "evidence": [
+        {"source": "src-emory-iiif-849t1g1kj4", "locator": "metadata array and Back canvas 873pvmcw3w-cor", "stance": "supports", "note": "Metadata has only Provided by, Rights Status, Identifier and Persistent URL; no F3692."},
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "dams:22907, EUA 179 Box 10 Folder 13, 1950-1970; no F3692 field."},
+        {"source": "src-dlg-emory-train-yard", "locator": "record fields", "stance": "supports", "note": "DLG record repeats title, 1950/1970 and Emory metadata; no F3692 field."}
+      ],
+      "links": [
+        {"relation": "corrects-or-confirms", "target": "claim-emory-back-ocr-f3692-5"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "f3692-5-box10", "question": "Does any Box 10 item use F3692-5 as a negative number?", "basis": "claim-f3692-5-unexplained", "query": "\"F3692-5\" \"Box 10\" Emory", "test": "A Box 10 record must use F3692-5; this negative lap alone does not."},
+    {"id": "f3692-5-eua179", "question": "Does the EUA 179 finding aid define F3692?", "basis": "claim-f3692-5-unexplained", "query": "EUA 179 F3692-5", "test": "A finding aid must define F3692; the purl alone does not."},
+    {"id": "f3692-5-negative", "question": "Is F3692-5 a photographic negative number?", "basis": "claim-f3692-5-unexplained", "query": "\"F3692-5\" negative", "test": "A source must call F3692-5 a negative number; OCR alone does not."}
+  ]
+}
