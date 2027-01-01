@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-phillips-title-all-785",
+  "summary": "All 785 DLG title Phillips records were fetched (per_page 100, 8 pages). None names Roland in title or creator; no T. Roland record exists.",
+  "searches": [
+    {"query": "DLG API title Phillips per_page 100 Roland", "outcome": "OpenCode websearch: DLG API guide only; no Roland record."},
+    {"query": "DLG API title Phillips Roland", "outcome": "Shell Python DLG API: 785 records fetched; Roland hits 0."},
+    {"query": "https://dlg.usg.edu/records.json?q=Phillips&search_field=title&api_version=2&per_page=100", "outcome": "Shell Python DLG API: 8 pages, 785 docs; Roland in title or creator: 0."},
+    {"query": "DLG Phillips title Roland 785", "outcome": "OpenCode websearch: no T. Roland Phillips hit."}
+  ],
+  "sources": [
+    {"id": "src-dlg-phillips-title-785-all", "search": 3, "title": "DLG API title search: Phillips, per_page 100", "url": "https://dlg.usg.edu/records.json?q=Phillips&search_field=title&api_version=2&per_page=100", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-785-no-roland",
+      "kind": "claim",
+      "title": "None of 785 DLG Phillips title records names Roland",
+      "date": "2027-01-01",
+      "detail": "DLG API title search for Phillips (per_page 100, 8 pages) returns 785 records; none has Roland in title or creator. No T. Roland Phillips record exists in the title set.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON, all 785 records inspected.",
+      "evidence": [
+        {"source": "src-dlg-phillips-title-785-all", "locator": "response.docs, 785 records", "stance": "supports", "note": "Roland hits 0 in title and creator."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-phillips-cover"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-785-roland", "question": "Does any Phillips title record name Roland?", "basis": "claim-dlg-phillips-785-no-roland", "query": "DLG Phillips title Roland", "test": "API must return a Roland record; 785 alone does not."},
+    {"id": "dlg-roland-phillips-title", "question": "Does DLG title index T. Roland?", "basis": "claim-dlg-phillips-785-no-roland", "query": "DLG title T. Roland Phillips", "test": "API must return a T. Roland record; 785 alone does not."},
+    {"id": "dlg-phillips-roland-title", "question": "Does DLG return Roland Phillips by title?", "basis": "claim-dlg-phillips-785-no-roland", "query": "DLG Roland Phillips title", "test": "API must return Roland Phillips; 785 alone does not."}
+  ]
+}
