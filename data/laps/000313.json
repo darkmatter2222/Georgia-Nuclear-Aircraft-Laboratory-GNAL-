@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "radiamaps-api-hexagon",
+  "summary": "RadiaMaps API gives a Dawson Forest hexagon. /api/hexagons returns 8,260 hexagons; closest to 34.3507, -84.1424 is 8544ce97fffffff (res 5, centre 34.343528, -84.156990, avgDoseRate 89.34483102133315, lastUpdated 2026-12-17).",
+  "searches": [
+    {"query": "RadiaMaps API hexagon Dawson Forest dose", "outcome": "OpenCode websearch: RadiaMaps homepage only; Hex ID blank."},
+    {"query": "RadiaMaps API hexagon H3 dose", "outcome": "OpenCode websearch: RadiaMaps homepage only; Hex ID blank."},
+    {"query": "site:radiamaps.com API hexagon", "outcome": "OpenCode websearch: RadiaMaps homepage only."},
+    {"query": "RadiaMaps API Dawson Forest hexagon", "outcome": "OpenCode websearch: RadiaMaps homepage only."},
+    {"query": "https://radiamaps.com/api/hexagons Dawson Forest", "outcome": "Shell Python: 8,260 hexagons; closest Dawson hit 8544ce97fffffff, centre 34.343528, -84.156990, avgDoseRate 89.34483102133315, lastUpdated 2026-12-17T23:44:09Z."}
+  ],
+  "sources": [
+    {"id": "src-radiamaps-api-hexagons", "search": 5, "title": "RadiaMaps API: /api/hexagons", "url": "https://radiamaps.com/api/hexagons", "publisher": "RadiaMaps", "published": "2027-01-01", "family": "radiamaps-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-radiamaps-api-hexagon-8544ce97",
+      "kind": "claim",
+      "title": "RadiaMaps API gives Dawson hexagon 8544ce97",
+      "date": "2026-12-17",
+      "detail": "RadiaMaps /api/hexagons returns 8,260 hexagons. The closest to 34.3507, -84.1424 is 8544ce97fffffff (res 5, centre 34.343528, -84.156990, avgDoseRate 89.34483102133315, lastUpdated 2026-12-17T23:44:09Z).",
+      "status": "tentative",
+      "rationale": "Direct API JSON; avgDoseRate units not stated in API, centre is ~0.01 deg from target.",
+      "evidence": [
+        {"source": "src-radiamaps-api-hexagons", "locator": "hexagons[8544ce97fffffff]", "stance": "supports", "note": "Res 5, centre 34.343528, -84.156990, avgDoseRate 89.34483102133315, lastUpdated 2026-12-17."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiamaps-account-no-dawson-track"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-hexagon-8544ce97", "question": "Does 8544ce97 give dose in uSv/h?", "basis": "claim-radiamaps-api-hexagon-8544ce97", "query": "RadiaMaps API hexagons 8544ce97", "test": "API must give dose units; avgDoseRate alone does not."},
+    {"id": "radiamaps-api-8544ce97", "question": "Does /api/hexagons give a closer Dawson hexagon?", "basis": "claim-radiamaps-api-hexagon-8544ce97", "query": "radiamaps.com/api/hexagons 34.3435", "test": "API must give a closer centre; 8544ce97 alone does not."},
+    {"id": "radiamaps-dawson-hexagon", "question": "Does RadiaMaps API name Dawson Forest?", "basis": "claim-radiamaps-api-hexagon-8544ce97", "query": "RadiaMaps API Dawson Forest hexagon 34.3507", "test": "API must name Dawson Forest; hexagon alone does not."}
+  ]
+}
