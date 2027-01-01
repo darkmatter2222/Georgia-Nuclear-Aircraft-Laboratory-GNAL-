@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "lead": "better-geiger-s2m-serial",
+  "summary": "Four searches return only Jo's Facebook post (Model S2m, 0.350 microSv/h, 7/6/2025) and Better Geiger S2/S2-Mini pages. No manufacturer record gives an S2m serial for Jo's unit.",
+  "searches": [
+    {"query": "Better Geiger S2m serial Jo Dawson", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "site:bettergeiger.com S2m serial", "outcome": "OpenCode websearch: S2/S2-Mini pages only; no serial."},
+    {"query": "\"S2m\" serial number Better Geiger Dawson Forest", "outcome": "OpenCode websearch: Facebook post only; no serial."},
+    {"query": "Better Geiger S2m serial number 0.350", "outcome": "OpenCode websearch: Facebook post and S2 page only; no serial."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-better-geiger-s2m-serial-432-none",
+      "kind": "claim",
+      "title": "Better Geiger lists no S2m serial for Jo",
+      "date": "2027-01-01",
+      "detail": "Four searches return only the Facebook post naming Model S2m and 0.350 microSv/h on 7/6/2025, and Better Geiger S2/S2-Mini product pages (price and add-ons). No manufacturer record gives a serial number for Jo's S2m unit.",
+      "status": "tentative",
+      "rationale": "Direct websearch; serial could be on the physical unit only.",
+      "evidence": [
+        {"source": "src-better-geiger-s2", "locator": "Product page, all text", "stance": "supports", "note": "Price and add-ons only; no serial."},
+        {"source": "src-gadnr-facebook-2025", "locator": "FIELD OBSERVATION", "stance": "supports", "note": "Model S2m, 0.350 microSv/h, 7/6/2025; no serial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-better-geiger-no-s2m-serial"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "better-geiger-s2m-serial-entry", "question": "Does Better Geiger list an S2m serial?", "basis": "claim-better-geiger-s2m-serial-432-none", "query": "Better Geiger S2m serial manufacturer record", "test": "A manufacturer record must give a serial; S2 page alone does not."},
+    {"id": "s2m-serial-432", "question": "Does Better Geiger give an S2m serial?", "basis": "claim-better-geiger-s2m-serial-432-none", "query": "Better Geiger S2m serial number Jo", "test": "A record must give a serial; model alone does not."},
+    {"id": "s2m-serial-manufacturer", "question": "Is Jo's S2m serial in a manufacturer record?", "basis": "claim-better-geiger-s2m-serial-432-none", "query": "\"S2m\" serial Better Geiger manufacturer", "test": "A manufacturer record must give a serial; Facebook post alone does not."}
+  ]
+}
