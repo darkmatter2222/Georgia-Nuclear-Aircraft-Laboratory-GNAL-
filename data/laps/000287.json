@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "dams-22907-purl-creator",
+  "summary": "Emory purl names no creator. Direct fetch of https://digital.library.emory.edu/purl/849t1g1kj4-cor shows no Creator field at all (only Persistent URL, dams:22907, EUA 179 Box 10 Folder 13, date 1950-1970); five searches found no creator or photographer.",
+  "searches": [
+    {"query": "digital.library.emory.edu purl 849t1g1kj4 creator", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "\"849t1g1kj4\" creator photographer", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "site:digital.library.emory.edu 849t1g1kj4 creator", "outcome": "OpenCode websearch: DLG record only; no creator."},
+    {"query": "Emory purl 849t1g1kj4 photographer", "outcome": "OpenCode websearch: DLG record only; no photographer."},
+    {"query": "\"dams:22907\" creator", "outcome": "OpenCode websearch: no creator result."},
+    {"query": "https://digital.library.emory.edu/purl/849t1g1kj4-cor Creator", "outcome": "OpenCode webfetch: no Creator field; dams:22907, EUA 179 Box 10 Folder 13, 1950-1970 only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-purl-849t1g1kj4-no-creator",
+      "kind": "claim",
+      "title": "Emory purl names no creator",
+      "date": "2026-12-31",
+      "detail": "The Emory purl for 849t1g1kj4-cor shows no Creator field: only Persistent URL, dams:22907, EUA 179 Box 10 Folder 13, date between 1950 and 1970, and no photographer.",
+      "status": "tentative",
+      "rationale": "Direct purl fetch on 2026-12-31.",
+      "evidence": [
+        {"source": "src-emory-purl-849t1g1kj4", "locator": "Find This Item / About This Item", "stance": "supports", "note": "No Creator field; dams:22907, EUA 179 Box 10 Folder 13, 1950-1970."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-manifest-no-creator"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "purl-creator-849t1g1kj4", "question": "Does Blacklight JSON name a creator for 849t1g1kj4?", "basis": "claim-purl-849t1g1kj4-no-creator", "query": "Emory purl 849t1g1kj4 Creator field", "test": "JSON must name a creator; purl HTML alone does not."},
+    {"id": "purl-849t1g1kj4-creator", "question": "Does DLG name a creator for 849t1g1kj4?", "basis": "claim-purl-849t1g1kj4-no-creator", "query": "digital.library.emory.edu 849t1g1kj4 Creator", "test": "DLG must name a creator; purl alone does not."},
+    {"id": "dams-22907-creator", "question": "Does DAMS 22907 name a creator?", "basis": "claim-purl-849t1g1kj4-no-creator", "query": "dams 22907 creator 849t1g1kj4", "test": "A DAMS record must name a creator; purl alone does not."}
+  ]
+}
