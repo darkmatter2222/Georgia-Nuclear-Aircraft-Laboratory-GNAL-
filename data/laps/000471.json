@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-470",
+  "summary": "No, a Chester-named Newspapers.com clipping for May 20, 1978 page 399075614 naming Chester Goolrick was shown. Exact searches returned only the Newspapers.com clipping blog, StoryCorps and Chester Goolrick obituary results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com clipping 399075614 \"Chester Goolrick\" May 20 1978 Chester Goolrick", "outcome": "OpenCode websearch: only Newspapers.com clipping blog, StoryCorps Allie/Chester Goolrick, Chester Goolrick remembrances, Wikipedia:Newspapers.com and Chester Goolrick III obituary; no clipping for 399075614."},
+    {"query": "\"Dawson Forest\" nuclear historical societies oral histories GNAL fresh angle", "outcome": "OpenCode websearch: Dawson News Mahaffey, Dawson Forest Wikipedia, North Georgia History, UNG Vanguard, Facing South and Pickens Progress; public discussion only, no clipping or proof."},
+    {"query": "\"399075614\" \"Chester Goolrick\"", "outcome": "OpenCode websearch: only StoryCorps Chester Goolrick, Chester Goolrick III obituary, Undercover Reporting Chester Goolrick notes and other Goolrick results; no 399075614 clipping."},
+    {"query": "site:newspapers.com/newspage/399075614 \"Chester Goolrick\" May 20 1978", "outcome": "OpenCode websearch: no search results found."},
+    {"query": "Fetch newspapers.com/newspage/399075614 Chester Goolrick 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403 for newspapers.com/newspage/399075614; no clipping shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-goolrick-399075614-471",
+      "kind": "claim",
+      "title": "No Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Newspapers.com searches on 2027-01-01 for a Chester-named clipping for May 20, 1978 page 399075614 naming Chester Goolrick returned only the clipping blog, StoryCorps, obituary and other Goolrick results, and a direct fetch returned HTTP 403. No clipping for 399075614 naming Chester Goolrick was shown.",
+      "status": "tentative",
+      "rationale": "Five searches and a fetch on 2027-01-01; a signed-in view may display a clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Searches and fetch of newspapers.com/newspage/399075614, 2027-01-01", "stance": "supports", "note": "No Chester Goolrick clipping for 399075614 shown; fetch HTTP 403."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-goolrick-sep-17-470"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-goolrick-clipping", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does a May 20, 1978 Chester Goolrick clipping exist for page 399075614?", "answer": "No. Searches on January 1, 2027 found no Newspapers.com clipping for May 20, 1978 page 399075614 naming Chester Goolrick. They returned only a clipping blog, StoryCorps and obituary results, and the page fetch returned HTTP 403.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-goolrick-399075614-471"], "aliases": ["Is there a Chester Goolrick clipping for 399075614?"], "technical": "The test required a clipping naming Chester Goolrick and tied to page 399075614, dated May 20, 1978. Exact, quoted-ID and site searches returned no such clipping; the direct fetch was HTTP 403. This establishes only that no public clipping was shown, not that a signed-in clipping does not exist."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-page-471", "question": "What is the Newspapers.com newspage ID for Goolrick's September 17, 1977 article?", "basis": "claim-newspaperscom-no-chester-goolrick-399075614-471", "query": "newspapers.com \"Presto: Instant Indian\" \"September 17, 1977\" Goolrick newspage ID", "test": "A newspage ID must be shown for September 17, 1977."},
+    {"id": "newspaperscom-399075614-chester-clipping-id-471", "question": "What is the clipping ID of a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-chester-goolrick-399075614-471", "query": "newspapers.com/article 399075614 \"Chester Goolrick\" clipping ID", "test": "A clipping ID and URL must be shown naming Chester Goolrick for 399075614."}
+  ]
+}
