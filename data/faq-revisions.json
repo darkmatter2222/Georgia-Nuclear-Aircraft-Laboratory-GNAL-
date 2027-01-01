@@ -16,5 +16,23 @@
       ],
       "technical": "On January 1, 2027, the Google Books search for CEF in ISBN 9781681774213 returned zero matches. The alternate preview contained the query in its web address parameters only. This result applies to the searchable preview, not the complete text."
     }
+  ],
+  "451": [
+    {
+      "id": "film-67567-higher-res-storyboard",
+      "revision": 2,
+      "topic": "Photographs and films",
+      "question": "Did the largest preview images for film 67567 reveal a hot-cell number?",
+      "answer": "No. The small preview pictures showed no readable number. The original film may contain details those pictures missed.",
+      "verdict": "Documented",
+      "records": [
+        "claim-67567-no-higher-res-storyboard-451"
+      ],
+      "aliases": [
+        "Is there a higher-resolution storyboard for the 1959 GNAL film?",
+        "Does a higher-resolution storyboard show a hot cell number?"
+      ],
+      "technical": "The January 1, 2027 inspection found two storyboard resolutions, 48 × 27 and 60 × 45 pixels. None of the 134 tiles in the larger set showed a hot-cell number. This limits the conclusion to the sampled preview images, not full-resolution frames."
+    }
   ]
 }
