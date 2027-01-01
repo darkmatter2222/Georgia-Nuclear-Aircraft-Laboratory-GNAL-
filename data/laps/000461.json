@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-may-20-ocr-460",
+  "summary": "No Extracted Article Text for page 399075614 naming Goolrick was shown. Exact searches returned no results; a direct fetch returned HTTP 429, so OCR text was not displayed.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com/newspage/399075614 Extracted Article Text Goolrick May 20", "outcome": "OpenCode websearch: no results found for the exact query."},
+    {"query": "\"Dawson Forest\" nuclear local news reader questions GNAL", "outcome": "OpenCode websearch: Dawson News Mahaffey and pageant-queen oral histories, Digital Library of Georgia and UNG Vanguard; public discussion only, no OCR text or proof."},
+    {"query": "site:newspapers.com/newspage/399075614 \"Extracted Article Text\"", "outcome": "OpenCode websearch: no results found."},
+    {"query": "\"399075614\" \"Extracted Article Text\" Goolrick", "outcome": "OpenCode websearch: only unrelated Goolrick and extraction-API results; no 399075614 OCR text."},
+    {"query": "Fetch newspapers.com/newspage/399075614 Extracted Article Text 2027-01-01", "outcome": "OpenCode webfetch: HTTP 429; no Extracted Article Text shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-ocr-399075614-461",
+      "kind": "claim",
+      "title": "No OCR text naming Goolrick shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, exact searches for Extracted Article Text on Newspapers.com page 399075614 returned no results, and a direct fetch returned HTTP 429. No OCR text naming Goolrick was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display OCR text, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Extracted Article Text searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "No OCR text naming Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolric-1978-460"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-ocr-goolrick", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does the OCR text for 399075614 name Goolrick?", "answer": "No. Public searches on January 1, 2027 showed no Extracted Article Text for page 399075614 naming Goolrick. The listing date alone does not prove the name appears.", "verdict": "Documented", "records": ["claim-newspaperscom-no-ocr-399075614-461"], "aliases": ["Is Goolrick in the OCR for May 20, 1978 Page 29?"], "technical": "Exact queries combined the page ID, Extracted Article Text and Goolrick; all returned no relevant result. A direct fetch returned HTTP 429, so absence is from public results, not proof the OCR lacks the name."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-goolrick-1978-byline-461", "question": "Does a 1978 Constitution page show a Goolrick byline?", "basis": "claim-newspaperscom-no-ocr-399075614-461", "query": "newspapers.com \"Chester Goolrick\" \"Atlanta Constitution\" 1978 byline May", "test": "A byline must be dated in 1978; a 1979 byline does not."},
+    {"id": "newspaperscom-406-399075614-image-461", "question": "Does the image for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-ocr-399075614-461", "query": "newspapers.com/image/399075614 Goolrick May 20 1978", "test": "The image must show Goolrick; OCR absence alone does not."}
+  ]
+}
