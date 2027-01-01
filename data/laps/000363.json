@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "r86-aps-keyed-api",
+  "summary": "Keyed adams-api.nrc.gov returns HTTP 401 Access Denied without a subscription key. Anonymous adams-search.nrc.gov LicenseNumber=R-86 returns count 0.",
+  "searches": [
+    {"query": "adams-api.nrc.gov aps api search LicenseNumber R-86 subscription key", "outcome": "OpenCode websearch: APS guide only; key required."},
+    {"query": "adams-api.nrc.gov aps api search LicenseNumber R-86", "outcome": "Shell Python POST: HTTP 401 Access Denied."},
+    {"query": "https://adams-api.nrc.gov/aps/api/search LicenseNumber R-86", "outcome": "Shell Python POST: HTTP 401; no ML numbers."},
+    {"query": "https://adams-search.nrc.gov/api/search LicenseNumber R-86", "outcome": "Shell Python POST: 200, count 0."}
+  ],
+  "sources": [
+    {"id": "src-adams-api-r86-363", "search": 3, "title": "adams-api.nrc.gov APS search, LicenseNumber R-86", "url": "https://adams-api.nrc.gov/aps/api/search", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2027-01-01", "family": "adams-aps", "type": "primary keyed API"}
+  ],
+  "records": [
+    {
+      "id": "claim-r86-keyed-api-401",
+      "kind": "claim",
+      "title": "Keyed adams-api.nrc.gov returns 401 for LicenseNumber R-86",
+      "date": "2027-01-01",
+      "detail": "POST to adams-api.nrc.gov/aps/api/search with LicenseNumber equals R-86 returns HTTP 401 Access Denied without a subscription key. Anonymous adams-search.nrc.gov returns count 0 for the same filter.",
+      "status": "tentative",
+      "rationale": "Direct POST; subscription key not supplied.",
+      "evidence": [
+        {"source": "src-adams-api-r86-363", "locator": "HTTP 401", "stance": "supports", "note": "HTTP 401 Access Denied; anonymous count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-r86-aps-anonymous-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "r86-keyed-api", "question": "Does keyed adams-api.nrc.gov return R-86?", "basis": "claim-r86-keyed-api-401", "query": "adams-api.nrc.gov LicenseNumber R-86 ML", "test": "Keyed API must return ML numbers; 401 alone does not."},
+    {"id": "r86-license-number", "question": "Does LicenseNumber R-86 return MLs?", "basis": "claim-r86-keyed-api-401", "query": "LicenseNumber R-86 APS ML", "test": "API must return ML numbers; count 0 alone does not."},
+    {"id": "r86-keyed-r86", "question": "Does keyed API return R-86 with a key?", "basis": "claim-r86-keyed-api-401", "query": "adams-api.nrc.gov R-86 subscription key", "test": "Keyed API must return ML numbers; 401 alone does not."}
+  ]
+}
