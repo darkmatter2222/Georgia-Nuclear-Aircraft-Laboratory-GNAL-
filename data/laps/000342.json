@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "worldcat-lac147-identifier",
+  "summary": "WorldCat by report number shows no LAC-147 record. /api/search?q=rn:LAC-147 returns HTTP 403 Turnstile-required; the search shell returns 200 with no embedded results. No record with LAC-147 was returned.",
+  "searches": [
+    {"query": "WorldCat LAC-147 report number 4219253", "outcome": "OpenCode websearch: OCLC index docs only; no WorldCat LAC-147 record."},
+    {"query": "search.worldcat.org \"LAC-147\" report number", "outcome": "OpenCode websearch: OCLC index docs only; no LAC-147 record."},
+    {"query": "https://search.worldcat.org/api/search?q=rn%3ALAC-147&limit=10&offset=1", "outcome": "Shell Python: HTTP 403 Turnstile-required; no result JSON."},
+    {"query": "https://search.worldcat.org/search?q=rn%3ALAC-147", "outcome": "Shell Python: HTTP 200 shell, 263,399 bytes; __NEXT_DATA__ has no result entries."},
+    {"query": "https://search.worldcat.org/api/search?q=LAC-147&limit=10&offset=1", "outcome": "Shell Python: HTTP 403 Turnstile-required; no result JSON."}
+  ],
+  "sources": [
+    {"id": "src-worldcat-rn-lac147-342", "search": 3, "title": "WorldCat /api/search: rn:LAC-147", "url": "https://search.worldcat.org/api/search?q=rn%3ALAC-147&limit=10&offset=1", "publisher": "OCLC WorldCat", "published": "2027-01-01", "family": "worldcat", "type": "primary catalogue API"}
+  ],
+  "records": [
+    {
+      "id": "claim-worldcat-rn-lac147-403",
+      "kind": "claim",
+      "title": "WorldCat rn:LAC-147 search returns no record",
+      "date": "2027-01-01",
+      "detail": "WorldCat /api/search?q=rn:LAC-147 returns HTTP 403 Turnstile-required and the search shell embeds no results. No WorldCat record with LAC-147 was returned.",
+      "status": "tentative",
+      "rationale": "Direct Python fetch; Turnstile token not supplied.",
+      "evidence": [
+        {"source": "src-worldcat-rn-lac147-342", "locator": "HTTP 403 / shell __NEXT_DATA__", "stance": "supports", "note": "API 403 Turnstile; shell 200 with no embedded results; no LAC-147 record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-no-lac147-holding"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-rn-lac147", "question": "Does WorldCat rn:LAC-147 return a record?", "basis": "claim-worldcat-rn-lac147-403", "query": "WorldCat rn:LAC-147 record", "test": "API must return a record; 403 alone does not."},
+    {"id": "worldcat-lac147-rn", "question": "Does WorldCat index LAC-147 by rn?", "basis": "claim-worldcat-rn-lac147-403", "query": "WorldCat LAC-147 rn index", "test": "WorldCat must return a record with LAC-147; title search alone does not."},
+    {"id": "worldcat-lac147-4219253", "question": "Does WorldCat return 4219253 as LAC-147?", "basis": "claim-worldcat-rn-lac147-403", "query": "WorldCat 4219253 LAC-147", "test": "WorldCat must return a record with LAC-147; OSTI ID alone does not."}
+  ]
+}
