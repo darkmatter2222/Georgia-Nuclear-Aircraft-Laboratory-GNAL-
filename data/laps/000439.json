@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "s2m-serial-better-geiger",
+  "summary": "Four searches return only Better Geiger S2/S2-Mini product pages and the S2/S2L manual (model, price, specs). No record gives a serial number for the S2m.",
+  "searches": [
+    {"query": "Better Geiger serial number S2", "outcome": "OpenCode websearch: S2 product page only; no serial."},
+    {"query": "site:bettergeiger.com serial number S2", "outcome": "OpenCode websearch: S2/S2L pages and manual only; no serial."},
+    {"query": "\"Better Geiger\" \"serial number\" S2m", "outcome": "OpenCode websearch: S2/S2-Mini pages only; no serial."},
+    {"query": "Better Geiger S2 serial number manual", "outcome": "OpenCode websearch: S2/S2L manual specs only; no serial."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-s2m-serial-439-none",
+      "kind": "claim",
+      "title": "Better Geiger gives no S2m serial",
+      "date": "2027-01-01",
+      "detail": "Four searches return only Better Geiger S2/S2-Mini product pages (price, add-ons) and the S2/S2L manual (specs). No record gives a serial number for the S2m unit.",
+      "status": "tentative",
+      "rationale": "Direct websearch; serial could be on the physical unit only.",
+      "evidence": [
+        {"source": "src-better-geiger-s2", "locator": "Product page, all text", "stance": "supports", "note": "Price and add-ons only; no serial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-better-geiger-no-s2m-serial"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "s2m-serial-better-geiger-entry", "question": "Does Better Geiger give a serial for the S2m?", "basis": "claim-s2m-serial-439-none", "query": "Better Geiger S2m serial record entry", "test": "A record must give a serial; product page alone does not."},
+    {"id": "s2m-serial-439", "question": "Does Better Geiger give an S2m serial?", "basis": "claim-s2m-serial-439-none", "query": "Better Geiger S2m serial number 439", "test": "A record must give a serial; model alone does not."},
+    {"id": "s2-serial-439", "question": "Is there an S2 serial in a record?", "basis": "claim-s2m-serial-439-none", "query": "\"S2\" serial number Better Geiger record", "test": "A record must give a serial; manual alone does not."}
+  ]
+}
