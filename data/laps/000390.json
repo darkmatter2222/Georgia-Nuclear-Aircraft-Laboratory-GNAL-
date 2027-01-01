@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "dlg-phillips-methods-1976",
+  "summary": "DLG fulltext 'T. Roland Phillips methods' returns 6,667 broad hits (funeral programs, tax) and 'Phillips methods' returns 4,835; no T. Roland Phillips 1976 methods record.",
+  "searches": [
+    {"query": "DLG API fulltext T. Roland Phillips methods", "outcome": "OpenCode websearch: DLG API guide only; no Phillips methods record."},
+    {"query": "DLG API fulltext Phillips methods", "outcome": "Shell Python DLG API: total 4,835; first hits Douglas R. Phillips biomass, directory; no T. Roland."},
+    {"query": "https://dlg.usg.edu/records.json?q=T.+Roland+Phillips+methods&search_field=fulltext&api_version=2", "outcome": "Shell Python DLG API: total 6,667 broad hits; no T. Roland Phillips 1976 methods record."},
+    {"query": "DLG Phillips methods 1976", "outcome": "OpenCode websearch: no Phillips methods hit."}
+  ],
+  "sources": [
+    {"id": "src-dlg-phillips-methods-390", "search": 3, "title": "DLG API fulltext: T. Roland Phillips methods", "url": "https://dlg.usg.edu/records.json?q=T.+Roland+Phillips+methods&search_field=fulltext&api_version=2", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-methods-no-1976",
+      "kind": "claim",
+      "title": "No DLG Phillips 1976 methods record found",
+      "date": "1976",
+      "detail": "DLG fulltext 'T. Roland Phillips methods' returns 6,667 broad hits and 'Phillips methods' returns 4,835, with no T. Roland Phillips 1976 methods page in the first hits.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; broad fulltext only.",
+      "evidence": [
+        {"source": "src-dlg-phillips-methods-390", "locator": "response.pages.total_count", "stance": "supports", "note": "T. Roland Phillips methods total 6,667 broad; no T. Roland 1976 methods record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-no-phillips-methods-scan"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-methods-1976-record", "question": "Does any DLG Phillips record name a 1976 methods page?", "basis": "claim-dlg-phillips-methods-no-1976", "query": "DLG Phillips 1976 methods page", "test": "A DLG record must show Phillips methods text; total_count alone does not."},
+    {"id": "dlg-phillips-methods", "question": "Does DLG return Phillips methods text?", "basis": "claim-dlg-phillips-methods-no-1976", "query": "DLG Phillips methods text", "test": "A record must show methods text; broad hits alone do not."},
+    {"id": "dlg-troland-methods", "question": "Does DLG name T. Roland Phillips methods?", "basis": "claim-dlg-phillips-methods-no-1976", "query": "DLG T. Roland Phillips methods", "test": "A record must show T. Roland Phillips methods; 6,667 hits alone do not."}
+  ]
+}
