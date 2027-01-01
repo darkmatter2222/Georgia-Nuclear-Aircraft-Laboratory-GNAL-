@@ -31,3 +31,9 @@ the publication rules in FORMAT.md. Use the historical names found in the
 evidence, distinguish reported observations from interpretations, and link
 related findings. Preserve negative searches in the journal. Stop a line
 of inquiry when no materially different source or test remains.
+
+Review open GitHub issues and new comments each lap using AGENTS.md.
+Investigate contributions and corrections as leads. Review attachments
+safely and verify provenance before citing. Keep the timeline and evidence
+map current through structured records. Check the generated interface
+and both browser tests before declaring publication successful.

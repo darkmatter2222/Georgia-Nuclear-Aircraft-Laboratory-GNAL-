@@ -150,3 +150,15 @@ is assigned against current origin/main by `python tools/gnal.py ship`.
 Use stable record and source IDs in references. Avoid hardcoded future journal
 URLs. Check the published number and live link after deployment. Follow
 AGENTS.md for evidence conflicts and repairs.
+
+## How findings appear in the interface
+
+Each event needs a date or `unknown`, a short factual title and a supporting
+citation. The first supporting citation is the timeline title link. Each
+evidence entry generates a map edge showing support or contradiction.
+Use `links` with a stable target ID and a specific relation only when the
+relationship is documented. Corrections use `supersedes`. The map also
+derives dotted contextual links from shared sources and shared logs.
+Never create a relationship just to fill space on the map. Photographs
+need provenance, credit and rights. Keep externally restricted images as
+catalog links. Respect requests to omit usernames from public descriptions.

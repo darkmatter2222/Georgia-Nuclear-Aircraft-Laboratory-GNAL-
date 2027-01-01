@@ -13,6 +13,19 @@ Open [index.html](index.html) locally after cloning to explore the archive.
 The hub runs offline and links back to original sources. Keep the images
 directory alongside it. GitHub's file viewer displays the HTML source.
 
+## Contribute to the archive
+
+[Share information or a document](https://github.com/darkmatter2222/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/issues/new?template=contribute.yml)
+or [suggest a correction](https://github.com/darkmatter2222/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/issues/new?template=correction.yml).
+GitHub issues, usernames and uploads are public. Redact private details
+before attaching files. We review open submissions during research rounds.
+
+[Explore the evidence map](https://darkmatter2222.github.io/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/#map).
+Select a source to find other records citing it. Dotted links show context.
+The landscape header is an AI illustration. The 2015 hot-cell photograph
+is by [Thomson200, CC0](https://commons.wikimedia.org/wiki/File:Abandoned_GNAL_bulding,_Dawson_Forest.JPG).
+Historical collection links open the original archives.
+
 ## Start with OpenCode
 
 Use Python 3.10+, Git with push access to origin/main and an OpenCode session
@@ -119,3 +132,9 @@ The checker follows rendered links from the homepage and compares canonical
 URLs and robots metadata with the sitemap. Only _site is deployed. Links use
 the production project URL in tools/publish_site.py. Update BASE if moving
 the site. Keep generated artifacts out of the research checkout.
+
+The hub embeds tools/hub.css and tools/hub.js at build time. The Pages workflow
+uses Playwright and Chrome to test desktop and mobile navigation before upload.
+For an optional local check, install Playwright in a virtual environment and run
+`python tools/check_browser.py` after building _site. Set CHROME_BIN if needed.
+The ordinary research commands require only the Python standard library and Git.

@@ -1,126 +1,40 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:">
-<title>GNAL · Dawson Forest research archive</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f4f3ec;color:#193c36;font:16px/1.55 system-ui;overflow-wrap:anywhere}
-header{background:#123b34;color:#faf8eb;border-top:5px solid #e7ae52}
-main,header>div{max-width:1140px;margin:auto;padding:30px 5%}
-b,small,summary,button,label{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:.035em}
-header b{color:#f1c680}h1,h2{font:normal clamp(32px,5vw,56px)/1.08 Georgia;margin:22px 0}h2{font-size:32px}
-h3{margin:8px 0;line-height:1.35}p{margin:9px 0}nav,form,footer{display:flex;flex-wrap:wrap;gap:8px}
-button,input,select{border:1px solid #becac0;border-radius:5px;background:white;padding:9px;color:inherit}
-input,select{font:inherit;min-width:0}input{flex:1 1 240px}
-button,summary{cursor:pointer}button:hover,button.active{background:#164c42;color:white}
-form{margin:16px 0 24px}article{padding:20px 23px;background:#fffefa;border:1px solid #d8ded2;border-left:4px solid #8caa9b;margin:14px 0;border-radius:5px}
-article.confirmed{border-left-color:#197959}article.disputed,article.refuted{border-left-color:#af5530}
-small,summary,a{color:#23675f}details{border-top:1px solid #dde3d9;margin-top:14px;padding-top:10px}
-img{max-width:100%;max-height:480px}footer{margin:32px 0;color:#52635c;font-size:14px}
-:target{outline:3px solid #c4892a}code{white-space:pre-wrap}header p{color:#c7dcd3}
-ol.timeline{list-style:none;position:relative;margin:28px 0;padding-left:32px}
-ol.timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:#8caa9b}
-ol.timeline>li{position:relative;padding:18px 20px;background:#fffefa;border:1px solid #d8ded2;border-left:4px solid #8caa9b;border-radius:5px;margin:0 0 16px}
-ol.timeline>li::before{content:"";position:absolute;left:-27px;top:24px;width:13px;height:13px;border-radius:50%;background:#f4f3ec;border:3px solid #8caa9b}
-ol.timeline>li.confirmed{border-left-color:#197959}ol.timeline>li.confirmed::before{border-color:#197959}
-ol.timeline>li.disputed,ol.timeline>li.refuted{border-left-color:#af5530}ol.timeline>li.disputed::before,ol.timeline>li.refuted::before{border-color:#af5530}
-ol.timeline>li>h3>a::after{content:" ↗"}
-.timeline-sources{margin:12px 0 4px;padding-left:18px}
-.timeline-sources li{margin:4px 0}
-</style>
-<header><div><b>GNAL &nbsp; / &nbsp; DAWSON FOREST, GEORGIA</b>
-<h1>Georgia Nuclear Aircraft Laboratory</h1><p id="stats"></p></div></header>
-<main><nav aria-label="Collections"></nav>
-<form onsubmit="return false"><input type="search" aria-label="Search archive" placeholder="Search names, dates, report numbers…">
-<select aria-label="Evidence status"><option value="">All evidence levels</option><option>confirmed</option><option>tentative</option><option>disputed</option><option>refuted</option></select></form>
-<h2></h2><section aria-live="polite"></section>
-<footer>Historical research only. Coordinates use WGS84. Field observations do not establish exposure, isotope identity or site safety. Open questions are unverified.</footer></main>
-<script>
-const data=__ARCHIVE__;
-const $=s=>document.querySelector(s), laps=data.laps, all=laps.flatMap(l=>l.records),
-sources=new Map(laps.flatMap(l=>l.sources.map(s=>[s.id,{...s,lap:l.number,date:l.date}]))),
-live=all.filter(r=>!r.replacedBy), byID=new Map(all.map(r=>[r.id,r]));
-function add(parent,tag,value){
- const el=document.createElement(tag);if(value!==undefined)el.textContent=value;
- parent.append(el);return el
-}
-const views={'Questions':null,'Timeline':['event'],'Places':['place'],'Readings':['reading'],'Photos':['photo'],'People & artifacts':['person','organization','artifact'],'Findings':[...new Set(all.map(r=>r.kind))],'Sources':null,'Log':null};
-let current=live.length?'Timeline':'Questions';
-if(live.length&&!live.some(r=>r.kind==='event'))current='Findings';
-$('#stats').textContent=laps.length+' laps   ·   '+sources.size+' sources   ·   '+live.filter(r=>r.status==='confirmed').length+' confirmed findings   ·   '+data.queue.length+' open leads';
-for(const name of Object.keys(views)){
- const b=add($('nav'),'button',name);b.onclick=()=>{current=name;$('input').value='';$('select').value='';render()}
-}
-function source(el,s){
- const a=add(el,'a',s.title);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';
- add(el,'p',[s.publisher,s.published,s.type,s.family,'Inspected '+s.date,'Lap '+s.lap,'Search '+s.search].join(' · '))
-}
-function jump(el,id,label){
- const b=add(el,'button',label+' → '+byID.get(id).title);
- b.onclick=()=>{current='Findings';$('input').value='';$('select').value='';render();location.hash=id;document.getElementById(id).scrollIntoView()}
-}
-function finding(el,r){
- el.id=r.id;el.className=r.status;
- add(el,'small',[r.date,r.kind,r.status,r.replacedBy?'superseded':r.id].join('  /  ').toUpperCase());
- add(el,'h3',r.title);add(el,'p',r.detail);
- if(r.lon!==undefined)add(el,'p','X (longitude) '+r.lon+' · Y (latitude) '+r.lat+' · ±'+r.accuracy_m+' m · '+r.method);
- if(r.kind==='reading')add(el,'p',[r.value+' '+r.unit,r.instrument,r.uncertainty,r.context].join(' · '));
- if(r.kind==='photo'){
-  if(r.image){const img=add(el,'img');img.src=r.image;img.alt=r.title;img.loading='lazy'}
-  add(el,'p',r.credit+' · '+r.rights)
- }
- if(r.supersedes)jump(el,r.supersedes,'Corrects');
- if(r.replacedBy)jump(el,r.replacedBy,'Updated');
- for(const k of r.links||[])jump(el,k.target,k.relation);
- const d=add(el,'details');add(d,'summary','Evidence & assessment ('+r.evidence.length+')');add(d,'p',r.rationale);
- for(const c of r.evidence){add(d,'b',c.stance+' · '+c.locator+' ');source(d,sources.get(c.source));add(d,'p',c.note)}
-}
-function timeline(box,q,status){
- add(box,'p','Oldest first; undated events last. The title links to the first supporting source and each citation below links to its original document.').className='timeline-note';
- const rows=live.filter(r=>r.kind==='event'&&(!status||r.status===status))
-  .sort((a,b)=>((a.date==='unknown')-(b.date==='unknown'))||a.date.localeCompare(b.date));
- const ol=add(box,'ol');ol.className='timeline';
- for(const r of rows){
-  if(!JSON.stringify([r,...r.evidence.map(c=>sources.get(c.source))]).toLowerCase().includes(q))continue;
-  const li=add(ol,'li');li.id=r.id;li.className=r.status;
-  add(li,'small',(r.date==='unknown'?'UNDATED':r.date.toUpperCase())+'  /  '+r.status.toUpperCase());
-  const primary=r.evidence.find(c=>c.stance==='supports')||r.evidence[0], s=sources.get(primary.source);
-  const a=add(li,'h3'), link=add(a,'a',r.title);
-  link.href=s.url;link.target='_blank';link.rel='noopener noreferrer';link.title=s.title+' — '+primary.locator;
-  add(li,'p',r.detail);
-  const ul=add(li,'ul');ul.className='timeline-sources';
-  for(const c of r.evidence){
-   const s2=sources.get(c.source), item=add(ul,'li');
-   add(item,'small',c.stance.toUpperCase()+' · ');
-   const src=add(item,'a',s2.title);src.href=s2.url;src.target='_blank';src.rel='noopener noreferrer';
-   add(item,'span',' — '+c.locator);
-  }
-  jump(li,r.id,'Finding details');
- }
- if(!ol.children.length){ol.remove();add(box,'p',q||status?'No matching events.':'No timeline events yet. See Questions for the current research queue.')}
-}
-function render(){
- const box=$('section'), kinds=views[current], q=$('input').value.toLowerCase(), status=$('select').value;
- $('select').hidden=!kinds;box.replaceChildren();$('h2').textContent=current;
- for(const b of $('nav').children)b.className=b.textContent===current?'active':'';
- if(current==='Timeline'){timeline(box,q,status);return}
- let rows=kinds?(current==='Findings'?all:live).filter(r=>kinds.includes(r.kind)&&(!status||r.status===status)).sort((a,b)=>a.date.localeCompare(b.date)):
- current==='Questions'?data.queue:current==='Sources'?[...sources.values()]:[...laps].reverse();
- for(const r of rows){
-  if(!JSON.stringify([r,...(r.evidence||[]).map(c=>sources.get(c.source))]).toLowerCase().includes(q))continue;
-  const el=add(box,'article');
-  if(kinds)finding(el,r);
-  else if(current==='Questions'){
-   add(el,'small','OPEN  /  '+r.topic.toUpperCase()+'  /  '+r.id);add(el,'h3',r.question);add(el,'p',r.test);
-   const d=add(el,'details');add(d,'summary','Next search');add(d,'code',r.query);if(r.basis)add(d,'p','Based on '+r.basis)
-  }else if(current==='Sources'){add(el,'small',r.id+' · ');source(el,r);for(const f of all)if(f.evidence.some(c=>c.source===r.id))jump(el,f.id,'Cited in')}
-  else{add(el,'small',r.date+' · Lap '+r.number+' · '+r.lead);add(el,'h3',r.question);add(el,'p',r.summary);
-   r.searches.forEach((s,i)=>{add(el,'b',(i+1)+'. '+s.query);add(el,'p',s.outcome)});
-   for(const f of r.records)jump(el,f.id,'Record');
-   for(const n of r.next)add(el,'p','Follow-up · '+n.question+' ('+n.basis+')')
-  }
- }
- if(!box.children.length)add(box,'p',q||status?'No matching entries.':'No entries yet. See Questions for the current research queue.')
-}
-$('input').oninput=render;$('select').onchange=render;render();
-</script></html>
+<title>Georgia Nuclear Aircraft Laboratory | Dawson Forest Archive</title>
+<style>__STYLE__</style></head>
+<body>
+<header><div class="wrap top">
+<a href="#home" class="brand" aria-label="GNAL Archive home"><svg viewBox="0 0 48 48" width="43" height="43" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="24" cy="24" rx="22" ry="8"/><ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(-60 24 24)"/></g><circle cx="24" cy="24" r="3.8" fill="#f4bd66"/></svg> GNAL <span>Archive</span></a>
+<nav aria-label="Main"><a href="#timeline">Timeline</a><a href="#map">Evidence map</a><a href="#photos">Photographs</a><a href="#findings">Collections</a></nav>
+<a class="contribute" href="#contribute">Contribute ↗</a></div></header>
+<div class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Dawson Forest &nbsp; / &nbsp; Georgia, USA</div>
+<h1>Georgia Nuclear<br>Aircraft Laboratory</h1>
+<p>What happened in the woods outside Dawsonville? Follow the records from reactor startup to a hot-cell accident and the public release of survey results.</p>
+<div class="actions"><a class="gold" href="#timeline">Explore the timeline ↓</a><a href="#map">Trace the evidence →</a></div>
+</div></div>
+<main><div class="wrap">
+<div id="stats"></div>
+<div id="explore" tabindex="-1">
+<div class="row"><h2 id="heading">Timeline</h2>
+<form onsubmit="return false"><input type="search" aria-label="Search this collection" placeholder="Search this collection…">
+<select aria-label="Evidence status"><option value="">All evidence levels</option><option>confirmed</option><option>tentative</option><option>disputed</option><option>refuted</option></select></form></div>
+<nav id="views" aria-label="Collections"></nav>
+<section id="content" aria-label="Research results"></section>
+<noscript>Enable JavaScript to explore the timeline and evidence map, or use the archive directory below.</noscript>
+</div></div>
+<aside id="contribute"><div class="wrap split"><div>
+<div class="eyebrow">Community archive</div>
+<h2>Do you know part of this story?</h2>
+<p>A family photograph, a report number or a memory from work at the laboratory could help answer an open question. If something looks wrong, tell us what to check.</p>
+<div class="actions"><a class="gold" href="https://github.com/darkmatter2222/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/issues/new?template=contribute.yml">Share information ↗</a><a href="https://github.com/darkmatter2222/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/issues/new?template=correction.yml">Suggest a correction ↗</a></div>
+</div><div><h3>How to submit through GitHub</h3>
+<ol><li>Choose a form and sign in or create a free GitHub account.</li><li>Add a title and describe what you know. For corrections, include the page URL, the statement and any supporting evidence.</li><li>Drag a redacted photo or PDF into the evidence field, or paste a link. Wait for the upload to finish, review your text and select <strong>Create</strong>.</li></ol>
+<p class="notice"><strong>Public, including uploads.</strong> Your GitHub username is visible. You can ask us to omit it from the website. Before uploading, remove personal details and location metadata. Only share material you have permission to make public.</p>
+<p>We check <a href="https://github.com/darkmatter2222/Georgia-Nuclear-Aircraft-Laboratory-GNAL-/issues">open submissions</a> during research rounds and verify evidence before publication.</p></div></div></aside>
+<!--DIRECTORY-->
+<footer class="wrap">Historical research only. Coordinates use WGS84. Field observations do not establish exposure, isotope identity or site safety. The forest panorama is an AI-generated illustration.</footer></main>
+<script>const data=__ARCHIVE__;</script>
+<script>__SCRIPT__</script></body></html>

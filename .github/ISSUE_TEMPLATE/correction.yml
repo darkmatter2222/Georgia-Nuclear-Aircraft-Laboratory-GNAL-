@@ -1,0 +1,27 @@
+name: Suggest a correction
+description: Identify an error, disputed interpretation, missing context or broken citation.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public submission. Your GitHub username and attachments are visible. Remove personal details and metadata before uploading. Share only material you can make public.
+  - type: textarea
+    id: location
+    attributes:
+      label: Which page or statement?
+      description: Paste the page URL, record ID or title. Quote the relevant words if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change and why?
+      description: Explain the problem and suggest better wording or a corrected date if known.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Link a source, give a page number, or drag in a redacted PDF or photograph. If evidence is unavailable, suggest where we might check. Wait for uploads to finish.
