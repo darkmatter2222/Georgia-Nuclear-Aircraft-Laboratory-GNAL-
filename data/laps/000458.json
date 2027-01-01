@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-goolrick-spelling-457",
+  "summary": "No OCR variant-spelling hit dated May 14, 1978 for Goolrick was shown. Searches returned only other-dated Constitution pages and a 1977-1981 Chester Goolrick III career note; a May 20, 1978 page fetch returned HTTP 429.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Goolric Goolrick 1978 Atlanta Constitution OCR variant spelling", "outcome": "OpenCode websearch: paper 406 overview, OCR help and other papers; no Goolric/Goolrick variant hit dated May 14, 1978."},
+    {"query": "\"Air Force Plant 67\" Reddit forum Dawson Forest GNAL", "outcome": "OpenCode websearch: Reddit r/Georgia GNAL thread, Rocketry Forum and Dawson News; public discussion only, no Goolrick spelling or proof."},
+    {"query": "site:newspapers.com/newspage Goolric \"Atlanta Constitution\" 1978", "outcome": "OpenCode websearch: only other-dated pages (May 20, Oct 13 and Oct 17, 1978; Aug 28, 1977); no Goolric hit dated 1978."},
+    {"query": "\"Goolrick\" \"May 14, 1978\" Atlanta Constitution", "outcome": "OpenCode websearch: Library of Congress, ProQuest and paper 406 listings plus a Chester Goolrick III obituary noting Atlanta Constitution 1977-1981; no May 14, 1978 Goolrick page."},
+    {"query": "Fetch newspapers.com/newspage/399075614 Goolrick May 20 1978 2027-01-01", "outcome": "OpenCode webfetch: HTTP 429; no Goolrick text shown for May 20, 1978."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolrick-spelling-458",
+      "kind": "claim",
+      "title": "No Goolrick variant-spelling OCR hit dated May 14, 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for Goolric/Goolrick variants in the Atlanta Constitution returned only other-dated pages and a Chester Goolrick III career note. No hit dated May 14, 1978 was displayed, and a May 20, 1978 page fetch returned HTTP 429.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; OCR may use another misreading and a signed-in search may return hits, but no variant hit dated May 14, 1978 was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolric/Goolrick variant searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "No variant-spelling hit dated May 14, 1978 shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-may-14-page-457"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-spelling-1978", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does OCR find Goolrick under another spelling in 1978?", "answer": "No. Public searches on January 1, 2027 found no Goolric or Goolrick variant hit dated May 14, 1978. A hit on another date, such as a 1979 byline, does not establish the May 14 front page.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolrick-spelling-458"], "aliases": ["Is Goolrick spelled differently in the May 14, 1978 OCR?"], "technical": "Variant spellings were compared by paper, date and name; all returned hits were for other dates. OCR may misread the name in other ways, so this establishes absence from public results, not absence from a signed-in search."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-may-20-1978-458", "question": "Does the May 20, 1978 page mention Goolrick?", "basis": "claim-newspaperscom-no-goolrick-spelling-458", "query": "newspapers.com/newspage/399075614 Goolrick May 20 1978 Page 29", "test": "The page must name Goolrick; a May 20 date alone does not."},
+    {"id": "newspaperscom-406-goolrick-goolric-458", "question": "Does any 1978 Constitution page show Goolric without the second k?", "basis": "claim-newspaperscom-no-goolrick-spelling-458", "query": "newspapers.com Goolric \"Atlanta Constitution\" 1978 Page 29", "test": "A hit must be dated in 1978 and show Goolric; a 1979 byline does not."}
+  ]
+}
