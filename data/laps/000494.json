@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-hidden-493",
+  "summary": "No, no hidden Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Facing South May 14, 1978 Goolrick story, Georgia Historic Newspapers Atlanta Constitution browse, Ancestry and NewspaperArchive, Newspapers.com blog on clippings, ProQuest Goolrick Dec 7-11, 1980, Digital Library of Georgia Chester Goolrick clippings for other dates, NYU Undercover Reporting 1979, StoryCorps, Newspapers.com Free Lance-Star and Chester Picket Guard pages, jjgoolsk and gillrick profiles, and Page Goolrick Hidden Bookends and PyMuPDF hidden-text results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping hidden on page, May 20 1978", "outcome": "OpenCode websearch: Facing South May 14, 1978 Goolrick story, Georgia Historic Newspapers Atlanta Constitution browse, Ancestry/NewspaperArchive, Newspapers.com blog on clippings (private clippings not on All clippings), Newspapers.com homepage/welcome, ProQuest Voting Rights Act Goolrick Dec 7-11, 1980; no hidden clipping for 399075614."},
+    {"query": "\"Dawsonville\" Lockheed reactor public forums Reddit fresh angle", "outcome": "OpenCode websearch: Outdoors Trader Dawsonville/GNAL threads, Rocketry Forum GNAL, Kennesaw State thesis, Dawson County News Mahaffey, Vanguard, Unfamiliar Land, North Georgia Mountain Ramblings; public discussion only, no hidden clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping hidden", "outcome": "OpenCode websearch: Digital Library of Georgia Morris Brown/Morehouse McPheeters clippings (Chester Goolrick, other dates), NYU Undercover Reporting 1979, Facing South May 14, 1978, Undercover Reporting book, New Yorker 1956, StoryCorps; no hidden clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" hidden", "outcome": "OpenCode websearch: Newspapers.com Free Lance-Star Lineage, Chester Picket Guard, Newspapers.com blog, jjgoolsk and gillrick profiles, Delaware County Daily Times Chester 1973, sale of property to Chester and Francis; no hidden Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping hidden", "outcome": "OpenCode websearch: Page Goolrick Hidden Bookends/Products, PyMuPDF/PDF hidden-text issues, Dwell Page Goolrick; no hidden clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-hidden-399075614-494",
+      "kind": "claim",
+      "title": "No hidden Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a hidden Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Facing South May 14, 1978 Goolrick story, Georgia Historic Newspapers Atlanta Constitution browse, Ancestry and NewspaperArchive, Newspapers.com blog on clippings, ProQuest Goolrick Dec 7-11, 1980, Digital Library of Georgia Chester Goolrick clippings for other dates, NYU Undercover Reporting 1979, StoryCorps, Newspapers.com Free Lance-Star and Chester Picket Guard pages, jjgoolsk and gillrick profiles, and Page Goolrick Hidden Bookends and PyMuPDF hidden-text results. No hidden clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a hidden clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no hidden clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-shared-399075614-493"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-hidden", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as hidden from other members?", "answer": "No. Searches on January 1, 2027 found no hidden Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Facing South, Digital Library of Georgia other-date clippings, NYU Undercover Reporting 1979 articles, StoryCorps, Newspapers.com blog and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-hidden-399075614-494"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever hidden from other members?"], "technical": "The test required a clipping explicitly shown as hidden for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no hidden clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-archived-494", "question": "Does any record show a Chester Goolrick clipping for 399075614 as archived?", "basis": "claim-newspaperscom-no-chester-clipping-hidden-399075614-494", "query": "newspapers.com 399075614 Chester Goolrick clipping archived on page, May 20 1978", "test": "An archived Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-featured-494", "question": "Does any record show a Chester Goolrick clipping for 399075614 as featured?", "basis": "claim-newspaperscom-no-chester-clipping-hidden-399075614-494", "query": "newspapers.com 399075614 Chester Goolrick clipping featured, May 20 1978", "test": "A featured Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
