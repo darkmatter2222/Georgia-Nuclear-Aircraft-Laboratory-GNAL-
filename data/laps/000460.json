@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-goolric-459",
+  "summary": "No 1978 Constitution page showed Goolric without the second k. Searches returned only other-dated pages and Goolrick (two k) career notes for Chester Goolrick III; paper 406 fetch showed 4,137,504 pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com Goolric \"Atlanta Constitution\" 1978 Goolrick variant", "outcome": "OpenCode websearch: paper 406 overview, OCR help and ProQuest listings; no Goolric hit dated 1978."},
+    {"query": "GNAL Georgia video blog Dawson Forest discussion nuclear aircraft", "outcome": "OpenCode websearch: YouTube GNAL videos, Dawson News Mahaffey and UCS blog; public discussion only, no Goolric hit or proof."},
+    {"query": "site:newspapers.com/newspage \"Goolric\" \"Atlanta Constitution\"", "outcome": "OpenCode websearch: only other-dated pages (1940, 1939, 1895, 1935, 1966, 2006, 1977, 2000, 1992, 2002); no Goolric hit."},
+    {"query": "\"Goolric\" 1978 Atlanta Constitution Chester", "outcome": "OpenCode websearch: StoryCorps and News-Gazette show Goolrick with two k, Atlanta Constitution 1977-1981; no Goolric spelling."},
+    {"query": "Fetch newspapers.com/paper/the-atlanta-constitution/406 2027-01-01", "outcome": "OpenCode webfetch: paper 406 shows 4,137,504 searchable pages, 1868-2026; no Goolric result shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-goolric-1978-460",
+      "kind": "claim",
+      "title": "No Goolric spelling shown for 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, searches for Goolric in the Atlanta Constitution returned only other-dated pages, while Chester Goolrick III was shown with two k and Atlanta Constitution service 1977-1981. No 1978 page showed Goolric.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; OCR may use another misreading and a signed-in search may return hits, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Goolric searches and paper 406 fetch, 2027-01-01", "stance": "supports", "note": "No Goolric hit dated 1978 shown; Goolrick shown with two k."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-may-20-459"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolric-1978", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any 1978 Constitution page show Goolric without the second k?", "answer": "No. Public searches on January 1, 2027 found no Goolric hit dated 1978. The name was shown as Goolrick, with two k, for Chester Goolrick III.", "verdict": "Documented", "records": ["claim-newspaperscom-no-goolric-1978-460"], "aliases": ["Is Goolric spelled with one k in 1978?"], "technical": "Hits were compared by paper, date and spelling; all Goolric searches returned other dates and the career notes used Goolrick. OCR may misread the name in other ways, so this establishes absence from public results, not absence from a signed-in search."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-may-20-ocr-460", "question": "Does the OCR text for 399075614 name Goolrick?", "basis": "claim-newspaperscom-no-goolric-1978-460", "query": "newspapers.com/newspage/399075614 Extracted Article Text Goolrick May 20", "test": "OCR text must name Goolrick; the listing date alone does not."},
+    {"id": "newspaperscom-406-goolrick-1978-byline-460", "question": "Does a 1978 Constitution page show a Goolrick byline?", "basis": "claim-newspaperscom-no-goolric-1978-460", "query": "newspapers.com \"Chester Goolrick\" \"Atlanta Constitution\" 1978 byline", "test": "A byline must be dated in 1978; a 1979 byline does not."}
+  ]
+}
