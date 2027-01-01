@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ornl-iic-38-158-amount-source",
+  "summary": "No curie amount for customer 158 was found. ORNL-IIC-38 entry 158 lists 137Cs, FPSS, 85Kr, 237Np with no amount; the Cesium 137 index cross-references 158; the summary table gives isotope totals only.",
+  "searches": [
+    {"query": "ORNL-IIC-38 customer 158 Lockheed Georgia cesium amount curies", "outcome": "OpenCode websearch: OSTI 4682384 only; no amount."},
+    {"query": "\"customer 158\" Lockheed Georgia cesium", "outcome": "OpenCode websearch: no amount hit."},
+    {"query": "ORNL-IIC-38 PDF entry 158 amount", "outcome": "Shell Python pypdf: entry 158 lists 137Cs, FPSS, 85Kr, 237Np, no amount; Cesium 137 index includes 158; summary table totals only."},
+    {"query": "ORNL-IIC-38 158 137Cs amount", "outcome": "OpenCode websearch: no amount hit."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-iic38-158-no-amount",
+      "kind": "claim",
+      "title": "IIC-38 gives no 137Cs amount for customer 158",
+      "date": "1971",
+      "detail": "ORNL-IIC-38 entry 158 (Lockheed-Georgia Company, Dawsonville, GA 30534) lists 137Cs, FPSS, 85Kr and 237Np with no curie/millicurie amount. The Cesium 137 index cross-references 158; the summary table gives isotope totals only, not per-customer amounts.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of full 41-page PDF.",
+      "evidence": [
+        {"source": "src-ornl-iic-38", "locator": "PDF idx 14 entry 158; idx 28 Cesium 137 index; idx 39 summary table", "stance": "supports", "note": "Entry 158: 137Cs, FPSS, 85Kr, 237Np, no amount; index includes 158; summary totals only."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ornl-iic-38-lockheed-cesium-no-amount"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ornl-iic-38-158-amount", "question": "Where is the 137Cs amount for customer 158?", "basis": "claim-iic38-158-no-amount", "query": "ORNL-IIC-38 158 amount curies", "test": "A source must give a curie amount tied to customer 158; entry list alone does not."},
+    {"id": "iic38-158-curies", "question": "Does IIC-38 give a curie amount for 158?", "basis": "claim-iic38-158-no-amount", "query": "IIC-38 158 curies cesium", "test": "A source must give a curie amount; isotope list alone does not."},
+    {"id": "iic38-158-137cs", "question": "Does IIC-38 give 137Cs amount for 158?", "basis": "claim-iic38-158-no-amount", "query": "ORNL-IIC-38 158 137Cs curies", "test": "A source must give a 137Cs amount; index alone does not."}
+  ]
+}
