@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "cerf-1995-comment-power",
+  "summary": "The 1995 edition (DOE/OSTI-8200-R59, OSTI 373892) CERF row shows no Comment text. RapidOCR of Part V PDF idx 67 locates Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA at y1682-1855; no Comment text appears in that row band, unlike the 'Critical-configuration safety tests.' entries elsewhere.",
+  "searches": [
+    {"query": "Nuclear Reactors Built 1995 CERF Dawsonville comment", "outcome": "OpenCode websearch: 1994 edition only; no 1995 CERF comment."},
+    {"query": "\"Nuclear Reactors Built\" 1995 CERF Dawsonville", "outcome": "OpenCode websearch: 1994 edition only; no 1995 CERF."},
+    {"query": "8200-R59 CERF Dawsonville comment", "outcome": "OpenCode websearch: no CERF hit; OSTI 373892 identified as 1995 edition."},
+    {"query": "https://www.osti.gov/servlets/purl/373892", "outcome": "Shell Python: 83-page PDF; RapidOCR of Part V idx 67 locates CERF/Dawsonville row."},
+    {"query": "373892 CERF Lockheed Dawsonville Comment", "outcome": "Shell Python RapidOCR 200 dpi: CERF row band y1682-1855 has no Comment text; 'Critical-configuration safety tests.' appears only at y391."}
+  ],
+  "sources": [
+    {"id": "src-osti-373892-1995", "search": 4, "title": "Nuclear reactors built, being built, or planned: 1995, DOE/OSTI-8200-R59 (OSTI 373892)", "url": "https://www.osti.gov/servlets/purl/373892", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1996-08-01", "family": "nrb-1995", "type": "primary DOE report"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-1995-comment-blank",
+      "kind": "claim",
+      "title": "1995 CERF Comment is blank and names no power",
+      "date": "1995-12-31",
+      "detail": "Part V of DOE/OSTI-8200-R59 (1995) CERF row (Lockheed Aircraft Co., Critical Facility for RER, Dawsonville, GA) has no Comment text in RapidOCR inspection of PDF idx 67. No power value appears in the CERF comment.",
+      "status": "tentative",
+      "rationale": "RapidOCR 200 dpi; rotated table, Comment band x>1380, y1682-1855 empty.",
+      "evidence": [
+        {"source": "src-osti-373892-1995", "locator": "Part V, PDF idx 67, CERF row", "stance": "supports", "note": "CERF row band has no Comment text; 'Critical-configuration safety tests.' only at y391."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cerf-1994-comment-blank-no-power"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "cerf-1995-power", "question": "Does 1995 name CERF power?", "basis": "claim-cerf-1995-comment-blank", "query": "8200-R59 CERF power kW", "test": "1995 text must give CERF power; Part V blank alone does not."},
+    {"id": "cerf-1995-comment", "question": "Does 1995 CERF Comment state power?", "basis": "claim-cerf-1995-comment-blank", "query": "Nuclear Reactors Built 1995 CERF Comment power", "test": "CERF Comment must state power; 1994 blank alone does not."},
+    {"id": "cerf-1995-row", "question": "Is there a 1995 CERF row?", "basis": "claim-cerf-1995-comment-blank", "query": "DOE/OSTI-8200-R59 CERF row Dawsonville", "test": "1995 table must list CERF; OCR absence alone does not."}
+  ]
+}
