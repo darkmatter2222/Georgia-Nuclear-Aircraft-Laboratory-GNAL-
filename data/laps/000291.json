@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "lead": "rg88-0405-001-finding-aid",
+  "summary": "No finding aid enumerating 0405-03-001 boxes was found. Five searches returned only the retention schedule (Permanent, no boxes/dates) and Archon home; direct Archon resources and API fetches returned HTTP 403.",
+  "searches": [
+    {"query": "Georgia Archives finding aid 0405-03-001 boxes Environmental Surveillance", "outcome": "OpenCode websearch: schedule only; no boxes or dates."},
+    {"query": "\"0405-03-001\" finding aid boxes", "outcome": "OpenCode websearch: schedule only."},
+    {"query": "site:georgiaarchives.org \"0405-03-001\" boxes", "outcome": "OpenCode websearch: schedule only."},
+    {"query": "\"Environmental Surveillance Around Nuclear Facilities\" finding aid", "outcome": "OpenCode websearch: schedule only; no finding aid."},
+    {"query": "\"0405-03-001\" Environmental Surveillance boxes dates", "outcome": "OpenCode websearch: schedule only."},
+    {"query": "https://georgiaarchives.as.atlas-sys.com/repositories/resources?q=0405-03-001", "outcome": "Shell Python: HTTP 403 Forbidden; no enumeration."}
+  ],
+  "sources": [
+    {"id": "src-ga-archon-0405-001", "search": 6, "title": "Finding Aids @ Georgia Archives: 0405-03-001 search", "url": "https://georgiaarchives.as.atlas-sys.com/repositories/resources?q=0405-03-001", "publisher": "Georgia Archives", "published": "unknown", "family": "ga-archon", "type": "primary Archon search"}
+  ],
+  "records": [
+    {
+      "id": "claim-no-finding-aid-0405-001",
+      "kind": "claim",
+      "title": "No finding aid enumerates 0405-03-001 boxes",
+      "date": "2026-12-31",
+      "detail": "No finding aid enumerating 0405-03-001 boxes or dates was found. The retention schedule gives only description and Permanent retention; Archon resources and API fetches returned HTTP 403.",
+      "status": "tentative",
+      "rationale": "Direct Archon fetch confirms 403; a finding aid could be under a different series number.",
+      "evidence": [
+        {"source": "src-ga-archon-0405-001", "locator": "HTTP status / search results", "stance": "supports", "note": "HTTP 403; no box enumeration."},
+        {"source": "src-ga-archives-0405-001", "locator": "0405-03-001 entry", "stance": "supports", "note": "Description and Permanent retention only; no boxes or dates."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-0405-001-no-dates-phillips"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "finding-aid-0405-001", "question": "Does Archon enumerate 0405-03-001 boxes?", "basis": "claim-no-finding-aid-0405-001", "query": "Georgia Archives Archon 0405-03-001", "test": "Archon must enumerate boxes; 403 alone does not."},
+    {"id": "ga-finding-aid-0405", "question": "Does a finding aid give 0405-03-001 dates?", "basis": "claim-no-finding-aid-0405-001", "query": "Finding Aids @ Georgia Archives 0405-03-001", "test": "A finding aid must give dates; schedule alone does not."},
+    {"id": "rg88-finding-aid", "question": "Is 0405-03-001 in a finding aid under another number?", "basis": "claim-no-finding-aid-0405-001", "query": "Georgia Archives Environmental Surveillance Nuclear Facilities finding aid", "test": "A finding aid must enumerate boxes; schedule alone does not."}
+  ]
+}
