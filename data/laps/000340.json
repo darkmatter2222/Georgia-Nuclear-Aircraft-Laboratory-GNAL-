@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "foia-ml26097a324-package-contents",
+  "summary": "Package ML26097A324 lists its contents: IsPackage Yes, DocumentsFiledInPackage ML26097A322 and ML26097A323, with a content HTML list of those two MLs.",
+  "searches": [
+    {"query": "ML26097A324 package FOIA-2026-000231 contents", "outcome": "OpenCode websearch: no ML26097A324 hit."},
+    {"query": "\"ML26097A324\" FOIA-2026-000231", "outcome": "OpenCode websearch: no ML26097A324 hit."},
+    {"query": "https://adams-search.nrc.gov/api/search/ML26097A324", "outcome": "Shell Python APS GET: IsPackage Yes; DocumentsFiledInPackage ML26097A322, ML26097A323; content HTML lists both."},
+    {"query": "ML26097A324 DocumentsFiledInPackage ML26097A322", "outcome": "OpenCode websearch: no ML26097A324 hit."}
+  ],
+  "sources": [
+    {"id": "src-aps-ml26097a324-340", "search": 3, "title": "APS API document ML26097A324, FOIA-2026-000231 package", "url": "https://adams-search.nrc.gov/api/search/ML26097A324", "publisher": "U.S. Nuclear Regulatory Commission", "published": "2027-01-01", "family": "adams-aps", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-ml26097a324-package-2",
+      "kind": "claim",
+      "title": "Package ML26097A324 contains ML26097A322 and ML26097A323",
+      "date": "2027-01-01",
+      "detail": "APS ML26097A324 is a package (IsPackage Yes, undated) whose DocumentsFiledInPackage lists ML26097A322 and ML26097A323, and whose content HTML lists both with their titles.",
+      "status": "tentative",
+      "rationale": "Direct APS API GET; single family.",
+      "evidence": [
+        {"source": "src-aps-ml26097a324-340", "locator": "DocumentsFiledInPackage / content", "stance": "supports", "note": "DocumentsFiledInPackage ML26097A322, ML26097A323; content HTML lists both."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-foia-2026-000231-aps-mls"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ml26097a324-contents", "question": "Does package ML26097A324 list its contents?", "basis": "claim-ml26097a324-package-2", "query": "ML26097A324 contents ML26097A322 ML26097A323", "test": "Package must list constituents; title alone does not."},
+    {"id": "ml26097a324-package", "question": "Is ML26097A324 a package?", "basis": "claim-ml26097a324-package-2", "query": "ML26097A324 IsPackage FOIA-2026-000231", "test": "API must show IsPackage Yes; title alone does not."},
+    {"id": "ml26097a324-constituents", "question": "Does ML26097A324 list ML26097A322 and ML26097A323?", "basis": "claim-ml26097a324-package-2", "query": "ML26097A324 ML26097A322 ML26097A323", "test": "Package must list both; q count alone does not."}
+  ]
+}
