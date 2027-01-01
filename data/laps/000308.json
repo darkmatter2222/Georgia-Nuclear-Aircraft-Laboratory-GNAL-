@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5404-cdmalt-tower-pipes",
+  "summary": "cdmalt 'tower and cooling pipes' identifies no specific structure. ContentDM API cdmalt gives only that phrase; no source maps it to a named GNAL building.",
+  "searches": [
+    {"query": "AJC 5404 cdmalt tower cooling pipes GNAL structure name", "outcome": "OpenCode websearch: DLG record only; cdmalt phrase, no proper name."},
+    {"query": "\"tower and cooling pipes\" Dawsonville", "outcome": "OpenCode websearch: DLG record only; no structure name."},
+    {"query": "\"AJCN045-064f\" tower cooling pipes", "outcome": "OpenCode websearch: DLG record only; no name."},
+    {"query": "GNAL tower cooling pipes structure name", "outcome": "OpenCode websearch: cooling tower guides only; no GNAL name."},
+    {"query": "Dawsonville reactor plant tower cooling pipes building", "outcome": "OpenCode websearch: Facing South only; no tower name."},
+    {"query": "https://digitalcollections.library.gsu.edu/digital/api/singleitem/collection/ajc/id/5404 cdmalt", "outcome": "Shell Python: cdmalt='tower and cooling pipes'; no proper name."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-cdmalt-tower-pipes-no-name",
+      "kind": "claim",
+      "title": "cdmalt tower and cooling pipes names no structure",
+      "date": "1960-06-23",
+      "detail": "ContentDM API cdmalt for AJCN045-064f says only 'tower and cooling pipes'. No source maps it to a named GNAL building.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; cdmalt is generic.",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-api", "locator": "cdmalt field", "stance": "supports", "note": "cdmalt='tower and cooling pipes'; no proper name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-caption-no-landmark"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-tower-pipes", "question": "Does any source name the tower/cooling pipes?", "basis": "claim-cdmalt-tower-pipes-no-name", "query": "AJC 5404 tower cooling pipes name", "test": "A source must name a building; cdmalt alone does not."},
+    {"id": "cdmalt-tower-pipes", "question": "Does cdmalt map to a GNAL building?", "basis": "claim-cdmalt-tower-pipes-no-name", "query": "cdmalt tower cooling pipes structure", "test": "A source must map it; cdmalt alone does not."},
+    {"id": "ajc-5404-cdmalt-name", "question": "Does DLG name the tower structure?", "basis": "claim-cdmalt-tower-pipes-no-name", "query": "DLG gsu_ajc_5404 tower cooling pipes name", "test": "DLG must name a building; cdmalt alone does not."}
+  ]
+}
