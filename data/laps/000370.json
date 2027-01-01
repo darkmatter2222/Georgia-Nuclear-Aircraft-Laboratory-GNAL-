@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-240p-ocr",
+  "summary": "240p format 133 could not be downloaded. yt-dlp -f 133 returns HTTP 403; with android/web clients only images are available (SABR-only streaming). No 240p frame OCR was possible.",
+  "searches": [
+    {"query": "urGYMs0-UcM 240p OCR building number frame", "outcome": "OpenCode websearch: storyboard guides only; no 240p frame."},
+    {"query": "urGYMs0-UcM format 133 download", "outcome": "Shell Python: -f 133 HTTP 403 Forbidden."},
+    {"query": "python -m yt_dlp -f 133 --extractor-args youtube:player_client=android,web urGYMs0-UcM", "outcome": "Shell Python: only images available; format 133 not available (SABR-only)."},
+    {"query": "urGYMs0-UcM 426x240 building number", "outcome": "OpenCode websearch: no 426x240 frame OCR."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-240p-format-133-unavailable",
+      "kind": "claim",
+      "title": "240p format 133 unavailable for urGYMs0-UcM",
+      "date": "2027-01-01",
+      "detail": "yt-dlp -f 133 for urGYMs0-UcM returns HTTP 403; with android/web clients only images are available and format 133 is not available (SABR-only streaming). No 240p frame OCR was possible.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp download attempts 2027-01-01.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp -f 133 download", "stance": "supports", "note": "HTTP 403; format 133 not available."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-storyboard-no-building-number"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "film-67567-240p-frame", "question": "Does a 240p frame show a building number?", "basis": "claim-67567-240p-format-133-unavailable", "query": "urGYMs0-UcM 240p frame building number", "test": "240p frame OCR must show a building number; 60x45 storyboard alone does not."},
+    {"id": "film-67567-240p-133", "question": "Is format 133 available for urGYMs0-UcM?", "basis": "claim-67567-240p-format-133-unavailable", "query": "yt-dlp urGYMs0-UcM format 133", "test": "Format 133 must download; 403 alone does not."},
+    {"id": "film-67567-426x240", "question": "Does 426x240 OCR show a building number?", "basis": "claim-67567-240p-format-133-unavailable", "query": "urGYMs0-UcM 426x240 OCR", "test": "426x240 frame OCR must show a building number; storyboard alone does not."}
+  ]
+}
