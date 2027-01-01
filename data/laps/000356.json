@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "r86-aps-appendix-a-ml",
+  "summary": "ML20092L106 (1962-06-29) has Appendix \"A\". APS q=Appendix A for Docket 05000172 returns 27 documents; ML20092L106 content states schedules are 'contained in Appendix \"A\"'.",
+  "searches": [
+    {"query": "APS DocketNumber 05000172 q Appendix A content true", "outcome": "Shell Python APS POST: count 27; ML20092L106 1962-06-29 among them."},
+    {"query": "APS DocketNumber 05000172 q Appendix A content false", "outcome": "Shell Python APS POST: count 27, same set."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q Appendix A", "outcome": "Shell Python APS POST: ML20092L106 is the earliest Appendix A hit."},
+    {"query": "ML20092L106 Appendix \"A\"", "outcome": "Shell Python APS GET ML20092L106: content has Appendix \"A\" 3 times ('contained in Appendix \"A\"')."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-r86-appendix-a-ml20092l106",
+      "kind": "claim",
+      "title": "ML20092L106 has Appendix A",
+      "date": "1962-06-29",
+      "detail": "APS DocketNumber 05000172, q=Appendix A returns 27 documents. ML20092L106 (1962-06-29) content states special nuclear material transfer schedules are 'contained in Appendix \"A\"', with Appendix \"A\" occurring 3 times.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; single family.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search q Appendix A; GET ML20092L106 content", "stance": "supports", "note": "ML20092L106 1962-06-29; Appendix \"A\" 3 times in content."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-r86-aps-anonymous-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "r86-appendix-a-ml", "question": "Which R-86 ML has Appendix A?", "basis": "claim-r86-appendix-a-ml20092l106", "query": "APS DocketNumber 05000172 Appendix A ML20092L106", "test": "API must return ML20092L106; q R-86 alone does not."},
+    {"id": "r86-ml20092l106-appendix", "question": "Does ML20092L106 have Appendix A?", "basis": "claim-r86-appendix-a-ml20092l106", "query": "ML20092L106 Appendix A 1962", "test": "Content must show Appendix \"A\"; count alone does not."},
+    {"id": "r86-appendix-a", "question": "Does APS return an Appendix A ML for R-86?", "basis": "claim-r86-appendix-a-ml20092l106", "query": "APS 05000172 Appendix A ML", "test": "API must return an ML; q count alone does not."}
+  ]
+}
