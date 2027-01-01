@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "mark-ham-facingsouth-1991-quote",
+  "summary": "Facing South 1991 gives Ham no middle name. The full 'Nuclear Forest' text (1 Dec 1991) mentions Mark Ham once, as 'former lab health physicist Mark Ham', with no middle name or initial; five searches found no middle name.",
+  "searches": [
+    {"query": "Facing South Nuclear Forest Mark Ham middle name", "outcome": "OpenCode websearch: Facing South 'Nuclear Forest' only; 'Mark Ham' with no middle name."},
+    {"query": "\"Mark Ham\" \"Nuclear Forest\" Facing South", "outcome": "OpenCode websearch: Facing South text only; no middle name."},
+    {"query": "facingsouth.org \"Mark Ham\" Dawson", "outcome": "OpenCode websearch: Facing South 'Nuclear Forest' only; no middle name."},
+    {"query": "\"Mark Ham\" health physicist middle name", "outcome": "OpenCode websearch: unrelated Mark Hams only; no GNAL middle name."},
+    {"query": "Facing South 1991 Mark Ham full name", "outcome": "OpenCode websearch: Facing South 'Nuclear Forest' only; no full name."},
+    {"query": "\"Mark Ham\" \"former lab health physicist\"", "outcome": "OpenCode websearch: no Facing South hit in snippets; full text fetch confirms one 'Mark Ham' mention, no middle name."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-facingsouth-1991-ham-no-middle",
+      "kind": "claim",
+      "title": "Facing South 1991 gives Ham no middle name",
+      "date": "2026-12-31",
+      "detail": "The Facing South 'Nuclear Forest' text (1 Dec 1991) mentions Mark Ham once, as 'former lab health physicist Mark Ham', with no middle name or initial. Five searches found no middle name for the GNAL health physicist.",
+      "status": "tentative",
+      "rationale": "Direct full-text fetch; one mention only.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, Mark Ham paragraph", "stance": "supports", "note": "Only 'Mark Ham', former lab health physicist; no middle name or initial."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-mark-ham-full-name-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ham-middle-facingsouth", "question": "Does any Facing South reprint give Ham a middle initial?", "basis": "claim-facingsouth-1991-ham-no-middle", "query": "Facing South Mark Ham middle initial", "test": "A reprint must give a middle initial; 1991 text alone does not."},
+    {"id": "ham-middle-1991", "question": "Does Southern Exposure Vol. 19 No. 4 give Ham a middle name?", "basis": "claim-facingsouth-1991-ham-no-middle", "query": "Mark Ham middle name Facing South 1991", "test": "Southern Exposure text must give a middle name; web reprint alone does not."},
+    {"id": "mark-ham-middle-name", "question": "Does a primary record give Mark Ham a middle name?", "basis": "claim-facingsouth-1991-ham-no-middle", "query": "Kirkpatrick Mark Ham middle name", "test": "A primary record must give a middle name; Facing South alone does not."}
+  ]
+}
