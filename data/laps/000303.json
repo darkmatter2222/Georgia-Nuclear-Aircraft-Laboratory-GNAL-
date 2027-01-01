@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "rrdb-439-critdate-mirror",
+  "summary": "No mirror sets a non-January 439 critDate. RRDB API for 439 (US0178) gives critDate 1958-01-01; Reactor Atlas mirror gives only 'first critical in 1958', no June day.",
+  "searches": [
+    {"query": "RRDB 439 US0178 critDate June 1958 mirror", "outcome": "OpenCode websearch: RRDB home only; no June critDate."},
+    {"query": "\"US0178\" critDate June 1958", "outcome": "OpenCode websearch: no June critDate hit."},
+    {"query": "RRDB 439 mirror US0178 June", "outcome": "OpenCode websearch: RRDB home only; no June."},
+    {"query": "Reactor Atlas 439 US0178 critDate", "outcome": "OpenCode websearch: Reactor Atlas first critical 1958 only; no June day."},
+    {"query": "\"439\" \"US0178\" June 1958", "outcome": "OpenCode websearch: no June critDate hit."},
+    {"query": "https://reactoratlas.com/en/research/us-rer-radiation-effects-reactor critDate", "outcome": "OpenCode webfetch: First criticality 1958 only; no June day."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mirror-439-no-june-critdate",
+      "kind": "claim",
+      "title": "No mirror sets a June 439 critDate",
+      "date": "2026-12-31",
+      "detail": "RRDB API for 439 (US0178, RER) gives critDate 1958-01-01; Reactor Atlas mirror gives only 'first critical in 1958', no June day. No mirror sets a non-January critDate.",
+      "status": "tentative",
+      "rationale": "Direct RRDB API and Reactor Atlas fetch; a mirror could set a June day under another name.",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "rreactorId 439 / US0178", "stance": "supports", "note": "critDate 1958-01-01T00:00:00, 3000 kW."},
+        {"source": "src-reactoratlas-rer", "locator": "First criticality field", "stance": "supports", "note": "First criticality 1958 only; no June day."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rrdb-439-critdate-still-january"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-439-mirror-june", "question": "Does a mirror set 439 critDate in June?", "basis": "claim-mirror-439-no-june-critdate", "query": "RRDB 439 US0178 June mirror", "test": "A mirror must set a June day; 1958 alone does not."},
+    {"id": "rrdb-439-us0178", "question": "Does a US0178 mirror set a June critDate?", "basis": "claim-mirror-439-no-june-critdate", "query": "US0178 June 1958 critDate", "test": "A mirror must set a June day; January alone does not."},
+    {"id": "mirror-439-june", "question": "Does any mirror give 439 a June critDate?", "basis": "claim-mirror-439-no-june-critdate", "query": "RER Radiation Effects Reactor June 1958 first critical", "test": "A mirror must set a June day; 1958 alone does not."}
+  ]
+}
