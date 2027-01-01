@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "eua179-pui-enumerate",
+  "summary": "PUI /repositories/3 returns HTTP 403; no EUA 179 resource list was shown.",
+  "searches": [
+    {"query": "archives.libraries.emory.edu repositories/3 EUA 179", "outcome": "OpenCode websearch: PUI home only; no EUA 179 list."},
+    {"query": "https://archives.libraries.emory.edu/repositories/3", "outcome": "Shell Python: HTTP 403 Forbidden."},
+    {"query": "Emory PUI repositories/3 EUA 179", "outcome": "Shell Python: /search?q[]=EUA+179 HTTP 403."},
+    {"query": "PUI repositories/3 EUA 179 403", "outcome": "OpenCode websearch: no EUA 179 list."}
+  ],
+  "sources": [
+    {"id": "src-pui-repo3-398", "search": 2, "title": "Emory ArchivesSpace PUI repository 3", "url": "https://archives.libraries.emory.edu/repositories/3", "publisher": "Emory University Libraries", "published": "2027-01-01", "family": "emory-pui", "type": "primary PUI page"}
+  ],
+  "records": [
+    {
+      "id": "claim-eua179-pui-403-repo3",
+      "kind": "claim",
+      "title": "PUI /repositories/3 still 403 for EUA 179",
+      "date": "2027-01-01",
+      "detail": "Emory ArchivesSpace PUI /repositories/3 and /search?q[]=EUA+179 return HTTP 403 on 2027-01-01. No EUA 179 resource list was shown.",
+      "status": "tentative",
+      "rationale": "Direct Python fetch.",
+      "evidence": [
+        {"source": "src-pui-repo3-398", "locator": "HTTP 403", "stance": "supports", "note": "HTTP 403; no EUA 179 list."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-pui-eua179-403-no-box10"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "eua179-pui-enumerate-list", "question": "Does PUI list EUA 179 resources?", "basis": "claim-eua179-pui-403-repo3", "query": "Emory PUI EUA 179 resources", "test": "A repository page must list EUA 179; home alone does not."},
+    {"id": "eua179-pui-list", "question": "Does PUI list EUA 179?", "basis": "claim-eua179-pui-403-repo3", "query": "Emory ArchivesSpace EUA 179 list", "test": "A repository page must list EUA 179; 403 alone does not."},
+    {"id": "pui-eua179-repo3", "question": "Does repositories/3 list EUA 179?", "basis": "claim-eua179-pui-403-repo3", "query": "Emory repositories/3 EUA 179 list", "test": "A repository page must list EUA 179; home alone does not."}
+  ]
+}
