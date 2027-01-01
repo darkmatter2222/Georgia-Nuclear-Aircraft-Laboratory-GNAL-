@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "lead": "adams-docket-05000172-api",
+  "summary": "APS API returns no 1967 ML for Docket 05000172. Anonymous POST with DocketNumber 05000172 and DocumentDate 1967-01-01 to 1967-12-31 returned count 0, with and without q Lockheed; the earliest content hit citing a 671017 application was ML20092L958, dated 1968-05-16.",
+  "searches": [
+    {"query": "APS API Docket 05000172 1967 Lockheed ML", "outcome": "OpenCode websearch: APS guides only; no 1967 ML."},
+    {"query": "\"05000172\" 1967 Lockheed ML", "outcome": "OpenCode websearch: unrelated Lockheed 1967 only; no ML."},
+    {"query": "ADAMS Docket 05000172 Lockheed 1967", "outcome": "OpenCode websearch: APS homepage only."},
+    {"query": "site:adams-search.nrc.gov 05000172 1967", "outcome": "OpenCode websearch: APS homepage only."},
+    {"query": "APS 05000172 DocumentDate 1967", "outcome": "OpenCode websearch: APS homepage only; no ML."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 DocumentDate 1967 Lockheed", "outcome": "Shell Python POST: count 0 for 1967 DocumentDate; q 671017 returned ML20092L958, 1968-05-16."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-api-05000172-1967-no-ml",
+      "kind": "claim",
+      "title": "APS API returns no 1967 ML for 05000172",
+      "date": "2026-12-31",
+      "detail": "Anonymous APS POST with DocketNumber 05000172 and DocumentDate 1967-01-01 to 1967-12-31 returned count 0, with and without q Lockheed. The earliest content hit citing a 671017 application was ML20092L958, dated 1968-05-16.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; a 1967 letter could be filed under another docket or date.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search, count 0 for 1967", "stance": "supports", "note": "0 documents dated 1967; ML20092L958 1968-05-16 cites 671017 application."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-adams-docket-05000172-1967-no-ml"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-05000172-1967", "question": "Does APS return any 05000172 ML dated 1967?", "basis": "claim-aps-api-05000172-1967-no-ml", "query": "APS API DocketNumber 05000172 1967", "test": "API must return a 1967 ML; count 0 alone does not."},
+    {"id": "aps-api-05000172-1967", "question": "Does APS API return a 1967 Lockheed ML?", "basis": "claim-aps-api-05000172-1967-no-ml", "query": "APS API 05000172 Lockheed 1967 ML", "test": "API must return an ML; ML20092L958 1968 alone does not."},
+    {"id": "docket-05000172-1967-ml", "question": "Is there a 1967 ML under another docket?", "basis": "claim-aps-api-05000172-1967-no-ml", "query": "APS 671017 Lockheed ML 1967", "test": "An ML must be dated 1967; 671017 in a 1968 title alone does not."}
+  ]
+}
