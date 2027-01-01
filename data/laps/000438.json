@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ga-finding-aid-0405",
+  "summary": "Four searches return only the Georgia Archives retention schedule for 0405-03-001 (Environmental Surveillance Around Nuclear Facilities Files, Permanent). No finding aid gives dates for the series.",
+  "searches": [
+    {"query": "Finding Aids @ Georgia Archives 0405-03-001", "outcome": "OpenCode websearch: retention schedule only; no finding-aid dates."},
+    {"query": "\"0405-03-001\" dates finding aid", "outcome": "OpenCode websearch: generic finding-aid guides; no 0405-03-001 dates."},
+    {"query": "Georgia Archives 0405-03-001 Environmental Surveillance dates", "outcome": "OpenCode websearch: retention schedule only; no dates."},
+    {"query": "site:find.georgiaarchives.org 0405-03-001", "outcome": "OpenCode websearch: no results."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ga-finding-aid-0405-438-none",
+      "kind": "claim",
+      "title": "No finding aid gives 0405-03-001 dates",
+      "date": "2027-01-01",
+      "detail": "Four searches return only the Georgia Archives retention schedule entry 0405-03-001 (Environmental Surveillance Around Nuclear Facilities Files, Permanent retention). No finding aid gives dates for the series.",
+      "status": "tentative",
+      "rationale": "Direct websearch; a finding aid could be under a different series number.",
+      "evidence": [
+        {"source": "src-ga-archives-0405-001", "locator": "0405-03-001 entry", "stance": "supports", "note": "Description and Permanent retention only; no dates."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-no-finding-aid-0405-001"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ga-finding-aid-0405-entry", "question": "Does a finding aid give 0405-03-001 dates?", "basis": "claim-ga-finding-aid-0405-438-none", "query": "Finding Aids Georgia Archives 0405-03-001 dates entry", "test": "A finding aid must give dates; schedule alone does not."},
+    {"id": "ga-0405-dates-438", "question": "Does a finding aid date 0405-03-001?", "basis": "claim-ga-finding-aid-0405-438-none", "query": "Georgia Archives 0405-03-001 date range", "test": "A finding aid must give dates; Permanent alone does not."},
+    {"id": "ga-0405-finding-aid", "question": "Is 0405-03-001 dated in a finding aid?", "basis": "claim-ga-finding-aid-0405-438-none", "query": "\"0405-03-001\" finding aid date", "test": "A finding aid must give dates; schedule alone does not."}
+  ]
+}
