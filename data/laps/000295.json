@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "lac-1xx-1967-identifier-api",
+  "summary": "OSTI API identifier search returns no 1967 LAC-1xx record. identifier=LAC with 1967 dates returned 0, identifier=LAC-1 with 1967 dates returned 0, and identifier=LAC-147 returns only the 1960 LAC-147 record.",
+  "searches": [
+    {"query": "OSTI API identifier LAC 1967 Lockheed AEC", "outcome": "OpenCode websearch: OSTI API docs only; no 1967 LAC-1xx."},
+    {"query": "OSTI API identifier \"LAC\" 1967", "outcome": "OpenCode websearch: OSTI API docs only; no record."},
+    {"query": "site:osti.gov identifier LAC-1 1967 Lockheed", "outcome": "OpenCode websearch: AEC 1967 annual report only."},
+    {"query": "OSTI \"LAC-1\" 1967 Lockheed AEC", "outcome": "OpenCode websearch: AEC 1967 annual report only."},
+    {"query": "OSTI API identifier LAC-1xx 1967", "outcome": "OpenCode websearch: OSTI API docs only; no record."},
+    {"query": "https://www.osti.gov/api/v1/records?identifier=LAC&publication_date_start=01/01/1967&publication_date_end=12/31/1967&size=20", "outcome": "Shell Python OSTI API v1: identifier LAC 1967 n=0; LAC-1 1967 n=0; LAC-147 n=1 (1960 only)."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-identifier-lac-1967", "search": 6, "title": "OSTI API v1: identifier LAC, publication_date 1967", "url": "https://www.osti.gov/api/v1/records?identifier=LAC&publication_date_start=01/01/1967&publication_date_end=12/31/1967&size=20", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2026-12-31", "family": "osti-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-identifier-lac-1967-no-lac1xx",
+      "kind": "claim",
+      "title": "OSTI identifier search finds no 1967 LAC-1xx",
+      "date": "2026-12-31",
+      "detail": "OSTI API identifier=LAC filtered to 1967 returned 0 records; identifier=LAC-1 filtered to 1967 returned 0; identifier=LAC-147 returned only the 1960 LAC-147 record. No 1967 LAC-1xx Lockheed AEC letter record was returned.",
+      "status": "tentative",
+      "rationale": "Direct API fetch; identifier search is exact-match, so a LAC-1xx wildcard may miss hyphenated numbers.",
+      "evidence": [
+        {"source": "src-osti-api-identifier-lac-1967", "locator": "API JSON, identifier search", "stance": "supports", "note": "LAC 1967 n=0; LAC-1 1967 n=0; LAC-147 n=1 (1960)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-lac-1xx-no-1967-letter"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac-1967-identifier", "question": "Does OSTI identifier LAC-1xx return 1967 records?", "basis": "claim-osti-identifier-lac-1967-no-lac1xx", "query": "OSTI API identifier LAC-147 1967", "test": "API must return a 1967 LAC-1xx record; LAC-147 1960 alone does not."},
+    {"id": "lac-1xx-identifier-1967", "question": "Does OSTI identifier LAC return 1967?", "basis": "claim-osti-identifier-lac-1967-no-lac1xx", "query": "OSTI identifier LAC 1967", "test": "API must return a 1967 record; n=0 alone does not."},
+    {"id": "osti-lac-1967", "question": "Does OSTI API return LAC-1xx by identifier?", "basis": "claim-osti-identifier-lac-1967-no-lac1xx", "query": "OSTI API identifier LAC-1 1967 Lockheed", "test": "API must return a 1967 LAC-1xx record; identifier LAC alone does not."}
+  ]
+}
