@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "rg26-026-19-038-atcor",
+  "summary": "PDI 026-19-038 (116,936 bytes) has Atcor 0, Dawson 0, Radiological 5. No Atcor folder is listed.",
+  "searches": [
+    {"query": "026-19-038 Atcor folder Radiological Health", "outcome": "OpenCode websearch: PDI 026-19-038 Radiological Health only; no Atcor."},
+    {"query": "\"026-19-038\" Atcor", "outcome": "OpenCode websearch: no Atcor hit."},
+    {"query": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG026/026-19-038.htm", "outcome": "Shell Python: 116,936 bytes; Atcor 0, Dawson 0, Radiological 5."},
+    {"query": "026-19-038 Radiological Health Atcor", "outcome": "OpenCode websearch: no Atcor folder."}
+  ],
+  "sources": [
+    {"id": "src-ga-026-19-038", "search": 3, "title": "WP-O1 Preliminary Descriptive Inventory, RG 26, 026-19-038", "url": "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG026/026-19-038.htm", "publisher": "Georgia Archives", "published": "unknown", "family": "ga-archives-rg26", "type": "primary finding aid"}
+  ],
+  "records": [
+    {
+      "id": "claim-026-19-038-no-atcor",
+      "kind": "claim",
+      "title": "PDI 026-19-038 lists no Atcor folder",
+      "date": "2027-01-01",
+      "detail": "PDI 026-19-038 (116,936 bytes) contains Atcor 0, Dawson 0 and Radiological 5. No Atcor folder is listed.",
+      "status": "tentative",
+      "rationale": "Direct PDI grep.",
+      "evidence": [
+        {"source": "src-ga-026-19-038", "locator": "Full index grep", "stance": "supports", "note": "Atcor 0, Dawson 0, Radiological 5."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-archon-rg26-no-atcor"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "rg26-026-19-038-atcor-folder", "question": "Does 026-19-038 list an Atcor folder?", "basis": "claim-026-19-038-no-atcor", "query": "026-19-038 Atcor folder", "test": "PDI must name Atcor folder; Radiological 5 alone does not."},
+    {"id": "rg26-026-19-038-folder", "question": "Does 026-19-038 name Atcor?", "basis": "claim-026-19-038-no-atcor", "query": "026-19-038 Atcor Radiological", "test": "PDI must name Atcor; Radiological alone does not."},
+    {"id": "rg26-atcor-folder", "question": "Is there an Atcor folder in 026-19-038?", "basis": "claim-026-19-038-no-atcor", "query": "026-19-038 Atcor folder Radiological", "test": "PDI must name Atcor folder; Atcor 0 alone does not."}
+  ]
+}
