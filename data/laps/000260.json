@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "lead": "aec-1967-index-georgia",
+  "summary": "The AEC 1967 index (printed pp. 373-397) does not list Georgia Nuclear, Dawsonville or Lockheed. A whitespace-squashed grep of all 25 index pages finds exactly one 'Georgia' hit: Georgia Institute of Technology, cooperative program, p. 230. OCR splits it as 'Geo/rgia'.",
+  "searches": [
+    {"query": "AEC 1967 index Georgia Nuclear Laboratory", "outcome": "OpenCode websearch: OSTI biblio only; index not shown."},
+    {"query": "\"Annual Report to Congress\" 1967 index Georgia Nuclear", "outcome": "OpenCode websearch: OSTI PDF only; no index entry."},
+    {"query": "osti 1364395 index Georgia", "outcome": "OpenCode websearch: no index result."},
+    {"query": "https://osti.gov/servlets/purl/1364395 index pages 386-410", "outcome": "Shell Python pypdf: 411 pages; index PDF pages 386-410 (printed 373-397)."},
+    {"query": "AEC 1967 index Georgia Dawson Lockheed squashed grep", "outcome": "Shell Python: Georgia 1 (Georgia Institute of Technology, p. 230, PDF p. 394); Dawson 0; Lockheed 0; Georgia Nuclear 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aec-1967-index-no-gnal",
+      "kind": "claim",
+      "title": "AEC 1967 index lists no Georgia Nuclear",
+      "date": "1967",
+      "detail": "The index (printed pp. 373-397) contains exactly one Georgia hit, Georgia Institute of Technology (cooperative program, p. 230), and zero hits for Dawson, Lockheed or Georgia Nuclear. OCR splits 'Georgia' as 'Geo/rgia' on PDF page 394.",
+      "status": "tentative",
+      "rationale": "Direct pypdf grep of all index pages with whitespace-squashed search; OCR split accounted for.",
+      "evidence": [
+        {"source": "src-aec-1967", "locator": "Index, printed pp. 373-397 (PDF pages 386-410)", "stance": "supports", "note": "Georgia 1 (Georgia Institute of Technology, p. 230); Dawson 0; Lockheed 0; Georgia Nuclear 0."}
+      ],
+      "links": [{"relation": "supersedes", "target": "claim-aec-1967-pdf-grep"}]
+    }
+  ],
+  "next": [
+    {"id": "aec-1967-index-l", "question": "Does the index L section list Lockheed under another spelling?", "basis": "claim-aec-1967-index-no-gnal", "query": "AEC 1967 index Lockheed L section 385", "test": "Index L section must list Lockheed; squashed grep alone does not."},
+    {"id": "aec-1968-index-georgia", "question": "Does the AEC 1968 index list Georgia Nuclear?", "basis": "claim-aec-1967-index-no-gnal", "query": "AEC 1968 index Georgia Nuclear Laboratory", "test": "1968 index must list GNAL; 1967 index alone does not."},
+    {"id": "aec-1967-index-georgia-power", "question": "Does the index list Georgia Power / Baxley?", "basis": "claim-aec-1967-index-no-gnal", "query": "AEC 1967 index Georgia Power Baxley Altamaha", "test": "Index must list Georgia Power; body grep alone does not."}
+  ]
+}
