@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "phillips-activation-dlg-fulltext",
+  "summary": "DLG fulltext shows no Phillips activation text. Quoted 'T. Roland Phillips' activation returned total_count 0; broad Phillips activation Dawson returned 10,241 hits, first 5 forestry/annual reports, no Phillips activation text.",
+  "searches": [
+    {"query": "DLG fulltext Phillips activation Dawson Forest", "outcome": "OpenCode websearch: DLG API docs only; no Phillips activation text."},
+    {"query": "\"Phillips\" activation \"Dawson Forest\" DLG", "outcome": "OpenCode websearch: DLG 1997-1999 activation only; no Phillips."},
+    {"query": "site:dlg.usg.edu fulltext Phillips activation Dawson", "outcome": "OpenCode websearch: DLG 1997-1999 only; no Phillips."},
+    {"query": "DLG fulltext \"T. Roland Phillips\" activation", "outcome": "OpenCode websearch: DLG API docs only; no Phillips activation text."},
+    {"query": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22+activation&search_field=fulltext&api_version=2&per_page=10", "outcome": "Shell Python DLG API: quoted phrase total_count 0; broad Phillips activation Dawson total_count 10241, first 5 forestry/annual reports."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-phillips-activation", "search": 5, "title": "DLG API fulltext search: T. Roland Phillips activation", "url": "https://dlg.usg.edu/records.json?q=%22T.+Roland+Phillips%22+activation&search_field=fulltext&api_version=2&per_page=10", "publisher": "Digital Library of Georgia", "published": "2027-01-01", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-phillips-activation-zero",
+      "kind": "claim",
+      "title": "DLG fulltext shows no Phillips activation text",
+      "date": "2027-01-01",
+      "detail": "DLG fulltext quoted 'T. Roland Phillips' activation returned total_count 0; broad Phillips activation Dawson returned 10,241 hits, first 5 forestry/annual reports. No Phillips activation text was shown.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON; all 10,241 broad hits not inspected.",
+      "evidence": [
+        {"source": "src-dlg-fulltext-phillips-activation", "locator": "response.pages.total_count / docs", "stance": "supports", "note": "Quoted phrase total_count 0; broad total_count 10241, first 5 forestry/annual reports."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-phillips-activation-text-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-activation", "question": "Does DLG fulltext return Phillips activation?", "basis": "claim-dlg-fulltext-phillips-activation-zero", "query": "DLG fulltext T. Roland Phillips activation", "test": "Fulltext must return Phillips activation text; total_count 0 alone does not."},
+    {"id": "phillips-activation-dlg", "question": "Does DLG fulltext return Phillips activation text?", "basis": "claim-dlg-fulltext-phillips-activation-zero", "query": "DLG fulltext Phillips activation", "test": "Fulltext must return Phillips text; broad hits alone do not."},
+    {"id": "dlg-fulltext-activation", "question": "Does DLG fulltext name Phillips activation?", "basis": "claim-dlg-fulltext-phillips-activation-zero", "query": "DLG fulltext Phillips neutron activation Dawson", "test": "Fulltext must name Phillips activation; 10241 hits alone do not."}
+  ]
+}
