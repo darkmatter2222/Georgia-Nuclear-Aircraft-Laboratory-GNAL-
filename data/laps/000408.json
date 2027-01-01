@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "lac-1971-identifier",
+  "summary": "OSTI identifier=LAC returns X-Total-Count 0, with and without 1971 dates. No 1971 LAC-1xx record was returned.",
+  "searches": [
+    {"query": "OSTI API identifier LAC 1971", "outcome": "OpenCode websearch: OSTI API docs only; no 1971 LAC record."},
+    {"query": "OSTI API identifier=LAC 1971", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "https://www.osti.gov/api/v1/records?identifier=LAC&rows=20&publication_date_start=01/01/1971&publication_date_end=12/31/1971", "outcome": "Shell Python OSTI API: X-Total-Count 0."},
+    {"query": "OSTI identifier LAC 1971 record", "outcome": "OpenCode websearch: no 1971 LAC-1xx hit."}
+  ],
+  "sources": [
+    {"id": "src-osti-identifier-lac-408", "search": 3, "title": "OSTI API v1 identifier=LAC, 1971 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?identifier=LAC&rows=20&publication_date_start=01/01/1971&publication_date_end=12/31/1971", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-identifier-lac", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-identifier-lac-1971-0",
+      "kind": "claim",
+      "title": "OSTI identifier=LAC 1971 returns 0",
+      "date": "1971",
+      "detail": "OSTI API identifier=LAC with publication_date_start 01/01/1971 and publication_date_end 12/31/1971, rows=20, returns X-Total-Count 0. Without dates it also returns 0. No 1971 LAC-1xx record was returned.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-identifier-lac-408", "locator": "X-Total-Count", "stance": "supports", "note": "identifier=LAC 1971 count 0; no LAC-1xx record."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-api-1971-no-lac1xx"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "lac-1971-identifier-entry", "question": "Does OSTI identifier LAC return 1971 records?", "basis": "claim-osti-identifier-lac-1971-0", "query": "OSTI identifier LAC 1971", "test": "API must return a 1971 LAC-1xx record; 0 alone does not."},
+    {"id": "lac-identifier-1971", "question": "Does identifier=LAC 1971 return a record?", "basis": "claim-osti-identifier-lac-1971-0", "query": "OSTI identifier=LAC 1971 record", "test": "API must return a record; count 0 alone does not."},
+    {"id": "osti-identifier-lac", "question": "Does OSTI identifier LAC return LAC-1xx?", "basis": "claim-osti-identifier-lac-1971-0", "query": "OSTI identifier LAC LAC-1xx", "test": "API must return a LAC-1xx record; count 0 alone does not."}
+  ]
+}
