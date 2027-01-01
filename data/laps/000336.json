@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "lead": "ajc-5400-plant67-landmark",
+  "summary": "No source ties Air Force Plant 67 to the pictured structure in AJCN045-064d. DLG gsu_ajc_5400 only adds a generic description note: 'This was U.S. Air Force plant (number 67)' and 'closed in 1971', without naming the pictured landmark.",
+  "searches": [
+    {"query": "AJCN045-064d Air Force Plant 67 wildlife area landmark", "outcome": "OpenCode websearch: DLG gsu_ajc_5400 only; generic Plant 67 note, no landmark tie."},
+    {"query": "\"AJCN045-064d\" \"Plant 67\"", "outcome": "OpenCode websearch: DLG record only; no pictured-structure tie."},
+    {"query": "\"gsu_ajc_5400\" \"Plant 67\" landmark", "outcome": "OpenCode websearch: DLG record only; no landmark tie."},
+    {"query": "Air Force Plant 67 wildlife area Dawsonville June 23 1960 landmark", "outcome": "OpenCode websearch: DLG record and GNAL history only; no source ties Plant 67 to the pictured structure."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5400-plant67-not-landmark",
+      "kind": "claim",
+      "title": "Plant 67 note does not tie to pictured AJC 5400 structure",
+      "date": "1960-06-23",
+      "detail": "DLG gsu_ajc_5400 (AJCN045-064d) description gives only the envelope inscription plus a generic note that the site was U.S. Air Force plant number 67, closed in 1971. No inspected source ties Plant 67 to the pictured wildlife-area structure.",
+      "status": "tentative",
+      "rationale": "Direct DLG record plus web searches; description note alone does not identify the pictured structure.",
+      "evidence": [
+        {"source": "src-dlg-ajc-5400", "locator": "Description field", "stance": "supports", "note": "Envelope inscription + generic Plant 67 note; no pictured-structure tie."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5400-caption-no-landmark"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-plant67-structure", "question": "Does a source tie Plant 67 to the pictured structure?", "basis": "claim-ajc-5400-plant67-not-landmark", "query": "AJCN045-064d Plant 67 pictured structure", "test": "A source must tie Plant 67 to the structure; description note alone does not."},
+    {"id": "ajc-5400-plant67-pictured", "question": "Is Plant 67 the pictured landmark?", "basis": "claim-ajc-5400-plant67-not-landmark", "query": "AJCN045-064d Plant 67 landmark pictured", "test": "A source must identify Plant 67 as the landmark; DLG note alone does not."},
+    {"id": "ajc-5400-plant67-tie", "question": "Does any source tie Plant 67 to AJC 5400?", "basis": "claim-ajc-5400-plant67-not-landmark", "query": "AJC 5400 Plant 67 tie wildlife area", "test": "A source must tie Plant 67 to the photo; envelope note alone does not."}
+  ]
+}
