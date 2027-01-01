@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-may-14-page-456",
+  "summary": "No Newspapers.com page dated May 14, 1978 was shown. Searches returned a May 20, 1978 page (399075614), April 27 and February 25, 1978 pages and a November 29, 1978 page; secondary accounts report the front-page story but no May 14 page.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Newspapers.com May 14 1978 Atlanta Constitution front page Goolrick", "outcome": "OpenCode websearch: November 29, 1978 page 399002691, April 27, 1978 page 398857778, January 1, 1978 article; no May 14, 1978 page."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" local news reader questions GNAL", "outcome": "OpenCode websearch: Dawson News Mahaffey, Pickens Progress and AdvRider threads; public discussion only, no May 14 page or proof."},
+    {"query": "site:newspapers.com/newspage \"Sunday, May 14, 1978\" Atlanta", "outcome": "OpenCode websearch: May 20, 1978 page 399075614, October 1978 pages and other dates; no May 14, 1978 page."},
+    {"query": "newspapers.com \"May 14, 1978\" \"Page 1\" \"Atlanta Constitution\"", "outcome": "OpenCode websearch: paper 406 overview (4,136,164 pages, 1868-2026) and other papers; no May 14, 1978 Page 1."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-may-14-page-457",
+      "kind": "claim",
+      "title": "No Newspapers.com page shown for May 14, 1978",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, page searches returned May 20, 1978 (399075614), April 27, 1978 (398857778), February 25, 1978 (398771161) and November 29, 1978 (399002691), but no page dated May 14, 1978. Secondary accounts report the front-page story that date, but no May 14 page was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches on 2027-01-01; a subscription date browse may show the May 14 page, but none was returned publicly.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 14 page searches, 2027-01-01", "stance": "supports", "note": "Only other-dated pages shown; no May 14, 1978 page."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-ocr-goolrick-1978-456"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-may-14-1978-page", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any Newspapers.com page show May 14, 1978?", "answer": "No. Public searches on January 1, 2027 found pages for May 20, April 27 and February 25, 1978, but none dated May 14, 1978. A report that the story ran that date does not display the page itself.", "verdict": "Documented", "records": ["claim-newspaperscom-no-may-14-page-457"], "aliases": ["Is the May 14, 1978 front page on Newspapers.com?"], "technical": "Each returned page was checked for its displayed issue date; all were for other dates. Absence from public search results does not prove the scan is missing, only that no May 14 page was returned."}
+  ],
+  "next": [
+    {"id": "newspaperscom-406-goolrick-spelling-457", "question": "Does OCR find Goolrick under another spelling in 1978?", "basis": "claim-newspaperscom-no-may-14-page-457", "query": "Goolric Goolrick 1978 Atlanta Constitution OCR variant spelling", "test": "A variant hit must be dated May 14, 1978; a 1979 byline does not."},
+    {"id": "newspaperscom-406-may-20-1978-457", "question": "Does the May 20, 1978 page mention Goolrick?", "basis": "claim-newspaperscom-no-may-14-page-457", "query": "newspapers.com/newspage/399075614 Goolrick May 20 1978", "test": "The page must name Goolrick; a May 20 date alone does not."}
+  ]
+}
