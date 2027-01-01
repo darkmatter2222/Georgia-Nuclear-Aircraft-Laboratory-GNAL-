@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "prdi-1967-50-172",
+  "summary": "No 1967 PRDI entry naming 50-172 was found. OSTI q=50-172 with 1967 dates returns 370 numeric-noise records; q=PRDI 1967 50-172 returns 14, none a 1967 PRDI 50-172 entry.",
+  "searches": [
+    {"query": "NRC Chronological Sheets Docket 50 1967 50-172", "outcome": "OpenCode websearch: PDR guide only; no 1967 PRDI entry."},
+    {"query": "OSTI API q 50-172 1967", "outcome": "Shell Python OSTI API: X-Total-Count 370 numeric-noise records; no PRDI 50-172 entry."},
+    {"query": "https://www.osti.gov/api/v1/records?q=50-172&rows=20&publication_date_start=01/01/1967&publication_date_end=12/31/1967", "outcome": "Shell Python OSTI API: 370 records, first 5 unrelated (BM-PPS-53, ORNL-TM-1906, LA-3751)."},
+    {"query": "PRDI 1967 50-172 entry", "outcome": "Shell Python OSTI API q=PRDI 1967 50-172: X-Total-Count 14, none a 1967 PRDI entry."}
+  ],
+  "sources": [
+    {"id": "src-osti-prdi-1967-403", "search": 3, "title": "OSTI API v1 q=50-172, 1967 date filter, rows=20", "url": "https://www.osti.gov/api/v1/records?q=50-172&rows=20&publication_date_start=01/01/1967&publication_date_end=12/31/1967", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "osti-prdi-1967", "type": "primary OSTI API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-prdi-1967-no-50-172",
+      "kind": "claim",
+      "title": "No 1967 PRDI entry names 50-172",
+      "date": "1967",
+      "detail": "OSTI API q=50-172 with 1967 dates returns X-Total-Count 370 numeric-noise records; q=PRDI 1967 50-172 returns 14 records, none a 1967 PRDI entry naming 50-172.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API JSON.",
+      "evidence": [
+        {"source": "src-osti-prdi-1967-403", "locator": "X-Total-Count / results", "stance": "supports", "note": "370 numeric-noise records; no PRDI 50-172 entry."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-prdi-sheets-no-50-172-1967"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "prdi-1967-50-172-entry", "question": "Does PRDI 1967 include 50-172?", "basis": "claim-prdi-1967-no-50-172", "query": "PRDI 1967 50-172", "test": "A 1967 PRDI entry must name 50-172; 1991 Title List alone does not."},
+    {"id": "prdi-1967-entry", "question": "Does PRDI 1967 name 50-172?", "basis": "claim-prdi-1967-no-50-172", "query": "PRDI 1967 entry 50-172", "test": "A 1967 entry must name 50-172; count 370 alone does not."},
+    {"id": "prdi-50-172-1967", "question": "Is 50-172 in PRDI 1967?", "basis": "claim-prdi-1967-no-50-172", "query": "PRDI 50-172 1967", "test": "A 1967 entry must name 50-172; q count alone does not."}
+  ]
+}
