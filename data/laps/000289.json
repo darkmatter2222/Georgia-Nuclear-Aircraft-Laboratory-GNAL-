@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "lead": "savannah-80w-srs-record",
+  "summary": "No SRS record names the 80 W unit. Six searches found only Reactor Atlas (80 W at Dawsonville, decommissioned), SRS five production reactors, and Facing South (10 MW reactor to Savannah River Plant 1971); no SRS record names the 80 W Critical Experiment Reactor, site or date.",
+  "searches": [
+    {"query": "Savannah River Site 80 watt reactor Lockheed Critical Experiment", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville 80 W only; no SRS record."},
+    {"query": "\"80 watt\" \"Savannah River\" Lockheed", "outcome": "OpenCode websearch: SRS five reactors only; no 80 W unit."},
+    {"query": "site:srs.gov \"80 watt\" reactor Lockheed", "outcome": "OpenCode websearch: SRS history only; no 80 W unit."},
+    {"query": "\"Critical Experiment Reactor\" \"Savannah River Site\" 80", "outcome": "OpenCode websearch: Facing South 10 MW to Savannah River Plant 1971; no 80 W SRS record."},
+    {"query": "Savannah River Site \"Critical Experiment\" reactor Dawsonville", "outcome": "OpenCode websearch: SRS five reactors only."},
+    {"query": "\"80 W\" \"Lockheed Critical Experiment\" Savannah", "outcome": "OpenCode websearch: Reactor Atlas Dawsonville only; no Savannah record."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-srs-no-80w-unit",
+      "kind": "claim",
+      "title": "No SRS record names the 80 W unit",
+      "date": "2026-12-31",
+      "detail": "No SRS record names the 80 W Lockheed Critical Experiment Reactor, its Savannah site or date. Reactor Atlas names 80 W at Dawsonville (decommissioned); Facing South names the 10 MW reactor transferred to Savannah River Plant in 1971, not the 80 W unit.",
+      "status": "tentative",
+      "rationale": "Negative result; SRS record could be under a different name.",
+      "evidence": [
+        {"source": "src-facing-south-nuclear-forest", "locator": "Nuclear Aftermath, reactor dismantled", "stance": "supports", "note": "10 MW reactor to Savannah River Plant 1971; no 80 W unit."},
+        {"source": "src-ung-vanguard", "locator": "Backstory, Johnson paragraph", "stance": "supports", "note": "80-watt reactor moved to Savannah before 1996; no site or date."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-savannah-80w-primary-not-found"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "srs-80w", "question": "Does an SRS record name the 80 W unit?", "basis": "claim-srs-no-80w-unit", "query": "Savannah River Site 80 W reactor SRS", "test": "An SRS record must name the 80 W unit and date; Reactor Atlas alone does not."},
+    {"id": "srs-80w-unit", "question": "Does SRS name the 80 W Critical Experiment unit?", "basis": "claim-srs-no-80w-unit", "query": "SRS 80 watt Lockheed Critical Experiment", "test": "An SRS record must name the unit; Facing South 10 MW alone does not."},
+    {"id": "savannah-80w-srs", "question": "Does an SRS record give a Savannah site for 80 W?", "basis": "claim-srs-no-80w-unit", "query": "80 W Savannah River Site record", "test": "A record must give a site; Vanguard alone does not."}
+  ]
+}
