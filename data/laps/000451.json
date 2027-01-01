@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "film-67567-hot-cell-sb0",
+  "summary": "No higher-resolution storyboard exists for urGYMs0-UcM. yt-dlp -F lists only sb1 at 48x27 and sb0 at 60x45; sb2 is not available. sb0 is therefore the largest storyboard, and its earlier 134-tile OCR found no hot cell number, so no higher-resolution tile can show one.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "urGYMs0-UcM sb0 hot cell OCR", "outcome": "OpenCode websearch: OCR and storyboard guides only; no hot cell number."},
+    {"query": "\"Dawson Forest\" nuclear historical society oral history GNAL", "outcome": "OpenCode websearch: Dawson News, Pickens Progress and GON forum on GNAL history; public history only, no hot cell number or proof."},
+    {"query": "urGYMs0-UcM sb1 sb2 storyboard formats", "outcome": "OpenCode websearch: storyboard guides show sb0/sb1/sb2 vary by video; no urGYMs0-UcM sb2 listed."},
+    {"query": "python -m yt_dlp -F urGYMs0-UcM", "outcome": "Shell yt-dlp 2026.07.04: only sb1 48x27 and sb0 60x45 storyboards; video formats max 240x180."},
+    {"query": "python -m yt_dlp -f sb1 and -f sb2 urGYMs0-UcM", "outcome": "Shell yt-dlp: sb1 downloaded (27,048-byte mhtml); sb2 error Requested format is not available."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-no-higher-res-storyboard-451",
+      "kind": "claim",
+      "title": "No higher-resolution storyboard exists for the 67567 film",
+      "date": "2027-01-01",
+      "detail": "yt-dlp -F for urGYMs0-UcM lists only sb1 at 48x27 and sb0 at 60x45, and -f sb2 reports the format is not available. sb0 is the largest storyboard, so the lap 297 OCR of its 134 tiles remains the highest-resolution storyboard test; no higher-resolution tile shows a hot cell number.",
+      "status": "tentative",
+      "rationale": "Direct yt-dlp format list and sb2 download on 2027-01-01; YouTube may add a storyboard later, but none was listed.",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp -F, storyboard formats sb1 48x27 and sb0 60x45", "stance": "supports", "note": "No sb2 or larger storyboard listed; sb0 is largest."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-67567-storyboard-no-hot-cell-number-ocr"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "film-67567-higher-res-storyboard", "revision": 1, "topic": "Photographs and films", "question": "Does a higher-resolution storyboard show a hot cell number?", "answer": "No. On 2027-01-01, yt-dlp listed only sb1 (48x27) and sb0 (60x45) storyboards for urGYMs0-UcM, and sb2 was not available. sb0 is the largest storyboard, and its 134 tiles showed no hot cell number.", "verdict": "Documented", "records": ["claim-67567-no-higher-res-storyboard-451"], "aliases": ["Is there a higher-resolution storyboard for the 1959 GNAL film?"]}
+  ],
+  "next": [
+    {"id": "film-67567-frame-240x180-hot-cell", "question": "Does a 240x180 video frame show a hot cell number?", "basis": "claim-67567-no-higher-res-storyboard-451", "query": "urGYMs0-UcM 240x180 frame hot cell number", "test": "A 240x180 frame must show a number; storyboard tiles alone do not."},
+    {"id": "film-67567-sb1-ocr-hot-cell", "question": "Does sb1 OCR show a hot cell number?", "basis": "claim-67567-no-higher-res-storyboard-451", "query": "urGYMs0-UcM sb1 OCR hot cell", "test": "A sb1 tile must show a number; sb0 alone does not."}
+  ]
+}
