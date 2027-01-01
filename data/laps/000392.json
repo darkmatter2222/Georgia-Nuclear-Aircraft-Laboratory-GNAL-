@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "pui-eua179-403",
+  "summary": "Emory PUI still returns 403 for EUA 179 Box 10. Top-container URLs return HTTP 403; no 200 page enumerates Box 10 Folder 13.",
+  "searches": [
+    {"query": "PUI EUA 179 Box 10 Folder 13", "outcome": "OpenCode websearch: PUI home only; no Box 10 Folder 13."},
+    {"query": "https://archives.libraries.emory.edu/repositories/7/top_containers/28924", "outcome": "Shell Python: HTTP 403 Forbidden."},
+    {"query": "Emory PUI Box 10 Folder 13 EUA 179", "outcome": "OpenCode websearch: no Box 10 Folder 13 enumeration."},
+    {"query": "PUI EUA 179 403 persistent", "outcome": "OpenCode websearch: no 200 PUI page."}
+  ],
+  "sources": [
+    {"id": "src-pui-392", "search": 2, "title": "Emory ArchivesSpace PUI top container 28924", "url": "https://archives.libraries.emory.edu/repositories/7/top_containers/28924", "publisher": "Emory University Libraries", "published": "2027-01-01", "family": "emory-pui", "type": "primary PUI page"}
+  ],
+  "records": [
+    {
+      "id": "claim-pui-403-persistent-392",
+      "kind": "claim",
+      "title": "PUI 403 for EUA 179 Box 10 persists",
+      "date": "2027-01-01",
+      "detail": "Emory ArchivesSpace PUI top-container URLs return HTTP 403 on 2027-01-01. No 200 page enumerates EUA 179 Box 10 Folder 13.",
+      "status": "tentative",
+      "rationale": "Direct Python fetch.",
+      "evidence": [
+        {"source": "src-pui-392", "locator": "HTTP 403", "stance": "supports", "note": "HTTP 403; no Box 10 Folder 13 enumeration."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-pui-eua179-403-no-box10"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "pui-eua179-403-persistent-2", "question": "Is PUI 403 for EUA 179 persistent?", "basis": "claim-pui-403-persistent-392", "query": "Emory PUI EUA 179 Box 10 403", "test": "A 200 PUI page must enumerate Box 10 Folder 13; 403 alone does not."},
+    {"id": "pui-eua179-200", "question": "Does PUI return 200 for EUA 179?", "basis": "claim-pui-403-persistent-392", "query": "Emory PUI EUA 179 200", "test": "PUI must return 200; 403 alone does not."},
+    {"id": "pui-box10-folder13", "question": "Does PUI enumerate Box 10 Folder 13?", "basis": "claim-pui-403-persistent-392", "query": "Emory PUI Box 10 Folder 13", "test": "PUI must enumerate Box 10 Folder 13; 403 alone does not."}
+  ]
+}
