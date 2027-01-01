@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-goolrick-sep-17-1977-page-number-473",
+  "summary": "No, no page number for Goolrick's September 17, 1977 \"Presto: Instant Indian\" article was shown. Searches returned only the BIA bibliography citation giving author, title and date, and other-dated Constitution pages such as September 6, 22 and 28, 1977.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" page number Atlanta Constitution", "outcome": "OpenCode websearch: only BIA petition PDFs citing Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977; no page number shown."},
+    {"query": "\"Dawsonville\" Lockheed reactor public forums Reddit GNAL fresh angle", "outcome": "OpenCode websearch: Rocketry Forum GNAL thread, Dawson News Mahaffey and pageant-queen articles, North Georgia History, UNG Vanguard, Facing South; public discussion only, no page number or proof."},
+    {"query": "\"Presto: Instant Indian\" Goolrick September 17 1977 page", "outcome": "OpenCode websearch: only BIA petition PDF bibliography; no page number shown."},
+    {"query": "site:newspapers.com \"Presto: Instant Indian\" Goolrick page number", "outcome": "OpenCode websearch: only September 6, 22 and 28, 1977 Constitution pages and paper 406 browse; no September 17, 1977 page number."},
+    {"query": "\"September 17, 1977\" \"Presto\" Goolrick \"Page\"", "outcome": "OpenCode websearch: only BIA petition PDF bibliography and unrelated Presto results; no page number for September 17, 1977."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-sep-17-1977-page-number-474",
+      "kind": "claim",
+      "title": "No page number shown for Goolrick September 17, 1977 article",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a page number for Chester Goolrick's \"Presto: Instant Indian,\" Atlanta Constitution, September 17, 1977, returned only the BIA bibliography citation and other-dated Constitution pages. No September 17, 1977 page number was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in or browse-by-date view may show the page number, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "BIA petition bibliography: Goolrick, Chester. \"Presto: Instant Indian.\" Atlanta Constitution, September 17, 1977; searches 2027-01-01", "stance": "supports", "note": "Author, title and date confirmed; no page number shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-goolrick-sep-17-470"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-goolrick-sep-17-1977-page-number", "revision": 1, "topic": "Accidents and public disclosure", "question": "Is there a known page number for Goolrick's September 17, 1977 article?", "answer": "No. Searches on January 1, 2027 found no page number for Chester Goolrick's \"Presto: Instant Indian\" in the Atlanta Constitution on September 17, 1977. They returned only the BIA bibliography citation and other-dated pages.", "verdict": "Documented", "records": ["claim-newspaperscom-no-sep-17-1977-page-number-474"], "aliases": ["What page was the September 17, 1977 Goolrick article on?"], "technical": "The test required a page number tied to September 17, 1977 and Goolrick. The BIA bibliography establishes author, title and date but gives no page. Site searches showed only September 6, 22 and 28, 1977 pages. This establishes no page number was shown, not that the article lacks one."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-author-474", "question": "Who clipped a Chester Goolrick clipping for 399075614?", "basis": "claim-newspaperscom-no-sep-17-1977-page-number-474", "query": "newspapers.com clippings 399075614 \"Chester Goolrick\" clipped by May 20, 1978", "test": "A clipper name must be shown for 399075614 naming Chester Goolrick."},
+    {"id": "newspaperscom-goolrick-sep-17-1977-section-474", "question": "What section carries Goolrick's September 17, 1977 article?", "basis": "claim-newspaperscom-no-sep-17-1977-page-number-474", "query": "Goolrick \"Presto: Instant Indian\" \"September 17, 1977\" section Atlanta Constitution", "test": "A section must be shown for September 17, 1977."}
+  ]
+}
