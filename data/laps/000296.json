@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "lead": "atomic-adventures-ch2-google-books",
+  "summary": "Google Books preview shows no Chapter 2 CEF date. SearchWithinVolume2 for ISBN 9781681774213 returns only the 91,958-byte shell with no snippet for CEF, Georgia Tech or transfer; five websearches found only TOC and Bookey summaries.",
+  "searches": [
+    {"query": "Google Books Atomic Adventures Chapter 2 CEF Georgia Tech", "outcome": "OpenCode websearch: Bookey/Perlego TOC only; no CEF date."},
+    {"query": "Google Books \"Atomic Adventures\" \"AFP-67 in the Dawson Forest\"", "outcome": "OpenCode websearch: TOC only; no CEF date."},
+    {"query": "books.google.com Atomic Adventures Mahaffey Chapter 2", "outcome": "OpenCode websearch: TOC only; no Chapter 2 body."},
+    {"query": "\"Atomic Adventures\" Google Books CEF Georgia Tech", "outcome": "OpenCode websearch: Bookey summary only; no CEF date."},
+    {"query": "Google Books Atomic Adventures CEF Georgia Tech date", "outcome": "OpenCode websearch: TOC only; no CEF date."},
+    {"query": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume2&q=CEF", "outcome": "Shell Python: 91,958-byte shell, no snippet; CEF/Georgia Tech/transfer hits only in shell text."}
+  ],
+  "sources": [
+    {"id": "src-google-books-atomic-adventures", "search": 6, "title": "Google Books SearchWithinVolume2: Atomic Adventures, ISBN 9781681774213", "url": "https://books.google.com/books?vid=ISBN9781681774213&jscmd=SearchWithinVolume2&q=CEF", "publisher": "Google Books", "published": "unknown", "family": "google-books-atomic-adventures", "type": "primary Google Books preview"}
+  ],
+  "records": [
+    {
+      "id": "claim-google-books-ch2-no-cef-date",
+      "kind": "claim",
+      "title": "Google Books preview gives no Chapter 2 CEF date",
+      "date": "2026-12-31",
+      "detail": "Google Books SearchWithinVolume2 for ISBN 9781681774213 returned only the 91,958-byte shell, with no snippet for CEF, Georgia Tech or transfer. No Chapter 2 CEF transfer date was shown.",
+      "status": "tentative",
+      "rationale": "Direct fetch; preview may require a Google Books session.",
+      "evidence": [
+        {"source": "src-google-books-atomic-adventures", "locator": "SearchWithinVolume2, q=CEF", "stance": "supports", "note": "91,958-byte shell; no CEF snippet or date."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ch2-cef-grep-not-done"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "google-books-cef", "question": "Does Google Books CEF search show a snippet?", "basis": "claim-google-books-ch2-no-cef-date", "query": "Google Books SearchWithinVolume Atomic Adventures CEF", "test": "A snippet must state a CEF transfer date; shell alone does not."},
+    {"id": "google-books-ch2-cef", "question": "Does Google Books Chapter 2 preview state a CEF date?", "basis": "claim-google-books-ch2-no-cef-date", "query": "Google Books 9781681774213 CEF", "test": "Preview must state a date; TOC alone does not."},
+    {"id": "gb-ch2-cef", "question": "Does Google Books index CEF in Chapter 2?", "basis": "claim-google-books-ch2-no-cef-date", "query": "books.google.com Atomic Adventures CEF transfer", "test": "An index hit must state a date; shell alone does not."}
+  ]
+}
