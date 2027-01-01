@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-406-399075614-image-462",
+  "summary": "No image for page 399075614 showing Goolrick was shown. The exact image query returned no results, a quoted ID search returned only unrelated Goolrick results, and a direct fetch returned HTTP 403.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com/image/399075614 Goolrick May 20 1978 image", "outcome": "OpenCode websearch: no results found for the exact query."},
+    {"query": "\"Air Force Plant 67\" historical society oral history GNAL Dawson Forest", "outcome": "OpenCode websearch: Dawson News Mahaffey, North Georgia History, UNG Vanguard and Digital Library of Georgia; public discussion only, no image or proof."},
+    {"query": "\"399075614\" Goolrick", "outcome": "OpenCode websearch: only unrelated Goolrick results (Fredericksburg soda fountain, Robert Goolrick); no 399075614 image."},
+    {"query": "site:newspapers.com/image/399075614 May 20 1978", "outcome": "OpenCode websearch: no results found."},
+    {"query": "Fetch newspapers.com/newspage/399075614 image Goolrick 2027-01-01", "outcome": "OpenCode webfetch: HTTP 403; no image showing Goolrick shown."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-image-399075614-463",
+      "kind": "claim",
+      "title": "No image showing Goolrick shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, exact searches for the image for Newspapers.com page 399075614 showing Goolrick returned no relevant result, and a direct fetch returned HTTP 403. No image showing Goolrick was displayed.",
+      "status": "tentative",
+      "rationale": "Direct searches and fetch on 2027-01-01; a signed-in view may display the image, but none was publicly shown.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "Image searches and fetch of 399075614, 2027-01-01", "stance": "supports", "note": "No image showing Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-goolrick-1978-byline-462"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-image-goolrick", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does the image for 399075614 show Goolrick?", "answer": "No. Public searches on January 1, 2027 showed no image for page 399075614 naming or showing Goolrick. The page ID and date alone do not prove the image contains the name.", "verdict": "Documented", "records": ["claim-newspaperscom-no-image-399075614-463"], "aliases": ["Is Goolrick in the image for May 20, 1978 Page 29?"], "technical": "Exact queries combined the page ID, image and Goolrick; all returned no relevant result. A direct fetch returned HTTP 403, so absence is from public results, not proof the image lacks the name."}
+  ],
+  "next": [
+    {"id": "newspaperscom-goolrick-1978-byline-oct-463", "question": "Does the October 13, 1978 page 398996294 show a Goolrick byline?", "basis": "claim-newspaperscom-no-image-399075614-463", "query": "site:newspapers.com/newspage/398996294 Goolrick byline October 13 1978 page", "test": "The page must show a Goolrick byline dated October 13, 1978."},
+    {"id": "newspaperscom-406-399075614-thumbnail-463", "question": "Does a thumbnail for 399075614 show Goolrick?", "basis": "claim-newspaperscom-no-image-399075614-463", "query": "newspapers.com thumbnail 399075614 Goolrick May 20 1978", "test": "A thumbnail must show Goolrick; full-image absence alone does not."}
+  ]
+}
