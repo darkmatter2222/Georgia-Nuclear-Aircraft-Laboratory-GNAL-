@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "cotter-1965-full-text-month",
+  "summary": "No month for the 1959 irradiation was found in full text. LWW lists Cotter and McGinnis 1965 as PDF Only; the download URL returns HTTP 403, and the abstract/full-text landing page gives only 'summers of 1959 and 1960' with stem growth measured in August 1963.",
+  "searches": [
+    {"query": "Cotter McGinnis 1965 full text July 1959 irradiation month", "outcome": "OpenCode websearch: no month; only summers 1959/1960 in abstract."},
+    {"query": "\"Recovery of Hardwood Stands\" Cotter McGinnis full text 1959", "outcome": "OpenCode websearch: LWW PDF Only link; no full-text month."},
+    {"query": "00004032-196512000-00045 Cotter PDF", "outcome": "OpenCode websearch: LWW downloadpdf link only; no month."},
+    {"query": "\"Cotter\" \"McGinnis\" hardwood \"July\" 1959 irradiation", "outcome": "OpenCode websearch: no July 1959 irradiation month."},
+    {"query": "\"Recovery of Hardwood Stands\" \"August 1959\"", "outcome": "OpenCode websearch: no August 1959 irradiation date."},
+    {"query": "https://journals.lww.com/health-physics/fulltext/1965/12000/recovery_of_hardwood_stands_3_5_years_following.45.aspx", "outcome": "Webfetch: PDF Only; abstract gives summers of 1959 and 1960, growth measured August 1963; no 1959 month. Shell Python downloadpdf: HTTP 403."}
+  ],
+  "sources": [
+    {"id": "src-lww-cotter-1965-fulltext", "search": 6, "title": "Cotter and McGinnis, Recovery of Hardwood Stands 3-5 Years Following Acute Irradiation, Health Physics 11(12):1663-1673", "url": "https://journals.lww.com/health-physics/fulltext/1965/12000/recovery_of_hardwood_stands_3_5_years_following.45.aspx", "publisher": "Wolters Kluwer / LWW", "published": "1965-12", "family": "cotter-mcginnis-1965", "type": "primary full-text landing page"}
+  ],
+  "records": [
+    {
+      "id": "claim-cotter-fulltext-no-month",
+      "kind": "claim",
+      "title": "Cotter full text gives no month for 1959 irradiation",
+      "date": "1965-12",
+      "detail": "LWW marks Cotter and McGinnis 1965 as PDF Only; the PDF download returns HTTP 403. The accessible abstract names only the summers of 1959 and 1960 and August 1963 growth measurements. No month for the 1959 irradiation was found.",
+      "status": "tentative",
+      "rationale": "Direct LWW fetch; full PDF not inspected due to 403.",
+      "evidence": [
+        {"source": "src-lww-cotter-1965-fulltext", "locator": "Abstract / PDF Only", "stance": "supports", "note": "Summers of 1959 and 1960; no 1959 month; PDF Only, download 403."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cotter-abstract-summers"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "cotter-1959-month", "question": "Does Cotter full text name a 1959 month?", "basis": "claim-cotter-fulltext-no-month", "query": "Cotter McGinnis 1959 month irradiation", "test": "Full text must name a month; summers alone does not."},
+    {"id": "cotter-1965-fulltext-month", "question": "Does the 1965 full text give a 1959 month?", "basis": "claim-cotter-fulltext-no-month", "query": "Health Physics 11 1663 1959 month", "test": "Full text must name a month; PDF 403 alone does not."},
+    {"id": "cotter-1959-july", "question": "Was the 1959 irradiation in July?", "basis": "claim-cotter-fulltext-no-month", "query": "Cotter McGinnis July 1959 irradiation", "test": "Full text must say July; summers alone does not."}
+  ]
+}
