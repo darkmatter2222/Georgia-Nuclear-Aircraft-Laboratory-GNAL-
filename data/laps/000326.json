@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lead": "aps-docket-05000172-1967-content",
+  "summary": "APS full-text q=hot cell for Docket 05000172 returns 15 documents (1963-1991), but with DocumentDate in 1967 count 0. The only 1967 hot-cell mentions are 1984 FOIA documents (8505200067, ML20127E411); no 1967-dated document mentions a hot cell.",
+  "searches": [
+    {"query": "APS Docket 05000172 content hot cell 1967", "outcome": "OpenCode websearch: APS guides only; no 1967 hot-cell document."},
+    {"query": "\"05000172\" \"hot cell\" 1967", "outcome": "OpenCode websearch: 1984 FOIA hot-cell documents only; no 1967 date."},
+    {"query": "APS DocketNumber 05000172 q hot cell content true", "outcome": "Shell Python APS POST: count 15, DocumentDates 1963-09-26 to 1991-06-18; none 1967."},
+    {"query": "APS DocketNumber 05000172 q hot cell DocumentDate 1967", "outcome": "Shell Python APS POST: count 0 with DocumentDate 1967-01-01 to 1967-12-31."},
+    {"query": "APS DocketNumber 05000172 q 1967 hot cell content true", "outcome": "Shell Python APS POST: count 8, all dated 1970 or later; earliest 1967 mention is 1984 FOIA 8505200067."},
+    {"query": "https://adams-search.nrc.gov/api/search DocketNumber 05000172 q hot cell DocumentDate 1967", "outcome": "Shell Python APS POST (content:true, size 300): count 0 for 1967; hot-cell count 15 overall."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-aps-05000172-hotcell-no-1967",
+      "kind": "claim",
+      "title": "No 1967-dated 05000172 document mentions a hot cell",
+      "date": "1967",
+      "detail": "APS POST DocketNumber 05000172, q=hot cell, content:true returns 15 documents dated 1963-09-26 to 1991-06-18; adding DocumentDate 1967-01-01 to 1967-12-31 returns count 0. q=1967 hot cell returns 8 documents, all 1970 or later, the 1967 mentions being 1984 FOIA documents.",
+      "status": "tentative",
+      "rationale": "Direct APS JSON; content search is full-text, date filter is metadata.",
+      "evidence": [
+        {"source": "src-aps-docket-05000172", "locator": "POST /api/search q hot cell + DocumentDate 1967", "stance": "supports", "note": "Count 0 for 1967; hot-cell count 15 overall, 1963-1991."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-aps-docket-no-ml1967"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "aps-05000172-1967-hotcell", "question": "Does any 05000172 document dated 1967 mention a hot cell?", "basis": "claim-aps-05000172-hotcell-no-1967", "query": "APS 05000172 hot cell DocumentDate 1967", "test": "API must return a 1967 document; count 0 alone does not."},
+    {"id": "aps-05000172-hotcell-1967-date", "question": "Does a 1967 hot-cell hit exist under 05000172?", "basis": "claim-aps-05000172-hotcell-no-1967", "query": "APS DocketNumber 05000172 hot cell 1967 date", "test": "API must return a 1967-dated hit; 1984 FOIA alone does not."},
+    {"id": "aps-05000172-hotcell-1967-q", "question": "Does q=1967 hot cell return a 1967 document?", "basis": "claim-aps-05000172-hotcell-no-1967", "query": "APS 05000172 q 1967 hot cell DocumentDate", "test": "API must return a 1967-dated document; q count alone does not."}
+  ]
+}
