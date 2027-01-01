@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "lead": "cerf-panels-image-glyph",
+  "summary": "Rendered TID-8200 22nd Rev. Part V p. 33 (OSTI 4115425) at 200 dpi and pixel-analysed the Lockheed/CERF row: the No. of control panels column (x515-525) has only the horizontal rule (37 dark pixels per 5-pt band), while the cells column has rule plus digit (77). No panels digit glyph is present in the scanned image.",
+  "searches": [
+    {"query": "TID-8200 Part V CERF panels glyph image scan", "outcome": "OpenCode websearch: TID-8200 Part V headers only; no CERF panels digit in snippet."},
+    {"query": "TID-8200 Part V CERF panels glyph", "outcome": "OpenCode websearch: TID-8200 22nd Rev. only; no panels digit shown."},
+    {"query": "TID-8200 CERF panels column image", "outcome": "OpenCode websearch: Part V table only; no image-level panels value."},
+    {"query": "https://www.osti.gov/api/v1/records/4115425", "outcome": "Shell Python: rendered PDF page 33 (index 32) at 200 dpi; word positions give Lockheed cells=1 at x470, no panels word at x524."},
+    {"query": "TID-8200 Part V p. 33 panels column pixel count x515-525 y399-410", "outcome": "Shell Python PIL: panels column 37 dark pixels per 5-pt band (rule only); cells column 77 (rule plus digit); known panels digit band 122."}
+  ],
+  "sources": [
+    {"id": "src-tid8200-22-p33-image", "search": 4, "title": "OSTI API v1 record 4115425, TID-8200 22nd Rev.", "url": "https://www.osti.gov/api/v1/records/4115425", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-01", "family": "tid-8200-22nd", "type": "primary OSTI API record"}
+  ],
+  "records": [
+    {
+      "id": "claim-cerf-panels-no-glyph",
+      "kind": "claim",
+      "title": "CERF row has no panels digit glyph in the image",
+      "date": "1970-06-30",
+      "detail": "In the 200-dpi render of TID-8200 22nd Rev. Part V p. 33, the Lockheed Critical Facility for RER row (y399-410) shows dark-pixel counts of 37 per 5-pt band in the panels column (x515-525), matching the horizontal rule alone, versus 77 in the cells column (rule plus the digit 1). A known panels digit band measures 122. No panels glyph is present.",
+      "status": "tentative",
+      "rationale": "Pixel analysis of the rendered scan; threshold <128, 200 dpi.",
+      "evidence": [
+        {"source": "src-tid8200-22-p33-image", "locator": "Part V p. 33, Lockheed row y399-410", "stance": "supports", "note": "Panels column 37 dark px per band (rule only); cells column 77 (rule plus digit)."},
+        {"source": "src-tid8200-22-p33", "locator": "Part V p. 33, Lockheed row y160 (prior dump)", "stance": "supports", "note": "Text dump: cells 1 at x470; no panels word at x524."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cerf-cells-1-panels-blank"}
+      ]
+    }
+  ],
+  "next": [
+    {"id": "cerf-panels-digit", "question": "Is the CERF panels value a digit?", "basis": "claim-cerf-panels-no-glyph", "query": "TID-8200 CERF panels digit value", "test": "Image must show a panels digit; rule alone does not."},
+    {"id": "cerf-panels-column", "question": "Does the CERF panels column contain any glyph?", "basis": "claim-cerf-panels-no-glyph", "query": "TID-8200 Part V CERF panels column glyph", "test": "Pixel count must exceed rule-only baseline; 37 alone does not."},
+    {"id": "cerf-panels-ocr", "question": "Does OCR capture a CERF panels value?", "basis": "claim-cerf-panels-no-glyph", "query": "TID-8200 CERF panels OCR x524", "test": "OCR must give an x524 word on the Lockheed row; blank alone does not."}
+  ]
+}
