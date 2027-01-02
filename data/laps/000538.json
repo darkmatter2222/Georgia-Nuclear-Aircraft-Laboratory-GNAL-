@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "cs137-max-i2",
+  "summary": "Yes, 460 is the Table I-2 Cs-137 maximum. Re-extracting printed p. I-7 (PDF index 294) of the Georgia Environmental Radiation Surveillance Report 2000-2002 gives the same 13 Cs-137 values in row order: 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD, and no value exceeds it. This confirms laps 304 and 532 (visual read of the same page); the 1997-mid 1999 report uses a different table numbering (its Table I-2 is monitoring locations), so the maximum claim is specific to the 2000-2002 Table I-2.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Section I Table I-2 Cs-137 maximum 460", "outcome": "OpenCode websearch: waste-classification Cs-137 limits (4600 Ci/m3) and generic Cs-137 papers; no Section I maximum hit."},
+    {"query": "\"Air Force Plant 67\" public forums Reddit fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Rocketry Forum GNAL thread, Naturaclaim Air Force Plant 67, Air Force Plant 42/44 news; public discussion only, no Table I-2 value."},
+    {"query": "Dawson Forest Table I-2 Cs-137 460 pCi/Kg dry weight", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-mid 1999 report records, forest Cs-137 papers; no value above 460."},
+    {"query": "Georgia Environmental Radiation Surveillance Report Section I Dawson Forest Table I-2 largest Cs-137", "outcome": "OpenCode websearch: DLG 2000-2002 report (Section I Table I-2 text) and 1997-mid 1999 report; no larger Cs-137 value shown."},
+    {"query": "PDF index 294 Table I-2 Cs-137 column extraction 2027-01-02", "outcome": "Shell PyMuPDF get_text on PDF index 294: Cs-137 values in row order 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100, 170; 460 is Sta 7 in-situ North-East of Reactor, 03/24/1999."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-table-i2-460-maximum-confirmed",
+      "kind": "claim",
+      "title": "460 is the largest Cs-137 value in printed Table I-2",
+      "date": "1999-03-24",
+      "detail": "Re-extracting printed p. I-7 (PDF index 294) of the Georgia Environmental Radiation Surveillance Report 2000-2002, Table I-2 'Soil Sample Results (Including In-Lab and In-Situ Results) ... pCi/Kg dry weight', gives 13 Cs-137 values in row order: 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD (DW --), and no value exceeds it. Table note (2) states in-situ results assume a uniform distribution in soil to a depth of 12 inches. This confirms laps 304 and 532; the claim is specific to the 2000-2002 Table I-2, whose numbering differs from the 1997-mid 1999 report.",
+      "status": "tentative",
+      "rationale": "Text extraction from the same printed page already read visually in lap 532; one report family, so tentative.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-7, Table I-2, Cs-137 column, all 13 rows (PDF index 294)", "stance": "supports", "note": "Cs-137 values 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100, 170; 460 is largest, Sta 7 in-situ North-East of Reactor, 03/24/1999."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-table-i2-no-cs137-above-460"},
+        {"relation": "supports", "target": "claim-table-i2-cs137-max-460"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "table-i2-cs137-max",
+      "revision": 2,
+      "topic": "Cesium",
+      "question": "Is 460 the Table I-2 Cs-137 maximum?",
+      "answer": "Yes. In the printed Table I-2, 460 picocuries per kilogram is the largest cesium-137 entry of the thirteen listed — an in-situ measurement northeast of the reactor, collected in March 1999. Every other entry in the column is lower, from less than 10 up to 260.",
+      "technical": "Georgia Environmental Radiation Surveillance Report 2000-2002, Section I (Dawson Forest Wildlife Management Area (GNAL)), printed p. I-7, Table I-2 'Soil Sample Results (Including In-Lab and In-Situ Results) ... pCi/Kg dry weight'. Re-extracting PDF index 294 gives 13 Cs-137 values in row order: 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD (DW --). Table note (2): 'In-situ results assume a uniform distribution in soil to a depth of 12 inches.' No uncertainty is stated in the table. The page was read visually in lap 532 and re-extracted as text here; the maximum claim is specific to this 2000-2002 Table I-2, whose numbering differs from the 1997-mid 1999 report.",
+      "verdict": "Documented",
+      "records": ["claim-table-i2-460-maximum-confirmed", "claim-table-i2-no-cs137-above-460", "claim-table-i2-cs137-max-460"],
+      "aliases": ["Does Table I-2 give a Cs-137 value above 460 pCi/kg?", "Does Table I-2 print 460 for Sta 7?"]
+    }
+  ],
+  "next": [
+    {"id": "table-i2-sta7-1997-assumption", "question": "Does the 1997-mid 1999 report state a 1-metre radius, 12-inch depth assumption for in-situ results?", "basis": "claim-table-i2-460-maximum-confirmed", "query": "1997 1999 Dawson Forest in-situ 1 meter diameter 12 inches assumption", "test": "The earlier report must state the radius and depth assumption; the 2000-2002 note alone does not."},
+    {"id": "table-i2-sta2-max-cs137", "question": "Is the Sta 2 Cs-137 value of 260 the second largest in Table I-2?", "basis": "claim-table-i2-460-maximum-confirmed", "query": "Table I-2 Sta 2 Cooling-Off Area Cs-137 260", "test": "The printed Sta 2 rows must confirm 260 as second largest; the maximum row alone does not."},
+    {"id": "table-i2-eu152-max", "question": "Is 1,310 the largest Eu-152 value in Table I-2?", "basis": "claim-table-i2-460-maximum-confirmed", "query": "Table I-2 Eu-152 maximum 1310 Road near Reactor Wall", "test": "The printed Eu-152 column must confirm 1,310 is largest; the Cs-137 column alone does not."}
+  ]
+}
