@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-author-phillips-1976",
+  "summary": "No, DLG creator search returns no 1976 T. Roland Phillips record. On 2027-01-02, the creator search for 'Phillips, T. Roland' returned total_count 6, all unrelated: an interview with Roland T. James (2005), a 1913 grammar-book cover, two Nancy Phillips interviews (undated), and Rusk Center Briefings Vol. 2 (1982). The documented DLG year-range filter (range[year_facet][begin]=1976, end=1976) returned total_count 0, whereas the undocumented year_facet[] parameter did not filter at all (still 6). This confirms lap 302 with a working year filter; the creator field may index a different name form.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG API creator Phillips T Roland", "outcome": "OpenCode websearch: DLG API docs (search_field=creator, range[year_facet] filters, api_version=2), DLG API parser; no Phillips record."},
+    {"query": "Dawson Forest GNAL video blogs Etowah River Nuclear Adventure 2027", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Jasper GA News, Explore Helen, GADNR 2025 field observation; public discussion only, no Phillips record."},
+    {"query": "\"T. Roland Phillips\" 1976 Dawson Forest", "outcome": "OpenCode websearch: Southern Research Station GTR-SE-058 (Phillips and Abercrombie 1987), USDA forestry PDFs; no 1976 Phillips report."},
+    {"query": "site:dlg.usg.edu Phillips Roland 1976", "outcome": "OpenCode websearch: Georgia official directory 1976, Outdoors in Georgia September 1976, Attorney General Opinions 1976; no T. Roland Phillips record."},
+    {"query": "DLG records.json creator Phillips T Roland range year_facet 1976", "outcome": "Shell curl: creator total_count 6 (all unrelated, 2005/1913/1982/undated); range[year_facet] 1976-1976 total_count 0 (205-byte response); f[year_facet][] did not filter (still 6)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-1976-range-zero",
+      "kind": "claim",
+      "title": "DLG creator range filter confirms zero 1976 Phillips records",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, the DLG API creator search for 'Phillips, T. Roland' (api_version=2, per_page=10) returned total_count 6: Interview with Roland T. James (2005), Abstract of an interview with Roland T. James, The Cover of 'A Quick Review In English Grammar and Elementary Composition' (1913), two Nancy Phillips interviews (undated), and Rusk Center Briefings Vol. 2 (1982). With the documented range[year_facet][begin]=1976 and [end]=1976 filter it returned total_count 0. The undocumented f[year_facet][] parameter did not filter (still 6). No 1976 T. Roland Phillips record was returned; the creator field may index a different name form.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON with the documented year-range filter on 2027-01-02 confirming lap 302.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-author-phillips-1976", "locator": "response.pages.total_count, creator search and range[year_facet] 1976-1976, 2027-01-02", "stance": "supports", "note": "Creator total_count 6, all unrelated (2005, 1913, 1982, undated); year-range 1976 total_count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-author-phillips-1976-zero"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-1976",
+      "revision": 1,
+      "topic": "Incident",
+      "question": "Does DLG creator search return a 1976 T. Roland Phillips record?",
+      "answer": "No. Searching the Digital Library of Georgia by creator for “Phillips, T. Roland” found six unrelated items — a 2005 interview with a different Roland, a 1913 book cover and a 1982 briefing — and adding a 1976 year filter found none at all. That shows the creator index has no 1976 record under that exact name form; Phillips may be indexed under a different form.",
+      "technical": "DLG API (api_version=2) records.json with q='Phillips, T. Roland' and search_field=creator returned response.pages.total_count 6: gsg_wdpoh_wdpoh15-01 (Interview with Roland T. James, 2005), hbcula_vsud_504 (1913), geh_p17222coll18_250/_251 (Nancy Phillips interviews, undated) and ugalaw_rusk_rusk-newsletters-4 (1982). With the documented range[year_facet][begin]=1976 and [end]=1976 filter, total_count was 0. The undocumented f[year_facet][] parameter did not filter (still 6). The creator field is name-form sensitive, so a record under another form would not appear.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-phillips-1976-range-zero"],
+      "aliases": ["Does DLG index Phillips as T. Roland?", "Is there a 1976 Phillips record in DLG?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-phillips-roland-form", "question": "Does DLG creator search return Phillips under 'Roland Phillips'?", "basis": "claim-dlg-phillips-1976-range-zero", "query": "DLG API creator Roland Phillips 1976", "test": "A creator search for 'Roland Phillips' must return a 1976 record; the T. Roland form alone does not."},
+    {"id": "dlg-phillips-fulltext-1976", "question": "Does DLG fulltext search return Phillips in 1976?", "basis": "claim-dlg-phillips-1976-range-zero", "query": "DLG API fulltext Phillips 1976 Dawson", "test": "A fulltext search must return a 1976 Phillips record; creator search alone does not."},
+    {"id": "dlg-phillips-title-1976", "question": "Does DLG title search return a 1976 Phillips record?", "basis": "claim-dlg-phillips-1976-range-zero", "query": "DLG API title Phillips 1976", "test": "A title search must return a 1976 record; creator search alone does not."}
+  ]
+}
