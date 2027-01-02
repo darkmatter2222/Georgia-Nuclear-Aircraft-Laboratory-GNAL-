@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-liked-498",
+  "summary": "No, no liked Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Newspapers.com blog and help pages, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest LibGuides, Chester Chronicle paper page, other Newspapers.com articles, Instagram Page Goolrick, and unrelated clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping liked, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Newspapers.com blog tips and clippings strategies, NYU Undercover Reporting 13461, Williams Chester Goolrick remembrance, ProQuest LibGuides, Chester Chronicle paper page; no liked clipping for 399075614."},
+    {"query": "\"Dawsonville\" Lockheed reactor historical societies oral histories fresh angle GNAL", "outcome": "OpenCode websearch: Dawson County News Mahaffey and pageant queen, North Georgia History GNAL, Kennesaw State thesis, Vanguard, Digital Library of Georgia GNAL photographs, Explore Helen, PickensProgress; public discussion only, no liked clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping liked", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Chester Goolrick III obituary, NYU Undercover Reporting 13461, Robert Goolrick NYT obituary, FamilySearch Chester Bernard Goolrick Jr., MyHeritage, clipping.net, ClipsYT; no liked clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" liked", "outcome": "OpenCode websearch: Newspapers.com Detroit Free Press Laura Huot 2011 and Des Moines Register Samuel Juergens 2003 articles; no liked Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping liked", "outcome": "OpenCode websearch: Instagram Page Goolrick, clipping.net, Twitch clip, Kick clip, ScrapingRabbit, Scrape Creators, Litescrape, Capzy; no liked clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-liked-399075614-499",
+      "kind": "claim",
+      "title": "No liked Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a liked Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Newspapers.com blog and help pages, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest LibGuides, Chester Chronicle paper page, other Newspapers.com articles, Instagram Page Goolrick, and unrelated clipping results. No liked clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a liked clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no liked clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-saved-399075614-498"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-liked", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, marked liked with a heart by its clipper?", "answer": "No. Searches on January 1, 2027 found no liked Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, Newspapers.com blog and help pages, NYU Undercover Reporting 1979 articles, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-liked-399075614-499"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever marked liked with a heart by its clipper?"], "technical": "The test required a clipping explicitly shown as liked for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no liked clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-favorited-499", "question": "Does any record show a Chester Goolrick clipping for 399075614 as favorited?", "basis": "claim-newspaperscom-no-chester-clipping-liked-399075614-499", "query": "newspapers.com 399075614 Chester Goolrick clipping favorited, May 20 1978", "test": "A favorited Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-pinned-499", "question": "Does any record show a Chester Goolrick clipping for 399075614 as pinned?", "basis": "claim-newspaperscom-no-chester-clipping-liked-399075614-499", "query": "newspapers.com 399075614 Chester Goolrick clipping pinned on page, May 20 1978", "test": "A pinned Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
