@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "entel-570-shutdown",
+  "summary": "No, ENTEL sets no 570 shutdown in either export. On 2027-01-02, getentel.com/reactors.csv (HTTP 200, 147,627 bytes, 448 rows) gives research-gnal-lockheed-critical-experiment-reactor (US0179, Dawsonville, GA, Critical assembly, 0.08 kW, status decommissioned, started 1958-06-09) with shutdown '' and license_terminated '' — empty, not null — and checked 2026-12-30, matching the JSON fetch in lap 567 (shutdown null, terminated null). The IAEA RRDB getlistofreactors record for 570 likewise gives shutDate null (and shutPlanDate null). ENTEL's own method says a date is added only once a dated source confirms it. This confirms laps 317 and 567; decommissioned status alone gives no date.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "ENTEL Lockheed Critical Experiment Reactor shutdown", "outcome": "OpenCode websearch: GNAL FAQ shutdown (decommissioned, shutdown date blank), Reactor Atlas (Decommissioned, first criticality 1958), ENTEL atlas; no 570 shutdown date."},
+    {"query": "\"Air Force Plant 67\" local news reader questions fresh angle 2027", "outcome": "OpenCode websearch: Explore Helen Monster in the Woods, TikTok Air Force Plant 67, Air Force Plant 44 PFAS news; public discussion only, no 570 shutdown date."},
+    {"query": "getentel reactors.csv Lockheed Critical Experiment Reactor", "outcome": "OpenCode websearch: ENTEL reactors.csv row research-gnal-lockheed-critical-experiment-reactor, started 1958-06-09, shutdown/license_terminated blank; RRDB getlistofreactors 570 shutDate null."},
+    {"query": "curl getentel.com/reactors.csv US0179 shutdown license_terminated 2027-01-02", "outcome": "Shell curl + Python csv: HTTP 200, 147,627 bytes, 448 rows; US0179 row shutdown '', license_terminated '', started 1958-06-09, operator '', status decommissioned, checked 2026-12-30."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-entel-570-csv-no-shutdown-2027",
+      "kind": "claim",
+      "title": "ENTEL CSV also leaves 570 shutdown and license_terminated empty",
+      "date": "1958-06-09",
+      "detail": "On 2027-01-02, getentel.com/reactors.csv (HTTP 200, 147,627 bytes, 448 rows) gives research-gnal-lockheed-critical-experiment-reactor (iaea_code US0179, site Georgia Nuclear Aircraft Laboratory, city Dawsonville, GA, type Critical assembly, thermal_power_kw 0.08, status decommissioned, operator '', started 1958-06-09) with shutdown '' and license_terminated '' — empty strings, not dates — and checked 2026-12-30. This matches the JSON fetch in lap 567 (shutdown null, terminated null). The IAEA RRDB getlistofreactors record for 570 likewise gives shutDate null (and shutPlanDate null). ENTEL's own method says a date is added only once a dated source confirms it. This confirms laps 317 and 567; decommissioned status alone gives no date.",
+      "status": "tentative",
+      "rationale": "Direct ENTEL CSV fetch on 2027-01-02 plus RRDB list record; CSV and JSON are the same ENTEL dataset, so they are not independent families.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-entel-reactors-json", "locator": "CSV row research-gnal-lockheed-critical-experiment-reactor, shutdown / license_terminated / started fields, fetched 2027-01-02", "stance": "supports", "note": "shutdown '', license_terminated '', started 1958-06-09, status decommissioned, operator '', checked 2026-12-30 (CSV HTTP 200, 147,627 bytes, 448 rows)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-entel-570-shutdown-null-2027"},
+        {"relation": "supports", "target": "claim-entel-570-shutdown-null"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "shutdown",
+      "revision": 3,
+      "topic": "Reactors",
+      "question": "Does the database give the shutdown date for the 80-watt assembly?",
+      "answer": "No. Both ENTEL exports — the JSON and the CSV — list the 80-watt Lockheed Critical Experiment Reactor as decommissioned and give its first criticality, June 9, 1958, but leave the permanent-shutdown date and the license-terminated date empty. A decommissioned status alone is not a shutdown date.",
+      "technical": "ENTEL reactors.csv (fetched 2027-01-02, HTTP 200, 147,627 bytes, 448 rows) gives research-gnal-lockheed-critical-experiment-reactor (iaea_code US0179, Dawsonville, GA, Critical assembly, 0.08 kW, status decommissioned, operator '', started 1958-06-09) with shutdown '' and license_terminated '' (empty, not dates), checked 2026-12-30; reactors.json gives the same row with shutdown null and terminated null. The IAEA RRDB getlistofreactors record for 570 gives shutDate null and shutPlanDate null. ENTEL defines shutdown as 'Date of permanent shutdown' and adds such dates only once a dated source confirms them. A report of removal in 1971 cannot supply an exact date of last operation.",
+      "verdict": "Unresolved",
+      "records": ["claim-entel-570-csv-no-shutdown-2027", "claim-entel-570-shutdown-null-2027", "claim-rrdb-570-shutdate-null"],
+      "aliases": ["When was the 80-watt assembly shut down?", "Does ENTEL set a 570 shutDate?", "Does ENTEL set 570 shutdown?"]
+    }
+  ],
+  "next": [
+    {"id": "entel-570-csv-operator-2027", "question": "Does the ENTEL CSV name an operator for 570?", "basis": "claim-entel-570-csv-no-shutdown-2027", "query": "getentel reactors.csv US0179 operator empty", "test": "The CSV must name an operator; the empty operator field alone does not."},
+    {"id": "entel-570-csv-location-2027", "question": "Is the ENTEL CSV 570 location city-precise?", "basis": "claim-entel-570-csv-no-shutdown-2027", "query": "getentel reactors.csv US0179 lat lng location_precision", "test": "The row must give a site-precision coordinate; city precision alone does not."},
+    {"id": "rrdb-570-shutdate-2027b", "question": "Does RRDB give 570 a shutDate in the detail record?", "basis": "claim-entel-570-csv-no-shutdown-2027", "query": "nucleus.iaea.org getreactorlistdetails 570 shutDate", "test": "The detail record must give a shutDate; the list null alone does not."}
+  ]
+}
