@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "radiaverse-map-md",
+  "summary": "No, map.md gives no point median. Re-fetching radiaverse.com/map.md on 2027-01-02 returned the identical 1,363-byte file (1,357 characters): the word 'median' occurs exactly once, in the generic sentence 'a hexagon layer with the median dose rate of all public measurements per H3 cell', with zero occurrences of 34.3507, -84.1424, Dawson, point or any date. The home page does give a global median (0.051 µSv/h across mapped cells, stats generated 2027-01-02 03:40 UTC) but that is a whole-map statistic, not a value for 34.3507, -84.1424. This confirms lap 533; a point median would require the WebGL layer or WebMCP.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "radiaverse map.md point", "outcome": "OpenCode websearch: Radiaverse map.md generic hexagon layer, Radiaverse home totals (global median 0.051 µSv/h, stats 2027-01-02), Glonce; no point median."},
+    {"query": "\"Dawsonville\" Lockheed reactor historical societies oral histories fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, North Georgia History, UNG Vanguard, DLG AJC 5404; public discussion only, no point median."},
+    {"query": "Radiaverse map.md median dose rate point H3 cell", "outcome": "OpenCode websearch: Radiaverse map.md, Radiaverse home, area pages with medians (Blackfoot 0.208, Fair Day 0.422 µSv/h); no Dawson point."},
+    {"query": "radiaverse.com/map.md hexagon layer median dose rate", "outcome": "OpenCode websearch: Radiaverse map.md, home and country pages (US median 0.047 µSv/h over 29,546 cells); no point value."},
+    {"query": "curl radiaverse.com/map.md median counts 2027-01-02", "outcome": "Shell curl: HTTP 200, 1,363 bytes, 1,357 chars (identical to lap 533); 'median' count 1 (generic H3 sentence), H3 count 1, zero 34.3507, -84.1424, Dawson, point or date."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiaverse-mapmd-no-point-median-2027",
+      "kind": "claim",
+      "title": "map.md median is generic; no point median for 34.3507",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, radiaverse.com/map.md returned the identical 1,363-byte file (1,357 characters) as lap 533. The word 'median' occurs exactly once, in the generic sentence 'a hexagon layer with the median dose rate of all public measurements per H3 cell'; 'H3' occurs once and there are zero occurrences of 34.3507, -84.1424, Dawson, point or any date. The Radiaverse home page gives a global median dose rate of 0.051 µSv/h across mapped cells (stats generated 2027-01-02 03:40 UTC), but that is a whole-map statistic, not a value for 34.3507, -84.1424. A point median would require the WebGL layer or WebMCP browser tools.",
+      "status": "tentative",
+      "rationale": "Direct re-fetch of map.md on 2027-01-02 confirming lap 533; the markdown is explicitly generic.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiaverse-mapmd", "locator": "map.md, all text, 2027-01-02 re-fetch", "stance": "supports", "note": "Identical 1,363 bytes; 'median' once (generic H3 sentence); zero 34.3507, -84.1424, Dawson, point or date."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiaverse-mapmd-no-h3-point-2027"},
+        {"relation": "supports", "target": "claim-radiaverse-mapmd-no-point"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiaverse-mapmd-point",
+      "revision": 2,
+      "topic": "Survey",
+      "question": "Does map.md give a point median dose rate for 34.3507, -84.1424?",
+      "answer": "No. The markdown map page mentions a median exactly once, only to explain that each hexagon shows the median dose rate for its cell. It gives no median, hexagon or date for 34.3507, -84.1424. The site's home page does publish a global median of 0.051 µSv/h, but that covers the whole map, not this point.",
+      "technical": "radiaverse.com/map.md (HTTP 200, 1,363 bytes; 1,357 characters, identical to lap 533) contains 'median' once, in 'a hexagon layer with the median dose rate of all public measurements per H3 cell', and 'H3' once; there are zero occurrences of 34.3507, -84.1424, Dawson, point or any date. Dose rates are ambient dose equivalent rates in microsieverts per hour (µSv/h). The home page totals (stats generated 2027-01-02 03:40 UTC) give a global median dose rate across mapped cells of 0.051 µSv/h over 60,182,579 measurements, which is not a point value. The map itself is a WebGL application whose content is not text, so a point median would require the WebGL layer or WebMCP browser tools.",
+      "verdict": "Documented",
+      "records": ["claim-radiaverse-mapmd-no-point-median-2027", "claim-radiaverse-mapmd-no-h3-point-2027"],
+      "aliases": ["Does map.md give a point median?", "Does map.md give a date for 34.3507?", "Does Radiaverse map.md give an H3 median dose rate for 34.3507, -84.1424?"]
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-country-us-dawson", "question": "Does the Radiaverse United States country page list a Dawson Forest area?", "basis": "claim-radiaverse-mapmd-no-point-median-2027", "query": "radiaverse.com/country/us Dawson Forest area", "test": "The country page must list a Dawson Forest area; map.md alone does not."},
+    {"id": "radiaverse-home-median-date", "question": "Does the Radiaverse home page give a date for the global median?", "basis": "claim-radiaverse-mapmd-no-point-median-2027", "query": "radiaverse.com median dose rate stats generated date", "test": "The home page must date the global median; map.md alone does not."},
+    {"id": "radiaverse-area-gnal-md", "question": "Does a Radiaverse area .md page exist for GNAL?", "basis": "claim-radiaverse-mapmd-no-point-median-2027", "query": "radiaverse.com/areas GNAL Georgia Nuclear Aircraft Laboratory", "test": "An area .md page must give a median and date for GNAL; map.md alone does not."}
+  ]
+}
