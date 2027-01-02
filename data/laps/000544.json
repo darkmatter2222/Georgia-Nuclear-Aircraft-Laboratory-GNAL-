@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "table-i2-460",
+  "summary": "Yes, Table I-2 prints 460 for Sta 7. Word-position extraction of printed p. I-7 (PDF index 294) places '460' at x≈551.5, y≈392.0 on the Sta 7 in-situ row (03/24/1999, EPD, 'North-East of Reactor ... Soil and Concrete Structure'), between Co-60 (x≈514, value 105) and Eu-152 (x≈589, value 470) — i.e. in the Cs-137 column. The same row's other values are 105, 460, 470, 18,000, 2,200 and 2,400. This positional check confirms laps 304, 532 and 538 that 460 is the largest Cs-137 value in the printed table; the 1997-mid 1999 report uses different table numbering, so the claim is specific to the 2000-2002 Table I-2.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG 2000-2002 Table I-2 460", "outcome": "OpenCode websearch: USDA/NASS and USGS DLG documents; no Table I-2 460 hit."},
+    {"query": "Dawsonville GNAL Etowah River Nuclear Adventure video 2027", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Dawson County News Mahaffey history, North Georgia History, Gainesville Times; public discussion only, no Table I-2 460."},
+    {"query": "Table I-2 Sta 7 North-East of Reactor Soil and Concrete Structure 460", "outcome": "OpenCode websearch: generic reactor soil-structure papers; no GNAL Sta 7 row hit."},
+    {"query": "Georgia Environmental Radiation Surveillance Report 2000 2002 Dawson Forest Table I-2 Sta 7", "outcome": "OpenCode websearch: DLG 2000-2002 and 1997-mid 1999 report records (Section I Table I-2 text); no Sta 7 460 hit in snippets."},
+    {"query": "PyMuPDF words page 294 Table I-2 460 position", "outcome": "Shell PyMuPDF get_text('words') on PDF index 294: '460' at (551.52, 392.04); row words Sta 7, in-situ, 03/24/1999, EPD, --, North-East of Reactor Soil and Concrete Structure, 105, 460, 470, 18,000, 2,200, 2,400."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-table-i2-sta7-460-position",
+      "kind": "claim",
+      "title": "460 sits in the Cs-137 column on the Sta 7 in-situ row",
+      "date": "1999-03-24",
+      "detail": "Word-position extraction of printed p. I-7 (PDF index 294) of the Georgia Environmental Radiation Surveillance Report 2000-2002 places '460' at x≈551.5, y≈392.0 on the row '7, in-situ, 03/24/1999, EPD, --, North-East of Reactor ... Soil and Concrete Structure', whose numeric values in column order are 105 (Co-60, x≈514), 460 (Cs-137, x≈551.5), 470 (Eu-152, x≈589), 18,000 (K-40), 2,200 (Ra-226) and 2,400 (Ra-228). The 460 is therefore the Cs-137 value for Sta 7, and it is the largest of the 13 Cs-137 values in Table I-2 (laps 304, 532, 538). Table note (2) states in-situ results assume a uniform distribution in soil to a depth of 12 inches.",
+      "status": "tentative",
+      "rationale": "Positional word extraction from the same printed page read visually in lap 532; one report family, so tentative.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-7, Table I-2, Sta 7 in-situ North-East of Reactor row, word positions (PDF index 294)", "stance": "supports", "note": "'460' at x≈551.5 (Cs-137 column, between Co-60 105 at x≈514 and Eu-152 470 at x≈589); row date 03/24/1999, EPD."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-table-i2-460-maximum-confirmed"},
+        {"relation": "supports", "target": "claim-table-i2-no-cs137-above-460"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "table-i2-cs137-max",
+      "revision": 3,
+      "topic": "Cesium",
+      "question": "Does Table I-2 print 460 for Sta 7?",
+      "answer": "Yes. In the printed table, the Sta 7 in-situ row for northeast of the reactor (soil and concrete structure, March 24, 1999) has 460 in the cesium-137 column — between 105 for cobalt-60 and 470 for europium-152. It is also the highest cesium-137 value in the table.",
+      "technical": "Georgia Environmental Radiation Surveillance Report 2000-2002, Section I, printed p. I-7 (PDF index 294), Table I-2 'Soil Sample Results (Including In-Lab and In-Situ Results) ... pCi/Kg dry weight'. Word-position extraction (PyMuPDF get_text('words')) places '460' at x≈551.5, y≈392.0 on the row '7, in-situ, 03/24/1999, EPD, --, North-East of Reactor ... Soil and Concrete Structure', whose values in column order are 105 (Co-60, x≈514), 460 (Cs-137, x≈551.5), 470 (Eu-152, x≈589), 18,000 (K-40), 2,200 (Ra-226) and 2,400 (Ra-228). The 13 Cs-137 values in row order are 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170, so 460 is largest. Table note (2): 'In-situ results assume a uniform distribution in soil to a depth of 12 inches.' No uncertainty is stated in the table. The page was read visually in lap 532 and re-extracted as text in lap 538.",
+      "verdict": "Documented",
+      "records": ["claim-table-i2-sta7-460-position", "claim-table-i2-460-maximum-confirmed", "claim-table-i2-no-cs137-above-460"],
+      "aliases": ["Is 460 the Table I-2 Cs-137 maximum?", "Does Table I-2 give a Cs-137 value above 460 pCi/kg?"]
+    }
+  ],
+  "next": [
+    {"id": "table-i2-1997-assumption", "question": "Does the 1997-mid 1999 report state a 1-metre radius, 12-inch depth assumption for in-situ results?", "basis": "claim-table-i2-sta7-460-position", "query": "dlg 1997 mid 1999 Dawson Forest in-situ equally dispersed 1 meter diameter", "test": "The earlier report must state the radius and depth assumption; the 2000-2002 note alone does not."},
+    {"id": "table-i2-co60-max", "question": "Is 420 the largest Co-60 value in Table I-2?", "basis": "claim-table-i2-sta7-460-position", "query": "Table I-2 Co-60 maximum 420 Road near Reactor Wall", "test": "The printed Co-60 column must confirm 420 is largest; the Cs-137 column alone does not."},
+    {"id": "table-i2-k40-max", "question": "Is 34,000 the largest K-40 value in Table I-2?", "basis": "claim-table-i2-sta7-460-position", "query": "Table I-2 K-40 maximum 34000 Road near Reactor Wall", "test": "The printed K-40 column must confirm 34,000 is largest; the Cs-137 column alone does not."}
+  ]
+}
