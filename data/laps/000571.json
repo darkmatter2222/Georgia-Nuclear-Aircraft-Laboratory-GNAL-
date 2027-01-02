@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-archivesspace-caption",
+  "summary": "No, ArchivesSpace does not index AJCN045-064f in any retrievable form. On 2027-01-02, archivesspace.library.gsu.edu returned HTTP 403 (5,005 bytes) for the home page, HTTP 403 (5,110 bytes) for /search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories — all Cloudflare 'Just a moment...' challenge pages, even with a cookie jar and browser user-agent. The only indexed evidence is the DLG citation 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' and the GSU ArchivesSpace home page itself (Special Collections: 1,023 collections, 4,628 digital materials). No ArchivesSpace record, caption or landmark name for AJCN045-064f was shown. This confirms laps 322 and 565; the 403 is a bot challenge, not a record, so absence is not proven.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "archivesspace AJCN045-064f caption", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 and generic ArchivesSpace guides; no AJCN045-064f record or caption."},
+    {"query": "Dawson Forest nuclear oral histories Utah Nuclear Technology 2027", "outcome": "OpenCode websearch: GNAL findings, North Georgia History, Dawson County News Mahaffey history, Explore Helen, Utah Nuclear Technology oral histories; public discussion only, no ArchivesSpace record."},
+    {"query": "\"AJCN045-064f\" ArchivesSpace GSU", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 with AJCN045-064f citation and GSU ArchivesSpace home/repositories pages; no AJCN045-064f record."},
+    {"query": "curl archivesspace.library.gsu.edu home search repositories AJCN045-064f 2027-01-02", "outcome": "Shell curl with cookie jar: home HTTP 403, 5,005 bytes; /search?q=AJCN045-064f HTTP 403, 5,110 bytes; /api/repositories HTTP 403, 4,547 bytes — all Cloudflare 'Just a moment...' challenge pages."}
+  ],
+  "sources": [
+    {"id": "src-gsu-aspace-home-571", "search": 3, "title": "ArchivesSpace Public Interface at GSU Library", "url": "https://archivesspace.library.gsu.edu/", "publisher": "Georgia State University Library", "published": "2027-01-02", "family": "gsu-archivesspace", "type": "primary ArchivesSpace home page"}
+  ],
+  "records": [
+    {
+      "id": "claim-aspace-5404-403-2027",
+      "kind": "claim",
+      "title": "ArchivesSpace still 403 for AJCN045-064f on 2027-01-02",
+      "date": "1960-06-23",
+      "detail": "On 2027-01-02, archivesspace.library.gsu.edu returned HTTP 403 (5,005 bytes) for the home page, HTTP 403 (5,110 bytes) for /search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories — all Cloudflare 'Just a moment...' challenge pages, even with a cookie jar and browser user-agent. The only indexed evidence is the DLG citation 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' and the GSU ArchivesSpace home page (Special Collections: 1,023 collections, 4,628 digital materials). No ArchivesSpace record, caption or landmark name for AJCN045-064f was shown. This confirms laps 322 and 565; the 403 is a bot challenge, not a record, so absence is not proven.",
+      "status": "tentative",
+      "rationale": "Direct curl fetches with a cookie jar on 2027-01-02 plus web searches; a Cloudflare challenge blocks every path, so this is a null result, not proof the record is absent.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-gsu-aspace-home-571", "locator": "home, /search?q=AJCN045-064f and /api/repositories, fetched 2027-01-02", "stance": "supports", "note": "All HTTP 403 Cloudflare challenge pages (home 5,005 bytes, search 5,110 bytes, API repositories 4,547 bytes); no AJCN045-064f record shown."},
+        {"source": "src-gsu-archivesspace-ajcn045-064f-322", "locator": "PUI search URL, lap 322", "stance": "supports", "note": "Same HTTP 403 on 2027-01-01; DLG description is envelope inscription only."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-finding-aid-403-2027"},
+        {"relation": "supports", "target": "claim-ajc-5404-finding-aid-no-caption"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-tower-name",
+      "revision": 5,
+      "topic": "Photographs and films",
+      "question": "Does ArchivesSpace index AJCN045-064f?",
+      "answer": "No. The Georgia State University ArchivesSpace site answers every request — home page, search and API — with a bot-check page instead of records, so no record for AJCN045-064f could be retrieved. The photo is cited only as “AJCN045-064f, Atlanta Journal-Constitution Photographic Archives”, with no caption or landmark name.",
+      "technical": "archivesspace.library.gsu.edu returned HTTP 403 (5,005 bytes) for /, HTTP 403 (5,110 bytes) for /search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories on 2027-01-02, all Cloudflare 'Just a moment...' challenge pages, even with a cookie jar and browser user-agent — the same 403 as laps 322 and 565. The GSU ArchivesSpace home page (indexed) describes Special Collections with 1,023 collections and 4,628 digital materials, and the DLG citation for the photo is 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' The ContentDM item page gives only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' and cdmalt 'tower and cooling pipes'. A 403 challenge is not a record, so this establishes only that no indexed record was retrievable, not that ArchivesSpace lacks one.",
+      "verdict": "Unresolved",
+      "records": ["claim-aspace-5404-403-2027", "claim-ajc-5404-finding-aid-403-2027", "claim-ajc-5404-finding-aid-no-caption"],
+      "aliases": ["Does a GSU finding aid caption AJCN045-064f?", "Does any source name the tower or cooling pipes in AJC photo 5404?"]
+    }
+  ],
+  "next": [
+    {"id": "aspace-5404-http-2027", "question": "Does http://archivesspace.library.gsu.edu index AJCN045-064f?", "basis": "claim-aspace-5404-403-2027", "query": "http archivesspace.library.gsu.edu AJCN045-064f", "test": "The http form must return a record; the https 403 alone does not."},
+    {"id": "aspace-5404-cache-2027", "question": "Does a cached ArchivesSpace page show AJCN045-064f?", "basis": "claim-aspace-5404-403-2027", "query": "cache archivesspace.library.gsu.edu AJCN045-064f", "test": "A cached page must show an AJCN045-064f record; live 403 alone does not."},
+    {"id": "aspace-5404-resource-2027", "question": "Does an ArchivesSpace resource page list the AJC Photographic Archives?", "basis": "claim-aspace-5404-403-2027", "query": "archivesspace.library.gsu.edu repositories resources Atlanta Journal-Constitution Photographic Archives", "test": "A resource page must list the AJC Photographic Archives; the home page alone does not."}
+  ]
+}
