@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-saved-497",
+  "summary": "No, no saved Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Chester Goolrick III obituary, Newspapers.com homepage and welcome pages, Gerald Loeb Award Goolrick 1979 articles, other May 20, 1978 pages, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, StoryCorps, Central Rappahannock Goolrick records, and unrelated Goolrick and clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping saved on page, May 20 1978", "outcome": "OpenCode websearch: Chester Goolrick III obituary, Newspapers.com homepage, Newspapers.com welcome, Gerald Loeb Award Goolrick 1979, Latrobe Bulletin May 20, 1978 page 14, San Francisco Chronicle May 20, 1978 page 43, Philadelphia Daily News May 1978 browse, ProQuest LibGuides; no saved clipping for 399075614."},
+    {"query": "\"Air Force Plant 67\" public forums Reddit fresh angle GNAL", "outcome": "OpenCode websearch: Rocketry Forum GNAL thread, Unfamiliar Land GNAL, Dreamland Plant 42, Secret Projects XQ-67A, Reddit r/AirForce and r/SpaceForce; public discussion only, no saved clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping saved", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Facing South May 14, 1978, New Yorker 1956, StoryCorps, Central Rappahannock 2004-019-014, Undercover Reporting book, Browse Reports; no saved clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" saved", "outcome": "OpenCode websearch: Newspapers.com Free Lance-Star 1907, Free Lance-Star 1986, Delaware County Daily Times Chester 1963, Philadelphia Inquirer Saved 1967, Charleston Daily Mail 1922, Richmond Times-Dispatch clippings, Philadelphia Inquirer 1995; no saved Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping saved", "outcome": "OpenCode websearch: Goolrick's Fredericksburg Free Press soda fountain, clipping.net, Twitch, Solink, Kick, Spiral, CLIPPING docs; no saved clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-saved-399075614-498",
+      "kind": "claim",
+      "title": "No saved Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a saved Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Chester Goolrick III obituary, Newspapers.com homepage and welcome pages, Gerald Loeb Award Goolrick 1979 articles, other May 20, 1978 pages, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, StoryCorps, Central Rappahannock Goolrick records, and unrelated Goolrick and clipping results. No saved clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a saved clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no saved clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-bookmarked-399075614-497"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-saved", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, in the clipper's saved list for that issue?", "answer": "No. Searches on January 1, 2027 found no saved Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, Newspapers.com homepage and welcome pages, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-saved-399075614-498"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever in the clipper's saved list for that issue?"], "technical": "The test required a clipping explicitly shown as saved for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no saved clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-liked-498", "question": "Does any record show a Chester Goolrick clipping for 399075614 as liked?", "basis": "claim-newspaperscom-no-chester-clipping-saved-399075614-498", "query": "newspapers.com 399075614 Chester Goolrick clipping liked, May 20 1978", "test": "A liked Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-favorited-498", "question": "Does any record show a Chester Goolrick clipping for 399075614 as favorited?", "basis": "claim-newspaperscom-no-chester-clipping-saved-399075614-498", "query": "newspapers.com 399075614 Chester Goolrick clipping favorited on page, May 20 1978", "test": "A favorited Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
