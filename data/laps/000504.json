@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-flagged-503",
+  "summary": "No, no flagged Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and flagged-clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping flagged on page, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Undercover Reporting book, Historic Fredericksburg John Goolrick, Daily Reflector May 28 1978, Chester Goolrick III obituary, Dallas Times Herald Aug 26 1978, Newspapers.com Los Angeles Times clipping; no flagged clipping for 399075614."},
+    {"query": "\"Dawsonville\" Lockheed reactor video discussions local blogs fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Qualla GNAL, Dawson County News Mahaffey, ABANDONED Nuclear Laboratory YouTube, Gainesville Times; public discussion only, no flagged clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping flagged", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYU Undercover Reporting 13461, FastClip flagged views, Chester Goolrick III obituary, MonsterLab flagged clips, Cliptica; no flagged clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" flagged", "outcome": "OpenCode websearch: Newspapers.com Cincinnati Enquirer newspage 102500008 flagged down police; no Chester Goolrick flagged clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping flagged", "outcome": "OpenCode websearch: MonsterLab flagged clips, FastClip flagged views, Cliptica, Clipping Daily, clipping.net, Content Rewards; no flagged clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-flagged-399075614-504",
+      "kind": "claim",
+      "title": "No flagged Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a flagged Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and flagged-clipping results. No flagged clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a flagged clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no flagged clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-highlighted-399075614-503"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-flagged", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, flagged with a red flag by its clipper?", "answer": "No. Searches on January 1, 2027 found no flagged Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-paper pages, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-flagged-399075614-504"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was flagged with a red flag by its clipper?"], "technical": "The test required a clipping explicitly shown as flagged for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general flagged-clipping pages. This establishes no flagged clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-pinned-top-504", "question": "Does any record show a Chester Goolrick clipping for 399075614 pinned to the top of a results list?", "basis": "claim-newspaperscom-no-chester-clipping-flagged-399075614-504", "query": "399075614 Chester Goolrick clipping pinned to top of results, May 20 1978", "test": "A Chester Goolrick clipping must be shown pinned to the top of a results list for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-reviewed-504", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked reviewed?", "basis": "claim-newspaperscom-no-chester-clipping-flagged-399075614-504", "query": "399075614 Chester Goolrick clipping reviewed by clipper, May 20 1978", "test": "A reviewed Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
