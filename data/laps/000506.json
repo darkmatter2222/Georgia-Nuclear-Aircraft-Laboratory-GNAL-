@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-reviewed-505",
+  "summary": "No, no reviewed Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and reviewed-clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping reviewed, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYPL Newspapers.com guide, NYU Undercover Reporting 13461, Williams Chester Goolrick remembrance, Newspapers.com Los Angeles Times clipping; no reviewed clipping for 399075614."},
+    {"query": "\"Dawson Forest\" nuclear public forums Reddit fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Reddit r/Georgia GNAL posts, GA DNR Facebook Dawson Forest survey, Dawson County News Mahaffey, Explore Helen Dawson Forest, PickensProgress GNAL; public discussion only, no reviewed clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping reviewed", "outcome": "OpenCode websearch: StoryCorps, NYU Undercover Reporting 13461, Historic Fredericksburg John Goolrick, Undercover Reporting book, Chester Goolrick III obituary, Newspapers.com viewing help; no reviewed clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" reviewed", "outcome": "OpenCode websearch: Newspapers.com Atlanta Constitution Sep 28 1977 Page 30, Chester Chong, Chester Ford, Delaware County Daily Times, Spokesman-Review reviewed case; no Chester Goolrick reviewed clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping reviewed", "outcome": "OpenCode websearch: clipping.net rules, Cliptica clipping campaigns, BOLD Studios Reviewing a clip, Scrutator AI clipping tools; no reviewed clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-reviewed-399075614-506",
+      "kind": "claim",
+      "title": "No reviewed Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a reviewed Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and reviewed-clipping results. No reviewed clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a reviewed clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no reviewed clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-pinned-top-399075614-505"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-reviewed", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, marked reviewed with a check in the clipper's reviewed list for that issue?", "answer": "No. Searches on January 1, 2027 found no reviewed Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-paper pages, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-reviewed-399075614-506"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was marked reviewed with a check in the clipper's reviewed list for that issue?"], "technical": "The test required a clipping explicitly shown as reviewed for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general reviewed-clipping pages. This establishes no reviewed clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-approved-506", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked approved?", "basis": "claim-newspaperscom-no-chester-clipping-reviewed-399075614-506", "query": "newspapers.com 399075614 Chester Goolrick clipping approved, May 20 1978", "test": "An approved Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-pending-506", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked pending?", "basis": "claim-newspaperscom-no-chester-clipping-reviewed-399075614-506", "query": "399075614 Chester Goolrick clipping pending review, May 20 1978", "test": "A pending Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
