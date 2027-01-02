@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "lead": "osti-elink-4219253",
+  "summary": "No, no public record inspected names a holder for LAC-147 (OSTI 4219253). E-Link 2 /records/4219253 and ?osti_id=4219253 still returned HTTP 401 unauthenticated on 2027-01-01, so no availability field was retrieved. The E-Link 2 schema defines availability only as free text (example: 'Also available at https://sample.com/document/report.pdf'), not necessarily a holder name. The unauthenticated OSTI API v1 record returned HTTP 200 but lists no availability key and only a citation link to the biblio page. An authenticated availability value could still name a holder or URL; that was not shown.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "OSTI E-Link 2 4219253 LAC-147 holder", "outcome": "OpenCode websearch: E-Link home, API docs, record schema and LLNL OSTI overview only; no holder for 4219253."},
+    {"query": "\"Dawson Forest\" nuclear video discussions local blogs fresh angle 2027 GNAL", "outcome": "OpenCode websearch: GPB Georgia Outdoors video, Explore Helen, UNG Vanguard investigation, YouTube Dawson Forest visits and local blogs; public discussion only, no LAC-147 holder or proof."},
+    {"query": "OSTI E-Link 2 API availability holder documentation", "outcome": "OpenCode websearch: record-schema defines availability as a free-text string; API docs only; no 4219253 value."},
+    {"query": "\"4219253\" \"LAC-147\" holder", "outcome": "OpenCode websearch: unrelated products and patents (4219253-000330, LAC-147 filters/watches); no OSTI holder."},
+    {"query": "site:osti.gov/biblio/4219253 availability holder", "outcome": "OpenCode websearch: generic OSTI Document Availability page (paper vaults, contact OSTI); no holder named for 4219253."},
+    {"query": "https://www.osti.gov/elink2api/records/4219253 and https://www.osti.gov/api/v1/records/4219253", "outcome": "Shell curl: E-Link 2 /records/4219253 HTTP 401 (0 bytes) and ?osti_id=4219253 HTTP 401; API v1 HTTP 200 JSON (1,536 bytes) with keys language, entry_date, report_number, identifier, description, title, publication_date, osti_id, product_type, subjects, format, authors, sponsor_orgs, research_orgs, nsa_number, links - no availability key, links only rel=citation to biblio/4219253; record-schema availability is a free-text string."}
+  ],
+  "sources": [
+    {"id": "src-elink2-record-schema", "search": 6, "title": "E-Link 2 record schema", "url": "https://www.osti.gov/elink2api/record-schema", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "unknown", "family": "osti-elink2", "type": "primary E-Link 2 schema"}
+  ],
+  "records": [
+    {
+      "id": "claim-elink-4219253-no-holder-2027",
+      "kind": "claim",
+      "title": "No holder named for LAC-147 in public E-Link 2 / API v1 records",
+      "date": "2027-01-01",
+      "detail": "On 2027-01-01, E-Link 2 /records/4219253 and ?osti_id=4219253 returned HTTP 401 unauthenticated, so no availability field was retrieved. The E-Link 2 schema defines availability only as a free-text string, exemplified as 'Also available at https://sample.com/document/report.pdf'. The unauthenticated OSTI API v1 record for 4219253 (LAC-147, RADIATION EFFECTS REACTOR SAFEGUARDS, 1960-10-31, Pages: 271, research_orgs Lockheed Nuclear Products) lists no availability key and only a citation link to https://www.osti.gov/biblio/4219253. No inspected public record names a holder; an authenticated availability value could still name a holder or URL.",
+      "status": "tentative",
+      "rationale": "Direct API fetches plus schema; both OSTI sources, so not independent families, and no real API key was available.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-elink2-4219253", "locator": "HTTP status /records/4219253 and ?osti_id=4219253", "stance": "supports", "note": "HTTP 401 unauthenticated on 2027-01-01; no availability field retrieved."},
+        {"source": "src-elink2-record-schema", "locator": "availability field definition", "stance": "supports", "note": "availability is a free-text string, example 'Also available at https://sample.com/document/report.pdf'; schema alone does not name a holder."},
+        {"source": "src-osti-4219253-api", "locator": "JSON record, all keys and links", "stance": "supports", "note": "HTTP 200; no availability key; links only rel=citation to biblio/4219253; report_number LAC-147, Pages: 271."}
+      ],
+      "links": [
+        {"relation": "supersedes", "target": "claim-elink-auth-4219253-no-holder"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "elink-holder-4219253",
+      "revision": 1,
+      "topic": "Site",
+      "question": "Does E-Link 2 name a holder for LAC-147 (OSTI 4219253)?",
+      "answer": "No. The public E-Link 2 record for 4219253 requires authentication and returned no availability text on January 1, 2027, and the unauthenticated OSTI API record lists no holder or availability field, only a citation link to the OSTI biblio page. That shows no holder was named in the records inspected; an authenticated record could still name one.",
+      "technical": "E-Link 2 /records/4219253 and ?osti_id=4219253 returned HTTP 401 unauthenticated (0 bytes). The E-Link 2 schema defines availability as a free-text string, exemplified as 'Also available at https://sample.com/document/report.pdf', so even a present value need not name a holder. OSTI API v1 returned HTTP 200 JSON with report_number LAC-147, publication_date 1960-10-31, format 'Pages: 271' and research_orgs Lockheed Nuclear Products, but no availability key; its only link is rel=citation to https://www.osti.gov/biblio/4219253. No real API key was available, so the authenticated availability value remains untested.",
+      "verdict": "Documented",
+      "records": ["claim-elink-4219253-no-holder-2027"],
+      "aliases": ["Who holds LAC-147 in OSTI E-Link 2?", "Is there a holding library for OSTI 4219253?"]
+    }
+  ],
+  "next": [
+    {"id": "elink2-4219253-availability-text", "question": "Does an authenticated E-Link 2 availability value for 4219253 name a URL or holder?", "basis": "claim-elink-4219253-no-holder-2027", "query": "\"4219253\" \"Also available at\" LAC-147", "test": "A quoted availability value must name a URL or holder for 4219253; the schema example alone does not."},
+    {"id": "osti-biblio-4219253-holder-link", "question": "Does the OSTI biblio page for 4219253 link to a named holding institution?", "basis": "claim-elink-4219253-no-holder-2027", "query": "OSTI biblio 4219253 WorldCat Google Scholar holding institution", "test": "The biblio page must link a named institution holding the report; generic WorldCat/Scholar search links alone do not."},
+    {"id": "lac147-paper-vault-holder", "question": "Does OSTI name a paper-vault holder or scan route specific to LAC-147?", "basis": "claim-elink-4219253-no-holder-2027", "query": "OSTI paper vault LAC-147 scan 4219253", "test": "A record must tie the paper vault or scan route to 4219253/LAC-147; the generic availability page alone does not."}
+  ]
+}
