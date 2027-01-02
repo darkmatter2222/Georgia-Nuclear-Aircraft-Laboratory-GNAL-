@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-fulltext-activation",
+  "summary": "No, DLG fulltext does not name Phillips activation under neutron-activation variants. On 2027-01-02, fulltext q='Phillips neutron activation Dawson' returned total_count 5,766 (first results a 1980 uranium-evaluation report, a 2004 funeral program and a 1958 school text); q='\"Phillips\" \"neutron activation\" Dawson Forest' returned 5,010 (Georgia forestry 1957/1974 and Inside the GFC first); q='Phillips neutron activation' with the 1976 year-range filter returned 78 (1976 geology bibliography, funeral services, budget report first); and q='T. Roland Phillips neutron activation' returned 2,326 (1990 coastal-geology report, funeral programs first). None is by or about T. Roland Phillips. This confirms laps 311, 550 and 556; the counts are OR-broad token matches. No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG fulltext Phillips neutron activation Dawson", "outcome": "OpenCode websearch: GNAL findings listing DLG fulltext Phillips activation zero and DLG API docs; no Phillips neutron activation text."},
+    {"query": "GNAL Dawson Forest Reddit abandoned forums 2027", "outcome": "OpenCode websearch: r/abandoned GNAL threads, Dawson County News Mahaffey history, Explore Helen, Rocketry Forum; public discussion only, no Phillips activation text."},
+    {"query": "Phillips neutron activation Dawson Forest 1976 survey", "outcome": "OpenCode websearch: GNAL findings and IAEA/USGS neutron activation analysis pages; no Phillips survey text."},
+    {"query": "DLG API fulltext Phillips neutron activation Dawson 1976 range", "outcome": "Shell Python DLG API: 'Phillips neutron activation Dawson' total_count 5,766, first 1980 uranium report and 2004 funeral program; quoted '\"Phillips\" \"neutron activation\" Dawson Forest' total_count 5,010, first Georgia forestry 1957/1974; 'Phillips neutron activation' with 1976 range total_count 78, first 1976 geology bibliography and funeral services; 'T. Roland Phillips neutron activation' total_count 2,326, first 1990 coastal-geology report and funeral programs."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-phillips-neutron-562", "search": 4, "title": "DLG API fulltext search: Phillips neutron activation Dawson", "url": "https://dlg.usg.edu/records.json?q=Phillips+neutron+activation+Dawson&search_field=fulltext&api_version=2&per_page=5", "publisher": "Digital Library of Georgia", "published": "2027-01-02", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-phillips-neutron-2027",
+      "kind": "claim",
+      "title": "DLG fulltext neutron-activation variants return no Phillips record",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=fulltext for q='Phillips neutron activation Dawson' returned total_count 5,766 with first results 'Uranium evaluation of graphitic phyllites' (Apr. 1980), a 2004 funeral program and 'Science for Georgia schools, 1958-1959'; q='\"Phillips\" \"neutron activation\" Dawson Forest' returned 5,010 with Georgia forestry (Nov. 1957, June 1974) and Inside the GFC (2007 Spring) first; q='Phillips neutron activation' with range[year_facet] 1976-1976 returned 78 with a 1976 geology bibliography, funeral services and a budget report first; and q='T. Roland Phillips neutron activation' returned 2,326 with a 1990 coastal-geology report and funeral programs first. None is by or about T. Roland Phillips. This confirms laps 311, 550 and 556.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02; counts are OR-broad token matches, so absence in the first results is not proof of absence in all hits, but no Phillips record appears in any variant.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-fulltext-phillips-neutron-562", "locator": "response.pages.total_count and first docs, neutron-activation variants, 2027-01-02", "stance": "supports", "note": "'Phillips neutron activation Dawson' 5,766 (1980 uranium report first); quoted neutron activation Dawson Forest 5,010 (Georgia forestry 1957 first); 1976-range Phillips neutron activation 78 (geology bibliography first)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-phillips-activation-dawson-2027"},
+        {"relation": "supports", "target": "claim-dlg-fulltext-phillips-activation-2027"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-activation",
+      "revision": 3,
+      "topic": "Cesium",
+      "question": "Does DLG fulltext name Phillips activation?",
+      "answer": "No. Searching the full text of the Digital Library of Georgia for Phillips with neutron activation, Dawson or Dawson Forest returned thousands of broad matches — geology reports, forestry periodicals and funeral programs — but no record by or about T. Roland Phillips on January 2, 2027. The exact name “T. Roland Phillips” returns nothing at all, with or without activation.",
+      "technical": "DLG API (api_version=2, search_field=fulltext) returned total_count 5,766 for 'Phillips neutron activation Dawson' (first results: 1980 uranium-evaluation report, 2004 funeral program, 1958 school text), 5,010 for '\"Phillips\" \"neutron activation\" Dawson Forest' (Georgia forestry 1957/1974 first), 78 for 'Phillips neutron activation' in the 1976 year range (1976 geology bibliography and funeral services first), and 2,326 for 'T. Roland Phillips neutron activation' (1990 coastal-geology report first). Earlier variants returned 10,241 for 'Phillips activation Dawson Forest' and 0 for quoted '\"T. Roland Phillips\"' with or without activation (laps 550, 556). The counts show OR-broad token matching, so first-result absence is not proof of absence in all hits, but no Phillips record appears under any tried name form. A report indexed by title or contributor would not appear. Facing South credits a survey headed by T. Roland Phillips in late 1976, but no DLG full-text record under these forms was found.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-fulltext-phillips-neutron-2027", "claim-dlg-fulltext-phillips-activation-dawson-2027", "claim-dlg-fulltext-phillips-activation-2027"],
+      "aliases": ["Does DLG fulltext return Phillips activation text?", "Does DLG fulltext name Phillips activation?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-neutron-dawson-2027", "question": "Does DLG fulltext tie neutron activation to Dawson without Phillips?", "basis": "claim-dlg-fulltext-phillips-neutron-2027", "query": "dlg.usg.edu fulltext neutron activation Dawson Forest", "test": "Fulltext must return a neutron activation record naming Dawson Forest; broad geology reports alone do not."},
+    {"id": "dlg-fulltext-phillips-1976-neutron-2027", "question": "Does DLG fulltext return Phillips neutron activation in 1976?", "basis": "claim-dlg-fulltext-phillips-neutron-2027", "query": "Phillips neutron activation 1976 DLG fulltext", "test": "Fulltext must return a 1976 Phillips neutron activation record; the 78 broad hits alone do not."},
+    {"id": "dlg-fulltext-roland-neutron-2027", "question": "Does DLG fulltext return Roland Phillips neutron activation?", "basis": "claim-dlg-fulltext-phillips-neutron-2027", "query": "Roland Phillips neutron activation DLG", "test": "Fulltext must return a Roland Phillips neutron activation record; token matches alone do not."}
+  ]
+}
