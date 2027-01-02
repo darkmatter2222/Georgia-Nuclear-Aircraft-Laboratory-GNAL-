@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "radiamaps-hexagon-8544ce97",
+  "summary": "No, 8544ce97 does not give dose in uSv/h — the API gives no unit at all. On 2027-01-02, /api/hexagons (HTTP 200, 4,986,492 bytes, 8,260 hexagons) returned 8544ce97fffffff (resolution 5, centre 34.343528, -84.156990) with avgDoseRate 89.34483102133315, avgCountRate 11.789120687443862, minDoseRate 0.27466, maxDoseRate 450, readingCount 23,391 and lastUpdated 2026-12-17T23:44:09.000Z — no unit field anywhere in the record. The RadiaMaps UI offers a Dose Rate Unit selector with nSv/h first, then µSv/h and mSv/h, and labels individual readings 'Dose Rate (nSv/h)' and 'Count Rate (CPS)'. If the base unit is nSv/h, 89.34 would be 0.089 µSv/h, a plausible background level, but that is inference from the UI order, not an API statement. The record's min/max values (0.27466 to 450) are also consistent with nSv/h, not µSv/h. This confirms lap 313; avgDoseRate alone does not establish µSv/h.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "RadiaMaps API hexagons 8544ce97", "outcome": "OpenCode websearch: RadiaMaps homepage, FAQ and logout pages (Hexagon Details, Dose Rate µSv/h, Count Rate CPS); no 8544ce97 unit statement."},
+    {"query": "Dawson Forest GNAL historical societies oral histories 2027", "outcome": "OpenCode websearch: North Georgia History, Dawson County News Mahaffey history, UNG Vanguard, Explore Helen; public discussion only, no RadiaMaps unit."},
+    {"query": "RadiaMaps avgDoseRate unit nSv/h µSv/h", "outcome": "OpenCode websearch: RadiaMaps FAQ (Dose Rate Unit: nSv/h, µSv/h, mSv/h; Reading Dose Rate (nSv/h)) and EPA nSv/h guidance; no API unit field."},
+    {"query": "radiamaps.com api hexagons avgDoseRate", "outcome": "OpenCode websearch: RadiaMaps homepage and FAQ; avgDoseRate field name only, no unit."},
+    {"query": "curl radiamaps.com/api/hexagons 8544ce97fffffff 2027-01-02", "outcome": "Shell curl: HTTP 200, 4,986,492 bytes, 8,260 hexagons; 8544ce97fffffff res 5, centre 34.343528,-84.156990, avgDoseRate 89.34483102133315, avgCountRate 11.789120687443862, min 0.27466, max 450, readingCount 23,391, lastUpdated 2026-12-17T23:44:09.000Z, no unit field."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-8544ce97-no-unit",
+      "kind": "claim",
+      "title": "RadiaMaps 8544ce97 avgDoseRate carries no unit",
+      "date": "2026-12-17",
+      "detail": "On 2027-01-02, RadiaMaps /api/hexagons (HTTP 200, 4,986,492 bytes, 8,260 hexagons) returned 8544ce97fffffff (resolution 5, centre 34.343528, -84.156990) with avgDoseRate 89.34483102133315, avgCountRate 11.789120687443862, minDoseRate 0.27466, maxDoseRate 450, readingCount 23,391 and lastUpdated 2026-12-17T23:44:09.000Z. The record has no unit field. The RadiaMaps UI offers a Dose Rate Unit selector listing nSv/h first, then µSv/h and mSv/h, and labels individual readings 'Dose Rate (nSv/h)' and 'Count Rate (CPS)'. If the base unit is nSv/h, 89.34 would be 0.089 µSv/h, consistent with typical outdoor background; that is inference from UI order, not an API statement. The min/max values (0.27466 to 450) are also consistent with nSv/h, not µSv/h.",
+      "status": "tentative",
+      "rationale": "Direct API JSON on 2027-01-02 confirming lap 313; the UI selector order suggests but does not prove the base unit.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiamaps-api-hexagons", "locator": "hexagons[8544ce97fffffff], all fields, 2027-01-02", "stance": "supports", "note": "avgDoseRate 89.34483102133315 with no unit field; min 0.27466, max 450, avgCountRate 11.789120687443862, lastUpdated 2026-12-17T23:44:09.000Z."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiamaps-api-hexagon-8544ce97"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiamaps-hexagon-8544ce97",
+      "revision": 1,
+      "topic": "Survey",
+      "question": "Does RadiaMaps hexagon 8544ce97 give dose in µSv/h?",
+      "answer": "No. The API returns a bare number, 89.34, with no unit attached. The website lets you choose a display unit — nanoSieverts per hour first, then microSieverts per hour and milliSieverts per hour — and if the underlying value is in nanoSieverts per hour, 89.34 would be 0.089 microSieverts per hour, a normal background level. But the API alone does not say which unit it uses.",
+      "technical": "RadiaMaps /api/hexagons (HTTP 200, 4,986,492 bytes, 8,260 hexagons) returns 8544ce97fffffff (resolution 5, centre 34.343528, -84.156990) with avgDoseRate 89.34483102133315, avgCountRate 11.789120687443862, minDoseRate 0.27466, maxDoseRate 450, readingCount 23,391 and lastUpdated 2026-12-17T23:44:09.000Z — no unit field anywhere in the record. The RadiaMaps UI has a 'Dose Rate Unit' selector listing nSv/h first, then µSv/h and mSv/h, and labels individual readings 'Dose Rate (nSv/h)' and 'Count Rate (CPS)'. If the base unit is nSv/h, avgDoseRate 89.34 equals 0.089 µSv/h and maxDoseRate 450 equals 0.45 µSv/h, consistent with typical outdoor background; if it were µSv/h, the average would be implausibly high. The nSv/h reading is therefore inference from UI order and magnitude, not an API statement.",
+      "verdict": "Documented",
+      "records": ["claim-radiamaps-8544ce97-no-unit"],
+      "aliases": ["What unit is RadiaMaps avgDoseRate in?", "Is 8544ce97 dose rate in nSv/h?"]
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-hexagon-units-js", "question": "Does RadiaMaps JavaScript state the base dose unit?", "basis": "claim-radiamaps-8544ce97-no-unit", "query": "radiamaps.com js avgDoseRate nSv base unit", "test": "JavaScript must state the base unit; UI selector order alone does not."},
+    {"id": "radiamaps-8544ce97-res9", "question": "Does a higher-resolution RadiaMaps hexagon cover 34.3507?", "basis": "claim-radiamaps-8544ce97-no-unit", "query": "radiamaps.com hexagon resolution 9 34.3507 -84.1424", "test": "A res 9 hexagon must centre near 34.3507; res 5 alone does not."},
+    {"id": "radiamaps-8544ce97-readings", "question": "Does the 8544ce97 hexagon list individual readings?", "basis": "claim-radiamaps-8544ce97-no-unit", "query": "radiamaps.com hexagon 8544ce97 individual readings", "test": "Individual readings must give dose and count rates; averages alone do not."}
+  ]
+}
