@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "sru-wskey-520",
+  "summary": "No, SRU returns no numberOfRecords with the dummy WSKey. On 2027-01-02, worldcat.org/webservices/catalog/search/sru for srw.ti=\"Radiation Effects Reactor Safeguards\" with wskey=test returned HTTP 520 (16 bytes, 'error code: 520') both with version=1.1, operation=searchRetrieve, recordSchema=info:srw/schema/1/dc and with maximumRecords=1. A proper SRU searchRetrieveResponse must carry a mandatory numberOfRecords element, but the 520 is a server error body, not SRU XML, so there is no count to read — it is not a zero-results response. No real WSKey was available. This confirms laps 307, 523 and 528; it does not prove the report has no WorldCat records.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "WorldCat SRU numberOfRecords Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: SRU 1.2 specs (numberOfRecords mandatory), APIs for Libraries exercise and libbib docs; no title-specific count."},
+    {"query": "Dawsonville Lockheed reactor Rocketry Forum GNAL discussion 2027", "outcome": "OpenCode websearch: North Georgia History, Rocketry Forum GNAL thread, Reddit nuclear threads; public discussion only, no SRU count."},
+    {"query": "WorldCat SRU numberOfRecords 520 wskey test", "outcome": "OpenCode websearch: OCLC WorldCat Search API and SRU documentation; query and wskey required, no 520-specific count."},
+    {"query": "SRU searchRetrieve numberOfRecords XML example WorldCat", "outcome": "OpenCode websearch: Library of Congress SRU 1.2, Clarivate Alma SRU and BookOps examples; numberOfRecords is the matched-record count in SRU XML."},
+    {"query": "curl worldcat SRU dc schema and maximumRecords=1 wskey=test 2027-01-02", "outcome": "Shell curl: Dublin Core variant HTTP 520, 16 bytes 'error code: 520'; maximumRecords=1 variant HTTP 520, 16 bytes."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-sru-nor-520",
+      "kind": "claim",
+      "title": "SRU returns no numberOfRecords with dummy WSKey",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, worldcat.org/webservices/catalog/search/sru for srw.ti=\"Radiation Effects Reactor Safeguards\" with wskey=test returned HTTP 520 (16 bytes, 'error code: 520') both with version=1.1, operation=searchRetrieve, recordSchema=info:srw/schema/1/dc and with maximumRecords=1. A proper SRU searchRetrieveResponse carries a mandatory numberOfRecords element (the number of records matched by the query, 0 if the query fails), but the 520 body is not SRU XML, so no numberOfRecords was returned. No real WSKey was available. This confirms laps 307, 523 and 528 and does not prove the report has no WorldCat records.",
+      "status": "tentative",
+      "rationale": "Direct SRU fetches in two variants on 2027-01-02; a real institution WSKey may return SRU XML.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-worldcat-sru-wskey", "locator": "HTTP status, Dublin Core and maximumRecords=1 variants, 2027-01-02", "stance": "supports", "note": "HTTP 520, 16 bytes 'error code: 520' in both variants; no numberOfRecords, records or holdings."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-sru-test-520-marcxml"},
+        {"relation": "supports", "target": "claim-worldcat-sru-wskey-520-2027"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "worldcat-sru-wskey",
+      "revision": 3,
+      "topic": "Site",
+      "question": "Does WorldCat SRU return numberOfRecords for Radiation Effects Reactor Safeguards with a WSKey?",
+      "answer": "No. With the dummy WSKey tested, the server returned a bare 520 error instead of an SRU answer, so there was no record count to read on January 2, 2027. A 520 is a server error, not a report of zero matches, and no real institution key was available to try.",
+      "technical": "worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+\"Radiation Effects Reactor Safeguards\"&wskey=test returned HTTP 520 (16 bytes, 'error code: 520') both with version=1.1, operation=searchRetrieve, recordSchema=info:srw/schema/1/dc and with maximumRecords=1. SRU 1.2 requires a mandatory numberOfRecords element in a searchRetrieveResponse (records matched; 0 if the query fails), but the 520 body is plain text, not SRU XML, so no numberOfRecords, records or holdings were returned. WorldCat requires an institution-issued WSKey, which was not available. The earlier plain and MARCXML requests (laps 523 and 528) returned the same 520.",
+      "verdict": "Documented",
+      "records": ["claim-worldcat-sru-nor-520", "claim-worldcat-sru-test-520-marcxml"],
+      "aliases": ["Is there an OCLC number for LAC-147?", "Does a real WSKey return OCLC for Radiation Effects Reactor Safeguards?", "Does WorldCat SRU with a WSKey return holdings for Radiation Effects Reactor Safeguards?", "Does WorldCat SRU return an OCLC number for Radiation Effects Reactor Safeguards with a WSKey?"]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-sru-startrecord-1", "question": "Does SRU with startRecord=1 return numberOfRecords with the dummy WSKey?", "basis": "claim-worldcat-sru-nor-520", "query": "worldcat SRU startRecord=1 wskey=test Radiation Effects", "test": "An SRU response must give numberOfRecords; HTTP 520 alone does not."},
+    {"id": "worldcat-sru-fbrgrouping-off", "question": "Does frbrGrouping=off return numberOfRecords with the dummy WSKey?", "basis": "claim-worldcat-sru-nor-520", "query": "worldcat SRU frbrGrouping=off wskey=test Radiation Effects", "test": "An SRU response must give numberOfRecords; HTTP 520 alone does not."},
+    {"id": "worldcat-sru-explain", "question": "Does SRU operation=explain return server info with the dummy WSKey?", "basis": "claim-worldcat-sru-nor-520", "query": "worldcat SRU operation explain wskey=test", "test": "An explain response must give server indexes; HTTP 520 alone does not."}
+  ]
+}
