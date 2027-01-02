@@ -20,6 +20,12 @@ source, including conflicts and corrections. Preserve null results. The seed
 questions come from the repository owner and are not evidence. Never optimize
 for confirming a rumor, dramatic findings, page count or search volume.
 
+Use vision throughout every lap. Retrieve relevant images alongside source
+text and visually inspect photographs, diagrams, maps and scanned pages.
+Cite the exact figure or page, separate observation from inference, and
+record missing or unreadable evidence. Follow the visual review and rights
+rules in AGENTS.md before publishing.
+
 The Timeline view in `index.html` is part of that chain: it is generated
 from supported milestones, observations, photographs and documents per
 FORMAT.md, oldest first with undated events last, and
