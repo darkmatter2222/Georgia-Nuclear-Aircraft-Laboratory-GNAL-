@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "radiaverse-mapmd-point",
+  "summary": "No, map.md gives no H3 point value for 34.3507, -84.1424. On 2027-01-02, radiaverse.com/map.md (HTTP 200, 1,363 bytes, text/markdown) is a 1,357-byte generic description: 'a hexagon layer with the median dose rate of all public measurements per H3 cell', dose rates in microsieverts per hour, typical outdoor background roughly 0.05-0.3 µSv/h, and a note that the map is a WebGL application whose content is not text. It contains zero occurrences of 34.3507, -84.1424 or any date, and one each of H3, median, hexagon. Fetching the point URL https://radiaverse.com/map#14/34.3507/-84.1424 returned a 13,918-byte HTML WebGL shell with zero occurrences of the coordinates, H3 or median. A point value would require the WebGL layer or a browser with WebMCP; the markdown alone does not establish that no measurement exists for the point.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "radiaverse.com/map.md 34.3507 H3", "outcome": "OpenCode websearch: Radiaverse map.md generic hexagon layer, H3 documentation and map examples; no 34.3507 point value."},
+    {"query": "Air Force Plant 67 Explore Helen GNAL local news 2027", "outcome": "OpenCode websearch: Explore Helen Air Force Plant 67, Unfamiliar Land, Plant 44/42 news; public discussion only, no Radiaverse point."},
+    {"query": "Radiaverse map H3 median dose rate Dawson Forest", "outcome": "OpenCode websearch: Radiaverse map.md, Radiaverse totals (median 0.051 µSv/h across mapped cells, stats 2026-12-28) and RadiaMaps; no Dawson Forest point."},
+    {"query": "radiaverse.com map 34.3507 -84.1424 dose", "outcome": "OpenCode websearch: Radiaverse map.md, Radiaverse home, Glonce and Innovation.world; no 34.3507 dose value."},
+    {"query": "curl radiaverse.com/map.md and radiaverse.com/map#14/34.3507/-84.1424", "outcome": "Shell curl: map.md HTTP 200, 1,363 bytes text/markdown, 1,357 chars, zero 34.3507 / -84.1424 / date, one H3, one median, one hexagon. Point URL HTTP 200, 13,918-byte HTML shell, zero coordinates, H3 or median."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiaverse-mapmd-no-h3-point-2027",
+      "kind": "claim",
+      "title": "map.md gives no H3 point value for 34.3507, -84.1424",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, radiaverse.com/map.md (HTTP 200, 1,363 bytes, text/markdown) is a 1,357-byte generic description: the map is a WebGL application whose content is not text, showing 'a hexagon layer with the median dose rate of all public measurements per H3 cell', dose rates in microsieverts per hour, typical outdoor background roughly 0.05-0.3 µSv/h. It contains zero occurrences of 34.3507, -84.1424 or any date, and one each of H3, median and hexagon. The point URL https://radiaverse.com/map#14/34.3507/-84.1424 returned a 13,918-byte HTML shell with zero occurrences of the coordinates, H3 or median. No H3 cell index, median dose rate or date for the point is given; a point value would require the WebGL layer or WebMCP browser tools.",
+      "status": "tentative",
+      "rationale": "Direct fetches of map.md and the point URL on 2027-01-02 confirming lap 306; the markdown is explicitly generic.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiaverse-mapmd", "locator": "map.md, all text, 2027-01-02", "stance": "supports", "note": "1,357-byte generic WebGL description; zero 34.3507, -84.1424 or date; one H3, one median, one hexagon."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiaverse-mapmd-no-point"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiaverse-mapmd-point",
+      "revision": 1,
+      "topic": "Survey",
+      "question": "Does Radiaverse map.md give an H3 median dose rate for 34.3507, -84.1424?",
+      "answer": "No. The markdown version of the Radiaverse map only describes the map in general: hexagons show the median dose rate per cell, in microsieverts per hour. It names no hexagon, gives no dose rate and no date for 34.3507, -84.1424, because the actual map is a WebGL picture rather than text. That does not prove nobody measured there — only that the markdown page does not carry the value.",
+      "technical": "radiaverse.com/map.md (HTTP 200, 1,363 bytes, text/markdown; 1,357 characters) states: 'The interactive map is a WebGL application; its content is not text' and 'a hexagon layer with the median dose rate of all public measurements per H3 cell'. It contains zero occurrences of 34.3507, -84.1424 or any date, and one each of H3, median and hexagon. Dose rates are ambient dose equivalent rates in microsieverts per hour (µSv/h); typical outdoor background is roughly 0.05-0.3 µSv/h. Fetching https://radiaverse.com/map#14/34.3507/-84.1424 returned a 13,918-byte HTML shell with zero occurrences of the coordinates, H3 or median. Point values would require the WebGL layer or WebMCP browser tools; the markdown explicitly points to area/country .md pages and llms.txt instead.",
+      "verdict": "Documented",
+      "records": ["claim-radiaverse-mapmd-no-h3-point-2027"],
+      "aliases": ["Does map.md give a point median?", "Does map.md give a date for 34.3507?"]
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-llms-dawson", "question": "Does radiaverse.com/llms.txt list a Dawson Forest area?", "basis": "claim-radiaverse-mapmd-no-h3-point-2027", "query": "radiaverse.com/llms.txt Dawson Forest", "test": "llms.txt must name a Dawson Forest area; map.md alone does not."},
+    {"id": "radiaverse-area-dawson-md", "question": "Does a Radiaverse area .md page exist for Dawson Forest?", "basis": "claim-radiaverse-mapmd-no-h3-point-2027", "query": "radiaverse.com areas Dawson Forest Georgia .md", "test": "An area .md page must give a median and date for Dawson Forest; map.md alone does not."},
+    {"id": "radiaverse-mapmd-point-date", "question": "Does map.md give any date for the hexagon layer?", "basis": "claim-radiaverse-mapmd-no-h3-point-2027", "query": "radiaverse.com/map.md hexagon layer date updated", "test": "map.md must give a layer date; generic description alone does not."}
+  ]
+}
