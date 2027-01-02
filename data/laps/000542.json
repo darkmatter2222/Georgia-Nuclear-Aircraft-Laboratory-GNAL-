@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-phillips-author",
+  "summary": "No, DLG does not index Phillips as T. Roland. On 2027-01-02, creator searches for 'Phillips, Roland' and 'Roland Phillips' each returned total_count 0, with and without the documented range[year_facet] 1976-1976 filter. The 'Phillips, T. Roland' form returned 6 unrelated records (lap 536), none from 1976. Secondary accounts do name a T. Roland Phillips — Facing South credits his report for the late-1976 survey that fenced the hot cell and cooling-off area — but DLG's creator index has no record under any of the three name forms tried. This confirms lap 536; the report may be indexed under a title, contributor or fulltext instead.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG creator Phillips Roland 1976", "outcome": "OpenCode websearch: Roland Corporation history (1976 SYSTEM-700), DLG Wikipedia disambiguation; no DLG Phillips record."},
+    {"query": "GNAL Reddit abandoned Dawson Forest discussion 2027", "outcome": "OpenCode websearch: Reddit r/abandoned GNAL, Explore Helen, Rocketry Forum, Qualla; public discussion only, no DLG Phillips record."},
+    {"query": "\"Phillips, Roland\" 1976 DLG", "outcome": "OpenCode websearch: DLG 1976 Georgia official directory and System Summary (R. T. Phillips, Roland M. Harper); no Phillips, Roland record."},
+    {"query": "\"Roland Phillips\" 1976 Georgia nuclear", "outcome": "OpenCode websearch: Facing South 'The Leavings of Power' credits a survey headed by T. Roland Phillips (late 1976), plus OpenAlex Roland L. Phillips; no DLG record."},
+    {"query": "DLG records.json creator Phillips Roland and Roland Phillips range year_facet 1976", "outcome": "Shell Python DLG API: 'Phillips, Roland' total_count 0; with 1976 range total_count 0; 'Roland Phillips' total_count 0; with 1976 range total_count 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-phillips-roland-zero",
+      "kind": "claim",
+      "title": "DLG creator search returns zero for Phillips, Roland and Roland Phillips",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API creator searches for 'Phillips, Roland' (api_version=2, per_page=10) returned total_count 0, and with range[year_facet][begin]=1976 and [end]=1976 also returned total_count 0; creator searches for 'Roland Phillips' returned total_count 0 in both forms. The 'Phillips, T. Roland' form returned 6 unrelated records (lap 536), none from 1976. Secondary accounts name T. Roland Phillips as head of the late-1976 survey that fenced the hot cell and cooling-off area (Facing South), but DLG's creator index has no record under any of the three name forms tried.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02 confirming lap 536; the report may be indexed by title, contributor or fulltext instead.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-author-phillips-1976", "locator": "response.pages.total_count, creator 'Phillips, Roland' and 'Roland Phillips', with and without 1976 range, 2027-01-02", "stance": "supports", "note": "All four queries total_count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-phillips-1976-range-zero"},
+        {"relation": "supports", "target": "claim-dlg-author-phillips-1976-zero"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-1976",
+      "revision": 2,
+      "topic": "Incident",
+      "question": "Does DLG index Phillips as T. Roland?",
+      "answer": "No. Searching the Digital Library of Georgia by creator for “Phillips, Roland” and for “Roland Phillips” returned nothing at all on January 2, 2027 — with or without a 1976 year filter. The form “Phillips, T. Roland” returned six unrelated items, none from 1976. Yet secondary accounts credit a T. Roland Phillips with the late-1976 survey that fenced the hot cell, so his report may be indexed under a title, a contributor field or full text instead.",
+      "technical": "DLG API (api_version=2) records.json with search_field=creator returned response.pages.total_count 0 for q='Phillips, Roland' and q='Roland Phillips', each both unfiltered and with range[year_facet][begin]=1976 and [end]=1976. The q='Phillips, T. Roland' form returned 6 unrelated records (2005 Roland T. James interview, 1913 book cover, two undated Nancy Phillips interviews, 1982 Rusk Briefings). Facing South's 'The Leavings of Power' credits 'a survey headed by T. Roland Phillips' in late 1976 (fences around the hot cell and former cooling-off area). The creator field is name-form sensitive, so the report may be indexed under another field.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-phillips-roland-zero", "claim-dlg-phillips-1976-range-zero"],
+      "aliases": ["Does DLG creator search return a 1976 T. Roland Phillips record?", "Is there a 1976 Phillips record in DLG?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-title-phillips-1976b", "question": "Does DLG title search return a 1976 Phillips record?", "basis": "claim-dlg-phillips-roland-zero", "query": "dlg.usg.edu records title search Phillips year 1976", "test": "A title search must return a 1976 record; creator search alone does not."},
+    {"id": "dlg-phillips-contributor-1976", "question": "Does DLG contributor search return Phillips in 1976?", "basis": "claim-dlg-phillips-roland-zero", "query": "DLG API contributor Phillips 1976", "test": "A contributor search must return a 1976 record; creator search alone does not."},
+    {"id": "phillips-1976-report-source", "question": "Does Facing South name Phillips' 1976 report title or publisher?", "basis": "claim-dlg-phillips-roland-zero", "query": "Facing South T. Roland Phillips report 1976 title", "test": "A source must name the report title or publisher; the survey credit alone does not."}
+  ]
+}
