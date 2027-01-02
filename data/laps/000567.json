@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "entel-570-shutdate",
+  "summary": "No, ENTEL still sets no 570 shutDate. On 2027-01-02, getentel.com/reactors.json (HTTP 200, 310,511 bytes; meta updated 2026-12-30; 448 reactors) gives research-gnal-lockheed-critical-experiment-reactor (iaea_id 570, iaea_code US0179, 0.08 kW, Critical assembly, status decommissioned, operator null, started 1958-06-09) with shutdown null and terminated null, checked 2026-12-30. ENTEL defines shutdown as 'Date of permanent shutdown' and terminated as 'the date its decommissioning was completed' for a reactor never NRC licensed, so both nulls mean ENTEL has no dated source for either. This confirms lap 317; decommissioned status alone gives no date.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "ENTEL reactors.json 570 shutdown", "outcome": "OpenCode websearch: ENTEL atlas/nukemap (Download JSON https://getentel.com/reactors.json; 'Shut down' column; dates added once a dated source confirms them; last checked November 25, 2026); no 570 shutdown date."},
+    {"query": "GNAL Georgia historical societies oral histories Kennesaw thesis 2027", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, North Georgia History, Kennesaw State thesis, GNAL findings; public discussion only, no 570 shutDate."},
+    {"query": "getentel.com Lockheed Critical Experiment Reactor shutdown", "outcome": "OpenCode websearch: Reactor Atlas (Decommissioned, first criticality 1958) and ENTEL nukemap; no shutdown date."},
+    {"query": "curl getentel.com/reactors.json research-gnal-lockheed-critical-experiment-reactor 2027-01-02", "outcome": "Shell curl + Python: HTTP 200, 310,511 bytes; meta updated 2026-12-30, 448 reactors; research-gnal-lockheed-critical-experiment-reactor iaea_id 570, US0179, 0.08 kW, Critical assembly, status decommissioned, operator null, started 1958-06-09, shutdown null, terminated null, checked 2026-12-30; meta defines shutdown as 'Date of permanent shutdown' and terminated as decommissioning-completion date for a never-NRC-licensed reactor."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-entel-570-shutdown-null-2027",
+      "kind": "claim",
+      "title": "ENTEL still sets no 570 shutdown or terminated date",
+      "date": "1958-06-09",
+      "detail": "On 2027-01-02, getentel.com/reactors.json (HTTP 200, 310,511 bytes; meta updated 2026-12-30, 448 reactors) gives research-gnal-lockheed-critical-experiment-reactor (iaea_id 570, iaea_code US0179, thermal_kw 0.08, type Critical assembly, status decommissioned, operator null, started 1958-06-09) with shutdown null and terminated null, checked 2026-12-30. ENTEL defines shutdown as 'Date of permanent shutdown' and terminated as 'the date its decommissioning was completed' for a reactor never NRC licensed. Both nulls mean ENTEL has no dated source for either. This confirms lap 317; decommissioned status alone gives no date.",
+      "status": "tentative",
+      "rationale": "Direct ENTEL JSON fetch on 2027-01-02; ENTEL adds dates only once a dated source confirms them, so null is an explicit absence of a dated source, not a date.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-entel-reactors-json", "locator": "reactors[research-gnal-lockheed-critical-experiment-reactor], shutdown / terminated / started fields, fetched 2027-01-02", "stance": "supports", "note": "shutdown null, terminated null, started 1958-06-09, status decommissioned, iaea_id 570, US0179, checked 2026-12-30; meta updated 2026-12-30."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-entel-570-shutdown-null"},
+        {"relation": "supports", "target": "claim-570-mirror-no-shutdate"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "shutdown",
+      "revision": 2,
+      "topic": "Reactors",
+      "question": "Does the database give the shutdown date for the 80-watt assembly?",
+      "answer": "No. ENTEL lists the 80-watt Lockheed Critical Experiment Reactor as decommissioned and gives its first criticality, June 9, 1958, but leaves both the permanent-shutdown date and the decommissioning-completion date blank. A decommissioned status alone is not a shutdown date.",
+      "technical": "ENTEL reactors.json (fetched 2027-01-02, HTTP 200, 310,511 bytes; meta updated 2026-12-30, 448 reactors) gives research-gnal-lockheed-critical-experiment-reactor (iaea_id 570, iaea_code US0179, thermal_kw 0.08, Critical assembly, status decommissioned, operator null, started 1958-06-09) with shutdown null and terminated null, checked 2026-12-30. ENTEL defines shutdown as 'Date of permanent shutdown' and terminated as 'the date its decommissioning was completed' for a reactor never NRC licensed, and adds such dates only once a dated source confirms them. RRDB likewise leaves shutDate null for 570 (lap 317 family). A report of removal in 1971 cannot supply an exact date of last operation.",
+      "verdict": "Unresolved",
+      "records": ["claim-entel-570-shutdown-null-2027", "claim-entel-570-shutdown-null", "claim-rrdb-570-shutdate-null"],
+      "aliases": ["When was the 80-watt assembly shut down?", "Does ENTEL set a 570 shutDate?"]
+    }
+  ],
+  "next": [
+    {"id": "entel-570-operator-2027", "question": "Does ENTEL name an operator for 570?", "basis": "claim-entel-570-shutdown-null-2027", "query": "getentel.com reactors.json research-gnal operator null", "test": "ENTEL must name an operator; the null operator field alone does not."},
+    {"id": "entel-570-terminated-2027", "question": "Does ENTEL set a terminated date for 570?", "basis": "claim-entel-570-shutdown-null-2027", "query": "ENTEL 570 terminated decommissioning completed", "test": "ENTEL must set a terminated date; decommissioned status alone does not."},
+    {"id": "entel-570-csv-2027", "question": "Does the ENTEL CSV give a shut-down date for 570?", "basis": "claim-entel-570-shutdown-null-2027", "query": "getentel.com reactors.csv Lockheed Critical Experiment Reactor shut down", "test": "The CSV must give a shut-down date; the JSON null alone does not."}
+  ]
+}
