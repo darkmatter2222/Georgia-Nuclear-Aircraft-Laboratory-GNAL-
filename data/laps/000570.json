@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "nr103-cites-lac147",
+  "summary": "No, no available text of NR 103 cites LAC 147. On 2027-01-02, OSTI fulltext searches restricted to osti_id 4098163 (NP-9413; NR-103) for LAC-147, LAC and 4219253 each returned [] (HTTP 200, 2 bytes), and the OSTI biblio page (HTTP 200, 37,809 bytes) contains zero occurrences of 'LAC-147' or '4219253' (the single 'LAC' is inside a JavaScript hash) and states OSTI has no digital full text copy. The ACRS letter ML25161A106 lists NR 103 only as a reference and itself has no 147 or LAC. NR 103 is a 42-page report with no inspectable text, so a citation inside the print copy remains possible but unshown. This confirms laps 321, 559 and 564. No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "\"NR 103\" \"LAC 147\" Lockheed", "outcome": "OpenCode websearch: GNAL sources list (OSTI NR-103, LAC-147, NUREG-1125) and unrelated LAC aircraft registers; no record joining NR 103 to LAC 147."},
+    {"query": "GNAL Dawson Forest Reddit urban exploration 2027", "outcome": "OpenCode websearch: r/Georgia and r/abandoned GNAL threads, GNAL findings; public discussion only, no NR 103 citation."},
+    {"query": "NP-9413 NR-103 LAC-147 safeguards citation", "outcome": "OpenCode websearch: GNAL sources list and IAEA/NRC safeguards pages; no NP-9413 to LAC-147 join."},
+    {"query": "OSTI API 4098163 fulltext LAC-147 LAC 4219253 biblio", "outcome": "Shell curl: fulltext=LAC-147, fulltext=LAC and fulltext=4219253 with osti_id 4098163 each HTTP 200, 2 bytes, []; biblio page HTTP 200, 37,809 bytes, LAC-147 count 0, 4219253 count 0, 'digital full text' count 1 (no digital copy available)."}
+  ],
+  "sources": [
+    {"id": "src-osti-4098163-fulltext-570", "search": 4, "title": "OSTI API fulltext search: 4098163, LAC-147", "url": "https://www.osti.gov/api/v1/records?osti_id=4098163&fulltext=LAC-147", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1960-09-01", "family": "osti-4098163", "type": "primary OSTI API record"}
+  ],
+  "records": [
+    {
+      "id": "claim-nr103-no-lac147-fulltext-2027",
+      "kind": "claim",
+      "title": "No available NR 103 text cites LAC 147",
+      "date": "1960-09",
+      "detail": "On 2027-01-02, OSTI fulltext searches restricted to osti_id 4098163 (NP-9413; NR-103, 'RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM', 1960-09-01, Cashwell and Kahlson, Lockheed Nuclear Products) for LAC-147, LAC and 4219253 each returned [] (HTTP 200, 2 bytes). The OSTI biblio page (HTTP 200, 37,809 bytes) contains zero occurrences of 'LAC-147' or '4219253' (the single 'LAC' is inside a JavaScript hash) and states OSTI has no digital full text copy. The ACRS letter ML25161A106 lists NR 103 only as a reference and itself has no 147 or LAC. NR 103 is a 42-page report with no inspectable text, so a citation inside the print copy remains possible but unshown. This confirms laps 321, 559 and 564.",
+      "status": "tentative",
+      "rationale": "Direct OSTI fulltext, biblio and ACRS-letter checks on 2027-01-02; the fulltext [] results prove only that OSTI indexes no text for 4098163, not what the 42 print pages contain.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-osti-4098163-fulltext-570", "locator": "fulltext=LAC-147 / LAC / 4219253, osti_id 4098163; biblio page term counts, 2027-01-02", "stance": "supports", "note": "All three fulltext searches [] (2 bytes); biblio page LAC-147 count 0, 4219253 count 0, no digital full text copy available."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-nr103-osti-report-number-2027"},
+        {"relation": "supports", "target": "claim-nr103-lac147-unlocated"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "nr103-cites-lac147",
+      "revision": 2,
+      "topic": "Site",
+      "question": "Does NR 103 cite LAC 147 anywhere?",
+      "answer": "No. Not in any text that can be inspected. NR 103 is a 42-page Lockheed report from September 1960, but OSTI holds no digital copy of it, and every searchable trace of the report mentions only its own title and authors, never LAC 147. A citation inside the printed pages cannot be ruled out, but none is shown.",
+      "technical": "OSTI API fulltext searches restricted to osti_id 4098163 (NP-9413; NR-103, 'RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM', 1960-09-01, Cashwell and Kahlson, Lockheed Nuclear Products, Marietta, Ga., Pages: 42) for LAC-147, LAC and 4219253 each returned [] on 2027-01-02, and the OSTI biblio page (37,809 bytes) contains zero occurrences of 'LAC-147' or '4219253' and states OSTI has no digital full text copy. The ACRS letter ML25161A106 lists NR 103 only as a reference and itself has no 147 or LAC. The fulltext [] results prove only that OSTI indexes no text for 4098163; the uninspected 42-page print copy could still cite LAC 147, so the evidence establishes only that no citation is shown.",
+      "verdict": "Unresolved",
+      "records": ["claim-nr103-no-lac147-fulltext-2027", "claim-nr103-osti-report-number-2027", "claim-nr103-lac147-unlocated"],
+      "aliases": ["Does NR 103 full text cite LAC 147?", "What OSTI report number is NR 103?"]
+    }
+  ],
+  "next": [
+    {"id": "nr103-print-copy-lac147-2027", "question": "Does a print copy of NP-9413 cite LAC 147?", "basis": "claim-nr103-no-lac147-fulltext-2027", "query": "NP-9413 NR-103 print copy LAC 147 references", "test": "A print-copy transcription must list LAC 147; the OSTI citation alone does not."},
+    {"id": "nr103-acrs-references-2027", "question": "Does the ACRS letter reference list join NR 103 and LAC 147?", "basis": "claim-nr103-no-lac147-fulltext-2027", "query": "ML25161A106 references NR 103 LAC 147", "test": "The letter's reference list must join both numbers; either alone does not."},
+    {"id": "nr103-nsa-abstract-lac147-2027", "question": "Does NSA-15-004785 mention LAC 147?", "basis": "claim-nr103-no-lac147-fulltext-2027", "query": "NSA-15-004785 LAC 147 NR-103", "test": "The NSA abstract must mention LAC 147; the NSA number alone does not."}
+  ]
+}
