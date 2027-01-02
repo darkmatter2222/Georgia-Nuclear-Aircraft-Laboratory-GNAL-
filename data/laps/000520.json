@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "film-67567-hot-cell-ocr",
+  "summary": "No, sb0 does not show a hot cell number visually. The two storyboard3_L1 slides (600x450 px, 60x45-pixel tiles, 134 tiles, 00:00:00-00:11:02) were inspected directly as images and in a 4x nearest-neighbour zoom of the first 4x3 tiles. The legible title cards read 'Georgia NUCLEAR LABORATORIES (AFP No. 67)', 'Prepared for THE UNITED STATES AIR FORCE By LOCKHEED GEORGIA DIVISION' and 'PROGRESS REPORT Number One'; every tile caption is only a 'Reused Footage' timestamp. No tile shows a hot cell, building or room number. This confirms lap 297's OCR result visually; 60x45 tiles cannot exclude a small painted number in full-resolution frames.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "urGYMs0-UcM storyboard hot cell visual number", "outcome": "OpenCode websearch: generic storyboard guides only; no hot cell number or tile."},
+    {"query": "\"GNAL\" Georgia video discussions local blogs fresh angle 2027", "outcome": "OpenCode websearch: Facebook/Cute North Georgian GNAL posts, Fantastic Falcon Voyage blog, AdvRider GNAL history thread; public discussion only, no storyboard number."},
+    {"query": "urGYMs0-UcM storyboard sb0 hot cell building", "outcome": "OpenCode websearch: OSTI/INL hot-cell pages and storyboard-image guides; no 67567 tile number."},
+    {"query": "YouTube urGYMs0-UcM GNAL film hot cell", "outcome": "OpenCode websearch: YouTube 'Dawsonville Georgia Nuclear Aircraft Laboratory 1959' (hot cell building, first hot tests 15 December 1958), Reddit r/chernobyl thread; no tile number."},
+    {"query": "yt-dlp -f sb0 urGYMs0-UcM visual inspection 2027-01-02", "outcome": "Shell yt-dlp: sb0 mhtml 76,944 bytes already downloaded; parsed to storyboard3_L1 M0/M1 (600x450 px each). Read both slides as images and a 4x zoom of the first 4x3 tiles: title cards legible, no hot cell/building number; captions are 'Reused Footage' timestamps only."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-sb0-visual-no-hot-cell-number",
+      "kind": "claim",
+      "title": "Visual inspection of sb0 tiles shows no hot cell number",
+      "date": "2027-01-02",
+      "detail": "The sb0 storyboard3_L1 slides for YouTube urGYMs0-UcM (600x450 px each, 60x45-pixel tiles, 134 tiles covering 00:00:00-00:11:02) were inspected directly as images and in a 4x nearest-neighbour zoom of the first 4x3 tiles. Legible title cards read 'Georgia NUCLEAR LABORATORIES (AFP No. 67)', 'Prepared for THE UNITED STATES AIR FORCE By LOCKHEED GEORGIA DIVISION' and 'PROGRESS REPORT Number One, Contract No. AF 33(600)-3605'. Every tile caption is only a 'Reused Footage' timestamp. No tile visibly shows a hot cell, building or room number. At 60x45 pixels a small painted number could still be hidden, so this limits the conclusion to the storyboard tiles, not full-resolution frames.",
+      "status": "tentative",
+      "rationale": "Direct visual inspection of both slides plus zoom, confirming lap 297 OCR; tile resolution is the limiting factor.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "Storyboard sb0, storyboard3_L1 M0 and M1, full slides and 4x zoom of first 4x3 tiles", "stance": "supports", "note": "Title cards legible (AFP No. 67, Progress Report Number One); captions are timestamps only; no hot cell/building number visible in any tile."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-storyboard-no-hot-cell-number-ocr"},
+        {"relation": "supports", "target": "claim-67567-no-hot-cell-number-captions"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "film-67567-higher-res-storyboard",
+      "revision": 3,
+      "topic": "Photographs and films",
+      "question": "Does the sb0 storyboard for film 67567 show a hot cell number visually?",
+      "answer": "No. Looking directly at the storyboard pictures, the legible title cards name Air Force Plant 67 and Progress Report Number One, but no tile shows a hot cell, building or room number. The pictures are only 60 by 45 pixels per tile, so a small number in the full film could still be missed.",
+      "technical": "The sb0 storyboard3_L1 slides are 600x450 px grids of 60x45-pixel tiles (134 tiles, 5-second intervals, 00:00:00-00:11:02). Both slides were read as images and the first 4x3 tiles were inspected in a 4x nearest-neighbour zoom. Title cards were legible ('Georgia NUCLEAR LABORATORIES (AFP No. 67)', 'Prepared for THE UNITED STATES AIR FORCE By LOCKHEED GEORGIA DIVISION', 'PROGRESS REPORT Number One'); every tile caption is only a 'Reused Footage' timestamp. Lap 297 OCR of the same tiles also found no hot cell or building number. The conclusion is limited to the 60x45 storyboard tiles, not full-resolution frames.",
+      "verdict": "Documented",
+      "records": ["claim-67567-sb0-visual-no-hot-cell-number", "claim-67567-no-higher-res-storyboard-451"],
+      "aliases": ["Is there a higher-resolution storyboard for the 1959 GNAL film?", "Does a higher-resolution storyboard show a hot cell number?", "Did the largest preview images for film 67567 reveal a hot-cell number?"]
+    }
+  ],
+  "next": [
+    {"id": "sb1-sb2-hot-cell-visual", "question": "Do sb1 or sb2 tiles show a hot cell number visually?", "basis": "claim-67567-sb0-visual-no-hot-cell-number", "query": "urGYMs0-UcM sb1 sb2 storyboard visual hot cell", "test": "An sb1/sb2 tile must visibly show a hot cell number; sb0 alone does not."},
+    {"id": "nara-67567-full-frame-hot-cell", "question": "Does a full-resolution frame from NARA 67567 show a hot cell number?", "basis": "claim-67567-sb0-visual-no-hot-cell-number", "query": "NARA 67567 full frame hot cell building number", "test": "A full-resolution frame must show a number; the 60x45 storyboard alone does not."},
+    {"id": "progress-report-one-af33600-3605", "question": "Does Progress Report Number One (AF 33(600)-3605) name a hot cell number?", "basis": "claim-67567-sb0-visual-no-hot-cell-number", "query": "\"AF 33(600)-3605\" \"Progress Report\" hot cell", "test": "A report text must name a hot cell number; the title card alone does not."}
+  ]
+}
