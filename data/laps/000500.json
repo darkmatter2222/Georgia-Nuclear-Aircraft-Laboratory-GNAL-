@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-favorited-499",
+  "summary": "No, no favorited Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Newspapers.com blog and help pages, Favorited Help Center clipping FAQ, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest, Chester Goolrick III obituary, and unrelated Goolrick and clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping favorited, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Newspapers.com blog clippings strategies, Newspapers.com radio, ProQuest, NYU Undercover Reporting 13461, Williams Chester Goolrick remembrance, Clearview Library, UChicago guides, Wikipedia Newspapers.com, Robert Goolrick NYT obituary; no favorited clipping for 399075614."},
+    {"query": "\"GNAL\" Georgia video discussions local blogs, Dawson Forest, 2027 fresh angle", "outcome": "OpenCode websearch: Facebook Jasper GA News GNAL post, Dawson County News Mahaffey, PickensProgress GNAL, Trip Explorers Guide GNAL, Dawson Forest Wikipedia; public discussion only, no favorited clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping favorited", "outcome": "OpenCode websearch: Favorited Help Center Clipping FAQ, StoryCorps Allie and Chester Goolrick, Chester Goolrick III obituary, GoFundMe Allie Goolrick, NYU Undercover Reporting 13461, Favorited Oct 21 2026, Robert Goolrick NYT obituary, Favorited General, TikTok cli-tools, FamilySearch Chester Bernard Goolrick Jr.; no favorited clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" favorited", "outcome": "OpenCode websearch: Newspapers.com Atlanta Constitution Sep 28, 1977 Page 30, Chester Chong, Times Leader, Chester Ford, Delaware County Daily Times, Chester Bruno; no favorited Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping favorited", "outcome": "OpenCode websearch: Favorited Help Center, clipping.net, X clipping help, Digiday clipping, Streampal leaderboards, Coyier favorited tweets, Clyper; no favorited clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-favorited-399075614-500",
+      "kind": "claim",
+      "title": "No favorited Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a favorited Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Newspapers.com blog and help pages, Favorited Help Center clipping FAQ, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest, Chester Goolrick III obituary, and unrelated Goolrick and clipping results. No favorited clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a favorited clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no favorited clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-liked-399075614-499"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-favorited", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, filed in the clipper's favorites folder as favorited for that issue?", "answer": "No. Searches on January 1, 2027 found no favorited Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, Newspapers.com blog and help pages, Favorited Help Center, NYU Undercover Reporting 1979 articles, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-favorited-399075614-500"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever filed in the clipper's favorites folder as favorited for that issue?"], "technical": "The test required a clipping explicitly shown as favorited for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com and Favorited pages. This establishes no favorited clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-pinned-500", "question": "Does any record show a Chester Goolrick clipping for 399075614 as pinned?", "basis": "claim-newspaperscom-no-chester-clipping-favorited-399075614-500", "query": "newspapers.com 399075614 Chester Goolrick clipping pinned, May 20 1978", "test": "A pinned Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-starred-500", "question": "Does any record show a Chester Goolrick clipping for 399075614 as starred?", "basis": "claim-newspaperscom-no-chester-clipping-favorited-399075614-500", "query": "newspapers.com 399075614 Chester Goolrick clipping starred, May 20 1978", "test": "A starred Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
