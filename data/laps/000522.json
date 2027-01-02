@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "medialz-r1-range",
+  "summary": "No, the -r1-2 Range GET does not return ftyp. On 2027-01-02 a Range bytes=0-15 request for 342-usaf-27180-r1-2.mp4 returned HTTP 200 (not 206), Content-Type text/html, 5,454 bytes, first bytes '<!doctype html><', with Accept-Ranges: bytes advertised but the Range header ignored and X-Cache: Error from cloudfront, ETag \"75392c3c69e26771141dcc91acba67e5\" and Last-Modified Thu, 31 Dec 2026 01:29:10 GMT. This is the same 5,454-byte SPA shell as -r1 (lap 517). A search also surfaced The Archive Project's 342-usaf-27180_1 (Progress Report No. 1, first quarter 1959), so a mirror may exist under a different naming scheme, but that does not make the guessed -r1-2 medialz URL an MP4.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "342-usaf-27180-r1-2 Range bytes=0-15", "outcome": "OpenCode websearch: NARA catalog search, MDN/RFC Range header docs and CloudFront Range GET docs; no 27180-r1-2 hit."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" public forums Reddit fresh angle 2027", "outcome": "OpenCode websearch: Reddit r/Georgia, r/abandoned, r/Undergrounds and r/EngineeringPorn GNAL threads; public discussion only, no medialz or ftyp evidence."},
+    {"query": "\"342-usaf-27180-r1-2\" mp4", "outcome": "OpenCode websearch: YouTube, Archive Project and Cisco/JFIF pages; no -r1-2 mp4 hit."},
+    {"query": "NARA medialz mopix 342-usaf 27180 r1-2 ftyp", "outcome": "OpenCode websearch: The Archive Project 342-usaf-27180_1 (Progress Report No. 1, first quarter 1959, Part 1), other 342-USAF Archive Project parts and NARA mopix pages; no medialz -r1-2 ftyp hit."},
+    {"query": "curl Range bytes=0-15 342-usaf-27180-r1-2.mp4 2027-01-02", "outcome": "Shell curl with Range header: HTTP 200, text/html, 5,454 bytes, first 16 bytes 3C 21 64 6F 63 74 79 70 65 20 68 74 6D 6C 3E 3C ('<!doctype html><'), Accept-Ranges: bytes, X-Cache Error from cloudfront, ETag 75392c3c69e26771141dcc91acba67e5."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nara-r1-2-no-ftyp-2027",
+      "kind": "claim",
+      "title": "Range GET on -r1-2 still returns HTML shell, no ftyp",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, a Range bytes=0-15 request for 342-usaf-27180-r1-2.mp4 returned HTTP 200 (not 206), Content-Type text/html, Content-Length 5454, first bytes '<!doctype html><', with Accept-Ranges: bytes advertised but the Range header ignored, X-Cache: Error from cloudfront, ETag \"75392c3c69e26771141dcc91acba67e5\" and Last-Modified Thu, 31 Dec 2026 01:29:10 GMT. No MP4 ftyp box was returned. This is the same 5,454-byte catalog SPA shell as the -r1 form (lap 517) and does not prove the MP4 is absent under another URL; a search surfaced The Archive Project's 342-usaf-27180_1 part.",
+      "status": "tentative",
+      "rationale": "Direct Range probe of the -r1-2 form on 2027-01-02; a single guessed path cannot prove absence elsewhere.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-nara-medialz-27180-r1", "locator": "Range bytes=0-15 on -r1-2 form, response headers and first 16 bytes, 2027-01-02", "stance": "supports", "note": "HTTP 200 text/html, 5,454 bytes, '<!doctype html><'; no 206, no ftyp; ETag 75392c3c69e26771141dcc91acba67e5."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-nara-r1-no-ftyp-2027"},
+        {"relation": "supports", "target": "claim-nara-r1-range-html"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "nara-27180-r1-ftyp",
+      "revision": 2,
+      "topic": "Archive",
+      "question": "Does the -r1-2 medialz file for NARA film 67567 start with MP4 ftyp bytes?",
+      "answer": "No. Asking the guessed -r1-2 URL for just its first 16 bytes returned the National Archives website shell in HTML, not video data. The first bytes were the start of an HTML document, not the ftyp marker an MP4 file should have. That shows this guessed URL does not serve the video; a mirror under a different name, such as The Archive Project's 342-usaf-27180_1, may exist.",
+      "technical": "A Range: bytes=0-15 request to https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180-r1-2.mp4 returned HTTP 200 (not 206 Partial Content), Content-Type text/html, Content-Length 5454, Accept-Ranges: bytes but no Content-Range, and first bytes 3C 21 64 6F 63 74 79 70 65 20 68 74 6D 6C 3E 3C ('<!doctype html><'), with X-Cache: Error from cloudfront and ETag \"75392c3c69e26771141dcc91acba67e5\". The -r1 form was identical on 2027-01-02. An MP4 file's first bytes should contain an ftyp box; an HTML doctype means the catalog's SPA shell was served instead. Websearch also found The Archive Project's https://thearchiveproject.com/video/342-usaf-27180_1 (Progress Report No. 1, first quarter 1959, Part 1), a different naming scheme.",
+      "verdict": "Documented",
+      "records": ["claim-nara-r1-2-no-ftyp-2027", "claim-nara-r1-no-ftyp-2027"],
+      "aliases": ["Is 342-usaf-27180-r1-2.mp4 a real MP4 file?", "Does NARA serve film 67567 as an MP4 at the guessed medialz URL?", "Does the -r1 medialz file for NARA film 67567 start with MP4 ftyp bytes?"]
+    }
+  ],
+  "next": [
+    {"id": "archiveproject-27180-1-parts", "question": "Does The Archive Project host multiple parts of 342-usaf-27180?", "basis": "claim-nara-r1-2-no-ftyp-2027", "query": "thearchiveproject 342-usaf-27180 parts", "test": "Archive Project pages must list 342-usaf-27180 parts beyond _1; the medialz shell alone does not."},
+    {"id": "archiveproject-27180-1-video", "question": "Does the Archive Project 342-usaf-27180_1 page serve a playable video file?", "basis": "claim-nara-r1-2-no-ftyp-2027", "query": "thearchiveproject video 342-usaf-27180_1 mp4", "test": "The _1 page must link a playable video; a description alone does not."},
+    {"id": "archiveproject-27180-1-mp4-range", "question": "Does a Range request on the Archive Project 27180_1 file return ftyp?", "basis": "claim-nara-r1-2-no-ftyp-2027", "query": "thearchiveproject 342-usaf-27180_1 Range ftyp", "test": "A Range request must return 206 with ftyp; a page description alone does not."}
+  ]
+}
