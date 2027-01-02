@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-bookmarked-496",
+  "summary": "No, no bookmarked Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com homepage, Chester Goolrick III obituary, other May 20, 1978 pages, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, StoryCorps, Central Rappahannock Goolrick records, Newspapers.com profiles including a member literally named bookmarked, and unrelated Goolrick results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping bookmarked on page, May 20 1978", "outcome": "OpenCode websearch: Newspapers.com homepage, Chester Goolrick III obituary, Latrobe Bulletin May 20, 1978 page 14, San Francisco Chronicle May 20, 1978 page 43, ProQuest LibGuides, Wikipedia Newspapers.com, Indianapolis Recorder May 20, 1978, Knox County Library; no bookmarked clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" reader questions, local news, fresh angle", "outcome": "OpenCode websearch: Dawson County News Mahaffey, Forsyth News Mahaffey, PickensProgress, Dawson County News pageant queen, Vanguard, Unfamiliar Land; public discussion only, no bookmarked clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping bookmarked", "outcome": "OpenCode websearch: NYU Undercover Reporting 1979, Facing South May 14, 1978, New Yorker 1956, StoryCorps, Central Rappahannock 2004-019-014, Undercover Reporting book; no bookmarked clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" bookmarked", "outcome": "OpenCode websearch: Newspapers.com Free Lance-Star Lineage, bookmarked profile, jjgoolsk, gillrick, Goochr399, p_moose2, Delaware County Daily Times Chester 1977, Daily Local News browse; no bookmarked Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping bookmarked", "outcome": "OpenCode websearch: Central Rappahannock 2014-040-020, Frances Bernard White Goolrick, Virginia Department of Conservation history records, Virginia Museum John T. Goolrick, Project Gutenberg John T. Goolrick, Robert Goolrick memoir; no bookmarked clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-bookmarked-399075614-497",
+      "kind": "claim",
+      "title": "No bookmarked Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a bookmarked Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Newspapers.com homepage, Chester Goolrick III obituary, other May 20, 1978 pages, NYU Undercover Reporting 1979, Facing South May 14, 1978 Goolrick story, StoryCorps, Central Rappahannock Goolrick records, Newspapers.com profiles including a member literally named bookmarked, and unrelated Goolrick results. No bookmarked clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a bookmarked clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no bookmarked clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-featured-399075614-496"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-bookmarked", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, as bookmarked by its clipper for that issue?", "answer": "No. Searches on January 1, 2027 found no bookmarked Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, Newspapers.com homepage and profiles, NYU Undercover Reporting 1979 articles, StoryCorps, Facing South and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-bookmarked-399075614-497"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever bookmarked by its clipper for that issue?"], "technical": "The test required a clipping explicitly shown as bookmarked for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages, including a profile named bookmarked. This establishes no bookmarked clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-saved-497", "question": "Does any record show a Chester Goolrick clipping for 399075614 as saved?", "basis": "claim-newspaperscom-no-chester-clipping-bookmarked-399075614-497", "query": "newspapers.com 399075614 Chester Goolrick clipping saved on page, May 20 1978", "test": "A saved Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-liked-497", "question": "Does any record show a Chester Goolrick clipping for 399075614 as liked?", "basis": "claim-newspaperscom-no-chester-clipping-bookmarked-399075614-497", "query": "newspapers.com 399075614 Chester Goolrick clipping liked on page, May 20 1978", "test": "A liked Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
