@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-cdmalt-name",
+  "summary": "No, DLG does not name the tower structure. The dlg.usg.edu record for gsu_ajc_5404 (HTTP 200, 19,710 bytes) contains zero occurrences of 'tower' or 'cooling', and its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' Its two Location coordinates are county-level (Dawson County, 34.4443, -84.17064) and town-level (Dawsonville, 34.42121, -84.11908) — neither is landmark-specific. The GSU ContentDM cdmalt ('tower and cooling pipes') is the only field naming the feature, and it gives no proper name. Secondary accounts name functions only (gravity-fed cooling tower NE of admin, meteorological tower NW, 320-foot aircraft warning tower) without tying any to the mast in this frame. This confirms laps 308, 529 and 535.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG gsu_ajc_5404 tower cooling pipes name", "outcome": "OpenCode websearch: generic cooling-tower piping guides; no DLG tower name."},
+    {"query": "GNAL GeorgiaUnlocked Georgia cities video discussion 2027", "outcome": "OpenCode websearch: Georgia cities videos, GeorgiaUnlocked, Georgia country travel; public discussion only, no tower name."},
+    {"query": "dlg.usg.edu gsu_ajc_5404 Dawsonville reactor plant life", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 (June 23, 1960, Bennett) and gsu_ajc_5400; envelope inscription only, no tower name."},
+    {"query": "AJCN045-064f DLG tower structure building", "outcome": "OpenCode websearch: DLG record and GSU digital collection page; no tower structure or building name."},
+    {"query": "curl dlg.usg.edu/record/gsu_ajc_5404 tower cooling coordinates 2027-01-02", "outcome": "Shell curl: HTTP 200, 19,710 bytes; 'tower' count 0, 'cooling' count 0, description is envelope inscription only; Locations 34.4443,-84.17064 (Dawson County) and 34.42121,-84.11908 (Dawsonville)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-5404-no-tower-name",
+      "kind": "claim",
+      "title": "DLG record for 5404 names no tower structure",
+      "date": "1960-06-23",
+      "detail": "On 2027-01-02, the DLG record for gsu_ajc_5404 (Georgia Nuclear Aircraft Laboratory, Dawsonville, June 23, 1960, Charles Bennett) contained zero occurrences of 'tower' or 'cooling'. Its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' Its Location fields give county-level coordinates (Dawson County, 34.4443, -84.17064) and town-level coordinates (Dawsonville, 34.42121, -84.11908), neither landmark-specific. The GSU ContentDM cdmalt ('tower and cooling pipes') is the only field naming the feature and gives no proper name, building number or tower type. Secondary accounts name functions only (gravity-fed water cooling tower northeast of the Nuclear Support Facility admin buildings, meteorological tower northwest, 320-foot aircraft warning tower) without tying any to the mast in this frame.",
+      "status": "tentative",
+      "rationale": "Direct DLG record fetch on 2027-01-02 confirming laps 308, 529 and 535; location facets are county/town level.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-api", "locator": "DLG record gsu_ajc_5404, all text, 2027-01-02", "stance": "supports", "note": "'tower' count 0, 'cooling' count 0; description is envelope inscription only; Locations are county 34.4443,-84.17064 and town 34.42121,-84.11908."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cdmalt-no-building-mapping-2027"},
+        {"relation": "supports", "target": "claim-ajc-5404-tower-no-proper-name-2027"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-tower-name",
+      "revision": 3,
+      "topic": "Photographs and films",
+      "question": "Does DLG name the tower structure in photo 5404?",
+      "answer": "No. The Digital Library of Georgia record for this 1960 photo never uses the words “tower” or “cooling” — its only description is the envelope note “Dawsonville reactor plant life, atomic reactor.” Its two coordinates are just the county and the town of Dawsonville, not the landmark itself. The only place the tower is mentioned at all is the archive's generic caption, “tower and cooling pipes”, with no name attached.",
+      "technical": "dlg.usg.edu/record/gsu_ajc_5404 (HTTP 200, 19,710 bytes, fetched 2027-01-02) contains zero occurrences of 'tower' or 'cooling'; description is 'Inscribed on negative envelope: \"Dawsonville reactor plant life, atomic reactor.\"' Location facets give 'United States, Georgia, Dawson County, 34.4443, -84.17064' and 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908' — county and town level, not landmark-specific. The GSU ContentDM cdmalt for AJCN045-064f reads 'The 1960 test phase shows a black-and-white photo of Georgia's nuclear aircraft lab with tower and cooling pipes.' Secondary accounts name functions only (gravity-fed water cooling tower northeast of the Nuclear Support Facility admin buildings, meteorological tower northwest, 320-foot aircraft warning tower) and neither maps the mast in this frame to a name or number.",
+      "verdict": "Unresolved",
+      "records": ["claim-dlg-5404-no-tower-name", "claim-cdmalt-no-building-mapping-2027"],
+      "aliases": ["Is the tower in AJC 5404 a cooling tower?", "What building is the tower in photo 5404?", "Does any source name the tower or cooling pipes in AJC photo 5404?", "Does cdmalt map the tower and cooling pipes in AJC photo 5404 to a GNAL building?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-dlg-json-tower", "question": "Does the DLG JSON record for 5404 name the tower?", "basis": "claim-dlg-5404-no-tower-name", "query": "dlg.usg.edu record gsu_ajc_5404.json tower", "test": "The JSON record must name a building; HTML alone does not."},
+    {"id": "ajc-5404-fulltext-tower", "question": "Does DLG fulltext search return a tower caption for 5404?", "basis": "claim-dlg-5404-no-tower-name", "query": "DLG fulltext AJCN045-064f tower", "test": "Fulltext must name the tower; the envelope inscription alone does not."},
+    {"id": "ajc-5404-gsu-cdm-ref", "question": "Does the GSU CDM ref page for 5404 name the tower?", "basis": "claim-dlg-5404-no-tower-name", "query": "digitalcollections.library.gsu.edu cdm ref collection ajc id 5404 tower", "test": "The CDM ref page must name a building; cdmalt alone does not."}
+  ]
+}
