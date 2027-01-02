@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "lead": "nr103-fulltext-lac147",
+  "summary": "No, NR 103 full text does not show a LAC 147 citation — because its full text is not available. A 1960 date-filtered OSTI API search for 'NR-103' returned exactly one record: OSTI 4098163, NP-9413; NR-103, 'RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM', 1960-09-01, by Cashwell, R J and Kahlson, D E, Lockheed Nuclear Products, Marietta, Ga., 42 pages, NSA-15-004785. The OSTI biblio page states 'OSTI does not have a digital full text copy available' and servlets/purl/4098163 returns 404. No author or title search ties Cashwell/Kahlson or NP-9413 to LAC-147. This locates NR 103 (closing the lap 321 gap) but does not establish any LAC 147 citation; the claim rests on a 42-page text not yet inspected. No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "NR 103 full text LAC 147 September 1960", "outcome": "OpenCode websearch: GNAL findings listing NR 103 full text not located and Wisconsin NR 103 water code; no NR 103 text naming LAC 147."},
+    {"query": "\"Dawsonville\" Lockheed reactor historical societies oral histories fresh angle 2027", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Dawson County News Mahaffey history, North Georgia History, GNAL findings; public discussion only, no NR 103 full text."},
+    {"query": "NR-103 LAC-147 safeguards reference", "outcome": "OpenCode websearch: GNAL findings and OSTI sources list; no record joining NR 103 to LAC 147."},
+    {"query": "OSTI API NR-103 publication_date 1960 date filter", "outcome": "Shell Python OSTI API v1: search=NR-103 with 01/01/1960-12/31/1960 returned exactly 1 record, X-Total 1: 4098163, 1960-09-01, NP-9413; NR-103, RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM. 'High Power Test Program' with the same filter also returned only 4098163."},
+    {"query": "OSTI API osti_id 4098163 NR-103 record", "outcome": "Shell Python OSTI API v1: 4098163, report_number 'NP-9413; NR-103', title RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM, publication_date 1960-09-01, authors Cashwell, R J and Kahlson, D E, research org Lockheed Nuclear Products, Marietta, Ga., format 'Pages: 42', nsa_number NSA-15-004785, identifier NONE."},
+    {"query": "OSTI 4098163 NP-9413 NR-103 full text", "outcome": "OpenCode websearch: OSTI API docs and FAQs only; Cashwell/Kahlson LAC-147 search gave unrelated Caswell pages; biblio page fetched directly: 'OSTI does not have a digital full text copy available'; servlets/purl/4098163 HTTP 404."}
+  ],
+  "sources": [
+    {"id": "src-osti-4098163-559", "search": 5, "title": "OSTI API v1 record 4098163, NP-9413; NR-103", "url": "https://www.osti.gov/api/v1/records?osti_id=4098163", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1960-09-01", "family": "osti-4098163", "type": "primary OSTI API record"},
+    {"id": "src-osti-biblio-4098163", "search": 6, "title": "OSTI biblio 4098163, NR-103 full-text availability", "url": "https://www.osti.gov/biblio/4098163", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "1960-09-01", "family": "osti-4098163", "type": "primary OSTI biblio page"}
+  ],
+  "records": [
+    {
+      "id": "claim-nr103-osti-4098163-no-fulltext-2027",
+      "kind": "claim",
+      "title": "OSTI locates NR-103 as 4098163 but holds no digital full text",
+      "date": "1960-09",
+      "detail": "A 1960 date-filtered OSTI API search for 'NR-103' returned exactly one record (X-Total 1): OSTI 4098163, report number 'NP-9413; NR-103', title 'RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM', publication_date 1960-09-01, authors Cashwell, R J and Kahlson, D E, research organization Lockheed Nuclear Products, Marietta, Ga., format 'Pages: 42', NSA number NSA-15-004785. The OSTI biblio page states 'OSTI does not have a digital full text copy available' and servlets/purl/4098163 returns HTTP 404. No search ties the report to LAC-147. NR 103 is therefore located as a 42-page report, but no inspected text establishes whether it cites LAC 147. This confirms lap 321 and resolves its report-number gap.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API and biblio fetches on 2027-01-02; absence of a digital copy is a statement about OSTI holdings, not about the printed report's contents.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-osti-4098163-559", "locator": "osti_id 4098163, report_number / title / publication_date / authors / format fields", "stance": "supports", "note": "NP-9413; NR-103, 1960-09-01, Cashwell and Kahlson, Lockheed Nuclear Products, Marietta, Ga., 42 pages, NSA-15-004785."},
+        {"source": "src-osti-biblio-4098163", "locator": "full-text availability notice, fetched 2027-01-02", "stance": "supports", "note": "'OSTI does not have a digital full text copy available'; servlets/purl/4098163 HTTP 404."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-nr103-lac147-unlocated"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "nr103-cites-lac147",
+      "revision": 1,
+      "topic": "Site",
+      "question": "Does NR 103 full text cite LAC 147?",
+      "answer": "No. Not in any text that can be inspected. The report is now located: it is OSTI 4098163, a 42-page Lockheed report dated September 1960. But OSTI holds no digital full text of it, so no one can verify a LAC 147 citation from the available record, and no other search ties the two reports together.",
+      "technical": "OSTI API v1 with search=NR-103 and publication_date_start/end 01/01/1960-12/31/1960 returned exactly one record (X-Total 1): OSTI 4098163, report_number 'NP-9413; NR-103', title 'RADIATION EFFECTS REACTOR HIGH POWER TEST PROGRAM', publication_date 1960-09-01, authors Cashwell, R J and Kahlson, D E, research organization Lockheed Nuclear Products, Marietta, Ga., format 'Pages: 42', NSA-15-004785. The OSTI biblio page states 'OSTI does not have a digital full text copy available' and servlets/purl/4098163 returns HTTP 404. Web searches for '\"NR 103\" \"LAC 147\"' and Cashwell/Kahlson with LAC-147 find no join. The ACRS letter (ML25161A106) lists NR 103 only as a reference and itself has no 147. A citation inside the uninspected 42-page text remains possible; the evidence establishes only that none is shown.",
+      "verdict": "Unresolved",
+      "records": ["claim-nr103-osti-4098163-no-fulltext-2027", "claim-nr103-lac147-unlocated"],
+      "aliases": ["Does NR 103 cite LAC 147 anywhere?", "What OSTI report number is NR 103?"]
+    }
+  ],
+  "next": [
+    {"id": "nr103-nsa-15785-2027", "question": "Does NSA-15-004785 abstract NR-103 with a LAC 147 mention?", "basis": "claim-nr103-osti-4098163-no-fulltext-2027", "query": "NSA-15-004785 NR-103 Cashwell", "test": "An NSA abstract must mention LAC 147; the OSTI citation alone does not."},
+    {"id": "nr103-eds-4098163-2027", "question": "Does EDS hold a 42-page NP-9413 copy?", "basis": "claim-nr103-osti-4098163-no-fulltext-2027", "query": "NP-9413 NR-103 42 pages Lockheed Nuclear Products", "test": "A holding must name a scanned or paper copy; the OSTI citation alone does not."},
+    {"id": "nr103-lac147-citation-2027", "question": "Does any secondary source cite NR-103 alongside LAC-147?", "basis": "claim-nr103-osti-4098163-no-fulltext-2027", "query": "NR-103 LAC-147 safeguards citation", "test": "A secondary source must join the two report numbers; separate mentions do not."}
+  ]
+}
