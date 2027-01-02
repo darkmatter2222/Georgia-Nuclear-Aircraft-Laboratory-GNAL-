@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-1972-clearance",
+  "summary": "No, DLG holds no 1972 clearance report naming drums. On 2027-01-02, DLG API search_field=metadata for 'Dawson Forest clearance drum' with the 1972 year-range filter returned total_count 0, and search_field=title with the same query and range also returned 0; search_field=both returned total_count 50, the same generic 1972 set as the fulltext search (Farmers and consumers market bulletins first); 'clearance drum' in metadata with the 1972 range returned 0. Even unfiltered, metadata for 'Dawson Forest 1972' returned 556 generic items (forest statistics, Chattahoochee National Forest map, Dawson County newspapers first). No metadata or title record names drums and 1972 together. This confirms laps 309, 554 and 560; the 1972 clearance is known only from later accounts (Facing South 1991: state health department ruled the forest fit for any use on June 22, 1972). No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG 1972 clearance Dawson Forest drum", "outcome": "OpenCode websearch: GNAL findings (DLG holds no 1972 clearance report; 1972 clearance not shown to mention the drum leak) and Facing South 1991 (June 22, 1972 state health department ruling); no DLG record."},
+    {"query": "\"Dawson Forest\" nuclear public forums Reddit fresh angle 2027", "outcome": "OpenCode websearch: r/Georgia GNAL threads, Explore Helen, packgoats blog, Pickens Progress; public discussion only, no 1972 clearance record."},
+    {"query": "site:dlg.usg.edu Dawson Forest 1972 clearance", "outcome": "OpenCode websearch: DLG 1997-1999 environmental report, 2004-2007 nongame wildlife report, 1972 Dawson County newspapers; no 1972 clearance report."},
+    {"query": "DLG API metadata title both Dawson Forest clearance drum 1972 range", "outcome": "Shell Python DLG API: metadata 'Dawson Forest clearance drum' 1972 range total_count 0; title same query and range total_count 0; both total_count 50 (Farmers and consumers market bulletins first); metadata 'clearance drum' 1972 range total_count 0; unfiltered metadata 'Dawson Forest 1972' total_count 556 (forest statistics, Chattahoochee National Forest map, Dawson County newspapers first)."}
+  ],
+  "sources": [
+    {"id": "src-dlg-metadata-1972-clearance-566", "search": 4, "title": "DLG API metadata search: Dawson Forest clearance drum, 1972", "url": "https://dlg.usg.edu/records.json?q=Dawson+Forest+clearance+drum&search_field=metadata&api_version=2&per_page=5&range[year_facet][begin]=1972&range[year_facet][end]=1972", "publisher": "Digital Library of Georgia", "published": "2027-01-02", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-metadata-1972-clearance-2027",
+      "kind": "claim",
+      "title": "DLG metadata and title give zero 1972 clearance drum records",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=metadata for q='Dawson Forest clearance drum' with range[year_facet] 1972-1972 returned total_count 0, and search_field=title with the same query and range also returned total_count 0; search_field=both returned total_count 50, the same generic 1972 set as the fulltext search (Farmers and consumers market bulletins first). q='clearance drum' in metadata with the 1972 range returned total_count 0. Unfiltered metadata for q='Dawson Forest 1972' returned total_count 556, first results Forest statistics for central Georgia, 1972, a Chattahoochee National Forest map and Dawson County newspapers — none a clearance report. No metadata or title record names drums and 1972 together. This confirms laps 309, 554 and 560.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02 across metadata, title and both fields; zero counts in metadata and title are decisive for those fields, while 'both' inherits the fulltext token matches.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-metadata-1972-clearance-566", "locator": "response.pages.total_count, metadata/title/both fields, 1972 range, 2027-01-02", "stance": "supports", "note": "metadata total_count 0; title total_count 0; both total_count 50 (Farmers bulletins first); metadata 'clearance drum' 1972 range total_count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-drum-clearance-2027"},
+        {"relation": "supports", "target": "claim-dlg-fulltext-1972-clearance-range"},
+        {"relation": "supports", "target": "claim-dlg-fulltext-no-1972-clearance"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-1972-clearance",
+      "revision": 3,
+      "topic": "Incident",
+      "question": "Does DLG hold a 1972 clearance report?",
+      "answer": "No. Searching the Digital Library of Georgia by title and by catalog metadata for Dawson Forest, clearance and drums in 1972 returns nothing at all. A combined search returns only ordinary 1972 publications, and the full text contains no “drum clearance” phrase. The clearance decision itself is known from later accounts, but its 1972 report is not in DLG under these searches.",
+      "technical": "DLG API (api_version=2) on 2027-01-02 returned total_count 0 for search_field=metadata and for search_field=title with q='Dawson Forest clearance drum' and range[year_facet] 1972-1972, and total_count 0 for metadata q='clearance drum' in 1972; search_field=both returned 50 generic 1972 items (Farmers and consumers market bulletins first), inheriting fulltext token matches. Fulltext returned 0 for quoted '\"drum clearance\"', 50 generic items for 'Dawson Forest clearance drum 1972' in 1972, and 13 Farmers bulletins for 'clearance drum' in 1972 (laps 554, 560). Unfiltered metadata for 'Dawson Forest 1972' returned 556 generic items. Facing South (1991) reports the state health department ruled the forest fit for any use on June 22, 1972, but no DLG title or metadata record for that report was found.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-metadata-1972-clearance-2027", "claim-dlg-fulltext-drum-clearance-2027", "claim-dlg-fulltext-1972-clearance-range"],
+      "aliases": ["Does DLG fulltext return a 1972 clearance record?", "Does DLG fulltext return a drum clearance?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-1972-clearance-description-2027", "question": "Does DLG description search return a 1972 clearance record?", "basis": "claim-dlg-metadata-1972-clearance-2027", "query": "dlg.usg.edu records description Dawson Forest clearance 1972", "test": "A description search must return a 1972 clearance record; metadata/title zeros alone do not."},
+    {"id": "dlg-1972-clearance-subject-2027", "question": "Does DLG subject search return a 1972 clearance record?", "basis": "claim-dlg-metadata-1972-clearance-2027", "query": "dlg.usg.edu subject Dawson Forest clearance 1972", "test": "A subject search must return a 1972 clearance record; metadata/title zeros alone do not."},
+    {"id": "dlg-1972-clearance-creator-2027", "question": "Does DLG creator search return a 1972 clearance record?", "basis": "claim-dlg-metadata-1972-clearance-2027", "query": "dlg.usg.edu creator Dawson Forest clearance 1972", "test": "A creator search must return a 1972 clearance record; metadata/title zeros alone do not."}
+  ]
+}
