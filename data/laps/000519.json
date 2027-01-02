@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-02",
+  "lead": "google-books-ch2-cef",
+  "summary": "No, the Google Books Chapter 2 preview still states no CEF date. On 2027-01-02, SearchWithinVolume2 by ISBN (91,957 bytes) and by volume ID RJpIvgAACAAJ (91,940 bytes for q=CEF, 91,991 bytes for q=\"Georgia Tech\") returned only the JavaScript preview shell, with CEF/Georgia Tech strings only in URL parameters and no snippet, transfer text or Critical Experiment Facility phrase. The Google Books API ISBN lookup returned HTTP 429. This confirms laps 296 and 450; a logged-in or full-view preview could differ, so this is a preview result, not proof the printed Chapter 2 lacks a date.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Google Books 9781681774213 CEF", "outcome": "OpenCode websearch: unrelated Google Books CEF pages (Kid's Box CEF guidelines, Cisco Express Forwarding); no Atomic Adventures CEF snippet or date."},
+    {"query": "Dawsonville Lockheed reactor oral histories GNAL community recollections 2027", "outcome": "OpenCode websearch: UNG Vanguard investigation, North Georgia Mountain Ramblings, Dawson News pageant-queen article, UCS blog and Kennesaw thesis; public discussion only, no Chapter 2 CEF date."},
+    {"query": "\"Atomic Adventures\" Mahaffey Chapter 2 CEF Georgia Tech transfer date", "outcome": "OpenCode websearch: Kirkus, Bookey, Everand and Mahaffey footnotes PDF (Georgia Tech Research Reactor shut down 1996); no Chapter 2 CEF transfer date."},
+    {"query": "\"RJpIvgAACAAJ\" CEF", "outcome": "OpenCode websearch: unrelated CEF framework/Connect Europe results; no volume-ID CEF hit."},
+    {"query": "books.google.com Atomic Adventures CEF transfer Georgia Tech", "outcome": "OpenCode websearch: Google Play Atomic Adventures, Georgia Tech registrar transfer pages and Mahaffey footnotes; no CEF transfer date."},
+    {"query": "curl books.google.com SearchWithinVolume2 id=RJpIvgAACAAJ q=CEF and q=Georgia Tech", "outcome": "Shell curl: HTTP 200, 91,940-byte shell for q=CEF and 91,991-byte shell for q=\"Georgia Tech\" (ISBN form 91,957 bytes); CEF count 3 and Georgia Tech count 1, only in URL parameters; Critical Experiment count 0; Google Books API volumes?q=isbn:9781681774213 HTTP 429."}
+  ],
+  "sources": [
+    {"id": "src-google-books-rjpi-cef", "search": 6, "title": "Google Books SearchWithinVolume2: Atomic Adventures, volume ID RJpIvgAACAAJ, q=CEF", "url": "https://books.google.com/books?id=RJpIvgAACAAJ&jscmd=SearchWithinVolume2&q=CEF", "publisher": "Google Books", "published": "unknown", "family": "google-books-atomic-adventures", "type": "primary Google Books preview"}
+  ],
+  "records": [
+    {
+      "id": "claim-google-books-ch2-no-cef-date-2027",
+      "kind": "claim",
+      "title": "Google Books preview by volume ID still gives no Chapter 2 CEF date",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, Google Books SearchWithinVolume2 for Atomic Adventures returned only the JavaScript preview shell by ISBN (91,957 bytes) and by volume ID RJpIvgAACAAJ (91,940 bytes for q=CEF; 91,991 bytes for q=\"Georgia Tech\"). CEF and Georgia Tech strings occur only in URL parameters; there is no snippet, no transfer text and no 'Critical Experiment Facility' phrase. The Google Books API ISBN lookup returned HTTP 429. No Chapter 2 CEF transfer date was shown; this is a preview-access result, not proof the printed Chapter 2 lacks a date.",
+      "status": "tentative",
+      "rationale": "Direct shell fetches by ISBN and volume ID on 2027-01-02; the preview is JavaScript-driven and may differ when logged in or in full view.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-google-books-rjpi-cef", "locator": "SearchWithinVolume2, id=RJpIvgAACAAJ, q=CEF and q=\"Georgia Tech\"", "stance": "supports", "note": "91,940/91,991-byte shells; terms only in URL parameters; Critical Experiment count 0; no snippet or date."},
+        {"source": "src-google-books-atomic-adventures", "locator": "SearchWithinVolume2, q=CEF by ISBN", "stance": "supports", "note": "91,957-byte shell on 2027-01-02; no snippet or date."},
+        {"source": "src-google-books-searchwithinvolume-cef", "locator": "SearchWithinVolume, q=CEF", "stance": "supports", "note": "Lap 450: 52-byte JSON, number_of_results 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-google-books-ch2-no-cef-date"},
+        {"relation": "supports", "target": "claim-google-books-cef-searchwithinvolume-no-snippet-450"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "google-books-cef-snippet",
+      "revision": 3,
+      "topic": "Reactors",
+      "question": "Does the Google Books preview of Atomic Adventures state a CEF transfer date in Chapter 2?",
+      "answer": "No. Google Books preview searches for CEF and for Georgia Tech returned only the preview shell, with no snippet stating a Critical Experiment Facility transfer date. That shows the public preview does not state a date; it does not prove the printed Chapter 2 lacks one.",
+      "technical": "On 2027-01-01, SearchWithinVolume for ISBN 9781681774213 with q=CEF returned JSON number_of_results 0. On 2027-01-02, SearchWithinVolume2 returned only the JavaScript preview shell by ISBN (91,957 bytes) and by volume ID RJpIvgAACAAJ (91,940 bytes for q=CEF, 91,991 bytes for q=\"Georgia Tech\"); CEF and Georgia Tech occur only in URL parameters, 'Critical Experiment' occurs 0 times, and no snippet or transfer text is present. The Google Books API ISBN lookup returned HTTP 429. The shell is JS-driven, so a logged-in or full-view preview could differ.",
+      "verdict": "Documented",
+      "records": ["claim-google-books-ch2-no-cef-date-2027", "claim-google-books-cef-searchwithinvolume-no-snippet-450"],
+      "aliases": ["Does Google Books CEF search show a snippet?", "Does Google Books show a CEF snippet in Atomic Adventures?", "Does Google Books Chapter 2 preview state a CEF date?"]
+    }
+  ],
+  "next": [
+    {"id": "google-books-rjpi-cef-preview", "question": "Does the RJpIvgAACAAJ preview in a browser session show a CEF snippet?", "basis": "claim-google-books-ch2-no-cef-date-2027", "query": "books.google.com books id RJpIvgAACAAJ preview CEF snippet", "test": "A rendered preview snippet must state a CEF transfer date; the JS shell alone does not."},
+    {"id": "everand-atomic-adventures-cef", "question": "Does the Everand preview of Atomic Adventures mention a CEF transfer date?", "basis": "claim-google-books-ch2-no-cef-date-2027", "query": "Everand Atomic Adventures CEF Chapter 2 transfer", "test": "The Everand preview must state a CEF transfer date; author biography alone does not."},
+    {"id": "mahaffey-footnotes-cef-transfer", "question": "Do the Atomic Adventures footnotes PDF mention a CEF transfer date?", "basis": "claim-google-books-ch2-no-cef-date-2027", "query": "Atomic Adventures footnotes PDF CEF transfer Georgia Tech", "test": "The footnotes PDF must give a CEF transfer date; author biography alone does not."}
+  ]
+}
