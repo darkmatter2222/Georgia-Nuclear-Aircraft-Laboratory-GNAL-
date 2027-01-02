@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-approved-506",
+  "summary": "No, no approved Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com guides and other-paper pages, Chester Goolrick III obituary, and unrelated approved-clips campaign pages.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping approved, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYU Undercover Reporting 13461, Newspapers.com guides; no approved clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" historical societies oral histories fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Dawson County News Mahaffey GNAL history, Georgia historical-society and oral-history pages; public discussion only, no approved clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping approved", "outcome": "OpenCode websearch: Clipping News approved-clips campaigns, StoryCorps Allie and Chester Goolrick; no approved clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" approved", "outcome": "OpenCode websearch: Newspapers.com Erie Times-News 2023, Town Talk 2024, other Newspapers.com pages; no Chester Goolrick approved clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping approved", "outcome": "OpenCode websearch: SOVE7GN clipping permission page, Clipping News approved-clips campaigns; no approved clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-approved-399075614-507",
+      "kind": "claim",
+      "title": "No approved Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for an approved Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com guides and other-paper pages, Chester Goolrick III obituary, and unrelated approved-clips campaign pages. No approved clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show an approved clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no approved clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-reviewed-399075614-506"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-approved", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, marked approved with a green check in the clipper's approved list for that issue?", "answer": "No. Searches on January 1, 2027 found no approved Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com guides and other-paper pages, Chester Goolrick III obituary, and unrelated approved-clips campaign pages.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-approved-399075614-507"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was marked approved with a green check in the clipper's approved list for that issue?"], "technical": "The test required a clipping explicitly shown as approved for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general approved-clips pages. This establishes no approved clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-pending-507", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked pending?", "basis": "claim-newspaperscom-no-chester-clipping-approved-399075614-507", "query": "newspapers.com 399075614 Chester Goolrick clipping pending, May 20 1978", "test": "A pending Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-rejected-507", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked rejected?", "basis": "claim-newspaperscom-no-chester-clipping-approved-399075614-507", "query": "399075614 Chester Goolrick clipping rejected by clipper, May 20 1978", "test": "A rejected Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
