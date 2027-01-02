@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "nara-r1-ftyp",
+  "summary": "No, the -r1 first bytes do not show ftyp. On 2027-01-02 a Range bytes=0-15 request for 342-usaf-27180-r1.mp4 returned HTTP 200 (not 206), Content-Type text/html, 5,454 bytes, first bytes '<!doctype html><'. The -r1-2 form returned the same 5,454-byte HTML shell. The response is the National Archives Catalog SPA shell served by AmazonS3/CloudFront, with Accept-Ranges: bytes advertised but the Range header ignored. This confirms lap 301 for both -r1 and -r1-2; it does not prove the MP4 is absent under another URL.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Range GET 342-usaf-27180-r1", "outcome": "OpenCode websearch: AWS CloudFront Range GET docs and unrelated 342/range results; no 27180-r1 hit."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" local news reader questions GNAL Dawson Forest", "outcome": "OpenCode websearch: Dawson County News Mahaffey history and pageant-queen article, Forsyth News, Pickens Progress library lecture, UNG Vanguard investigation; public discussion only, no medialz/ftyp evidence."},
+    {"query": "\"342-usaf-27180-r1\" ftyp MP4", "outcome": "OpenCode websearch: unrelated files and corpora; no ftyp or 27180-r1 hit."},
+    {"query": "catalog.archives.gov medialz mopix 342-usaf-27180-r1.mp4 video", "outcome": "OpenCode websearch: National Archives catalog and motion-picture catalog pages, other RG 342 IDs; no 27180-r1 video hit."},
+    {"query": "NARA 67567 342-USAF-27180 digital object mp4", "outcome": "OpenCode websearch: NARA UAP/RG 342 pages and other 342-USAF Archive Project mirrors (e.g. 43559, 47035); no 67567 digital object or mp4 hit."},
+    {"query": "curl Range header 342-usaf-27180-r1.mp4 2027-01-02", "outcome": "Shell curl with Range header: HTTP 200, text/html, 5,454 bytes, first 16 bytes 3C 21 64 6F 63 74 79 70 65 20 68 74 6D 6C 3E 3C ('<!doctype html><'), Accept-Ranges: bytes, X-Cache Error from cloudfront; -r1-2 identical 5,454-byte HTML shell."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-nara-r1-no-ftyp-2027",
+      "kind": "claim",
+      "title": "Range GET on -r1 and -r1-2 still returns HTML, no ftyp",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, Range bytes=0-15 requests for 342-usaf-27180-r1.mp4 and 342-usaf-27180-r1-2.mp4 each returned HTTP 200 (not 206), Content-Type text/html, 5,454 bytes, first bytes '<!doctype html><', with Accept-Ranges: bytes advertised but the Range header ignored and X-Cache: Error from cloudfront. No MP4 ftyp box was returned. This confirms lap 301 for both forms and does not prove the MP4 is absent under another URL.",
+      "status": "tentative",
+      "rationale": "Direct Range probes of both forms on 2027-01-02; a single guessed path cannot prove absence elsewhere.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-nara-medialz-27180-r1", "locator": "Range bytes=0-15, response headers and first 16 bytes, 2027-01-02", "stance": "supports", "note": "HTTP 200 text/html, 5,454 bytes, '<!doctype html><'; no 206, no ftyp. -r1-2 identical."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-nara-r1-range-html"},
+        {"relation": "supports", "target": "claim-nara-27180-r1-no-206-448"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "nara-27180-r1-ftyp",
+      "revision": 1,
+      "topic": "Archive",
+      "question": "Does the -r1 medialz file for NARA film 67567 start with MP4 ftyp bytes?",
+      "answer": "No. On January 2, 2027, asking the guessed -r1 and -r1-2 URLs for just their first 16 bytes returned the National Archives website shell in HTML, not video data. The first bytes were the start of an HTML document, not the ftyp marker an MP4 file should have. That shows these guessed URLs do not serve the video; it does not prove NARA has no MP4 under another address.",
+      "technical": "A Range: bytes=0-15 request to https://catalog.archives.gov/medialz/mopix/342/342-usaf/342-usaf-27180-r1.mp4 returned HTTP 200 (not 206 Partial Content), Content-Type text/html, Content-Length 5454, Accept-Ranges: bytes but no Content-Range, and first bytes 3C 21 64 6F 63 74 79 70 65 20 68 74 6D 6C 3E 3C ('<!doctype html><'). The -r1-2 form was identical. An MP4 file's first bytes should contain an ftyp box; an HTML doctype means the catalog's SPA shell was served instead. The server was AmazonS3 via CloudFront (X-Cache: Error from cloudfront).",
+      "verdict": "Documented",
+      "records": ["claim-nara-r1-no-ftyp-2027"],
+      "aliases": ["Is 342-usaf-27180-r1.mp4 a real MP4 file?", "Does NARA serve film 67567 as an MP4 at the guessed medialz URL?"]
+    }
+  ],
+  "next": [
+    {"id": "nara-67567-proxy-digitalobjects", "question": "Does the NARA proxy v3 record for 67567 list a digitalObjects URL?", "basis": "claim-nara-r1-no-ftyp-2027", "query": "catalog.archives.gov proxy v3 67567 digitalObjects", "test": "A digitalObjects entry must give a media URL for 67567; the guessed medialz paths alone do not."},
+    {"id": "archiveproject-27180-mirror", "question": "Does The Archive Project mirror 342-usaf-27180-r1?", "basis": "claim-nara-r1-no-ftyp-2027", "query": "thearchiveproject 342-usaf-27180", "test": "A mirror page must show 342-usaf-27180 video parts; other 342-USAF mirrors alone do not."},
+    {"id": "nara-id-67567-availability", "question": "Does catalog.archives.gov/id/67567 say the film is not yet available online?", "basis": "claim-nara-r1-no-ftyp-2027", "query": "catalog.archives.gov/id/67567 \"Not Yet Available Online\"", "test": "The id/67567 page must state online availability status; a guessed MP4 URL alone does not."}
+  ]
+}
