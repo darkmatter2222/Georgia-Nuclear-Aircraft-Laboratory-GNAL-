@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "worldcat-sru-wskey-520",
+  "summary": "No, no real WSKey was available to test, and the dummy-key SRU request still returns 520. On 2027-01-02, worldcat.org/webservices/catalog/search/sru with srw.ti=\"Radiation Effects Reactor Safeguards\" and wskey=test returned HTTP 520 (16 bytes, 'error code: 520') over both http and https, and the same 520 with no wskey. WorldCat documentation says wskey is required and keys are requested per institution via platform.worldcat.org/wskey, so a dummy key cannot be expected to return an OCLC number. The search.worldcat.org title page was behind a Cloudflare 'Just a moment' challenge (HTTP 403). This confirms lap 307; it does not prove the report has no OCLC number.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "WorldCat SRU wskey=test 520", "outcome": "OpenCode websearch: WorldCat Search API, WMS Availability transition (Request a WSKey) and archived SRU docs; wskey required, no OCLC."},
+    {"query": "\"Air Force Plant 67\" historical societies oral histories GNAL fresh angle", "outcome": "OpenCode websearch: Explore Helen, North Georgia Mountain Ramblings, Unfamiliar Land, Reddit r/Atlanta GNAL threads; public discussion only, no WorldCat OCLC."},
+    {"query": "WorldCat SRU wskey real key OCLC number", "outcome": "OpenCode websearch: APIs for Libraries exercise, R libbib vignette and OCLC WSKey platform; keys are institution-issued, no example OCLC."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" WorldCat OCLC LAC-147", "outcome": "OpenCode websearch: OSTI biblio/4219253 and a Georgia Tech bibliography citing the January 1958 report; no WorldCat OCLC number."},
+    {"query": "curl worldcat SRU wskey=test Radiation Effects Reactor Safeguards 2027-01-02", "outcome": "Shell curl: http and https SRU with wskey=test HTTP 520, 16 bytes 'error code: 520'; no wskey HTTP 520; search.worldcat.org/title/4219253 HTTP 403 Cloudflare challenge."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-sru-wskey-520-2027",
+      "kind": "claim",
+      "title": "WorldCat SRU still returns 520 with dummy and absent WSKey",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, worldcat.org/webservices/catalog/search/sru with srw.ti=\"Radiation Effects Reactor Safeguards\" returned HTTP 520 (16 bytes, 'error code: 520') over both http and https with wskey=test and with no wskey. WorldCat documentation says wskey is required and keys are requested per institution via platform.worldcat.org/wskey. No real WSKey was available, so no OCLC number, library or holding was shown. search.worldcat.org returned a Cloudflare 'Just a moment' challenge (HTTP 403). This confirms lap 307 and does not prove the report has no OCLC number.",
+      "status": "tentative",
+      "rationale": "Direct SRU fetches on 2027-01-02; a real institution WSKey may return records.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-worldcat-sru-wskey", "locator": "HTTP status, http and https, wskey=test and no wskey, 2027-01-02", "stance": "supports", "note": "HTTP 520, 16 bytes 'error code: 520' in both cases; no OCLC or holdings. search.worldcat.org HTTP 403 Cloudflare challenge."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-sru-wskey-520"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "worldcat-sru-wskey",
+      "revision": 1,
+      "topic": "Site",
+      "question": "Does WorldCat SRU return an OCLC number for Radiation Effects Reactor Safeguards with a WSKey?",
+      "answer": "No. With the keys tested, a dummy WSKey and no WSKey both returned a bare 520 error on January 2, 2027, with no OCLC number or library holding. WorldCat requires a real key issued to an institution, and no such key was available, so this shows only that the dummy request failed — not that the report has no OCLC number.",
+      "technical": "worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+\"Radiation Effects Reactor Safeguards\"&wskey=test returned HTTP 520 (16 bytes, 'error code: 520') over both http and https, and the same 520 with no wskey. WorldCat's SRU documentation lists query and wskey as required; OCLC's WSKey platform issues keys per institution. search.worldcat.org/title/4219253 returned HTTP 403 behind a Cloudflare challenge. The 520 is a server error, not a zero-results SRU response, so no numberOfRecords or holdings can be read from it.",
+      "verdict": "Documented",
+      "records": ["claim-worldcat-sru-wskey-520-2027"],
+      "aliases": ["Is there an OCLC number for LAC-147?", "Does a real WSKey return OCLC for Radiation Effects Reactor Safeguards?"]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-sru-real-wskey-holdings", "question": "Does an institution WSKey return holdings for Radiation Effects Reactor Safeguards?", "basis": "claim-worldcat-sru-wskey-520-2027", "query": "WorldCat SRU wskey holdings Radiation Effects Reactor Safeguards OCLC", "test": "An SRU response with a real WSKey must list numberOfRecords > 0 and a holding; 520 alone does not."},
+    {"id": "worldcat-search-title-lac147", "question": "Does search.worldcat.org list a title record for LAC-147 past the challenge?", "basis": "claim-worldcat-sru-wskey-520-2027", "query": "search.worldcat.org \"Radiation Effects Reactor Safeguards\" Lockheed", "test": "A title record must show an OCLC number; a Cloudflare challenge alone does not."},
+    {"id": "worldcat-sru-https-numberofrecords", "question": "Does https SRU return numberOfRecords for the title search?", "basis": "claim-worldcat-sru-wskey-520-2027", "query": "https worldcat SRU numberOfRecords \"Radiation Effects Reactor Safeguards\"", "test": "An SRU XML response must give numberOfRecords; HTTP 520 alone does not."}
+  ]
+}
