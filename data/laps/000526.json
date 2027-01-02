@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "sb0-hot-cell",
+  "summary": "No, neither sb1 nor sb2 shows a hot cell number. yt-dlp --list-formats for urGYMs0-UcM lists only sb1 (48x27) and sb0 (60x45); sb2 is not available ('Requested format is not available'). The sb1 slide is a single storyboard3_L0/default.jpg (480x270 px, 10x10 tiles of 48x27 px) and was inspected as an image: title cards are illegible at this size and no tile shows a hot cell, building or room number. No OCR engine was installed, so the check is visual; 48x27 tiles are coarser than sb0's 60x45 tiles already inspected in lap 520. This closes sb0-hot-cell as a negative for both available storyboard levels; full-resolution frames could still show a number.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "urGYMs0-UcM sb1 sb2 hot cell OCR", "outcome": "OpenCode websearch: generic OCR-engine pages only; no urGYMs0-UcM sb1/sb2 hit or number."},
+    {"query": "Dawson Forest nuclear Reddit abandoned lab GNAL 2027 discussion", "outcome": "OpenCode websearch: Reddit r/Georgia abandoned-lab threads, Dawson County News Mahaffey history, Explore Helen, GADNR 2025 field observation; public discussion only, no storyboard number."},
+    {"query": "YouTube storyboard sb1 48x27 sb2 urGYMs0-UcM", "outcome": "OpenCode websearch: storyboard guides (thumbnailsgrabber, innertube-rs, yt-storyboard) describing L0/L1/L2 levels; no urGYMs0-UcM-specific sb2."},
+    {"query": "Dawsonville Georgia Nuclear Aircraft Laboratory 1959 hot cell building number", "outcome": "OpenCode websearch: Wikipedia GNAL, Explore Helen, Dawson County newspaper PDF; hot cell named by function only, no building number."},
+    {"query": "yt-dlp -f sb1 and -f sb2 urGYMs0-UcM visual inspection 2027-01-02", "outcome": "Shell yt-dlp: --list-formats lists only sb1 (48x27) and sb0 (60x45); -f sb1 downloaded storyboard3_L0/default.jpg (480x270, 25,267 bytes); -f sb2 ERROR 'Requested format is not available'. Read sb1 slide as image: title cards illegible at 48x27, no hot cell/building number visible."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-67567-sb1-no-hot-cell-number",
+      "kind": "claim",
+      "title": "sb1 (48x27) shows no hot cell number; sb2 is unavailable",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, yt-dlp --list-formats for urGYMs0-UcM listed only sb1 (48x27) and sb0 (60x45); requesting sb2 failed with 'Requested format is not available'. The sb1 mhtml contains one storyboard3_L0/default.jpg slide (480x270 px, 10x10 tiles of 48x27 px, 25,267 bytes), inspected as an image: title cards are illegible at this size and no tile shows a hot cell, building or room number. No OCR engine was installed, so the evidence is visual. 48x27 tiles are coarser than the 60x45 sb0 tiles inspected in lap 520, so sb1 cannot add a number sb0 missed; full-resolution frames could still show one.",
+      "status": "tentative",
+      "rationale": "Direct format listing and visual inspection of the only sb1 slide; sb2 absence is a format-listing fact.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-youtube-67567", "locator": "yt-dlp --list-formats and sb1 storyboard3_L0/default.jpg, 2027-01-02", "stance": "supports", "note": "Only sb1 48x27 and sb0 60x45 listed; sb2 not available. sb1 slide 480x270 inspected: no hot cell/building number visible."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-67567-sb0-visual-no-hot-cell-number"},
+        {"relation": "supports", "target": "claim-67567-no-higher-res-storyboard-451"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "film-67567-higher-res-storyboard",
+      "revision": 4,
+      "topic": "Photographs and films",
+      "question": "Do sb1 or sb2 storyboards for film 67567 show a hot cell number?",
+      "answer": "No. YouTube offers only two storyboard sizes for this film: sb0 at 60 by 45 pixels per tile and sb1 at 48 by 27, and there is no sb2 at all. Looking at the sb1 picture shows no hot cell, building or room number, and its tiles are even smaller than sb0's. A number in the full film could still be missed at these sizes.",
+      "technical": "yt-dlp --list-formats for urGYMs0-UcM lists only sb1 (48x27, storyboard3_L0/default.jpg, one 480x270 px slide) and sb0 (60x45, two slides); -f sb2 fails with 'Requested format is not available'. The sb1 slide was read as an image on 2027-01-02: title cards are illegible at 48x27 px and no tile shows a hot cell, building or room number. No OCR engine was installed, so this is a visual check, coarser than the sb0 visual check in lap 520 (60x45 tiles, 134 tiles, title cards legible). The conclusion is limited to storyboard tiles, not full-resolution frames.",
+      "verdict": "Documented",
+      "records": ["claim-67567-sb1-no-hot-cell-number", "claim-67567-sb0-visual-no-hot-cell-number", "claim-67567-no-higher-res-storyboard-451"],
+      "aliases": ["Is there a higher-resolution storyboard for the 1959 GNAL film?", "Does a higher-resolution storyboard show a hot cell number?", "Did the largest preview images for film 67567 reveal a hot-cell number?", "Does the sb0 storyboard for film 67567 show a hot cell number visually?"]
+    }
+  ],
+  "next": [
+    {"id": "youtube-67567-1080p-hot-cell-frame", "question": "Does a downloaded 1080p frame from urGYMs0-UcM show a hot cell number?", "basis": "claim-67567-sb1-no-hot-cell-number", "query": "urGYMs0-UcM 1080p hot cell frame download", "test": "A 1080p frame must show a number; storyboard tiles alone do not."},
+    {"id": "archiveproject-27180-hot-cell-frame", "question": "Does an Archive Project 27180 frame show a hot cell number?", "basis": "claim-67567-sb1-no-hot-cell-number", "query": "thearchiveproject 342-usaf-27180 hot cell frame", "test": "A mirror frame must show a number; storyboard tiles alone do not."},
+    {"id": "nara-67567-storyboard-l3", "question": "Does the watch-page player spec list an L3 storyboard for urGYMs0-UcM?", "basis": "claim-67567-sb1-no-hot-cell-number", "query": "urGYMs0-UcM storyboard3_L3 playerStoryboardSpec", "test": "An L3 spec must list a higher tile size; sb0/sb1 listings alone do not."}
+  ]
+}
