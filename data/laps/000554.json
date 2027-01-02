@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-fulltext-clearance",
+  "summary": "No, DLG fulltext returns no 1972 clearance record. On 2027-01-02, fulltext search_field=fulltext for 'Dawson Forest clearance drum 1972' with the documented range[year_facet] 1972-1972 filter returned total_count 50 — all generic 1972 items (Farmers and consumers market bulletins, Georgia House/Senate journals, yearbooks, serials), none with Dawson, Forest, clearance, drum, radiation, GNAL or Lockheed in the title. Quoted '\"Dawson Forest clearance\"' with the 1972 filter returned total_count 0, and 'clearance drum' with the 1972 filter returned 13, all Farmers and consumers market bulletins. This confirms laps 309 and 536; the unfiltered 1,840 broad hits were OR-broad token matches, not a clearance record.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG fulltext Dawson Forest clearance drum", "outcome": "OpenCode websearch: DLG API docs and GNAL findings (DLG fulltext shows no 1972 clearance drum record); no clearance record."},
+    {"query": "Dawsonville GNAL local news reader questions 2027", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Dawson County News Mahaffey history, North Georgia History, Gainesville Times; public discussion only, no 1972 clearance record."},
+    {"query": "Dawson Forest clearance drum 1972 DLG", "outcome": "OpenCode websearch: DLG 1997-1999 report and Facing South 1991 (state health department report in 1972, decontaminated); no DLG clearance record."},
+    {"query": "dlg.usg.edu Dawson Forest clearance drum 1972 report", "outcome": "OpenCode websearch: DLG 1997-1999 report and DLG energy wood harvesting; no clearance record."},
+    {"query": "DLG records.json fulltext Dawson Forest clearance drum 1972 range year_facet", "outcome": "Shell Python DLG API: 1972 range total_count 50, all generic 1972 serials, none Dawson/clearance/drum in title; quoted 'Dawson Forest clearance' 1972 total_count 0; 'clearance drum' 1972 total_count 13, all Farmers bulletins."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-1972-clearance-range",
+      "kind": "claim",
+      "title": "DLG fulltext 1972 range returns 50 generic items, no clearance record",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=fulltext for 'Dawson Forest clearance drum 1972' with range[year_facet][begin]=1972 and [end]=1972 returned total_count 50 (per_page=250, all 50 docs inspected by title): Farmers and consumers market bulletins, Georgia House/Senate journals, yearbooks and serials, none with Dawson, Forest, clearance, drum, radiation, GNAL or Lockheed in the title. Quoted '\"Dawson Forest clearance\"' with the 1972 filter returned total_count 0, and 'clearance drum' with the 1972 filter returned total_count 13, all Farmers and consumers market bulletins. This confirms laps 309 and 536; the unfiltered 1,840 broad hits were OR-broad token matches, not a clearance record.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON with the documented year-range filter on 2027-01-02; all 50 docs inspected by title.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-fulltext-clearance-1972", "locator": "response.pages.total_count / docs, fulltext with range[year_facet] 1972-1972, 2027-01-02", "stance": "supports", "note": "1972 range total_count 50, all generic 1972 serials, none Dawson/clearance/drum in title; quoted clearance 1972 total_count 0; clearance drum 1972 total_count 13, all Farmers bulletins."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-no-1972-clearance"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-1972-clearance",
+      "revision": 1,
+      "topic": "Incident",
+      "question": "Does DLG fulltext return a 1972 clearance record?",
+      "answer": "No. Filtering the Digital Library of Georgia full-text search to the year 1972 turns up only ordinary 1972 publications — farmers' market bulletins, state journals and yearbooks — none about Dawson Forest, clearance or drums. Even the exact phrase “Dawson Forest clearance” in 1972 returns nothing. The clearance decision itself is known from later accounts, but its 1972 report is not in DLG's full text under these searches.",
+      "technical": "DLG API (api_version=2) records.json with search_field=fulltext returned response.pages.total_count 50 for q='Dawson Forest clearance drum 1972' with range[year_facet][begin]=1972 and [end]=1972 (per_page=250, all 50 docs inspected by title): Farmers and consumers market bulletins, Georgia House/Senate journals, yearbooks and serials, none with Dawson, Forest, clearance, drum, radiation, GNAL or Lockheed in the title. Quoted q='\"Dawson Forest clearance\"' with the 1972 range returned total_count 0; q='clearance drum' with the 1972 range returned total_count 13, all Farmers and consumers market bulletins. Fulltext search is OR-broad, so the unfiltered 1,840 hits (lap 309) were token matches, not a clearance record. Facing South (1991) reports a state health department report in 1972 said the forest had been decontaminated and was safe for public use.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-fulltext-1972-clearance-range", "claim-dlg-fulltext-no-1972-clearance"],
+      "aliases": ["Does DLG hold a 1972 clearance report?", "Does DLG fulltext return a drum clearance?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-clearance-1972-title", "question": "Does DLG title search return a 1972 clearance record?", "basis": "claim-dlg-fulltext-1972-clearance-range", "query": "DLG title clearance 1972 Dawson Forest", "test": "A title search must return a 1972 clearance record; fulltext alone does not."},
+    {"id": "dlg-clearance-1972-metadata", "question": "Does DLG metadata search return a 1972 clearance record?", "basis": "claim-dlg-fulltext-1972-clearance-range", "query": "DLG metadata clearance Dawson Forest 1972", "test": "A metadata search must return a 1972 clearance record; fulltext alone does not."},
+    {"id": "dlg-clearance-drum-1972-title", "question": "Does DLG title search return a drum clearance?", "basis": "claim-dlg-fulltext-1972-clearance-range", "query": "DLG title drum clearance 1972", "test": "A title search must return a drum clearance; fulltext alone does not."}
+  ]
+}
