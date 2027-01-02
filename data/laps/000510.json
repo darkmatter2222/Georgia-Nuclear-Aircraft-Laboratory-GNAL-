@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-draft-509",
+  "summary": "No, no draft Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, Robert Goolrick NYT obituary, and unrelated draft-clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping draft by clipper, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYU Undercover Reporting 13461, Robert Goolrick NYT obituary, NewspaperArchive Daily News-Record clipping; no draft clipping for 399075614."},
+    {"query": "\"GNAL\" Georgia public forums Reddit fresh angle 2027", "outcome": "OpenCode websearch: Reddit r/Georgia and r/urbanexploration GNAL posts, Georgia Senate forums, unrelated Reddit Georgia threads; public discussion only, no draft clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping draft", "outcome": "OpenCode websearch: StoryCorps, NYU Undercover Reporting 13461, Undercover Reporting book, Chester Goolrick III obituary, Robert Goolrick NYT obituary; no draft clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" draft", "outcome": "OpenCode websearch: Newspapers.com The Day, Hillsdale Daily News, other Newspapers.com pages; no Chester Goolrick draft clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping draft", "outcome": "OpenCode websearch: RipClip draft_post, Postiz clipping draft docs, NYU Undercover Reporting 13461; no draft clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-draft-399075614-510",
+      "kind": "claim",
+      "title": "No draft Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a draft Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, Robert Goolrick NYT obituary, and unrelated draft-clipping results. No draft clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a draft clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no draft clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-rejected-399075614-509"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-draft", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, marked draft with a pencil in the clipper's draft list for that issue?", "answer": "No. Searches on January 1, 2027 found no draft Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-paper pages, Robert Goolrick NYT obituary, and unrelated draft-clipping results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-draft-399075614-510"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was marked draft with a pencil in the clipper's draft list for that issue?"], "technical": "The test required a clipping explicitly shown as draft for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general draft-clipping pages. This establishes no draft clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-archived-510", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked archived again?", "basis": "claim-newspaperscom-no-chester-clipping-draft-399075614-510", "query": "newspapers.com 399075614 Chester Goolrick clipping archived again, May 20 1978", "test": "An archived Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-published-510", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked published?", "basis": "claim-newspaperscom-no-chester-clipping-draft-399075614-510", "query": "newspapers.com 399075614 Chester Goolrick clipping published, May 20 1978", "test": "A published Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
