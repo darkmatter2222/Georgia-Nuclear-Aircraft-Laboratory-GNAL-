@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "lead": "ornl-2808-lockheed-cesium",
+  "summary": "No, 2808 full text does not name Lockheed cesium — no full text is available to name anything. On 2027-01-02, the OSTI API record for 4736969 (ORNL-TM--2808, 'HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY--SEPTEMBER, 1969', McCord and Corbett, Oak Ridge National Lab., Pages: 17, availability 'Dep. CFSTI') has an empty description and zero occurrences of Lockheed or cesium in its metadata; fulltext=Lockheed and fulltext=cesium searches restricted to osti_id 4736969 each returned [] (2 bytes); the biblio page states 'OSTI does not have a digital full text copy available' and servlets/purl/4736969 returns HTTP 404. The subjects are HFIR design, maintenance, operation and radiation monitoring only. This confirms lap 319; a Lockheed cesium use would have to come from the 17-page print copy held by CFSTI/NTIS, not from OSTI. No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {
+      "query": "OSTI 4736969 Lockheed cesium",
+      "outcome": "OpenCode websearch: OSTI sources list for 4736969 and unrelated cesium reports; no Lockheed cesium in 2808."
+    },
+    {
+      "query": "\"Air Force Plant 67\" video discussions local blogs fresh angle 2027",
+      "outcome": "OpenCode websearch: North Georgia Outdoors YouTube GNAL/AFP 67, Unfamiliar Land, Wikipedia; public discussion only, no ORNL-TM-2808 text."
+    },
+    {
+      "query": "ORNL-TM-2808 \"HIGH FLUX ISOTOPE REACTOR\" July September 1969 full text",
+      "outcome": "OpenCode websearch: ORNL HFIR history pages (criticality 1965, flux trap) and HFIR general descriptions; no 2808 quarterly text."
+    },
+    {
+      "query": "OSTI API 4736969 fulltext Lockheed cesium biblio purl",
+      "outcome": "Shell curl: /api/v1/records/4736969 HTTP 200, 2,015 bytes XML; ORNL-TM--2808, McCord and Corbett, Oak Ridge National Lab., Pages: 17, availability 'Dep. CFSTI', description empty, subjects HFIR design/maintenance/operation/monitoring only; fulltext=Lockheed and fulltext=cesium with osti_id 4736969 each HTTP 200, 2 bytes, []; biblio page HTTP 200, 41,738 bytes, 'OSTI does not have a digital full text copy available', Lockheed count 0, cesium count 0; servlets/purl/4736969 HTTP 404, 266,477 bytes."
+    }
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-2808-fulltext-lockheed-cesium-2027",
+      "kind": "claim",
+      "title": "ORNL-TM-2808 full text names no Lockheed cesium at OSTI",
+      "date": "1969",
+      "detail": "On 2027-01-02, the OSTI API record for 4736969 (ORNL-TM--2808, 'HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY--SEPTEMBER, 1969', McCord, R V and Corbett, B L, Oak Ridge National Lab., Tenn., Pages: 17, availability 'Dep. CFSTI', NSA-24-009150) has an empty description and subjects limited to HFIR design, maintenance, operation and radiation monitoring. fulltext=Lockheed and fulltext=cesium searches restricted to osti_id 4736969 each returned [] (HTTP 200, 2 bytes). The OSTI biblio page states 'OSTI does not have a digital full text copy available' (Lockheed count 0, cesium count 0) and servlets/purl/4736969 returns HTTP 404. No inspectable full text names Lockheed or cesium. This confirms lap 319.",
+      "status": "tentative",
+      "rationale": "Direct OSTI API, biblio and purl fetches on 2027-01-02; the fulltext [] results are decisive for OSTI's indexed text, but the 17-page print copy (Dep. CFSTI) was not inspected.",
+      "publication": "journal",
+      "evidence": [
+        {
+          "source": "src-osti-4736969",
+          "locator": "report_number / title / authors / subjects / availability fields; fulltext=Lockheed and fulltext=cesium, osti_id 4736969, 2027-01-02",
+          "stance": "supports",
+          "note": "ORNL-TM--2808, McCord and Corbett, Pages: 17, Dep. CFSTI, description empty; fulltext Lockheed [] and fulltext cesium [] (2 bytes each); biblio page 'OSTI does not have a digital full text copy available'; purl HTTP 404."
+        }
+      ],
+      "links": [
+        {
+          "relation": "supports",
+          "target": "claim-2808-no-lockheed-cesium"
+        },
+        {
+          "relation": "supports",
+          "target": "claim-ornl-tm-2808-hfir"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ornl-2808-lockheed-cesium",
+      "revision": 1,
+      "topic": "Cesium",
+      "question": "Does 2808 full text name Lockheed cesium?",
+      "answer": "No. The Oak Ridge quarterly report ORNL-TM-2808 is a 17-page HFIR operations report for July–September 1969, and no full text of it is available to read: OSTI holds only the citation, with no digital copy. Its catalog entry names only HFIR design, maintenance and monitoring — no Lockheed and no cesium.",
+      "technical": "OSTI 4736969 (ORNL-TM--2808, 'HIGH FLUX ISOTOPE REACTOR QUARTERLY REPORT, JULY--SEPTEMBER, 1969', McCord, R V and Corbett, B L, Oak Ridge National Lab., Pages: 17, availability 'Dep. CFSTI', NSA-24-009150) has an empty description and subjects limited to HFIR design, maintenance, operation and radiation monitoring. fulltext=Lockheed and fulltext=cesium restricted to osti_id 4736969 each returned [] on 2027-01-02; the biblio page states 'OSTI does not have a digital full text copy available' and servlets/purl/4736969 returns HTTP 404. The 17-page print copy was not inspected, so a Lockheed cesium mention inside it cannot be ruled out — only that no available text shows one.",
+      "verdict": "Unresolved",
+      "records": [
+        "claim-2808-fulltext-lockheed-cesium-2027",
+        "claim-2808-no-lockheed-cesium"
+      ],
+      "aliases": [
+        "Does HFIR 2808 name cesium?",
+        "Does ORNL-TM-2808 name Lockheed?"
+      ]
+    }
+  ],
+  "next": [
+    {
+      "id": "ornl-2808-cfsti-2027",
+      "question": "Does NTIS hold ORNL-TM-2808 in print?",
+      "basis": "claim-2808-fulltext-lockheed-cesium-2027",
+      "query": "NTIS ORNL-TM-2808 CFSTI 17 pages",
+      "test": "NTIS must list a print holding; 'Dep. CFSTI' alone does not."
+    },
+    {
+      "id": "ornl-2808-nsa-241009150-2027",
+      "question": "Does NSA-24-009150 abstract ORNL-TM-2808 contents?",
+      "basis": "claim-2808-fulltext-lockheed-cesium-2027",
+      "query": "NSA-24-009150 ORNL-TM-2808 abstract",
+      "test": "An NSA abstract must summarize contents; the NSA number alone does not."
+    },
+    {
+      "id": "ornl-2808-fulltext-other-2027",
+      "question": "Does any other archive give ORNL-TM-2808 full text?",
+      "basis": "claim-2808-fulltext-lockheed-cesium-2027",
+      "query": "ORNL-TM-2808 full text archive 1969 HFIR quarterly",
+      "test": "Another archive must give the 17-page text; the OSTI citation alone does not."
+    }
+  ]
+}
