@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-5404-coverage",
+  "summary": "No, DLG ties neither point to the landmark — including in its JSON record. On 2027-01-02, dlg.usg.edu/record/gsu_ajc_5404.json (HTTP 200, 6,346 bytes) carries the same two Location facets as the HTML (HTTP 200, 19,710 bytes): Dawson County 34.4443, -84.17064 and Dawsonville 34.42121, -84.11908, each appearing twice, and zero occurrences of 'tower', 'cooling', 'landmark', 'structure', 'building', 'geojson', 'latitude', 'longitude', 'coordinates' or 'point'. The JSON has no spatial/GeoJSON attribute at all beyond dcterms_spatial_display. A visual re-check of the IIIF full image (899,122 bytes) confirms the tall lattice mast behind the garaged building, curved rail tracks and low dome, with no signage or coordinate in the frame. This confirms laps 547 and 553; the JSON form adds no landmark tie beyond the HTML.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "gsu_ajc_5404 34.4443", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 (June 23, 1960, Bennett) gives Location facets Dawson County 34.4443, -84.17064 and Dawsonville 34.42121, -84.11908; 34.4443 is also the Dawson County centroid on other DLG records; no landmark tie."},
+    {"query": "\"Air Force Plant 67\" public forums Reddit fresh angle 2027", "outcome": "OpenCode websearch: Facebook Air Force Plant 67 posts and r/AirForce threads (flying hours, BAH, CCA); public discussion only, no 5404 landmark tie."},
+    {"query": "gsu_ajc_5404.json location landmark Dawsonville", "outcome": "OpenCode websearch: GNAL findings and DLG record only; no JSON-specific landmark coordinate."},
+    {"query": "curl dlg.usg.edu record gsu_ajc_5404.json spatial display 2027-01-02", "outcome": "Shell curl: JSON HTTP 200, 6,346 bytes; HTML HTTP 200, 19,710 bytes; JSON dcterms_spatial_display gives only the two Location facets, each twice; counts tower/cooling/landmark/structure/building/geojson/latitude/longitude/coordinates/point all 0."},
+    {"query": "GSU IIIF ajc:5404 full image visual recheck 2027-01-02", "outcome": "Shell curl + image read: IIIF full image HTTP 200, 899,122 bytes; visually confirmed garaged building at left, tall lattice mast behind it, curved rail tracks, low domed structure, no signage or coordinate in frame."}
+  ],
+  "sources": [
+    {"id": "src-dlg-5404-json-558", "search": 4, "title": "DLG JSON record: Georgia Nuclear Aircraft Laboratory, Dawsonville, June 23, 1960", "url": "https://dlg.usg.edu/record/gsu_ajc_5404.json", "publisher": "Digital Library of Georgia / Georgia State University", "published": "1960-06-23", "family": "dlg-ajc", "type": "primary JSON record"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-5404-json-no-landmark-2027",
+      "kind": "claim",
+      "title": "DLG JSON record for 5404 gives only county and town points",
+      "date": "1960-06-23",
+      "detail": "On 2027-01-02, dlg.usg.edu/record/gsu_ajc_5404.json (HTTP 200, 6,346 bytes) carries the same two Location facets as the HTML record (19,710 bytes): 'United States, Georgia, Dawson County, 34.4443, -84.17064' and 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908', each appearing twice. The JSON contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure', 'building', 'geojson', 'latitude', 'longitude', 'coordinates' or 'point', and no spatial attribute beyond dcterms_spatial_display. A visual re-check of the IIIF full image confirms a tall lattice mast behind a garaged building with curved rail tracks and a low dome, no signage. Neither point is tied to the pictured mast in the JSON form. This confirms laps 547 and 553.",
+      "status": "tentative",
+      "rationale": "Direct JSON and HTML fetches on 2027-01-02 plus visual inspection of the IIIF image; the JSON is a rendering of the same metadata, so it is not an independent family.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-5404-json-558", "locator": "dcterms_spatial_display and full-text term counts, 2027-01-02", "stance": "supports", "note": "Only Location facets 34.4443, -84.17064 and 34.42121, -84.11908 (twice each); tower/cooling/landmark/structure/building/geojson/latitude/longitude/coordinates/point all 0."},
+        {"source": "src-gsu-ajc-5404-api", "locator": "IIIF full image https://digitalcollections.library.gsu.edu/iiif/2/ajc:5404/full/full/0/default.jpg, re-inspected 2027-01-02", "stance": "supports", "note": "Tall lattice mast behind garaged building, curved rail tracks, low dome; no signage or coordinate in frame."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-coverage-dawsonville-point"},
+        {"relation": "supports", "target": "claim-ajc-5404-342121-town-centre"},
+        {"relation": "supports", "target": "claim-ajc-5404-344443-county-centroid"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-coverage-point",
+      "revision": 3,
+      "topic": "Photographs and films",
+      "question": "Does any source tie 34.42121, -84.11908 to the landmark in photo 5404?",
+      "answer": "No. That coordinate is simply the centre of the town of Dawsonville itself, and it appears on the photo record only as a location facet — in both the web page and the machine-readable JSON version. The tower in the 1960 photograph stands in Dawson Forest southwest of town, and no source connects the town-centre coordinate to that structure.",
+      "technical": "dlg.usg.edu/record/gsu_ajc_5404.json (HTTP 200, 6,346 bytes, fetched 2027-01-02) carries the same two Location facets as the HTML record (19,710 bytes): Dawson County 34.4443, -84.17064 and Dawsonville 34.42121, -84.11908, each twice, with zero occurrences of 'tower', 'cooling', 'landmark', 'structure', 'building', 'geojson', 'latitude', 'longitude', 'coordinates' or 'point' and no spatial attribute beyond dcterms_spatial_display. GeoNames lists exactly 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979) and GNIS Feature ID 331529 gives 34.4212053, -84.1190804 as Dawsonville, Georgia. The IIIF image re-inspected 2027-01-02 shows a tall lattice mast behind a garaged building with no signage. A town centre cannot pinpoint a structure, and no source ties either point to the pictured tower.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-5404-json-no-landmark-2027", "claim-ajc-5404-342121-town-centre", "claim-ajc-5404-344443-county-centroid"],
+      "aliases": ["Does any source tie 34.4443, -84.17064 to the landmark in photo 5404?", "Does DLG tie either point to the landmark?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-json-spatial-2027", "question": "Does any DLG JSON field beyond spatial display locate the 5404 mast?", "basis": "claim-dlg-5404-json-no-landmark-2027", "query": "dlg.usg.edu gsu_ajc_5404.json dcterms_spatial_display", "test": "A JSON attribute must name the mast or its coordinate; the two Location facets alone do not."},
+    {"id": "ajc-5404-iiif-info-2027", "question": "Does the IIIF info.json for 5404 give a landmark coordinate?", "basis": "claim-dlg-5404-json-no-landmark-2027", "query": "digitalcollections.library.gsu.edu iiif ajc:5404 info.json", "test": "info.json must give a landmark coordinate; HTML/JSON facets alone do not."},
+    {"id": "ajc-5400-json-2027", "question": "Does the DLG JSON record for 5400 give a structure coordinate?", "basis": "claim-dlg-5404-json-no-landmark-2027", "query": "dlg.usg.edu record gsu_ajc_5400.json location facet", "test": "A 5400 JSON Location facet must name a structure point; county/town alone does not."}
+  ]
+}
