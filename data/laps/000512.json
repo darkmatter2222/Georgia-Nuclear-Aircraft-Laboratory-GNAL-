@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-published-511",
+  "summary": "No, no published Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com other-paper and clipping-guide pages, Robert Goolrick NYT obituary, and unrelated published-clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping published by clipper, May 20 1978", "outcome": "OpenCode websearch: NYU Undercover Reporting 13461, StoryCorps Allie and Chester Goolrick, Undercover Reporting book, Newspapers.com Boston Globe and Chicago Tribune clippings, Robert Goolrick NYT obituary; no published clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" video discussions local blogs fresh angle 2027 GNAL", "outcome": "OpenCode websearch: YouTube North Georgia Outdoors GNAL video, Explore Helen GNAL, Dawson County News Mahaffey history, Forsyth News, UCS blog; public discussion only, no published clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping published", "outcome": "OpenCode websearch: StoryCorps, NYU Undercover Reporting 13461, Undercover Reporting book, Chester Goolrick III obituary; no published clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" published", "outcome": "OpenCode websearch: Newspapers.com Honolulu Star-Bulletin Chester Chong clipping, Irish Times, Delaware County Daily Times and other-paper pages; no Chester Goolrick published clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping published", "outcome": "OpenCode websearch: Potomac Local Goolrick's ribbon cutting, NYU Undercover Reporting 13461, clipping.net and Newspapers.com clipping guides; no published clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-published-399075614-512",
+      "kind": "claim",
+      "title": "No published Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a published Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, NYU Undercover Reporting 1979, Newspapers.com other-paper and clipping-guide pages, Robert Goolrick NYT obituary, and unrelated published-clipping results. No published clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a published clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no published clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-archived-399075614-511"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-published", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, marked published with a globe in the clipper's published list for that issue?", "answer": "No. Searches on January 1, 2027 found no published Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-paper and clipping-guide pages, Robert Goolrick NYT obituary, and unrelated published-clipping results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-published-399075614-512"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was marked published with a globe in the clipper's published list for that issue?"], "technical": "The test required a clipping explicitly shown as published for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general published-clipping pages. This establishes no published clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-unarchived-512", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked unarchived?", "basis": "claim-newspaperscom-no-chester-clipping-published-399075614-512", "query": "399075614 Chester Goolrick clipping unarchived by clipper, May 20 1978", "test": "An unarchived Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-restored-512", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked restored?", "basis": "claim-newspaperscom-no-chester-clipping-published-399075614-512", "query": "399075614 Chester Goolrick clipping restored by clipper, May 20 1978", "test": "A restored Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
