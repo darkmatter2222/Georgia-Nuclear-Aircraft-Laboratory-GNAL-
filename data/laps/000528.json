@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "worldcat-sru-test",
+  "summary": "No, SRU with the dummy WSKey returns no holdings. On 2027-01-02, worldcat.org/webservices/catalog/search/sru for srw.ti=\"Radiation Effects Reactor Safeguards\" with wskey=test returned HTTP 520 (16 bytes, 'error code: 520') both as a plain SRU request and with version=1.1, operation=searchRetrieve and recordSchema=marcxml. No real WSKey was available: OCLC issues WSKeys per institution (WSKey Lite, HMAC or access tokens), so a dummy key cannot be expected to return records. This confirms laps 307 and 523; it does not prove the report has no WorldCat holdings.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "SRU wskey Radiation Effects Reactor Safeguards", "outcome": "OpenCode websearch: R libbib WorldCat Search API vignette, APIs for Libraries exercise and ACRS/NRC LAC 147 citations; query and wskey required, no holdings."},
+    {"query": "Air Force Plant 67 North Georgia Outdoors GNAL discussion 2027", "outcome": "OpenCode websearch: North Georgia Outdoors YouTube Air Force Plant 67, Wikipedia, North Georgia History, Unfamiliar Land; public discussion only, no WorldCat holdings."},
+    {"query": "WorldCat SRU holdings wskey test 520 error", "outcome": "OpenCode websearch: OCLC WSKey pages (WSKey Lite, HMAC, access tokens), sandbox testing and support; institution keys only, no 520 explanation."},
+    {"query": "\"Radiation Effects Reactor Safeguards\" holding library LAC-147", "outcome": "OpenCode websearch: NRC ACRS compilation (LAC 147, Hazards Summary Report, 15 January 1958) and OSTI biblio/4219253; no holding library named."},
+    {"query": "curl worldcat SRU wskey=test marcxml Radiation Effects Reactor Safeguards 2027-01-02", "outcome": "Shell curl: plain SRU HTTP 520, 16 bytes 'error code: 520'; version=1.1, operation=searchRetrieve, recordSchema=marcxml also HTTP 520, 16 bytes."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-worldcat-sru-test-520-marcxml",
+      "kind": "claim",
+      "title": "SRU with dummy WSKey returns 520 in plain and MARCXML forms",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, worldcat.org/webservices/catalog/search/sru for srw.ti=\"Radiation Effects Reactor Safeguards\" with wskey=test returned HTTP 520 (16 bytes, 'error code: 520') both as a plain SRU request and with version=1.1, operation=searchRetrieve and recordSchema=marcxml. OCLC documents WSKeys as institution-issued (WSKey Lite, HMAC signature or access tokens). No real WSKey was available, so no OCLC number, numberOfRecords or holding library was shown. This confirms laps 307 and 523 and does not prove the report has no WorldCat holdings.",
+      "status": "tentative",
+      "rationale": "Direct SRU fetches in two forms on 2027-01-02; a real institution WSKey may return records.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-worldcat-sru-wskey", "locator": "HTTP status, plain SRU and MARCXML variant, 2027-01-02", "stance": "supports", "note": "HTTP 520, 16 bytes 'error code: 520' in both forms; no OCLC, numberOfRecords or holdings."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-worldcat-sru-wskey-520-2027"},
+        {"relation": "supports", "target": "claim-worldcat-sru-wskey-520"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "worldcat-sru-wskey",
+      "revision": 2,
+      "topic": "Site",
+      "question": "Does WorldCat SRU with a WSKey return holdings for Radiation Effects Reactor Safeguards?",
+      "answer": "No. With the dummy WSKey tested, both a plain SRU request and a MARCXML request returned a bare 520 error on January 2, 2027, with no OCLC number, result count or holding library. WorldCat issues WSKeys to individual institutions, and no real key was available, so this only shows the dummy request failed — not that the report has no WorldCat holdings.",
+      "technical": "worldcat.org/webservices/catalog/search/sru?query=srw.ti+=+\"Radiation Effects Reactor Safeguards\"&wskey=test returned HTTP 520 (16 bytes, 'error code: 520'), and the same result with version=1.1, operation=searchRetrieve and recordSchema=marcxml. OCLC documents WSKeys as institution-issued in WSKey Lite, HMAC signature or access-token patterns; query and wskey are both required. The 520 is a server error, not a zero-results SRU response, so no numberOfRecords or holdings can be read from it. ACRS and NRC sources cite LAC 147 as the Hazards Summary Report of 15 January 1958 but name no holding library.",
+      "verdict": "Documented",
+      "records": ["claim-worldcat-sru-test-520-marcxml", "claim-worldcat-sru-wskey-520-2027"],
+      "aliases": ["Is there an OCLC number for LAC-147?", "Does a real WSKey return OCLC for Radiation Effects Reactor Safeguards?", "Does WorldCat SRU return an OCLC number for Radiation Effects Reactor Safeguards with a WSKey?"]
+    }
+  ],
+  "next": [
+    {"id": "worldcat-sru-dc-schema-520", "question": "Does Dublin Core SRU return records with the dummy WSKey?", "basis": "claim-worldcat-sru-test-520-marcxml", "query": "worldcat SRU recordSchema dc wskey=test 520", "test": "A Dublin Core response must give numberOfRecords; HTTP 520 alone does not."},
+    {"id": "worldcat-sru-kw-lac147", "question": "Does a keyword SRU search for LAC-147 return a record?", "basis": "claim-worldcat-sru-test-520-marcxml", "query": "worldcat SRU srw.kw LAC-147 wskey=test", "test": "A keyword response must give an OCLC number; HTTP 520 alone does not."},
+    {"id": "acrs-lac147-holding-library", "question": "Do ACRS/NRC copies of LAC 147 name a holding library?", "basis": "claim-worldcat-sru-test-520-marcxml", "query": "ACRS LAC 147 holding library Radiation Effects Reactor Safeguards", "test": "An ACRS/NRC source must name a holding library; the title citation alone does not."}
+  ]
+}
