@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "table-i2-cs137-max",
+  "summary": "No, Table I-2 gives no Cs-137 value above 460. Printed p. I-7 of the Georgia Environmental Radiation Surveillance Report 2000-2002 (PDF index 294, rendered to PNG and read visually) lists 13 Cs-137 values in pCi/Kg dry weight: 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD, and it is the largest value in the column. In-situ results assume a uniform distribution in soil to a depth of 12 inches (table note 2). This visually confirms lap 304, which had relied on pypdf text extraction; no value above 460 appears in the printed table.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Table I-2 Cs-137 460 North-East Reactor", "outcome": "OpenCode websearch: Fukushima/Chernobyl Cs-137 tables and generic reactor papers; no GNAL Table I-2 hit above 460."},
+    {"query": "Dawson Forest GNAL oral histories historical societies 2027 discussion", "outcome": "OpenCode websearch: North Georgia History, Dawson County News Mahaffey history, UNG Vanguard, Explore Helen, Utah oral histories; public discussion only, no Table I-2 value."},
+    {"query": "Georgia Environmental Radiation Surveillance Report 2000 2002 Table I-2 Cs-137 maximum", "outcome": "OpenCode websearch: DLG record for the 2000-2002 report (Section I Table I-2 text) and SRS reports; no value above 460."},
+    {"query": "\"North-East of Reactor\" \"Soil and Concrete Structure\" 460", "outcome": "OpenCode websearch: generic reactor containment/soil-structure papers; no GNAL 460 hit."},
+    {"query": "DLG 2000-2002 PDF page 294 Table I-2 visual Cs-137", "outcome": "Shell curl + PyMuPDF render: PDF index 294 is printed p. I-7; rendered PNG read visually: Cs-137 column 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100, 170; 460 is largest."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-table-i2-no-cs137-above-460",
+      "kind": "claim",
+      "title": "No Cs-137 value in printed Table I-2 exceeds 460",
+      "date": "1999-03-24",
+      "detail": "Printed p. I-7 of the Georgia Environmental Radiation Surveillance Report 2000-2002, Table I-2 'Soil Sample Results (Including In-Lab and In-Situ Results) ... pCi/Kg dry weight', lists 13 Cs-137 values: 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD (DW --). No value above 460 appears. Table note (2) states in-situ results assume a uniform distribution in soil to a depth of 12 inches. This visually confirms lap 304's pypdf extraction of the same page.",
+      "status": "tentative",
+      "rationale": "Visual read of the rendered printed page plus pypdf extraction; one report family, so tentative, and in-situ assumption limits interpretation.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-7, Table I-2, Cs-137 column, all 13 rows (rendered PNG, PDF index 294)", "stance": "supports", "note": "Cs-137 values 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100, 170; 460 is largest, Sta 7 in-situ North-East of Reactor, 03/24/1999."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-table-i2-cs137-max-460"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "table-i2-cs137-max",
+      "revision": 1,
+      "topic": "Cesium",
+      "question": "Does Table I-2 give a Cs-137 value above 460 pCi/kg?",
+      "answer": "No. Reading the printed table, the cesium-137 column runs from less than 10 up to 460 picocuries per kilogram of dry soil or structure material, and 460 is the highest entry — an in-situ measurement northeast of the reactor in March 1999. The other twelve entries are all lower, ranging from 9 to 260.",
+      "technical": "Georgia Environmental Radiation Surveillance Report 2000-2002, Section I (Dawson Forest Wildlife Management Area (GNAL)), printed p. I-7, Table I-2 'Soil Sample Results (Including In-Lab and In-Situ Results) ... pCi/Kg dry weight'. The 13 Cs-137 values in row order are 260, 9, 170, 38, <10, 24, 140, 180, 100, 170, 460, 100 and 170. The 460 is Sta 7, in-situ, 'North-East of Reactor ... Soil and Concrete Structure', collected 03/24/1999 by EPD (DW --). Table note (2): 'In-situ results assume a uniform distribution in soil to a depth of 12 inches.' No uncertainty is stated in the table, and the page was verified by rendering the PDF (index 294) to PNG and reading it visually, confirming the earlier pypdf extraction.",
+      "verdict": "Documented",
+      "records": ["claim-table-i2-no-cs137-above-460", "claim-table-i2-cs137-max-460"],
+      "aliases": ["Is 460 the Table I-2 Cs-137 maximum?", "Does Table I-2 print 460 for Sta 7?"]
+    }
+  ],
+  "next": [
+    {"id": "table-i2-sta7-in-situ-12inch", "question": "Does any source state the 12-inch depth assumption behind the Sta 7 in-situ 460?", "basis": "claim-table-i2-no-cs137-above-460", "query": "Dawson Forest Table I-2 in-situ uniform distribution 12 inches Sta 7", "test": "A source must state the 12-inch assumption for Sta 7; the table note alone does not prove the method."},
+    {"id": "table-i2-cs137-1997-1999", "question": "Does the 1997-mid 1999 report Table I-2 give a Cs-137 value above 460?", "basis": "claim-table-i2-no-cs137-above-460", "query": "Environmental radiation surveillance 1997 1999 Dawson Forest Table I-2 Cs-137", "test": "The earlier report's Table I-2 must give a value above 460; the 2000-2002 table alone does not."},
+    {"id": "table-i2-sta11-hot-cell-cs137", "question": "Does Table I-2 give a Cs-137 value for the Hot Cell Area Near Fence?", "basis": "claim-table-i2-no-cs137-above-460", "query": "Table I-2 Sta 11 Hot Cell Area Near Fence Cs-137 170", "test": "The printed row must give the Sta 11 Cs-137 value; the maximum row alone does not."}
+  ]
+}
