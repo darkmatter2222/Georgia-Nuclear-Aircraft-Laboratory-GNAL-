@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "gfc-basic-features-ocr",
+  "summary": "No, OCR does not name GNAL on the GFC map. Tesseract (found at C:\\Program Files\\Tesseract-OCR\\tesseract.exe) was run on the 116,188-byte DawsonForestBaseMap.jpg with default settings and with --psm 11: neither output contains GNAL or restricted, and the default output recognizes 'Dawson Forest City of Atlanta Tract Base Features', 'Sweetwater Church Rd.' and 'Hwy. 400'. The OCR is incomplete — it misses visually present 'DNR land', Etowah River, Shoal Creek and Amicalola Creek labels, which are rotated along features — so OCR absence alone is weak evidence. Combined with the direct visual inspections in laps 515 and 521, which read every label as roads, creeks, 'DNR land' and the tract title, the inspected version shows no GNAL label. This does not prove no restricted area ever existed or that another revision differs.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Dawson Forest Basic Features Map GNAL label", "outcome": "OpenCode websearch: North Georgia History GNAL maps, Dawson Forest/Wikipedia, GFC state-forests page; no Basic Features Map GNAL label."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" historical societies oral histories GNAL fresh angle", "outcome": "OpenCode websearch: Dawson County News Mahaffey history and pageant-queen article, North Georgia History, Kennesaw thesis, Pickens Progress; public discussion only, no map label."},
+    {"query": "gatrees.org Dawson Forest Basic Features Map GNAL", "outcome": "OpenCode websearch: GFC state-managed-forests page and resources list linking the Base map; no GNAL text."},
+    {"query": "\"DawsonForestBaseMap\" GNAL label OCR", "outcome": "OpenCode websearch: OMIM GNAL gene, map OCR papers and Dawson Forest pages; no DawsonForestBaseMap GNAL hit."},
+    {"query": "tesseract DawsonForestBaseMap.jpg GNAL restricted 2027-01-02", "outcome": "Shell Tesseract (C:\\Program Files\\Tesseract-OCR\\tesseract.exe): default output 135 chars and --psm 11 output 252 chars; neither contains GNAL, restricted, DNR, Etowah or Shoal; both recognize Dawson Forest City of Atlanta Tract Base Features and Sweetwater Church Rd."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-gfc-map-ocr-no-gnal-2027",
+      "kind": "claim",
+      "title": "Tesseract OCR of the GFC map returns no GNAL or restricted",
+      "date": "2027-01-02",
+      "detail": "Tesseract was run on DawsonForestBaseMap.jpg (116,188 bytes, 777x1017 px) with default settings (135 characters of output) and with --psm 11 (252 characters). Neither output contains GNAL, restricted, DNR, Etowah or Shoal; both recognize 'Dawson Forest City of Atlanta Tract Base Features' and 'Sweetwater Church Rd.'. The OCR misses visually present rotated labels ('DNR land', Etowah River, Shoal Creek, Amicalola Creek), so OCR absence alone is weak evidence. Combined with direct visual inspection of the full image in laps 515 and 521, which read every label as roads, creeks, 'DNR land' and the tract title, the inspected version shows no GNAL label. This does not prove no restricted area ever existed or that another revision differs.",
+      "status": "tentative",
+      "rationale": "Tesseract OCR plus two prior visual inspections of the same JPEG; OCR incompleteness on rotated labels limits the OCR-only claim.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-gfc-base-map-image-direct", "locator": "Tesseract default and --psm 11 OCR text, 2027-01-02", "stance": "supports", "note": "Neither output contains GNAL or restricted; OCR misses visually present rotated DNR/Etowah labels, so visual inspection remains primary."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-gfc-map-visual-no-restricted-2027"},
+        {"relation": "supports", "target": "claim-gfc-base-map-inspected-no-gnal-restricted"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "gfc-base-map-labels",
+      "revision": 3,
+      "topic": "Survey",
+      "question": "Does OCR name GNAL on the GFC Dawson Forest base map?",
+      "answer": "No. Running Tesseract OCR over the map image twice — once with default settings and once in sparse-text mode — returned no “GNAL” and no “restricted” in either pass. The OCR also missed some labels a person can see, like “DNR land” and the Etowah River, because those words run diagonally along features, so the stronger check is looking at the image itself: every label is a road, a creek, “DNR land” or the tract title.",
+      "technical": "Tesseract (C:\\Program Files\\Tesseract-OCR\\tesseract.exe) was run on DawsonForestBaseMap.jpg (777x1017 px, 116,188 bytes) with default settings (135 characters of output) and with --psm 11 (252 characters). Neither output contains GNAL, restricted, DNR, Etowah or Shoal; both recognize “Dawson Forest City of Atlanta Tract Base Features” and “Sweetwater Church Rd.”. The OCR misses visually present rotated labels, so OCR absence alone is weak evidence. Direct visual inspection of the full image on January 1 and January 2, 2027 (laps 515 and 521) read every label as roads such as Dawson Forest Rd. and Northgate Road, waterways such as the Etowah River, Shoal Creek and Amicalola Creek, plus “DNR land”. A very small label or a different map revision cannot be excluded from this version alone.",
+      "verdict": "Documented",
+      "records": ["claim-gfc-map-ocr-no-gnal-2027", "claim-gfc-base-map-inspected-no-gnal-restricted"],
+      "aliases": ["Does the Dawson Forest Basic Features Map show GNAL?", "Is GNAL marked on the GFC base map?", "Does OCR name restricted on the GFC map?", "Does OCR name restricted on the Dawson Forest Basic Features Map?", "Does the GFC Dawson Forest base map label GNAL or a restricted area?"]
+    }
+  ],
+  "next": [
+    {"id": "gfc-map-ocr-rotated-labels", "question": "Does deskewed or upscaled OCR recover the rotated DNR and creek labels?", "basis": "claim-gfc-map-ocr-no-gnal-2027", "query": "tesseract DawsonForestBaseMap rotated labels DNR Etowah upscale", "test": "Deskewed OCR must recover DNR land and Etowah River before its GNAL absence counts; raw OCR alone does not."},
+    {"id": "gfc-trails-map-gnal-restricted", "question": "Does the Dawson Forest Trails Map label GNAL or a restricted area?", "basis": "claim-gfc-map-ocr-no-gnal-2027", "query": "Dawson Forest Trails Map EMBrev0110 GNAL restricted", "test": "The Trails Map must visibly label GNAL or a restricted area; the Base Features JPEG alone does not."},
+    {"id": "gfc-base-map-exif-date", "question": "Does DawsonForestBaseMap.jpg carry EXIF or file metadata dating the map?", "basis": "claim-gfc-map-ocr-no-gnal-2027", "query": "DawsonForestBaseMap.jpg EXIF metadata date", "test": "File metadata must give a map date; the 2020 upload folder alone does not."}
+  ]
+}
