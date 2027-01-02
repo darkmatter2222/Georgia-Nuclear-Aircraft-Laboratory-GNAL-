@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-tower-pipes",
+  "summary": "No source names the tower or cooling pipes in AJC 5404. The GSU ContentDM API cdmalt reads in full: 'The 1960 test phase shows a black-and-white photo of Georgia's nuclear aircraft lab with tower and cooling pipes.' The record's other fields name only the facility and photographer: title 'Georgia Nuclear Aircraft Laboratory, Dawsonville, June 23, 1960.', contributor Charles Bennett, and the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The IIIF image (2649x2167 px) was inspected: a garaged building at left, a tall lattice mast behind it, curved railroad tracks and a low domed structure, with no legible signage or name. Secondary accounts name functions near the Nuclear Support Facility — a gravity-fed water cooling tower northeast of the admin buildings, a meteorological tower northwest, and a 320-foot aircraft warning tower — but none maps the mast in this frame to a proper name or building number. The tower in the photo is therefore unidentified by name.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "AJC 5404 tower cooling pipes name", "outcome": "OpenCode websearch: generic cooling-tower piping guides and Plant Vogtle cooling towers; no AJC 5404 structure name."},
+    {"query": "Dawsonville Lockheed reactor GNAL reader questions 2027", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, North Georgia History, Explore Helen; public discussion only, no tower name."},
+    {"query": "GNAL cooling tower meteorological tower weather mast Dawson Forest", "outcome": "OpenCode websearch: Pickens Progress and North Georgia History name a gravity-fed water cooling tower NE of admin, a meteorological tower NW, and a 320-foot aircraft warning tower; no proper name or 5404 mapping."},
+    {"query": "\"AJCN045-064f\" tower", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 (June 23, 1960) and GSU digital collection page; no tower name."},
+    {"query": "GSU ContentDM API singleitem ajc id 5404 cdmalt IIIF", "outcome": "Shell curl: singleitem API HTTP 200 (3,924 bytes), cdmalt full text as quoted; IIIF full image HTTP 200, 899,122 bytes, 2649x2167 px, inspected: garaged building, tall lattice mast, curved rail tracks, low dome, no signage."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-tower-no-proper-name-2027",
+      "kind": "claim",
+      "title": "AJC 5404 tower and cooling pipes have no proper name",
+      "date": "1960-06-23",
+      "detail": "The GSU ContentDM API cdmalt for AJCN045-064f (June 23, 1960, Charles Bennett) reads in full: 'The 1960 test phase shows a black-and-white photo of Georgia's nuclear aircraft lab with tower and cooling pipes.' The record's title, contributor, description ('Dawsonville reactor plant life, atomic reactor.') and subjects name no structure. The IIIF image (2649x2167 px) shows a garaged building at left, a tall lattice mast behind it, curved railroad tracks and a low domed structure, with no legible signage or name. Secondary accounts (Pickens Progress, North Georgia History) name functions only — a gravity-fed water cooling tower northeast of the Nuclear Support Facility admin buildings, a meteorological tower northwest, and a 320-foot aircraft warning tower — and none maps the mast in this frame to a proper name or building number.",
+      "status": "tentative",
+      "rationale": "Direct API fetch and visual inspection of the IIIF image; secondary accounts may share one source, so function names are not independent corroboration.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-gsu-ajc-5404-api", "locator": "cdmalt field and title/contributor/description fields", "stance": "supports", "note": "cdmalt full text names only 'tower and cooling pipes'; no proper name or building number."},
+        {"source": "src-gsu-ajc-5404-api", "locator": "IIIF full image https://digitalcollections.library.gsu.edu/iiif/2/ajc:5404/full/full/0/default.jpg", "stance": "supports", "note": "Tall lattice mast behind garaged building, curved rail tracks, low dome; no legible signage or name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-cdmalt-tower-pipes-no-name"},
+        {"relation": "supports", "target": "claim-ajc-5404-landmark-unidentified"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-tower-name",
+      "revision": 1,
+      "topic": "Photographs and films",
+      "question": "Does any source name the tower or cooling pipes in AJC photo 5404?",
+      "answer": "No. The archive's own description just calls them “tower and cooling pipes”, and the photograph itself has no legible sign or name. Later accounts mention a cooling tower, a meteorological tower and a 320-foot aircraft-warning tower near the admin buildings, but none says which one is the tall mast in this picture or gives it a building name.",
+      "technical": "GSU ContentDM singleitem API for AJCN045-064f (1960-06-23, Charles Bennett) gives cdmalt: 'The 1960 test phase shows a black-and-white photo of Georgia's nuclear aircraft lab with tower and cooling pipes.' Title, description ('Dawsonville reactor plant life, atomic reactor.') and subjects name no structure. The IIIF full image (2649x2167 px) shows a garaged building, a tall lattice mast, curved rail tracks and a low domed structure with no legible signage. Pickens Progress and North Georgia History name functions only (gravity-fed water cooling tower northeast of the Nuclear Support Facility, meteorological tower northwest, 320-foot aircraft warning tower); the two accounts may share a source, so they are not independent corroboration, and neither maps the mast in this frame to a name or number.",
+      "verdict": "Unresolved",
+      "records": ["claim-ajc-5404-tower-no-proper-name-2027"],
+      "aliases": ["Is the tower in AJC 5404 a cooling tower?", "What building is the tower in photo 5404?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-mast-320ft", "question": "Is the tall mast in AJC 5404 the 320-foot aircraft warning tower?", "basis": "claim-ajc-5404-tower-no-proper-name-2027", "query": "GNAL 320-foot aircraft warning tower photo 5404 mast", "test": "A source must tie the 320-foot tower to the mast in AJC 5404; a height alone does not."},
+    {"id": "ajc-5404-cooling-tower-position", "question": "Does any source place the gravity-fed cooling tower in the AJC 5404 view?", "basis": "claim-ajc-5404-tower-no-proper-name-2027", "query": "GNAL gravity-fed water cooling tower location photo", "test": "A source must place the cooling tower in the 5404 frame; a function name alone does not."},
+    {"id": "ajc-5404-negative-envelope", "question": "Does the AJC 5404 negative envelope name the tower or cooling pipes?", "basis": "claim-ajc-5404-tower-no-proper-name-2027", "query": "AJCN045-064f negative envelope inscription tower", "test": "The envelope inscription must name the structure; the API description alone does not."}
+  ]
+}
