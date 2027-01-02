@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "radiamaps-api-8544ce97",
+  "summary": "No, /api/hexagons gives no closer Dawson hexagon. On 2027-01-02, curl returned HTTP 200, 4,986,492 bytes, 8,260 hexagons, all resolution 5. Sorted by haversine distance from 34.3507, -84.1424, the nearest centre is still 8544ce97fffffff at 34.343528, -84.156990, 1.56 km away; the next is 8544ce83fffffff at 7.11 km. The target point does fall inside 8544ce97's boundary polygon, but no higher-resolution or nearer-centred hexagon exists in this payload. This confirms laps 313 and 551; a closer centre would require a different endpoint or resolution parameter, not a re-read of this list.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "radiamaps.com/api/hexagons 34.3435", "outcome": "OpenCode websearch: no results found for the coordinate form; API checked directly instead."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" local news reader questions 2027", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, Explore Helen, Forsyth News, North Georgia History, Vanguard; public discussion only, no RadiaMaps hexagon."},
+    {"query": "RadiaMaps hexagons resolution 34.3507 -84.1424 Dawson", "outcome": "OpenCode websearch: RadiaMaps homepage/FAQ (Hex Resolution 3-15, Auto) and H3 resolution references; no Dawson hexagon."},
+    {"query": "curl radiamaps.com/api/hexagons nearest centre 34.3507 2027-01-02", "outcome": "Shell curl + Python haversine: HTTP 200, 4,986,492 bytes, 8,260 hexagons, all resolution 5; nearest to 34.3507, -84.1424 is 8544ce97fffffff (34.343528, -84.156990) at 1.56 km, next 8544ce83fffffff at 7.11 km; target inside 8544ce97 boundary polygon."},
+    {"query": "RadiaMaps hexagon boundary resolution 5 res 9 API endpoint", "outcome": "OpenCode websearch: RadiaMaps UI Hex Resolution list (5-COUNTRY through 9-BLOCK, Auto) and H3 docs; no resolution parameter documented for /api/hexagons."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-no-closer-hexagon-2027",
+      "kind": "claim",
+      "title": "RadiaMaps /api/hexagons has no hexagon closer than 8544ce97",
+      "date": "2026-12-17",
+      "detail": "On 2027-01-02, RadiaMaps /api/hexagons returned HTTP 200, 4,986,492 bytes, 8,260 hexagons, every one resolution 5. Sorted by haversine distance from 34.3507, -84.1424, the nearest centre is 8544ce97fffffff at 34.343528, -84.156990, 1.56 km away (avgDoseRate 89.34483102133315, lastUpdated 2026-12-17T23:44:09.000Z); the next nearest is 8544ce83fffffff at 34.320479, -84.074195, 7.11 km. A ray-casting check places 34.3507, -84.1424 inside the 8544ce97 boundary polygon, so the hexagon covers the point even though its centre is 1.56 km away. No higher-resolution hexagon appears in the payload. This confirms laps 313 and 551.",
+      "status": "tentative",
+      "rationale": "Direct API JSON on 2027-01-02, distances computed locally; all-resolution-5 count is exhaustive for this payload, but a resolution parameter or separate endpoint could still return finer cells.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiamaps-api-hexagons", "locator": "all 8,260 hexagons sorted by haversine distance from 34.3507, -84.1424, 2027-01-02", "stance": "supports", "note": "Nearest 8544ce97fffffff centre 34.343528, -84.156990 at 1.56 km; next 8544ce83fffffff at 7.11 km; all resolution 5; target inside 8544ce97 boundary."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiamaps-api-hexagon-8544ce97"},
+        {"relation": "supports", "target": "claim-radiamaps-8544ce97-no-unit"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiamaps-hexagon-8544ce97",
+      "revision": 2,
+      "topic": "Survey",
+      "question": "Does /api/hexagons give a closer Dawson hexagon than 8544ce97?",
+      "answer": "No. The list contains only large, country-scale hexagons, and 8544ce97 is already the nearest one to the Dawson Forest point — its centre is about 1.6 kilometres away. The point does fall inside that hexagon's boundary, but there is no finer or nearer hexagon in the file. The dose figure for 8544ce97, 89.34, also carries no unit in the API.",
+      "technical": "RadiaMaps /api/hexagons (HTTP 200, 4,986,492 bytes) returns 8,260 hexagons, all resolution 5. Haversine sorting from 34.3507, -84.1424 gives nearest 8544ce97fffffff (centre 34.343528, -84.156990) at 1.56 km, then 8544ce83fffffff at 7.11 km; a ray-casting check puts the target inside the 8544ce97 boundary polygon. The record carries avgDoseRate 89.34483102133315, avgCountRate 11.789120687443862, minDoseRate 0.27466, maxDoseRate 450 and readingCount 23,391 with no unit field (lap 551). The RadiaMaps UI lists Hex Resolution 3-15 with Auto, but no resolution parameter for /api/hexagons was found, so a finer cell is not ruled out by a different endpoint.",
+      "verdict": "Documented",
+      "records": ["claim-radiamaps-no-closer-hexagon-2027", "claim-radiamaps-8544ce97-no-unit", "claim-radiamaps-api-hexagon-8544ce97"],
+      "aliases": ["Does RadiaMaps hexagon 8544ce97 give dose in µSv/h?", "What unit is RadiaMaps avgDoseRate in?", "Is 8544ce97 dose rate in nSv/h?"]
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-hexagons-res-param-2027", "question": "Does /api/hexagons accept a resolution parameter?", "basis": "claim-radiamaps-no-closer-hexagon-2027", "query": "radiamaps.com/api/hexagons resolution parameter", "test": "A resolution parameter must return non-resolution-5 hexagons; the bare endpoint alone does not."},
+    {"id": "radiamaps-8544ce97-boundary-target-2027", "question": "Does the 8544ce97 boundary contain the GNAL point?", "basis": "claim-radiamaps-no-closer-hexagon-2027", "query": "8544ce97 boundary polygon 34.3507 inside", "test": "The boundary must contain 34.3507, -84.1424; centre distance alone does not."},
+    {"id": "radiamaps-nearest-second-2027", "question": "How far is the second-nearest RadiaMaps hexagon?", "basis": "claim-radiamaps-no-closer-hexagon-2027", "query": "8544ce83 centre 34.320479 distance Dawson", "test": "A second hexagon must be listed with its centre distance; 8544ce97 alone does not."}
+  ]
+}
