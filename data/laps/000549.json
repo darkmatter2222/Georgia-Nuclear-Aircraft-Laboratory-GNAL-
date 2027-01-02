@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "rrdb-570-operator-lockheed-source",
+  "summary": "No source names Lockheed as 570 operator. On 2027-01-02, the RRDB getlistofreactors record for rreactorId 570 (US0179, Lockheed Critical Experiment Reactor, Dawsonville, GA) gives operatorName 'Georgia Nuclear Aircraft Laboratory' and ownerName 'Lockheed Aircraft Corporation', constDate 1958-04-09 and critDate 1958-06-09. The Reactor Atlas mirror likewise gives Operator 'Georgia Nuclear Aircraft Laboratory'. Lockheed appears as owner and in the facility name, never as operator. This confirms lap 310; the owner/operator distinction is explicit in the list endpoint, which the earlier detail fetch did not expose.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "RRDB 570 operatorName Lockheed", "outcome": "OpenCode websearch: IAEA RRDB pages, RadioReference RRDB and GNAL findings (operator GNAL); no Lockheed operatorName hit."},
+    {"query": "GNAL Dawson Forest video local blogs 2027 fresh angle", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Dawson County News Mahaffey history, North Georgia History, Gainesville Times; public discussion only, no operatorName."},
+    {"query": "Reactor Atlas Lockheed Critical Experiment Reactor operator GNAL", "outcome": "OpenCode websearch: Reactor Atlas (Operator Georgia Nuclear Aircraft Laboratory), Zhuang Ge IAEA reactor 570, GNAL findings; no Lockheed operator."},
+    {"query": "US0179 operator owner Lockheed Aircraft Corporation GNAL", "outcome": "OpenCode websearch: Reactor Atlas (Operator GNAL, 80 W, first criticality 1958) and GNAL findings; no Lockheed operator."},
+    {"query": "nucleus.iaea.org rrdb api reactorListSearch getlistofreactors 570", "outcome": "Shell curl: HTTP 200, 1,096,882 bytes, 903 records; rreactorId 570 operatorName 'Georgia Nuclear Aircraft Laboratory', ownerName 'Lockheed Aircraft Corporation', constDate 1958-04-09, critDate 1958-06-09."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-570-operator-gnal-owner-lockheed-2027",
+      "kind": "claim",
+      "title": "570 operator is GNAL, owner is Lockheed Aircraft Corporation",
+      "date": "1958-06-09",
+      "detail": "On 2027-01-02, the RRDB getlistofreactors record for rreactorId 570 (facNo 0179, facName Lockheed Critical Experiment Reactor, closestCity Dawsonville, GA) gives operatorName 'Georgia Nuclear Aircraft Laboratory' and ownerName 'Lockheed Aircraft Corporation', constDate 1958-04-09T00:00:00 and critDate 1958-06-09T00:00:00. The Reactor Atlas mirror likewise gives Operator 'Georgia Nuclear Aircraft Laboratory'. Lockheed appears as owner and in the facility name, never as operator.",
+      "status": "tentative",
+      "rationale": "Direct RRDB list-endpoint fetch on 2027-01-02 confirming lap 310; operator/owner distinction is explicit in this endpoint.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-iaea-rrdb-list-570", "locator": "getlistofreactors, rreactorId 570, operatorName / ownerName fields", "stance": "supports", "note": "operatorName 'Georgia Nuclear Aircraft Laboratory'; ownerName 'Lockheed Aircraft Corporation'; constDate 1958-04-09, critDate 1958-06-09."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-570-operator-lockheed-owner"},
+        {"relation": "supports", "target": "claim-570-operator-gnal-mirror"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "operator",
+      "revision": 2,
+      "topic": "Reactors",
+      "question": "Does any source name Lockheed as the operator of unit 570?",
+      "answer": "No. The database lists the operator as the Georgia Nuclear Aircraft Laboratory and Lockheed Aircraft Corporation as the owner — two different roles. Lockheed appears in the unit's name and as owner, but no source inspected names Lockheed as operator.",
+      "technical": "RRDB getlistofreactors (fetched 2027-01-02, 903 records) for rreactorId 570 (facNo 0179, Lockheed Critical Experiment Reactor, Dawsonville, GA) gives operatorName 'Georgia Nuclear Aircraft Laboratory' and ownerName 'Lockheed Aircraft Corporation', with constDate 1958-04-09T00:00:00 and critDate 1958-06-09T00:00:00. The Reactor Atlas mirror (data: IAEA RRDB, updated Nov 10, 2026) likewise gives Operator 'Georgia Nuclear Aircraft Laboratory', 80 W, first criticality 1958. Lockheed appears as owner and in the facility name, never as operator; the operator/owner distinction is explicit in the list endpoint.",
+      "verdict": "Documented",
+      "records": ["claim-570-operator-gnal-owner-lockheed-2027", "claim-570-operator-lockheed-owner"],
+      "aliases": ["Does the international reactor entry name the operator of unit 570?", "Does RRDB name Lockheed as 570 owner?", "Does a mirror name Lockheed operator for 570?"]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-570-detail-owner", "question": "Does the RRDB detail record for 570 name an owner?", "basis": "claim-570-operator-gnal-owner-lockheed-2027", "query": "nucleus.iaea.org rrdb getreactorlistdetails 570 owner", "test": "The detail record must name Lockheed owner; the list endpoint alone does not."},
+    {"id": "rrdb-570-shutdate", "question": "Does RRDB give a shutdown date for 570?", "basis": "claim-570-operator-gnal-owner-lockheed-2027", "query": "IAEA RRDB 570 shutDate Lockheed Critical Experiment Reactor", "test": "A shutDate must be present and dated; a null shutDate does not."},
+    {"id": "rrdb-570-licensing", "question": "Does RRDB give a licensing body for 570?", "basis": "claim-570-operator-gnal-owner-lockheed-2027", "query": "IAEA RRDB 570 licensing USNRC", "test": "The record must name a licensing body; the list endpoint alone does not."}
+  ]
+}
