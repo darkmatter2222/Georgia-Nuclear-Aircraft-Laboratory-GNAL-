@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "rrdb-439-mirror-june",
+  "summary": "No mirror sets a June critDate for 439. On 2027-01-02, the IAEA RRDB API record for rreactorId 439 (US0178, RER Radiation Effects Reactor, Dawsonville, GA, 3000 kW) still gives critDate 1958-01-01T00:00:00, and the Reactor Atlas page still gives only 'First criticality 1958' with zero occurrences of 'June' in the rendered text. The January 1 date is the usual year-only placeholder, not evidence the reactor went critical on New Year's Day. This confirms lap 303; a June day would need a dated primary source, since both databases may draw on the same RRDB entry.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "RRDB 439 US0178 June mirror", "outcome": "OpenCode websearch: IAEA RRDB pages and RadioReference RRDB pages (different database); no June critDate for 439."},
+    {"query": "\"Dawson Forest\" nuclear historical societies oral histories fresh angle 2027", "outcome": "OpenCode websearch: North Georgia History, Dawson County News Mahaffey history, UNG Vanguard, Explore Helen, Utah oral histories; public discussion only, no June critDate."},
+    {"query": "\"US0178\" June 1958 critDate", "outcome": "OpenCode websearch: June 1958 government catalogs and Federal Register issues; no US0178 or critDate hit."},
+    {"query": "Radiation Effects Reactor first critical June 1958", "outcome": "OpenCode websearch: Reactor Atlas RER (first criticality 1958 only) and reactor-history pages; no June day."},
+    {"query": "IAEA RRDB API getreactorlistdetails rreactorId 439 Reactor Atlas US0178", "outcome": "Shell curl: RRDB API HTTP 200 (1,283,077 bytes, 867 records); rreactorId 439 / US0178 critDate 1958-01-01T00:00:00, 3000 kW. Reactor Atlas HTTP 200 (31,807 bytes); 'First criticality 1958', 'June' count 0 in rendered text."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-rrdb-439-critdate-jan-2027",
+      "kind": "claim",
+      "title": "RRDB 439 critDate remains 1958-01-01; no June day in mirror",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, the IAEA RRDB API record for rreactorId 439 (iaeaCode US0178, facName RER Radiation Effects Reactor, Dawsonville, GA, therPowSte 3000.0 kW) gives critDate 1958-01-01T00:00:00. The Reactor Atlas mirror page gives 'First criticality 1958' and 'first critical in 1958' with zero occurrences of 'June' in the rendered text. The January 1 date is consistent with a year-only placeholder, not evidence of a New Year's Day criticality. No mirror sets a June day; the two sources may draw on the same RRDB entry, so they are not fully independent.",
+      "status": "tentative",
+      "rationale": "Direct API record and rendered-page check on 2027-01-02 confirming lap 303; shared RRDB provenance limits independence.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "rreactorId 439 / US0178, critDate field", "stance": "supports", "note": "critDate 1958-01-01T00:00:00; 3000 kW; Dawsonville, GA."},
+        {"source": "src-reactoratlas-rer", "locator": "First criticality field and rendered text", "stance": "supports", "note": "'First criticality 1958' only; 'June' count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-mirror-439-no-june-critdate"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "rrdb-439-june-critdate",
+      "revision": 1,
+      "topic": "Reactors",
+      "question": "Does any database mirror give the Radiation Effects Reactor a June 1958 criticality date?",
+      "answer": "No. The IAEA database lists the criticality only as January 1, 1958 — almost certainly a placeholder for “sometime in 1958” — and the Reactor Atlas mirror lists just the year 1958, with no month at all. No mirror checked gives a June day.",
+      "technical": "IAEA RRDB API record rreactorId 439 (iaeaCode US0178, RER Radiation Effects Reactor, Dawsonville, GA, therPowSte 3000.0 kW) gives critDate 1958-01-01T00:00:00. Reactor Atlas (data: IAEA RRDB, updated Nov 10, 2026) gives 'First criticality 1958' and zero occurrences of 'June' in its rendered text. A January 1 date in such databases conventionally encodes year-only precision, so it is not evidence of a New Year's Day criticality. The two sources may draw on the same RRDB entry, so they are not fully independent; a June day would need a dated primary source.",
+      "verdict": "Documented",
+      "records": ["claim-rrdb-439-critdate-jan-2027"],
+      "aliases": ["Is the RER criticality date in June 1958?", "Does RRDB give a June critDate for 439?"]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-439-primary-june", "question": "Does a primary 1958 source date RER criticality in June?", "basis": "claim-rrdb-439-critdate-jan-2027", "query": "Radiation Effects Reactor criticality June 1958 Lockheed primary", "test": "A dated primary source must give a June day; a year-only database entry does not."},
+    {"id": "rrdb-439-570-critdate", "question": "Does RRDB reactor 570 give a different critDate from 439?", "basis": "claim-rrdb-439-critdate-jan-2027", "query": "IAEA RRDB 570 US0179 critDate", "test": "Reactor 570 must give a critDate distinct from 439; a duplicate placeholder does not."},
+    {"id": "rrdb-439-constdate", "question": "Does RRDB give a construction date for 439?", "basis": "claim-rrdb-439-critdate-jan-2027", "query": "IAEA RRDB 439 constDate RER", "test": "A constDate must be present and dated; a null constDate does not."}
+  ]
+}
