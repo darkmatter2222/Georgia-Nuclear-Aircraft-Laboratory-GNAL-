@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-dawsonville-point",
+  "summary": "No source ties 34.42121 to the landmark. The DLG record for gsu_ajc_5404 (HTTP 200, 19,710 bytes, identical to lap 540) gives 34.42121, -84.11908 only in the Location facet 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908'. GeoNames lists exactly 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979) and GNIS Feature ID 331529 gives 34.4212053, -84.1190804 as Dawsonville, Georgia. The record contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building'. The pictured structure (tall lattice mast behind a garaged building, lap 529) is in Dawson Forest southwest of Dawsonville, so the town-centre coordinate cannot be its position. This confirms laps 315 and 547; a landmark tie would need a source naming the structure at a specific coordinate.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG gsu_ajc_5404 location Dawsonville", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 and GeoNames Dawsonville (34.42121, -84.11908); no landmark tie."},
+    {"query": "GNAL Dawson Forest local blogs video 2027 fresh angle", "outcome": "OpenCode websearch: North Georgia Outdoors YouTube Air Force Plant 67, Explore Helen, Wikipedia, Unfamiliar Land; public discussion only, no 34.42121 landmark tie."},
+    {"query": "\"34.42121\" \"-84.11908\" GNAL landmark", "outcome": "OpenCode websearch: GeoNames Dawsonville, GeoDatos Dawsonville coordinates, GNIS Dawsonville; town centre only, no landmark."},
+    {"query": "AJCN045-064f Dawsonville 34.42121 landmark", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 (June 23, 1960, Bennett) and GNAL findings; envelope inscription only, no landmark tie."},
+    {"query": "curl dlg.usg.edu/record/gsu_ajc_5404 Location facets 2027-01-02", "outcome": "Shell curl: HTTP 200, 19,710 bytes; 'tower'/'cooling'/'landmark'/'structure'/'building' all count 0; Locations 34.4443,-84.17064 (Dawson County) and 34.42121,-84.11908 (Dawsonville)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-342121-town-centre",
+      "kind": "claim",
+      "title": "34.42121 is Dawsonville town centre, not the 5404 landmark",
+      "date": "1960-06-23",
+      "detail": "The DLG record for gsu_ajc_5404 gives 34.42121, -84.11908 only in the Location facet 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908'. GeoNames lists exactly 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979) and GNIS Feature ID 331529 gives 34.4212053, -84.1190804 as Dawsonville, Georgia. The record contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building', and its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The pictured structure (lap 529) is in Dawson Forest southwest of Dawsonville, so the town-centre coordinate cannot be its position. No source ties 34.42121 to the landmark.",
+      "status": "tentative",
+      "rationale": "DLG record re-inspected on 2027-01-02 and GeoNames/GNIS coordinates match the facet exactly; a town centre cannot pinpoint a structure.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-ajc-5404", "locator": "Location fields and all text, 2027-01-02", "stance": "supports", "note": "34.42121,-84.11908 only in Dawsonville Location facet; 'tower'/'cooling'/'landmark'/'structure'/'building' all count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-344443-county-centroid"},
+        {"relation": "supports", "target": "claim-ajc-5404-coverage-dawsonville-point"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-coverage-point",
+      "revision": 2,
+      "topic": "Photographs and films",
+      "question": "Does any source tie 34.42121, -84.11908 to the landmark in photo 5404?",
+      "answer": "No. That coordinate is simply the centre of the town of Dawsonville itself, and it appears on the photo record only as a location facet. The tower in the 1960 photograph stands in Dawson Forest southwest of town, and no source connects the town-centre coordinate to that structure.",
+      "technical": "dlg.usg.edu/record/gsu_ajc_5404 (19,710 bytes) gives 34.42121, -84.11908 only in the Location facet 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908'. GeoNames lists exactly 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979) and GNIS Feature ID 331529 gives 34.4212053, -84.1190804 as Dawsonville, Georgia. The record contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building', and its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The IIIF image (lap 529) shows a tall lattice mast behind a garaged building in Dawson Forest. A town centre cannot pinpoint a structure, and no source ties either point to the pictured tower.",
+      "verdict": "Documented",
+      "records": ["claim-ajc-5404-342121-town-centre", "claim-ajc-5404-344443-county-centroid"],
+      "aliases": ["Does any source tie 34.4443, -84.17064 to the landmark in photo 5404?", "Does DLG tie either point to the landmark?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5400-coverage-2027", "question": "Do DLG Location facets for 5400 tie a point to its structure?", "basis": "claim-ajc-5404-342121-town-centre", "query": "gsu_ajc_5400 Location facet Dawsonville coordinates", "test": "A 5400 Location facet must name a structure point; county/town alone does not."},
+    {"id": "ajc-5404-34-35-landmark-2027", "question": "Does any source place the 5404 landmark near 34.35, -84.14?", "basis": "claim-ajc-5404-342121-town-centre", "query": "AJC 5404 tower 34.35 -84.14 Dawson Forest", "test": "A source must place the structure at a specific coordinate; county/town centroids alone do not."},
+    {"id": "ajc-5404-iiif-5404-coords", "question": "Does the IIIF manifest for 5404 give a landmark coordinate?", "basis": "claim-ajc-5404-342121-town-centre", "query": "digitalcollections GSU iiif ajc 5404 info.json coordinates", "test": "The IIIF manifest must give a landmark coordinate; HTML facets alone do not."}
+  ]
+}
