@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-02",
+  "lead": "phillips-activation-dlg",
+  "summary": "No, DLG fulltext returns no Phillips activation text under fresh variants. On 2027-01-02, fulltext q='Phillips activation Dawson Forest' returned total_count 10,241 with first results Georgia forestry periodicals (1948, 1957) and Inside the GFC — the same broad count as 'Phillips activation' alone, so the index is OR-broad for these tokens. q='Roland Phillips activation' returned 10,682 with funeral programs first; q='\"Phillips\" \"activation\" Dawson' returned 16,051 with Dawson County Board of Education reports first; q='activation Dawson Forest GNAL' returned 5,246 with 1956 forestry and annual reports first. The 1976-filtered 'Phillips activation' count remains 78, first results funeral services and 1976 serials. No result is by or about T. Roland Phillips. This confirms laps 311 and 550; a Phillips report could still be indexed by title or another name form.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG fulltext Phillips activation", "outcome": "OpenCode websearch: GNAL findings listing DLG fulltext Phillips activation zero and DLG API docs; no Phillips activation text."},
+    {"query": "\"Dawson Forest\" nuclear video discussions local blogs fresh angle 2027", "outcome": "OpenCode websearch: Georgia Rivers Etowah River Nuclear Adventure, Explore Helen hiking guide, Pickens Progress, Vanguard, packgoats blog; public discussion only, no Phillips activation text."},
+    {"query": "Phillips activation Dawson Forest cesium cobalt europium survey", "outcome": "OpenCode websearch: GNAL FAQ soil/cesium pages and INIS activation-products paper; no Phillips activation text."},
+    {"query": "DLG API fulltext Phillips activation Dawson Forest GNAL", "outcome": "Shell Python DLG API: q='Phillips activation Dawson Forest' total_count 10,241, first Georgia forestry 1957/1948 and Inside the GFC; q='\"Phillips\" \"activation\" Dawson' total_count 16,051, first Dawson County Board of Education reports; q='activation Dawson Forest GNAL' total_count 5,246, first 1956 forestry and annual reports."},
+    {"query": "DLG API fulltext Roland Phillips activation 1976 filter", "outcome": "Shell Python DLG API: q='Roland Phillips activation' total_count 10,682, first funeral programs; q='Phillips activation' with 1976 year range total_count 78, first funeral services and 1976 serials."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-phillips-activation-dawson-556", "search": 4, "title": "DLG API fulltext search: Phillips activation Dawson Forest", "url": "https://dlg.usg.edu/records.json?q=Phillips+activation+Dawson+Forest&search_field=fulltext&api_version=2&per_page=5", "publisher": "Digital Library of Georgia", "published": "2027-01-02", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-phillips-activation-dawson-2027",
+      "kind": "claim",
+      "title": "DLG fulltext Phillips activation Dawson Forest returns broad periodicals, not Phillips",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=fulltext for q='Phillips activation Dawson Forest' returned total_count 10,241, with first results Georgia forestry Vol. 10 no. 11 (Nov. 1957), Inside the GFC (2007 Spring) and Georgia forestry Vol. 1 no. 7 (July 1948) — the same count as 'Phillips activation' alone in lap 550, indicating OR-broad token matching. q='Roland Phillips activation' returned 10,682 (funeral programs first) and q='\"Phillips\" \"activation\" Dawson' returned 16,051 (Dawson County Board of Education reports first). None of the first results is by or about T. Roland Phillips. The 1976-filtered 'Phillips activation' count remains 78. This confirms laps 311 and 550.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02; broad counts are token matches, so absence in the first results is not proof of absence in all hits, but no Phillips record appears in any variant.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-fulltext-phillips-activation-dawson-556", "locator": "response.pages.total_count and first docs, fulltext Phillips activation Dawson Forest, 2027-01-02", "stance": "supports", "note": "total_count 10,241; first results Georgia forestry 1957/1948 and Inside the GFC; Roland Phillips activation 10,682 funeral programs first."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-phillips-activation-2027"},
+        {"relation": "supports", "target": "claim-dlg-fulltext-phillips-activation-zero"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-activation",
+      "revision": 2,
+      "topic": "Cesium",
+      "question": "Does DLG fulltext return Phillips activation text?",
+      "answer": "No. Searching the full text of the Digital Library of Georgia for Phillips with activation, Dawson Forest, or the name Roland Phillips returned thousands of broad matches — forestry periodicals, funeral programs and school-board reports — but no record by or about T. Roland Phillips on January 2, 2027. The exact name “T. Roland Phillips” returns nothing at all, with or without activation.",
+      "technical": "DLG API (api_version=2, search_field=fulltext) returned total_count 10,241 for 'Phillips activation Dawson Forest' — the same as 'Phillips activation' alone — with first results Georgia forestry (1948, 1957) and Inside the GFC; 10,682 for 'Roland Phillips activation' (funeral programs first); 16,051 for '\"Phillips\" \"activation\" Dawson' (Dawson County Board of Education reports first); and 78 for 'Phillips activation' in the 1976 year range. Quoted '\"T. Roland Phillips\"' and '\"T. Roland Phillips\" activation' both return 0 (lap 550). The counts show OR-broad token matching, so the first-result absence is not proof of absence in all hits, but no Phillips record appears under any tried name form. A report indexed by title or contributor would not appear. Facing South credits a survey headed by T. Roland Phillips in late 1976, but no DLG full-text record under these forms was found.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-fulltext-phillips-activation-dawson-2027", "claim-dlg-fulltext-phillips-activation-2027", "claim-dlg-fulltext-phillips-activation-zero"],
+      "aliases": ["Does DLG fulltext name Phillips activation?", "Does DLG fulltext return Phillips activation text?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-activation-dawson-2027", "question": "Does DLG fulltext tie activation to Dawson Forest without Phillips?", "basis": "claim-dlg-fulltext-phillips-activation-dawson-2027", "query": "dlg.usg.edu fulltext activation Dawson Forest GNAL", "test": "Fulltext must return an activation record naming Dawson Forest or GNAL; broad periodicals alone do not."},
+    {"id": "dlg-fulltext-roland-activation-2027", "question": "Does DLG fulltext return Roland Phillips with neutron activation?", "basis": "claim-dlg-fulltext-phillips-activation-dawson-2027", "query": "Roland Phillips neutron activation Dawson County", "test": "Fulltext must return a neutron activation record by Roland Phillips; token matches alone do not."},
+    {"id": "dlg-fulltext-phillips-dawsonforest-2027", "question": "Does DLG fulltext return Phillips and Dawson Forest in 1976?", "basis": "claim-dlg-fulltext-phillips-activation-dawson-2027", "query": "Phillips Dawson Forest fulltext 1976 survey", "test": "Fulltext must return a 1976 Phillips-Dawson Forest survey record; broad hits alone do not."}
+  ]
+}
