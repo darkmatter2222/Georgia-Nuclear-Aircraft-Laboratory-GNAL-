@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-fulltext-drum-clearance",
+  "summary": "No, DLG fulltext returns no drum clearance. On 2027-01-02, fulltext q='\"drum clearance\"' returned total_count 0; the literal q='DLG fulltext clearance 1972' returned total_count 2, both modern (2005-2035 Georgia Statewide Transportation Plan, Feb. 2007, and Historic streetcar systems in Georgia, Jan. 31, 2012); and q='clearance drum' with the 1972 year-range filter returned total_count 13, all Farmers and consumers market bulletins (May-Sep. 1972), identical to lap 554. No result names Dawson, Forest, GNAL, Lockheed or a drum clearance. This confirms laps 309 and 554; the phrase 'drum clearance' does not occur in the full-text index at all. No figure or image was retrieved for this metadata-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG fulltext clearance 1972", "outcome": "OpenCode websearch: DLG API docs and 1972 Georgia government publications; no drum clearance record."},
+    {"query": "GNAL Georgia YouTube videos local blogs Dawson Forest 2027", "outcome": "OpenCode websearch: Georgia cities/housing videos, Georgia blogs roundups, Georgia travel videos; public discussion only, no drum clearance."},
+    {"query": "Dawson Forest drum clearance 1972 GNAL", "outcome": "OpenCode websearch: GNAL findings (1972 clearance not shown to mention the drum leak), Facing South 1991 (June 22, 1972 state health department ruling); no DLG drum clearance record."},
+    {"query": "DLG API fulltext drum clearance phrase 1972 range", "outcome": "Shell Python DLG API: quoted '\"drum clearance\"' total_count 0; q='DLG fulltext clearance 1972' total_count 2, both modern (2007 transportation plan, 2012 streetcar history); q='clearance drum' with 1972 range total_count 13, all Farmers and consumers market bulletins May-Sep. 1972; q='drums clearance' with 1972 range total_count 13, same bulletins."}
+  ],
+  "sources": [
+    {"id": "src-dlg-fulltext-drum-clearance-560", "search": 4, "title": "DLG API fulltext search: drum clearance and clearance drum 1972", "url": "https://dlg.usg.edu/records.json?q=%22drum+clearance%22&search_field=fulltext&api_version=2&per_page=5", "publisher": "Digital Library of Georgia", "published": "2027-01-02", "family": "dlg-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-drum-clearance-2027",
+      "kind": "claim",
+      "title": "DLG fulltext returns zero for the phrase drum clearance",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=fulltext for quoted q='\"drum clearance\"' returned total_count 0. The literal q='DLG fulltext clearance 1972' returned total_count 2: the 2005-2035 Georgia Statewide Transportation Plan [Feb. 2007] and Historic streetcar systems in Georgia [Jan. 31, 2012]. q='clearance drum' with range[year_facet] 1972-1972 returned total_count 13, all Farmers and consumers market bulletins (May-Sep. 1972), and q='drums clearance' with the same range also returned 13, the same bulletins. No result names Dawson, Forest, GNAL, Lockheed or a drum clearance. This confirms laps 309 and 554.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02; the quoted-phrase zero is decisive for that exact wording, while the 1972-filtered lists were inspected by title.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-fulltext-drum-clearance-560", "locator": "response.pages.total_count and first docs, quoted drum clearance and 1972-range clearance drum, 2027-01-02", "stance": "supports", "note": "'\"drum clearance\"' total_count 0; 1972-range 'clearance drum' total_count 13, all Farmers and consumers market bulletins; literal 'DLG fulltext clearance 1972' total_count 2, both modern."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-no-1972-clearance"},
+        {"relation": "supports", "target": "claim-dlg-fulltext-1972-clearance-range"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-1972-clearance",
+      "revision": 2,
+      "topic": "Incident",
+      "question": "Does DLG fulltext return a 1972 clearance record?",
+      "answer": "No. The exact phrase “drum clearance” does not appear anywhere in the Digital Library of Georgia full text, and filtering to 1972 turns up only farmers' market bulletins. The clearance decision itself is known from later accounts, but its 1972 report is not in DLG's full text under these searches.",
+      "technical": "DLG API (api_version=2, search_field=fulltext) returned total_count 0 for quoted q='\"drum clearance\"' on 2027-01-02, total_count 2 for the literal q='DLG fulltext clearance 1972' (2005-2035 Georgia Statewide Transportation Plan, Feb. 2007; Historic streetcar systems in Georgia, Jan. 31, 2012), and total_count 13 for q='clearance drum' with range[year_facet] 1972-1972 — all Farmers and consumers market bulletins (May-Sep. 1972), as in lap 554. The 1972-filtered q='Dawson Forest clearance drum 1972' returned 50 generic 1972 items and quoted '\"Dawson Forest clearance\"' returned 0. Fulltext search is OR-broad, so unfiltered counts are token matches, not a clearance record. Facing South (1991) reports a state health department report in 1972 said the forest had been decontaminated and was safe for public use.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-fulltext-drum-clearance-2027", "claim-dlg-fulltext-1972-clearance-range", "claim-dlg-fulltext-no-1972-clearance"],
+      "aliases": ["Does DLG hold a 1972 clearance report?", "Does DLG fulltext return a drum clearance?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-drumclearance-phrase-2027", "question": "Does DLG fulltext return drum clearance under any spacing?", "basis": "claim-dlg-fulltext-drum-clearance-2027", "query": "dlg.usg.edu fulltext drum clearance phrase", "test": "Fulltext must return a drum clearance record; the quoted zero alone does not."},
+    {"id": "dlg-fulltext-clearance-1972-literal-2027", "question": "Do the two literal clearance 1972 hits mention Dawson?", "basis": "claim-dlg-fulltext-drum-clearance-2027", "query": "DLG fulltext clearance 1972 transportation streetcar", "test": "A hit must name Dawson Forest or GNAL; modern titles alone do not."},
+    {"id": "dlg-fulltext-drum-1972-range-2027", "question": "Does DLG fulltext return drum alone in 1972?", "basis": "claim-dlg-fulltext-drum-clearance-2027", "query": "dlg.usg.edu fulltext drum 1972 range Farmers bulletin", "test": "Fulltext must return a 1972 drum record naming Dawson or GNAL; Farmers bulletins alone do not."}
+  ]
+}
