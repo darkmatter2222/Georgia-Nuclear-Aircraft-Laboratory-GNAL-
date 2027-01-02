@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "dlg-phillips-activation",
+  "summary": "No, DLG fulltext returns no Phillips activation text. On 2027-01-02, fulltext search_field=fulltext for quoted '\"T. Roland Phillips\" activation' returned total_count 0, and quoted '\"T. Roland Phillips\"' alone also returned total_count 0. Broad 'Phillips activation' returned total_count 9,297 (78 with the 1976 year-range filter), with first results inmate statistical profiles and 1976 serials — none by Phillips. The quoted name returns 0 even without 'activation', so the fulltext index has no T. Roland Phillips record under that exact name. This confirms laps 311, 536 and 542; the report may be indexed by title, contributor or a different name form.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG fulltext T. Roland Phillips activation", "outcome": "OpenCode websearch: DLG API docs and GNAL findings (DLG fulltext T. Roland Phillips returns 0); no Phillips activation text."},
+    {"query": "GNAL Reddit abandoned lab GNAL FAQ timeline 2027", "outcome": "OpenCode websearch: Reddit r/Georgia abandoned-lab threads, GNAL FAQ, GNAL timeline; public discussion only, no Phillips activation text."},
+    {"query": "\"T. Roland Phillips\" activation Dawson Forest", "outcome": "OpenCode websearch: DLG findings (Phillips activation attribution not found) and DLG API fulltext sources; no activation text."},
+    {"query": "dlg.usg.edu Phillips activation Dawson Forest neutron", "outcome": "OpenCode websearch: DLG 1997-1999 report (Co-60 and Eu-152 are neutron activation products); no Phillips activation text."},
+    {"query": "DLG records.json fulltext T Roland Phillips activation 1976 range", "outcome": "Shell Python DLG API: quoted '\"T. Roland Phillips\" activation' total_count 0; quoted '\"T. Roland Phillips\"' total_count 0; 'Phillips activation' total_count 9,297, 1976 range total_count 78, first results inmate profiles and 1976 serials."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-fulltext-phillips-activation-2027",
+      "kind": "claim",
+      "title": "DLG fulltext returns zero for T. Roland Phillips, with or without activation",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=fulltext (api_version=2) for quoted '\"T. Roland Phillips\" activation' returned total_count 0, and quoted '\"T. Roland Phillips\"' alone also returned total_count 0. Broad 'Phillips activation' returned total_count 9,297 (78 with range[year_facet] 1976-1976), with first results inmate statistical profiles (2004-2005) and 1976 serials (funeral services, budget report, yearbooks, House journals) — none by Phillips. The quoted name returns 0 even without 'activation', so the fulltext index has no T. Roland Phillips record under that exact name. This confirms laps 311, 536 and 542.",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02; broad hits are token matches, so a Phillips report could be hidden among 9,297 hits, but the quoted name is decisive for that form.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-fulltext-phillips-activation", "locator": "response.pages.total_count, fulltext quoted name and broad Phillips activation, 2027-01-02", "stance": "supports", "note": "Quoted '\"T. Roland Phillips\" activation' total_count 0; quoted name alone total_count 0; 'Phillips activation' total_count 9,297, 1976 range total_count 78, first results inmate profiles and 1976 serials."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-fulltext-phillips-activation-zero"},
+        {"relation": "supports", "target": "claim-dlg-author-phillips-1976-broad"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-activation",
+      "revision": 1,
+      "topic": "Cesium",
+      "question": "Does DLG fulltext return Phillips activation text?",
+      "answer": "No. Searching the full text of the Digital Library of Georgia for the exact name “T. Roland Phillips” — with or without the word activation — returned nothing at all on January 2, 2027. A looser search for “Phillips activation” found thousands of documents, but the first results were inmate profiles and 1976 serials, not a Phillips report. His name is simply not in the full-text index under that form.",
+      "technical": "DLG API (api_version=2) records.json with search_field=fulltext returned response.pages.total_count 0 for q='\"T. Roland Phillips\" activation' and for q='\"T. Roland Phillips\"' alone. Broad q='Phillips activation' returned 9,297 (78 with range[year_facet] 1976-1976), with first results inmate statistical profiles (2004-2005) and 1976 serials (funeral services, budget report, yearbooks, House journals) — token matches, none by Phillips. The quoted-name zero is decisive for that form; a report under a title, contributor or different name form would not appear. Facing South credits a survey headed by T. Roland Phillips in late 1976, but no DLG full-text record under that exact name was found.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-fulltext-phillips-activation-2027", "claim-dlg-fulltext-phillips-activation-zero"],
+      "aliases": ["Does DLG fulltext name Phillips activation?", "Does DLG fulltext return Phillips activation text?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-fulltext-roland-phillips", "question": "Does DLG fulltext return 'Roland Phillips'?", "basis": "claim-dlg-fulltext-phillips-activation-2027", "query": "dlg.usg.edu records fulltext Roland Phillips year 1976", "test": "Fulltext must return a Roland Phillips record; the T. Roland form alone does not."},
+    {"id": "dlg-fulltext-phillips-dawson-1976", "question": "Does DLG fulltext return Phillips and Dawson in 1976?", "basis": "claim-dlg-fulltext-phillips-activation-2027", "query": "DLG fulltext Phillips Dawson 1976", "test": "Fulltext must return a 1976 Phillips-Dawson record; broad hits alone do not."},
+    {"id": "dlg-fulltext-phillips-activation-1976", "question": "Does DLG fulltext return Phillips activation in 1976?", "basis": "claim-dlg-fulltext-phillips-activation-2027", "query": "DLG fulltext Phillips activation 1976 range", "test": "Fulltext must return a 1976 activation record by Phillips; broad hits alone do not."}
+  ]
+}
