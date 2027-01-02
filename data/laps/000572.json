@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "tornado-date-i5",
+  "summary": "No, I-5 context does not date the tornado. On 2027-01-02, a fresh pypdf scan of the 327-page 2000-2002 report found 'tornado' exactly once in Section I — printed p. I-5 (PDF index 292): 'Hot-spot activity in this area is believed to be due to a tornado, which scattered a drum of waste materials over several acres of this area.' The only years on I-5 are '2000-2002' / 'CY 2000-2002' (the monitoring period and Figure I-7 caption); adjacent I-4 and I-6 have no tornado mention, and I-3/I-4/I-6 contain no event date either. A rendered PNG of I-5 visually confirms the undated sentence and the Figure I-7 bar chart (Reactor, Cooling-Off Area, Hot Cell, Background; CY 2000-2002). This confirms laps 232 and 316; the CY 2000-2002 period is the report's monitoring window, not the tornado date.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG 2000-2002 tornado date", "outcome": "OpenCode websearch: SPC/NWS tornado archives and tornado climatology pages; no Dawson Forest tornado date."},
+    {"query": "GNAL Georgia YouTube North Georgia Outdoors Jasper 2027", "outcome": "OpenCode websearch: Jasper GA News Facebook, North Georgia Outdoors YouTube, Explore Helen, UCS blog; public discussion only, no tornado date."},
+    {"query": "\"scattered a drum\" tornado cooling-off area Dawson Forest", "outcome": "OpenCode websearch: Dawson Forest Wikipedia and forest tornado-damage papers; no dated tornado sentence."},
+    {"query": "pypdf Section I I-5 tornado context 2000-2002 PDF 2027-01-02", "outcome": "Shell Python pypdf + rendered PNG: 327-page PDF, 'tornado' once in Section I, printed I-5 (PDF index 292), sentence quoted in summary; I-5 years only 2000/2002 (CY 2000-2002); I-4 and I-6 tornado count 0; rendered PNG visually confirms undated sentence and Figure I-7 (CY 2000-2002)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-i5-tornado-context-no-date-2027",
+      "kind": "claim",
+      "title": "I-5 context gives no tornado date",
+      "date": "2002",
+      "detail": "On 2027-01-02, a fresh pypdf scan of the 327-page Environmental Radiation Surveillance Report 2000-2002 found 'tornado' exactly once in Section I — printed p. I-5 (PDF index 292): 'Hot-spot activity in this area is believed to be due to a tornado, which scattered a drum of waste materials over several acres of this area.' The only years on I-5 are '2000-2002' and 'CY 2000-2002' (the current monitoring period and Figure I-7 caption); adjacent I-4 and I-6 have no tornado mention and no event date. A rendered PNG of I-5 visually confirms the undated sentence and Figure I-7, Average Gamma (TLD) Dose Rate (mR/Yr) and Origin for DFWMA Areas during Current Period (CY 2000-2002). This confirms laps 232 and 316; the CY 2000-2002 period is the report's monitoring window, not the tornado date.",
+      "status": "tentative",
+      "rationale": "Fresh pypdf extraction and visual PNG inspection of printed I-5 on 2027-01-02; the date could be in another section of the report, but I-5 context alone gives none.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-2000-2002-pdf", "locator": "Section I, printed p. I-5 (PDF index 292), tornado sentence and Figure I-7 caption, re-extracted and visually inspected 2027-01-02", "stance": "supports", "note": "Tornado sentence has no year, month or day; only years on the page are 2000/2002 (CY 2000-2002 monitoring period); Figure I-7 is Average Gamma (TLD) Dose Rate for DFWMA Areas during Current Period (CY 2000-2002)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-section-i-tornado-no-date-context"},
+        {"relation": "supports", "target": "claim-section-i-tornado-sentence-no-date"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "tornado-date-i5",
+      "revision": 1,
+      "topic": "Incident",
+      "question": "Does I-5 context date the tornado?",
+      "answer": "No. The state report's page I-5 says the cooling-off area's hot spots are “believed to be due to a tornado, which scattered a drum of waste materials” — but it gives no year, month or day. The only dates on the page are the report's own 2000–2002 monitoring period, which is not the tornado's date.",
+      "technical": "Printed p. I-5 (PDF index 292) of the Georgia Environmental Radiation Surveillance Report 2000-2002 (327 pages) contains the only 'tornado' mention in Section I: 'Hot-spot activity in this area is believed to be due to a tornado, which scattered a drum of waste materials over several acres of this area.' The only years on the page are '2000-2002' and 'CY 2000-2002' (the current monitoring period and Figure I-7, Average Gamma (TLD) Dose Rate for DFWMA Areas during Current Period (CY 2000-2002)); adjacent I-4 and I-6 have no tornado mention. The attribution is itself hedged ('believed to be due to'), and the page does not date the event. A rendered PNG visually confirms the undated sentence. A date could appear in another section of the report, but I-5 context alone establishes none.",
+      "verdict": "Unresolved",
+      "records": ["claim-i5-tornado-context-no-date-2027", "claim-section-i-tornado-no-date-context"],
+      "aliases": ["Does Section I date the tornado?", "Does any Section I page date the tornado?"]
+    }
+  ],
+  "next": [
+    {"id": "tornado-date-other-sections-2027", "question": "Does any other section of the 2000-2002 report date the tornado?", "basis": "claim-i5-tornado-context-no-date-2027", "query": "2000-2002 report tornado Dawson Forest date section", "test": "Another section must date the tornado; I-5 alone does not."},
+    {"id": "tornado-1997-1999-i5-2027", "question": "Does the 1997-1999 report date the cooling-off tornado?", "basis": "claim-i5-tornado-context-no-date-2027", "query": "1997-1999 report tornado drum cooling-off Dawson", "test": "The 1997-1999 report must date the tornado; the 2000-2002 I-5 sentence alone does not."},
+    {"id": "tornado-spc-dawson-2027", "question": "Does the SPC tornado database list a Dawson County tornado?", "basis": "claim-i5-tornado-context-no-date-2027", "query": "SPC tornado database Dawson County Georgia", "test": "SPC must list a Dawson County tornado; the I-5 sentence alone does not."}
+  ]
+}
