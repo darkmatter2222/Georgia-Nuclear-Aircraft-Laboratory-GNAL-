@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-pinned-top-504",
+  "summary": "No, no Chester Goolrick clipping for May 20, 1978 page 399075614 pinned to the top of a results list was shown. Searches returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and pinned-clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping pinned to top of results, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYU Undercover Reporting 13461, Undercover Reporting book, MyHeritage Chester Goolrick, Fannie Chester Goolrick, Newspapers.com Los Angeles Times clipping; no pinned-to-top clipping for 399075614."},
+    {"query": "\"GNAL\" Georgia local news reader questions fresh angle 2027", "outcome": "OpenCode websearch: Gainesville Grove, Move To Gwinnett, Fresh Take Georgia, Politically Georgia 2027 questions, Gainesville Morning News; public discussion only, no pinned-to-top clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping pinned to top", "outcome": "OpenCode websearch: StoryCorps, GoFundMe Allie Goolrick, Chester Goolrick III obituary, NYU Undercover Reporting 13461, Wikidata Chester B. Goolrick, Robert Goolrick NYT obituary; no pinned-to-top clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" pinned to top of results", "outcome": "OpenCode websearch: Newspapers.com Delaware County Daily Times archive Chester, Chicago Tribune newspage 388903995; no Chester Goolrick pinned-to-top clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping pinned to top", "outcome": "OpenCode websearch: GuyScat pinned clips, PinClips, Copylatch pinned clips, clipping.net, ClickUp pin to top, TikTok pinned posts; no pinned-to-top clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-pinned-top-399075614-505",
+      "kind": "claim",
+      "title": "No Chester Goolrick clipping pinned to top of results shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a Chester Goolrick clipping for May 20, 1978 page 399075614 pinned to the top of a results list returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Newspapers.com other-paper pages, and unrelated Goolrick and pinned-clipping results. No pinned-to-top clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a pinned-to-top clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no pinned-to-top clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-flagged-399075614-504"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-pinned-top", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, pinned to the top of a results list shown to searchers?", "answer": "No. Searches on January 1, 2027 found no Chester Goolrick clipping for May 20, 1978 page 399075614 pinned to the top of a results list. They returned only Chester Goolrick obituary, StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-paper pages, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-pinned-top-399075614-505"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever was pinned to the top of a results list shown to searchers?"], "technical": "The test required a clipping explicitly shown pinned to the top of a results list for 399075614 and Chester Goolrick, distinct from a clipping pinned in a clipper list. Searches showed only other Goolrick records and general pinned-clipping pages. This establishes no pinned-to-top clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-reviewed-505", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked reviewed?", "basis": "claim-newspaperscom-no-chester-clipping-pinned-top-399075614-505", "query": "newspapers.com 399075614 Chester Goolrick clipping reviewed, May 20 1978", "test": "A reviewed Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-approved-505", "question": "Does any record show a Chester Goolrick clipping for 399075614 marked approved?", "basis": "claim-newspaperscom-no-chester-clipping-pinned-top-399075614-505", "query": "399075614 Chester Goolrick clipping approved by clipper, May 20 1978", "test": "An approved Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
