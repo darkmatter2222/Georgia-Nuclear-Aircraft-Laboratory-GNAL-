@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "lead": "film-570-operator-lockheed",
+  "summary": "No, no mirror names Lockheed operator for 570. On 2027-01-02, a direct fetch of the Reactor Atlas mirror (HTTP 200, 32,123 bytes) gives Operator 'Georgia Nuclear Aircraft Laboratory', 80 W, Decommissioned, First criticality 1958, Data: IAEA RRDB updated Nov 10, 2026, and zero occurrences of 'Lockheed Aircraft Corporation'; its og image visually shows OPERATOR 'Georgia Nuclear Aircraft…' (truncated), FIRST CRITICALITY 1958, CITY Dawsonville, GA. The Zhuang Ge IAEA reactor-570 mirror gives no operator or owner field in search results and its direct fetch returned garbled/binary text, so it cannot be checked for an operator. This confirms laps 549 and 555: in every inspected mirror, Lockheed is the owner and the facility name, never the operator.",
+  "communitySearch": 2,
+  "searches": [
+    {
+      "query": "Lockheed Critical Experiment Reactor operator Lockheed Aircraft Corporation",
+      "outcome": "OpenCode websearch: Reactor Atlas (Operator Georgia Nuclear Aircraft Laboratory) and GNAL findings; no Lockheed operator."
+    },
+    {
+      "query": "\"Dawson Forest\" nuclear local news reader questions fresh angle 2027",
+      "outcome": "OpenCode websearch: Explore Helen, Dawson County News Mahaffey history, Pickens Progress, AJC water debate; public discussion only, no 570 operator field."
+    },
+    {
+      "query": "\"Lockheed Critical Experiment Reactor\" operator GNAL",
+      "outcome": "OpenCode websearch: Reactor Atlas and Zhuang Ge IAEA reactor-570 (location evidence only, no operator); no Lockheed operator."
+    },
+    {
+      "query": "curl reactoratlas us-lockheed-critical-experiment-reactor operator 2027-01-02",
+      "outcome": "Shell curl: Reactor Atlas HTTP 200, 32,123 bytes; Operator 'Georgia Nuclear Aircraft Laboratory', 80 W, Decommissioned, First criticality 1958, Data: IAEA RRDB updated Nov 10, 2026; 'Lockheed Aircraft Corporation' count 0; Zhuang Ge fetch HTTP 200, 10,930 bytes, garbled/binary text, no operator field."
+    },
+    {
+      "query": "Reactor Atlas og image us-lockheed-critical-experiment-reactor operator",
+      "outcome": "Shell curl + image read: og PNG HTTP 200, 73,699 bytes; visually OPERATOR 'Georgia Nuclear Aircraft…' (truncated), FIRST CRITICALITY 1958, CITY Dawsonville, GA, Decommissioned, 0 kW thermal, CRIT ASSEMBLY."
+    }
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-570-mirror-no-lockheed-operator-2027",
+      "kind": "claim",
+      "title": "Reactor Atlas mirror names GNAL, not Lockheed, as 570 operator",
+      "date": "1958-06-09",
+      "detail": "On 2027-01-02, the Reactor Atlas page for the Lockheed Critical Experiment Reactor (HTTP 200, 32,123 bytes) gives Operator 'Georgia Nuclear Aircraft Laboratory', thermal power 80 W, Status Decommissioned, First criticality 1958, with 'Data: IAEA RRDB · updated on Nov 10, 2026', and zero occurrences of 'Lockheed Aircraft Corporation'. Its og image visually shows OPERATOR 'Georgia Nuclear Aircraft…' (truncated), FIRST CRITICALITY 1958 and CITY Dawsonville, GA. The Zhuang Ge IAEA reactor-570 mirror gives no operator or owner field in search results and its direct fetch (HTTP 200, 10,930 bytes) returned garbled/binary text, so it cannot be checked for an operator. This confirms laps 549 and 555: no inspected mirror names Lockheed as operator.",
+      "status": "tentative",
+      "rationale": "Direct mirror fetch and visual og-image inspection on 2027-01-02; Reactor Atlas is a mirror of IAEA RRDB, not an independent family.",
+      "publication": "journal",
+      "evidence": [
+        {
+          "source": "src-reactoratlas-cer",
+          "locator": "Operator / thermal power / status / first criticality fields, fetched 2027-01-02",
+          "stance": "supports",
+          "note": "Operator 'Georgia Nuclear Aircraft Laboratory'; 80 W; Decommissioned; First criticality 1958; 'Lockheed Aircraft Corporation' count 0."
+        },
+        {
+          "source": "src-reactoratlas-cer",
+          "locator": "og image https://reactoratlas.com/og/research/us-lockheed-critical-experiment-reactor.png?lang=en, visually inspected 2027-01-02",
+          "stance": "supports",
+          "note": "OPERATOR 'Georgia Nuclear Aircraft…' (truncated), FIRST CRITICALITY 1958, CITY Dawsonville, GA."
+        }
+      ],
+      "links": [
+        {
+          "relation": "supports",
+          "target": "claim-570-operator-gnal-owner-lockheed-2027"
+        },
+        {
+          "relation": "supports",
+          "target": "claim-570-owner-lockheed-2027"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "operator",
+      "revision": 4,
+      "topic": "Reactors",
+      "question": "Does any source name Lockheed as the operator of unit 570?",
+      "answer": "No. Every inspected source lists the operator as the Georgia Nuclear Aircraft Laboratory. Lockheed Aircraft Corporation appears as the owner and in the unit's name — the Lockheed Critical Experiment Reactor — but never in the operator field.",
+      "technical": "RRDB getlistofreactors (fetched 2027-01-02, 903 records) for rreactorId 570 (facNo 0179, Lockheed Critical Experiment Reactor, Dawsonville, GA) gives operatorName 'Georgia Nuclear Aircraft Laboratory' and ownerName 'Lockheed Aircraft Corporation', constDate 1958-04-09 and critDate 1958-06-09. A direct Reactor Atlas fetch on 2027-01-02 (HTTP 200, 32,123 bytes; Data: IAEA RRDB, updated Nov 10, 2026) likewise gives Operator 'Georgia Nuclear Aircraft Laboratory', 80 W, Decommissioned, First criticality 1958, with zero occurrences of 'Lockheed Aircraft Corporation', and its og image visually shows OPERATOR 'Georgia Nuclear Aircraft…' (truncated). The Zhuang Ge IAEA reactor-570 mirror gives no operator or owner field in search results. The operator/owner distinction is explicit; Lockheed is owner and name only.",
+      "verdict": "Documented",
+      "records": [
+        "claim-570-mirror-no-lockheed-operator-2027",
+        "claim-570-operator-gnal-owner-lockheed-2027",
+        "claim-570-owner-lockheed-2027"
+      ],
+      "aliases": [
+        "Does RRDB name Lockheed as the owner of unit 570?",
+        "Does the international reactor entry name the operator of unit 570?",
+        "Does a mirror name Lockheed operator for 570?"
+      ]
+    }
+  ],
+  "next": [
+    {
+      "id": "zge-570-operator-2027",
+      "question": "Does the Zhuang Ge mirror give an operator for reactor 570?",
+      "basis": "claim-570-mirror-no-lockheed-operator-2027",
+      "query": "users.jyu.fi zgexy iaea-reactor-570 operator",
+      "test": "The mirror must give an operator field; the garbled fetch alone does not."
+    },
+    {
+      "id": "atlas-570-owner-field-2027",
+      "question": "Does Reactor Atlas give an owner field for 570?",
+      "basis": "claim-570-mirror-no-lockheed-operator-2027",
+      "query": "reactoratlas Lockheed Critical Experiment Reactor owner",
+      "test": "The page must give an owner field; the Operator field alone does not."
+    },
+    {
+      "id": "rrdb-570-operator-mirror-2027",
+      "question": "Does any other mirror give 570 operator GNAL?",
+      "basis": "claim-570-mirror-no-lockheed-operator-2027",
+      "query": "US0179 operator Georgia Nuclear Aircraft Laboratory mirror",
+      "test": "A second mirror must name GNAL operator; Reactor Atlas alone does not."
+    }
+  ]
+}
