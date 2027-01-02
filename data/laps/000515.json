@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-01",
+  "lead": "gfc-base-map-ocr-403",
+  "summary": "Yes, a browser-user-agent fetch returned the GFC Dawson Forest base map (HTTP 200, 116,188 bytes). Visual inspection of the full image and a 2x zoom found only roads, creeks, 'DNR land' and the tract title: no GNAL label, no 'restricted' wording and no distinct restricted-area polygon. The earlier 403 was an access difference, not evidence about the map's labels. This closes the three 403-derived leads from lap 299; it does not prove no restricted area ever existed or that other map revisions differ.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "GFC Basic Features Map OCR restricted", "outcome": "OpenCode websearch: only generic GFC/ArcGIS and OCR pages; no Dawson Forest map text, restricted label or GNAL label."},
+    {"query": "\"GNAL\" Georgia historical society oral history Dawson Forest", "outcome": "OpenCode websearch: Dawson County News Mahaffey GNAL history, Pickens Progress library lecture, North Georgia Mountain Ramblings and forum/photo discussion; public discussion only, no map label or proof of boundaries."},
+    {"query": "\"Dawson Forest Basic Features Map\" GNAL label", "outcome": "OpenCode websearch: GFC resources/news-archive link to the map only, Dawson Forest pages and Flickr album; no GNAL label shown in snippets."},
+    {"query": "Dawson Forest Basic Features Map 403 restricted", "outcome": "OpenCode websearch: Dawson Forest pages describing a 3-acre restricted area and GFC state-forests map; no Basic Features Map polygon or restricted wording."},
+    {"query": "\"DawsonForestBaseMap.jpg\" restricted GNAL", "outcome": "OpenCode websearch: Dawson Forest pages and Geocaching note that the area is still labeled 'US Air Force Reservation'; no GNAL or restricted text on the base map itself."},
+    {"query": "https://gatrees.org/resources/dawson-forest-basic-features-map/ (browser user-agent fetch)", "outcome": "Shell curl with browser user-agent: HTTP 200, image/jpeg, 116,188 bytes, redirected to https://gatrees.org/wp-content/uploads/2020/03/DawsonForestBaseMap.jpg (777x1017 px). Read full image and 2x zoom: roads, creeks, 'DNR land', north arrow and scale only; no GNAL, no restricted, no distinct restricted polygon."}
+  ],
+  "sources": [
+    {"id": "src-gfc-base-map-image-direct", "search": 6, "title": "Dawson Forest City of Atlanta Tract Base Features (DawsonForestBaseMap.jpg)", "url": "https://gatrees.org/wp-content/uploads/2020/03/DawsonForestBaseMap.jpg", "publisher": "Georgia Forestry Commission", "published": "unknown", "family": "gfc-basic-features-map", "type": "primary GFC map image"}
+  ],
+  "records": [
+    {
+      "id": "claim-gfc-base-map-inspected-no-gnal-restricted",
+      "kind": "claim",
+      "title": "GFC base map inspected: no GNAL or restricted label",
+      "date": "unknown",
+      "detail": "A browser-user-agent fetch on 2027-01-01 returned the GFC Dawson Forest base map image (HTTP 200, 116,188 bytes, 777x1017 px). Visual inspection of the full image and a 2x zoom showed only the title 'Dawson Forest City of Atlanta Tract Base Features', road and creek labels (including Dawson Forest Rd., Northgate Road, Etowah River, Shoal Creek and Amicalola Creek), 'DNR land', a north arrow and a mile scale. The inspected version shows no GNAL label, no 'restricted' wording and no distinct restricted-area polygon. This establishes what this map version does not show; it does not prove that no restricted area ever existed or that another revision differs.",
+      "status": "tentative",
+      "rationale": "One primary map version was inspected directly; no second independent map revision was checked, and the image has no OCR text layer.",
+      "publication": "article",
+      "evidence": [
+        {"source": "src-gfc-base-map-image-direct", "locator": "full image and 2x zoom, all labels", "stance": "supports", "note": "Only road, creek and 'DNR land' labels visible; no GNAL, no restricted wording, no distinct restricted polygon. Earlier Python/webfetch 403s were access-only."}
+      ],
+      "links": [
+        {"relation": "supersedes", "target": "claim-gfc-map-ocr-403-no-restricted"},
+        {"relation": "refines", "target": "claim-gfc-base-map-no-restricted-polygon"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "gfc-base-map-labels",
+      "revision": 1,
+      "topic": "Survey",
+      "question": "Does the GFC Dawson Forest base map label GNAL or a restricted area?",
+      "answer": "No. A browser fetch on January 1, 2027 returned the map image, and visual inspection of the full image and a zoomed view found only roads, creeks, 'DNR land' and the tract title. It shows no GNAL label, no 'restricted' wording and no distinct restricted-area polygon. That establishes what this map version does not show; it does not prove no restricted area ever existed.",
+      "technical": "The GFC page redirected to DawsonForestBaseMap.jpg (777x1017 px, 116,188 bytes, HTTP 200 with a browser user-agent, after earlier Python and webfetch requests returned 403). Labels were read at full resolution and in a 2x zoom: roads such as Dawson Forest Rd. and Northgate Road, waterways such as the Etowah River, Shoal Creek and Amicalola Creek, plus 'DNR land'. The JPEG has no OCR text layer, so the check is visual; a very small label or a different map revision cannot be excluded from this version alone.",
+      "verdict": "Documented",
+      "records": ["claim-gfc-base-map-inspected-no-gnal-restricted"],
+      "aliases": ["Does the Dawson Forest Basic Features Map show GNAL?", "Is GNAL marked on the GFC base map?"]
+    }
+  ],
+  "next": [
+    {"id": "gfc-base-map-other-revisions", "question": "Does another GFC or DNR Dawson Forest map revision label GNAL or a restricted area?", "basis": "claim-gfc-base-map-inspected-no-gnal-restricted", "query": "\"Dawson Forest City of Atlanta Tract\" map GNAL restricted", "test": "A dated second map revision must visibly label GNAL or restricted; the inspected 2020-upload JPEG alone does not."},
+    {"id": "gfc-base-map-upload-date", "question": "Does GFC metadata date the DawsonForestBaseMap.jpg revision?", "basis": "claim-gfc-base-map-inspected-no-gnal-restricted", "query": "DawsonForestBaseMap.jpg 2020 upload date", "test": "A dated GFC record must give the map revision or upload date; the 2020 URL folder alone does not prove revision date."},
+    {"id": "mahaffey-dawson-news-gnal-boundary", "question": "Does the Dawson County News Mahaffey account give an oral-history detail on GNAL site boundaries?", "basis": "claim-gfc-base-map-inspected-no-gnal-restricted", "query": "Dawson County News Mahaffey GNAL site boundaries restricted acres", "test": "The article must attribute a boundary detail to Mahaffey or a named witness; general history alone does not."}
+  ]
+}
