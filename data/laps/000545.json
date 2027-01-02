@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "mapmd-point",
+  "summary": "No, map.md gives no date for 34.3507. Re-fetching radiaverse.com/map.md on 2027-01-02 returned the identical 1,363-byte file (1,357 characters) with zero occurrences of 'date', 2025, 2026, 2027, 'updated', 'generated', 34.3507, -84.1424 or Dawson, and no date-like string at all. radiaverse.com/llms.txt (HTTP 200, 4,043 bytes) likewise contains zero 'date', 2027, 34.3507 or Dawson. The home page does stamp its global totals 'Stats generated: 2027-01-02 03:40 UTC', but that dates the whole-site statistics (60,182,579 measurements, global median 0.051 µSv/h), not the hexagon at 34.3507, -84.1424. This confirms laps 306, 533 and 539; a point date would require the WebGL layer or WebMCP.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "radiaverse.com/map.md H3 median", "outcome": "OpenCode websearch: Radiaverse map.md generic hexagon layer, Radiaverse home totals (global median 0.051 µSv/h, stats 2027-01-02 03:40 UTC), Glonce; no point date."},
+    {"query": "GNAL Gainesville Grove Hall County local news 2027", "outcome": "OpenCode websearch: Gainesville Grove, Atlanta Journal-Constitution 2027 politics, Hall County news; public discussion only, no map.md date."},
+    {"query": "Radiaverse map.md date hexagon layer updated", "outcome": "OpenCode websearch: Radiaverse map.md, home and daily.dev summary; no hexagon-layer date."},
+    {"query": "radiaverse.com llms.txt Dawson Forest", "outcome": "OpenCode websearch: Radiaverse map.md, Radiaverse portal, Dawson Forest Wikipedia/WMA; no llms.txt Dawson entry."},
+    {"query": "curl radiaverse.com/map.md and llms.txt date counts 2027-01-02", "outcome": "Shell curl: map.md HTTP 200, 1,363 bytes, 1,357 chars, zero date/2025/2026/2027/updated/generated/34.3507/-84.1424/Dawson; llms.txt HTTP 200, 4,043 bytes, zero date/2027/34.3507/Dawson."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiaverse-mapmd-no-date-2027",
+      "kind": "claim",
+      "title": "map.md and llms.txt give no date for 34.3507",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, radiaverse.com/map.md returned the identical 1,363-byte file (1,357 characters) as laps 533 and 539, with zero occurrences of 'date', 2025, 2026, 2027, 'updated', 'generated', 34.3507, -84.1424 or Dawson, and no date-like string at all. radiaverse.com/llms.txt (HTTP 200, 4,043 bytes) likewise contains zero 'date', 2027, 34.3507 or Dawson. The home page stamps its global totals 'Stats generated: 2027-01-02 03:40 UTC' (60,182,579 measurements, global median 0.051 µSv/h), but that dates the whole-site statistics, not the hexagon at 34.3507, -84.1424. A point date would require the WebGL layer or WebMCP browser tools.",
+      "status": "tentative",
+      "rationale": "Direct re-fetches of map.md and llms.txt on 2027-01-02 confirming laps 306, 533 and 539; the markdown is explicitly generic.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiaverse-mapmd", "locator": "map.md, all text, 2027-01-02 re-fetch", "stance": "supports", "note": "Identical 1,363 bytes; zero date/2025/2026/2027/updated/generated/34.3507/-84.1424/Dawson; no date-like string."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiaverse-mapmd-no-point-median-2027"},
+        {"relation": "supports", "target": "claim-radiaverse-mapmd-no-h3-point-2027"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiaverse-mapmd-point",
+      "revision": 3,
+      "topic": "Survey",
+      "question": "Does map.md give a date for 34.3507, -84.1424?",
+      "answer": "No. The markdown map page contains no date at all — not for this point, not for the hexagon layer, and not for the page itself. The only date on the site is on the home page, where it stamps when the whole-site statistics were generated (January 2, 2027), which is not a date for the hexagon at 34.3507, -84.1424.",
+      "technical": "radiaverse.com/map.md (HTTP 200, 1,363 bytes; 1,357 characters, identical to laps 533 and 539) contains zero occurrences of 'date', 2025, 2026, 2027, 'updated' or 'generated', zero occurrences of 34.3507, -84.1424 or Dawson, and no date-like string. radiaverse.com/llms.txt (HTTP 200, 4,043 bytes) likewise contains zero 'date', 2027, 34.3507 or Dawson. The home page totals (stats generated 2027-01-02 03:40 UTC; 60,182,579 measurements; global median dose rate across mapped cells 0.051 µSv/h) date the whole-site statistics, not any individual hexagon. The map itself is a WebGL application whose content is not text, so a point date would require the WebGL layer or WebMCP browser tools.",
+      "verdict": "Documented",
+      "records": ["claim-radiaverse-mapmd-no-date-2027", "claim-radiaverse-mapmd-no-point-median-2027"],
+      "aliases": ["Does map.md give a point median?", "Does map.md give a date for 34.3507?", "Does Radiaverse map.md give an H3 median dose rate for 34.3507, -84.1424?"]
+    }
+  ],
+  "next": [
+    {"id": "radiaverse-sitemap-dawson", "question": "Does radiaverse.com/sitemap.xml list a Dawson Forest area URL?", "basis": "claim-radiaverse-mapmd-no-date-2027", "query": "radiaverse.com sitemap.xml Dawson Forest area", "test": "The sitemap must list a Dawson Forest area URL; map.md alone does not."},
+    {"id": "radiaverse-skill-dawson", "question": "Does the radiaverse-explore skill name a Dawson Forest area?", "basis": "claim-radiaverse-mapmd-no-date-2027", "query": "radiaverse-explore SKILL.md Dawson Forest", "test": "The skill must name a Dawson Forest area; map.md alone does not."},
+    {"id": "radiaverse-mapmd-lastmod", "question": "Does map.md carry a Last-Modified header date?", "basis": "claim-radiaverse-mapmd-no-date-2027", "query": "radiaverse.com/map.md Last-Modified header", "test": "A Last-Modified header must give a date; the body alone does not."}
+  ]
+}
