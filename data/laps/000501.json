@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-pinned-500",
+  "summary": "No, no pinned Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only Newspapers.com blog and help pages, StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest, other Newspapers.com pages, and unrelated Goolrick and clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "newspapers.com 399075614 Chester Goolrick clipping pinned, May 20 1978", "outcome": "OpenCode websearch: Newspapers.com blog clippings strategies, NYU Undercover Reporting 13461, StoryCorps Allie and Chester Goolrick, NYPL Research Guides, Williams Chester Goolrick remembrance, Clearview Library, Newspapers.com Summer Sale, Los Angeles Times clippings; no pinned clipping for 399075614."},
+    {"query": "\"Dawson Forest\" nuclear local news reader questions fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Dawson County News Mahaffey, Explore Helen Dawson Forest guide, PickensProgress GNAL, SustainAtlanta Dawson Forest; public discussion only, no pinned clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping pinned", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Chester Goolrick III obituary, GoFundMe Allie Goolrick, NYU Undercover Reporting 13461, Robert Goolrick NYT obituary, FamilySearch Chester Bernard Goolrick Jr., pdfcraft pinned renderer, battle-royale PR; no pinned clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" pinned", "outcome": "OpenCode websearch: Newspapers.com Delaware County Daily Times archive and Chicago Tribune newspage 388903995; no pinned Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping pinned", "outcome": "OpenCode websearch: clipping.net, X Clip of My Video, Salvo clipping communities, Klipstr, ANYANO clipping detector, Audacity Find Clipping, Kick clip, CalliopeLabs list_clipping; no pinned clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-pinned-399075614-501",
+      "kind": "claim",
+      "title": "No pinned Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a pinned Chester Goolrick clipping for May 20, 1978 page 399075614 returned only Newspapers.com blog and help pages, StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Williams Chester Goolrick remembrance, ProQuest, other Newspapers.com pages, and unrelated Goolrick and clipping results. No pinned clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a pinned clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no pinned clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-favorited-399075614-500"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-pinned", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, pinned to the top of the clipper's clipping list for that issue?", "answer": "No. Searches on January 1, 2027 found no pinned Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, Newspapers.com blog and help pages, NYU Undercover Reporting 1979 articles, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-pinned-399075614-501"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever pinned to the top of the clipper's clipping list for that issue?"], "technical": "The test required a clipping explicitly shown as pinned for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no pinned clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-starred-501", "question": "Does any record show a Chester Goolrick clipping for 399075614 as starred?", "basis": "claim-newspaperscom-no-chester-clipping-pinned-399075614-501", "query": "399075614 Chester Goolrick clipping starred on page, May 20 1978", "test": "A starred Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-highlighted-501", "question": "Does any record show a Chester Goolrick clipping for 399075614 as highlighted?", "basis": "claim-newspaperscom-no-chester-clipping-pinned-399075614-501", "query": "newspapers.com 399075614 Chester Goolrick clipping highlighted, May 20 1978", "test": "A highlighted Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
