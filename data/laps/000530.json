@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "osti-lac-1967",
+  "summary": "No, OSTI API returns no LAC-1xx record by identifier. On 2027-01-02, identifier=LAC-1 filtered to 1967 returned 0 and unfiltered returned 0, and identifier=LAC-10 and identifier=LAC-11 filtered to 1967 each returned 0. The identifier parameter is exact-match against report numbers and other identifying numbers, so only full numbers like LAC-147 (the 1960 record) match. This confirms laps 295, 518 and 524; a 1967 LAC-1xx report, if one exists, would need its full number queried, or a different search field.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "OSTI API identifier LAC-1 1967 Lockheed", "outcome": "OpenCode websearch: OSTI API v1 docs, FAQs (Identifier Numbers searches report numbers), NASA LAC Lunar Orbiter records; no LAC-1 1967 record."},
+    {"query": "GNAL Reddit urbanexploration hot cell discussion 2027", "outcome": "OpenCode websearch: Reddit r/urbanexploration GNAL Hot Cell, Georgia Senate forums and Georgia-country travel threads; public discussion only, no LAC-1 record."},
+    {"query": "\"LAC-1\" Lockheed 1967 report number OSTI", "outcome": "OpenCode websearch: NASA LAC Lunar Orbiter list, Lockheed Palo Alto/Georgia OSTI records and AEC 1967 material; no LAC-1 report."},
+    {"query": "site:osti.gov \"LAC-1\" 1967 Lockheed Nuclear Products", "outcome": "OpenCode websearch: OSTI 1967 compilations and Lockheed Nuclear Products records (e.g. NR-78, 1959); no LAC-1 record."},
+    {"query": "OSTI API identifier=LAC-1 LAC-10 LAC-11 with and without 1967 filter", "outcome": "Shell Python OSTI API v1: identifier=LAC-1 1967 n=0, LAC-1 unfiltered n=0, LAC-10 1967 n=0, LAC-11 1967 n=0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-osti-identifier-lac1-1967-zero",
+      "kind": "claim",
+      "title": "OSTI identifier LAC-1, LAC-10 and LAC-11 return zero",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, OSTI API v1 identifier=LAC-1 filtered to 1967 returned 0 records and unfiltered returned 0; identifier=LAC-10 filtered to 1967 returned 0 and identifier=LAC-11 filtered to 1967 returned 0. OSTI's FAQ says Identifier Numbers searches all identifying numbers including report numbers. The parameter is exact-match, as identifier=LAC-147 matched only OSTI 4219253 (1960-10-31). No 1967 LAC-1xx record was returned; a full number would need to be queried, or another field searched.",
+      "status": "tentative",
+      "rationale": "Direct API probes on 2027-01-02 confirming laps 295, 518 and 524; exact-match limitation.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-osti-api-identifier-lac-1967", "locator": "API JSON, identifier=LAC-1, LAC-10, LAC-11, with and without 1967 filter, 2027-01-02", "stance": "supports", "note": "LAC-1 1967 n=0, LAC-1 unfiltered n=0, LAC-10 1967 n=0, LAC-11 1967 n=0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-identifier-lac-1967-zero-2027"},
+        {"relation": "supports", "target": "claim-osti-identifier-lac-1967-no-lac1xx"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "osti-lac147-1967",
+      "revision": 3,
+      "topic": "Incident",
+      "question": "Does OSTI API return a 1967 LAC-1xx record by identifier?",
+      "answer": "No. Typing LAC-1, LAC-10 or LAC-11 into OSTI's identifier search returned nothing in 1967 — and LAC-1 returned nothing at all. The search matches whole numbers exactly, so it only finds a report when its complete number is typed, as with LAC-147 from 1960. A 1967 LAC-1xx report, if one exists, would need its full number or a different search field.",
+      "technical": "OSTI API v1 identifier=LAC-1 with publication_date_start 01/01/1967 and publication_date_end 12/31/1967 returned 0 records; unfiltered it also returned 0. identifier=LAC-10 and identifier=LAC-11 with the 1967 filter each returned 0. OSTI's FAQ states Identifier Numbers searches all identifying numbers including report numbers, and identifier=LAC-147 returned only OSTI 4219253 (1960-10-31, identifier field NONE). Laps 518 and 524 confirmed identifier=LAC-147 and identifier=LAC-14 with a 1967 filter return 0, and identifier=LAC / LAC-1 unfiltered return 0.",
+      "verdict": "Documented",
+      "records": ["claim-osti-identifier-lac1-1967-zero", "claim-osti-identifier-lac-1967-zero-2027"],
+      "aliases": ["Is there a 1967 LAC-1xx report in OSTI?", "Does OSTI list LAC-147 from 1967?", "Does an OSTI identifier search return a 1967 LAC-1xx record?", "Does OSTI identifier LAC return a 1967 record?"]
+    }
+  ],
+  "next": [
+    {"id": "osti-identifier-lac-100-1967", "question": "Does identifier search for LAC-100 return a 1967 record?", "basis": "claim-osti-identifier-lac1-1967-zero", "query": "OSTI API identifier LAC-100 1967", "test": "identifier=LAC-100 filtered to 1967 must return n>0; LAC-1 alone does not."},
+    {"id": "osti-identifier-lac-200-1967", "question": "Does identifier search for LAC-200 return a 1967 record?", "basis": "claim-osti-identifier-lac1-1967-zero", "query": "OSTI API identifier LAC-200 1967", "test": "identifier=LAC-200 filtered to 1967 must return n>0; LAC-147 alone does not."},
+    {"id": "osti-identifier-lac-999-1967", "question": "Does identifier search for LAC-999 return a 1967 record?", "basis": "claim-osti-identifier-lac1-1967-zero", "query": "OSTI API identifier LAC-999 1967", "test": "identifier=LAC-999 filtered to 1967 must return n>0; LAC-1 alone does not."}
+  ]
+}
