@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "vault-phillips-roland",
+  "summary": "No, the Vault API returns no Phillips, Roland. On 2027-01-02, vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Phillips%2C+Roland returned HTTP 200, 4,789 bytes, totalResults 0, items []; searchterm/T.+Roland+Phillips returned HTTP 200, 4,791 bytes, totalResults 0, items []. The control searchterm/Phillips returned HTTP 200, totalResults 1,868 with items, so the API is working and the name-specific zero is meaningful — the same zero as lap 320 for Phillips, Roland, Phillips Roland and Roland Phillips. This confirms lap 320; no Vault record under these name forms names T. Roland Phillips. No figure or image was retrieved for this API-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "Vault API Phillips, Roland", "outcome": "OpenCode websearch: GNAL findings listing Vault search Phillips, Roland returns 0 and Veeva/Autodesk Vault API pages; no Phillips, Roland record."},
+    {"query": "\"Dawsonville\" Lockheed reactor local news reader questions fresh angle 2027", "outcome": "OpenCode websearch: Explore Helen, Gainesville Times, GNAL findings; public discussion only, no Vault Phillips record."},
+    {"query": "vault.georgiaarchives.org Phillips Roland Dawson", "outcome": "OpenCode websearch: Georgia Virtual Vault portal and collection pages (General Name File, Vanishing Georgia); no Phillips, Roland record."},
+    {"query": "curl vault.georgiaarchives.org digital api search Phillips Roland T Roland Phillips", "outcome": "Shell curl: searchterm/Phillips%2C+Roland HTTP 200, 4,789 bytes, totalResults 0, items []; searchterm/T.+Roland+Phillips HTTP 200, 4,791 bytes, totalResults 0, items []; control searchterm/Phillips HTTP 200, totalResults 1,868 with items."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-vault-phillips-roland-2027",
+      "kind": "claim",
+      "title": "Vault API still returns zero for Phillips, Roland and T. Roland Phillips",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Phillips%2C+Roland returned HTTP 200, 4,789 bytes, totalResults 0, items []; searchterm/T.+Roland+Phillips returned HTTP 200, 4,791 bytes, totalResults 0, items []. The control searchterm/Phillips returned HTTP 200, totalResults 1,868 with items (first Vanishing Georgia and Confederate Muster Rolls items), so the API is working and the name-specific zeros are meaningful. This confirms lap 320, which also returned 0 for Phillips, Roland, Phillips Roland and Roland Phillips.",
+      "status": "tentative",
+      "rationale": "Direct CONTENTdm API JSON on 2027-01-02 with a working control; zero is a search-index absence, not proof Phillips never appears in a Vault record under another form.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-vault-phillips-roland", "locator": "totalResults / items, Phillips, Roland and T. Roland Phillips, fetched 2027-01-02", "stance": "supports", "note": "Phillips, Roland totalResults 0, items [] (4,789 bytes); T. Roland Phillips totalResults 0, items [] (4,791 bytes); control Phillips totalResults 1,868."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-vault-phillips-roland-zero"},
+        {"relation": "supports", "target": "claim-vault-roland-phillips-zero"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "vault-phillips-roland",
+      "revision": 1,
+      "topic": "Survey",
+      "question": "Does the Georgia Virtual Vault index T. Roland Phillips?",
+      "answer": "No. Searching the Georgia Archives Virtual Vault for “Phillips, Roland” or “T. Roland Phillips” returns no records at all, even though searching just “Phillips” returns 1,868 records. The archive simply has no entry under his name in the searchable index.",
+      "technical": "vault.georgiaarchives.org/digital/api/search/collection/all/searchterm/Phillips%2C+Roland (HTTP 200, 4,789 bytes) returned totalResults 0, items []; searchterm/T.+Roland+Phillips (HTTP 200, 4,791 bytes) returned totalResults 0, items []. The control searchterm/Phillips returned totalResults 1,868 with items, so the API is working and the zeros are name-specific. Lap 320 also returned 0 for Phillips, Roland, Phillips Roland and Roland Phillips across all collections. The zero is an index absence under these name forms; a record under a different name form or in an unindexed collection would not appear.",
+      "verdict": "Documented",
+      "records": ["claim-vault-phillips-roland-2027", "claim-vault-phillips-roland-zero"],
+      "aliases": ["Does Vault API return Phillips, Roland?", "Does Vault return Phillips, Roland in any form?"]
+    }
+  ],
+  "next": [
+    {"id": "vault-phillips-dawson-2027", "question": "Does Vault return Phillips and Dawson together?", "basis": "claim-vault-phillips-roland-2027", "query": "vault.georgiaarchives.org digital api Phillips Dawson", "test": "A Vault record must name Phillips and Dawson; the Phillips, Roland zero alone does not."},
+    {"id": "vault-gnf-phillips-2027", "question": "Does the General Name File index Phillips, Roland?", "basis": "claim-vault-phillips-roland-2027", "query": "vault.georgiaarchives.org collection gnf Phillips Roland", "test": "The General Name File must return a Phillips, Roland card; the all-collections zero alone does not."},
+    {"id": "vault-1976-phillips-2027", "question": "Does Vault return any 1976 Phillips record?", "basis": "claim-vault-phillips-roland-2027", "query": "vault.georgiaarchives.org Phillips 1976 searchterm", "test": "A Vault record must be dated 1976 and name Phillips; the name zeros alone do not."}
+  ]
+}
