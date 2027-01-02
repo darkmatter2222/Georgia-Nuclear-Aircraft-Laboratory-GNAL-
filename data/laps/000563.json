@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": "radiamaps-dawson-hexagon",
+  "summary": "No, the RadiaMaps API does not name Dawson Forest. On 2027-01-02, /api/hexagons returned HTTP 200, 4,986,520 bytes, 8,260 hexagons, every record with exactly 13 fields — id, resolution, avgDoseRate, avgCountRate, minDoseRate, maxDoseRate, readingCount, center, boundary, lastUpdated, speedKph, speedMph and confidence — and zero occurrences anywhere in the payload of 'dawson', 'forest', 'georgia', 'gnal', 'name', 'label', 'place' or 'city'. There is no name field to name anything. The Dawson hexagon 8544ce97fffffff (centre 34.343528, -84.156990, resolution 5) is identified by coordinates only. This confirms laps 313, 551 and 557; a name would require a different endpoint or a feature-area record. No figure or image was retrieved for this API-only lap.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "RadiaMaps API Dawson Forest hexagon 34.3507", "outcome": "OpenCode websearch: RadiaMaps homepage/FAQ (Hexagon Details, Hex ID, Avg Dose) and Radiaverse map; no Dawson Forest name in the API."},
+    {"query": "\"Air Force Plant 67\" historical societies oral histories fresh angle 2027", "outcome": "OpenCode websearch: Wikipedia GNAL, Unfamiliar Land, Dawson County News Mahaffey history, Air Force Historical Research Agency oral histories; public discussion only, no RadiaMaps name."},
+    {"query": "radiamaps.com Dawson Forest GNAL hexagon", "outcome": "OpenCode websearch: GNAL findings (no radiamaps.com track for Dawson Forest) and RadiaMaps homepage; no hexagon name."},
+    {"query": "curl radiamaps.com/api/hexagons name fields Dawson Forest 2027-01-02", "outcome": "Shell curl: HTTP 200, 4,986,520 bytes, 8,260 hexagons; every record has exactly 13 keys (id, resolution, dose/count rates, readingCount, center, boundary, lastUpdated, speeds, confidence); payload counts dawson/forest/georgia/gnal/name/label/place/city all 0; 8544ce97fffffff centre 34.343528, -84.156990, resolution 5."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-radiamaps-api-no-dawson-name-2027",
+      "kind": "claim",
+      "title": "RadiaMaps /api/hexagons has no name field for Dawson Forest",
+      "date": "2026-12-17",
+      "detail": "On 2027-01-02, RadiaMaps /api/hexagons returned HTTP 200, 4,986,520 bytes, 8,260 hexagons. Every record has exactly 13 fields: id, resolution, avgDoseRate, avgCountRate, minDoseRate, maxDoseRate, readingCount, center, boundary, lastUpdated, speedKph, speedMph and confidence — no name, label, place or city field. A case-insensitive scan of the whole payload gives zero occurrences of 'dawson', 'forest', 'georgia', 'gnal', 'name', 'label', 'place' or 'city'. The Dawson hexagon 8544ce97fffffff (centre 34.343528, -84.156990, resolution 5, lastUpdated 2026-12-17T23:44:09.000Z) is therefore identifiable only by coordinates. This confirms laps 313, 551 and 557.",
+      "status": "tentative",
+      "rationale": "Direct API JSON on 2027-01-02, field census over all 8,260 records; the endpoint cannot name a place because it carries no name field at all.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-radiamaps-api-hexagons", "locator": "all 8,260 records, field census and payload text scan, 2027-01-02", "stance": "supports", "note": "Exactly 13 keys per record, no name/label/place/city field; dawson/forest/georgia/gnal/name/label/place/city all count 0; 8544ce97fffffff centre 34.343528, -84.156990, resolution 5."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-radiamaps-api-hexagon-8544ce97"},
+        {"relation": "supports", "target": "claim-radiamaps-no-closer-hexagon-2027"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "radiamaps-hexagon-8544ce97",
+      "revision": 3,
+      "topic": "Survey",
+      "question": "Does RadiaMaps API name Dawson Forest?",
+      "answer": "No. The hexagon list has no name field at all — each entry is just an ID, a centre coordinate, dose numbers and a boundary. The hexagon covering the Dawson Forest point is known only by its code, 8544ce97, and its centre coordinates. Nothing in the file says “Dawson”, “Forest”, “Georgia” or “GNAL”.",
+      "technical": "RadiaMaps /api/hexagons (HTTP 200, 4,986,520 bytes) returns 8,260 hexagons, every one with exactly 13 fields: id, resolution, avgDoseRate, avgCountRate, minDoseRate, maxDoseRate, readingCount, center, boundary, lastUpdated, speedKph, speedMph and confidence. A case-insensitive payload scan gives zero occurrences of 'dawson', 'forest', 'georgia', 'gnal', 'name', 'label', 'place' or 'city'. The nearest hexagon to 34.3507, -84.1424 is 8544ce97fffffff (centre 34.343528, -84.156990, resolution 5, avgDoseRate 89.34483102133315 with no unit field, lastUpdated 2026-12-17T23:44:09.000Z). The endpoint therefore identifies the area by coordinates only; a place name would require a separate feature-area or track record, none of which was found.",
+      "verdict": "Documented",
+      "records": ["claim-radiamaps-api-no-dawson-name-2027", "claim-radiamaps-no-closer-hexagon-2027", "claim-radiamaps-api-hexagon-8544ce97"],
+      "aliases": ["Does /api/hexagons give a closer Dawson hexagon than 8544ce97?", "Does RadiaMaps hexagon 8544ce97 give dose in µSv/h?", "What unit is RadiaMaps avgDoseRate in?"]
+    }
+  ],
+  "next": [
+    {"id": "radiamaps-feature-areas-2027", "question": "Does a RadiaMaps feature-area endpoint name Dawson Forest?", "basis": "claim-radiamaps-api-no-dawson-name-2027", "query": "radiamaps.com api feature areas Dawson Forest", "test": "A feature-area record must name Dawson Forest; /api/hexagons alone does not."},
+    {"id": "radiamaps-8544ce97-readings-name-2027", "question": "Do 8544ce97 individual readings name a place?", "basis": "claim-radiamaps-api-no-dawson-name-2027", "query": "radiamaps.com hexagon 8544ce97 individual readings place", "test": "Individual readings must name a place; hexagon averages alone do not."},
+    {"id": "radiamaps-api-other-endpoints-2027", "question": "Does any other RadiaMaps API endpoint carry a place name?", "basis": "claim-radiamaps-api-no-dawson-name-2027", "query": "radiamaps.com api endpoints hexagons readings", "test": "Another endpoint must return a name field; /api/hexagons alone does not."}
+  ]
+}
