@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-finding-aid-caption",
+  "summary": "No, no GSU finding aid captions AJCN045-064f with a landmark. On 2027-01-02, archivesspace.library.gsu.edu returned HTTP 403 (5,285 bytes, a Cloudflare 'Just a moment...' challenge) for /search?q=AJCN045-064f, HTTP 403 (4,547 bytes) for /api/search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories, even with a browser user-agent — the same 403 as lap 322. The GSU ContentDM item page for id 5404 (HTTP 200, 134,975 bytes) gives identifier AJCN045-064f and date 1960-06-23, description 'Inscribed on negative envelope: \"Dawsonville reactor plant life, atomic reactor.\"' and cdmalt '…Georgia's nuclear aircraft lab with tower and cooling pipes.' — no finding-aid caption and no landmark name. The DLG citation reads 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' A visual re-inspection of the IIIF full image confirms the tall lattice mast behind the garaged building, curved rail tracks and low dome, with no signage. This confirms lap 322; the 403 is a challenge page, not a record, so absence is not proven.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "GSU finding aid AJCN045-064f caption landmark", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 (June 23, 1960, Bennett) and GSU ArchivesSpace finding-aid guides; no finding-aid caption naming a landmark."},
+    {"query": "GNAL Georgia local news Dawsonville reader questions 2027", "outcome": "OpenCode websearch: Gainesville Grove local news, AJC PressReader politics, Gainesville Times; public discussion only, no 5404 finding aid."},
+    {"query": "AJCN045-064f Atlanta Journal-Constitution finding aid", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 with citation 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.'; no finding-aid caption."},
+    {"query": "curl archivesspace.library.gsu.edu AJCN045-064f search api repositories 2027-01-02", "outcome": "Shell curl: PUI /search?q=AJCN045-064f HTTP 403, 5,285 bytes, Cloudflare 'Just a moment...' challenge; /api/search HTTP 403, 4,547 bytes; /api/repositories HTTP 403, 4,547 bytes."},
+    {"query": "GSU ContentDM digital collection ajc id 5404 description cdmalt", "outcome": "Shell curl + image read: ContentDM id/5404 HTTP 200, 134,975 bytes; identifier AJCN045-064f, date 1960-06-23, envelope inscription and cdmalt 'tower and cooling pipes' only, no landmark name; IIIF full image visually re-inspected: tall lattice mast, garaged building, curved rail tracks, low dome, no signage."}
+  ],
+  "sources": [
+    {"id": "src-gsu-cdm-5404-565", "search": 5, "title": "GSU ContentDM item 5404, AJCN045-064f", "url": "https://digitalcollections.library.gsu.edu/digital/collection/ajc/id/5404", "publisher": "Georgia State University Library", "published": "1960-06-23", "family": "gsu-cdm", "type": "primary item page"}
+  ],
+  "records": [
+    {
+      "id": "claim-ajc-5404-finding-aid-403-2027",
+      "kind": "claim",
+      "title": "ArchivesSpace still 403 for AJCN045-064f; ContentDM gives no caption",
+      "date": "1960-06-23",
+      "detail": "On 2027-01-02, archivesspace.library.gsu.edu returned HTTP 403 (5,285 bytes, Cloudflare 'Just a moment...' challenge) for /search?q=AJCN045-064f, HTTP 403 (4,547 bytes) for /api/search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories, even with a browser user-agent — the same 403 as lap 322. The GSU ContentDM item page for id 5404 (HTTP 200, 134,975 bytes) gives identifier AJCN045-064f and date 1960-06-23, description 'Inscribed on negative envelope: \"Dawsonville reactor plant life, atomic reactor.\"' and cdmalt '…Georgia's nuclear aircraft lab with tower and cooling pipes.' — no finding-aid caption and no landmark name. The DLG citation reads 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' A visual re-inspection of the IIIF full image confirms the tall lattice mast behind the garaged building, curved rail tracks and low dome, with no signage. This confirms lap 322; the 403 is a challenge page, not a record, so absence is not proven.",
+      "status": "tentative",
+      "rationale": "Direct ArchivesSpace and ContentDM fetches plus visual IIIF inspection on 2027-01-02; a Cloudflare 403 blocks the finding-aid search, so this is a null result, not proof no caption exists.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-gsu-archivesspace-ajcn045-064f-322", "locator": "PUI /search?q=AJCN045-064f and /api/search and /api/repositories, fetched 2027-01-02", "stance": "supports", "note": "All HTTP 403; PUI body is a Cloudflare 'Just a moment...' challenge (5,285 bytes), API and repositories bodies 4,547 bytes; no finding-aid record shown."},
+        {"source": "src-gsu-cdm-5404-565", "locator": "identifier, date, description and cdmalt fields; IIIF full image visually re-inspected 2027-01-02", "stance": "supports", "note": "AJCN045-064f, 1960-06-23; envelope inscription and 'tower and cooling pipes' only; image shows tall lattice mast behind garaged building, curved rail tracks, low dome, no signage or landmark name."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-finding-aid-no-caption"},
+        {"relation": "supports", "target": "claim-ajc-5404-caption-no-landmark"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-tower-name",
+      "revision": 4,
+      "topic": "Photographs and films",
+      "question": "Does a GSU finding aid caption AJCN045-064f?",
+      "answer": "No. The archive's finding-aid site is blocked by a bot-check page when searched for this photo, and the photo's own catalog entry gives only an envelope inscription — “Dawsonville reactor plant life, atomic reactor.” — plus a generic note about a tower and cooling pipes. The photograph itself has no sign or name. No finding aid inspected names the tall mast.",
+      "technical": "archivesspace.library.gsu.edu returned HTTP 403 (5,285 bytes, Cloudflare 'Just a moment...' challenge) for /search?q=AJCN045-064f, HTTP 403 (4,547 bytes) for /api/search?q=AJCN045-064f and HTTP 403 (4,547 bytes) for /api/repositories on 2027-01-02, with a browser user-agent — the same 403 as lap 322. The GSU ContentDM item page (HTTP 200, 134,975 bytes) gives identifier AJCN045-064f, date 1960-06-23, description 'Inscribed on negative envelope: \"Dawsonville reactor plant life, atomic reactor.\"' and cdmalt '…Georgia's nuclear aircraft lab with tower and cooling pipes.' The DLG citation is 'AJCN045-064f, Atlanta Journal-Constitution Photographic Archives. Special Collections and Archives, Georgia State University Library.' The IIIF full image (2649x2167 px, visually re-inspected 2027-01-02) shows a garaged building, tall lattice mast, curved rail tracks and low dome with no legible signage. A 403 challenge page is not a record, so this establishes only that no caption was retrievable, not that none exists.",
+      "verdict": "Unresolved",
+      "records": ["claim-ajc-5404-finding-aid-403-2027", "claim-ajc-5404-finding-aid-no-caption", "claim-ajc-5404-tower-no-proper-name-2027"],
+      "aliases": ["Does any source name the tower or cooling pipes in AJC photo 5404?", "Does DLG name the tower structure in photo 5404?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-aspace-text-2027", "question": "Does a text version of the AJC finding aid list 5404?", "basis": "claim-ajc-5404-finding-aid-403-2027", "query": "archivesspace GSU Atlanta Journal-Constitution Photographic Archives text finding aid", "test": "A text finding aid must list AJCN045-064f; the 403 challenge alone does not."},
+    {"id": "ajc-5404-cdm-5404-caption-2027", "question": "Does the ContentDM 5404 record give a printed caption?", "basis": "claim-ajc-5404-finding-aid-403-2027", "query": "digitalcollections.library.gsu.edu ajc id 5404 printed caption", "test": "The record must give a printed caption naming the mast; envelope inscription alone does not."},
+    {"id": "ajc-5404-dlg-citation-2027", "question": "Does the DLG citation for 5404 name a holding unit?", "basis": "claim-ajc-5404-finding-aid-403-2027", "query": "AJCN045-064f Atlanta Journal-Constitution Photographic Archives holding", "test": "A source must name a holding unit for AJCN045-064f; the citation line alone does not."}
+  ]
+}
