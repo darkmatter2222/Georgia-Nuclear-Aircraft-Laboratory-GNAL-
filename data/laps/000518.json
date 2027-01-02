@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02",
+  "lead": "lac-1967-identifier",
+  "summary": "No, OSTI identifier search returns no 1967 LAC-1xx record. On 2027-01-02 identifier=LAC-147 returned only OSTI 4219253 (1960-10-31, RADIATION EFFECTS REACTOR SAFEGUARDS); the same identifier filtered to 1967 returned 0, as did identifier=LAC filtered to 1967 and identifier=LAC-14. The identifier parameter matched LAC-147 even though that record's identifier field is NONE, suggesting it searches report numbers too, but it is exact-match, so a hyphenated LAC-1xx wildcard search could still miss numbers. This confirms lap 295; it does not prove no 1967 LAC-1xx report exists outside OSTI.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "OSTI API identifier LAC-147 1967", "outcome": "OpenCode websearch: OSTI 1967 journal pages matching '147' in page numbers and OSTI API v1 docs; no 1967 LAC-147 record."},
+    {"query": "\"Air Force Plant 67\" public forums Reddit GNAL fresh angle 2027", "outcome": "OpenCode websearch: Reddit Georgia/Atlanta threads, Explore Helen, AdvRider history thread and travel guides calling GNAL Air Force Plant 67; public discussion only, no LAC-1xx 1967 evidence."},
+    {"query": "OSTI API identifier parameter report_number search documentation", "outcome": "OpenCode websearch: OSTI API v1 docs list report_number among identifying numbers; identifier search combines identifier, report number, contract and other numbers."},
+    {"query": "\"LAC-147\" 1967 Lockheed AEC", "outcome": "OpenCode websearch: unrelated LAC-147 products (fluid dynamics, Library and Archives Canada, Laco watches); no Lockheed 1967 record."},
+    {"query": "site:osti.gov \"LAC-147\" 1967", "outcome": "OpenCode websearch: OSTI 1967 records with 147 in page/volume numbers; no LAC-147 1967 record."},
+    {"query": "OSTI API identifier=LAC-147 publication_date 1967 Python", "outcome": "Shell Python OSTI API v1: identifier=LAC-147 n=1 (4219253, 1960-10-31, identifier field NONE); identifier=LAC-147 with 1967 date filter n=0; identifier=LAC 1967 n=0; identifier=LAC-14 n=0; report_number=LAC-147 returned 20 unfiltered recent records, so report_number was not relied on."}
+  ],
+  "sources": [
+    {"id": "src-osti-api-identifier-lac147-1967", "search": 6, "title": "OSTI API v1: identifier LAC-147, publication_date 1967", "url": "https://www.osti.gov/api/v1/records?identifier=LAC-147&publication_date_start=01%2F01%2F1967&publication_date_end=12%2F31%2F1967&size=20", "publisher": "U.S. Department of Energy Office of Scientific and Technical Information", "published": "2027-01-02", "family": "osti-api", "type": "primary API JSON"}
+  ],
+  "records": [
+    {
+      "id": "claim-osti-identifier-lac147-1967-zero",
+      "kind": "claim",
+      "title": "OSTI identifier LAC-147 returns only 1960; 1967 filter returns 0",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, OSTI API v1 identifier=LAC-147 returned one record, OSTI 4219253, RADIATION EFFECTS REACTOR SAFEGUARDS, publication_date 1960-10-31, whose identifier field is NONE. Adding a 1967 publication-date filter returned 0 records; identifier=LAC with the 1967 filter returned 0, and identifier=LAC-14 returned 0. The report_number=LAC-147 parameter returned 20 unfiltered recent records and was not relied on. No 1967 LAC-1xx record was returned; the exact-match identifier search may miss hyphenated numbers.",
+      "status": "tentative",
+      "rationale": "Direct API re-probe on 2027-01-02 confirming lap 295; one API family, exact-match limitation.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-osti-api-identifier-lac147-1967", "locator": "API JSON, identifier=LAC-147 and 1967 date filter", "stance": "supports", "note": "Unfiltered n=1, 1960-10-31; 1967 filter n=0; identifier=LAC 1967 n=0; identifier=LAC-14 n=0."},
+        {"source": "src-osti-api-identifier-lac-1967", "locator": "API JSON, identifier search", "stance": "supports", "note": "Lap 295: LAC 1967 n=0; LAC-1 1967 n=0; LAC-147 n=1 (1960)."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-osti-identifier-lac-1967-no-lac1xx"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "osti-lac147-1967",
+      "revision": 1,
+      "topic": "Incident",
+      "question": "Does an OSTI identifier search return a 1967 LAC-1xx record?",
+      "answer": "No. Searching OSTI by the identifier LAC-147 turned up only the 1960 safeguards report, and adding a 1967 date filter turned up nothing. That shows OSTI's identifier index has no 1967 LAC-1xx record in that form; it does not prove no such 1967 Lockheed report exists in another index or archive.",
+      "technical": "OSTI API v1 identifier=LAC-147 returned one record: OSTI 4219253, RADIATION EFFECTS REACTOR SAFEGUARDS, publication_date 1960-10-31, with identifier field NONE (the parameter therefore appears to search report numbers as well). With publication_date_start 01/01/1967 and publication_date_end 12/31/1967 it returned 0 records; identifier=LAC with the same filter also returned 0, and identifier=LAC-14 returned 0. The report_number=LAC-147 parameter returned 20 unfiltered recent records and was not relied on. The search is exact-match, so hyphenated LAC-1xx numbers cannot be wildcarded reliably this way.",
+      "verdict": "Documented",
+      "records": ["claim-osti-identifier-lac147-1967-zero"],
+      "aliases": ["Is there a 1967 LAC-1xx report in OSTI?", "Does OSTI list LAC-147 from 1967?"]
+    }
+  ],
+  "next": [
+    {"id": "osti-q-lac-1967-lockheed", "question": "Does a full-text OSTI q search return a 1967 Lockheed LAC-1xx record?", "basis": "claim-osti-identifier-lac147-1967-zero", "query": "OSTI API q LAC Lockheed 1967", "test": "A q search filtered to 1967 must return a LAC-1xx Lockheed record; identifier results alone do not."},
+    {"id": "osti-biblio-lac-1967", "question": "Does OSTI biblio/ETDE search return a 1967 LAC-1xx Lockheed record?", "basis": "claim-osti-identifier-lac147-1967-zero", "query": "osti.gov/biblio LAC-1xx 1967 Lockheed", "test": "A biblio record must show a 1967 LAC-1xx Lockheed report number; API identifier results alone do not."},
+    {"id": "osti-identifier-lac-150-1967", "question": "Does identifier search for a neighbouring LAC number return a 1967 record?", "basis": "claim-osti-identifier-lac147-1967-zero", "query": "OSTI API identifier LAC-150 1967", "test": "identifier=LAC-150 filtered to 1967 must return n>0; LAC-147 alone does not."}
+  ]
+}
