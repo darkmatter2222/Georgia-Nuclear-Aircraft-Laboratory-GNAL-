@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "mirror-439-june",
+  "summary": "No mirror gives 439 a June critDate. On 2027-01-02, the IAEA RRDB API still gives 439/US0178 (RER Radiation Effects Reactor, 3000 kW) critDate 1958-01-01T00:00:00, and the Reactor Atlas mirror still gives only 'First criticality 1958' with zero occurrences of 'June'. The only June date in RRDB belongs to the neighbouring 570/US0179 (Lockheed Critical Experiment Reactor, 0.08 kW, critDate 1958-06-09), whose mirror also gives only '1958'. The 5 August 1958 ACRS letter shows the RER was reviewed for the first time on 4 August 1958, but gives no criticality day. This confirms laps 303, 531 and 537; a June day for 439 would need a dated primary source.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "RER Radiation Effects Reactor June 1958 first critical", "outcome": "OpenCode websearch: NRC ACRS 5 Aug 1958 letter (RER reviewed first time 4 Aug 1958), Reactor Atlas RER, OSTI reactor compilations; no June critDate for 439."},
+    {"query": "Air Force Plant 67 AFHRA oral history catalogue GNAL 2027", "outcome": "OpenCode websearch: Unfamiliar Land, Wikipedia GNAL, North Georgia History, AFHRA oral history catalogue; public discussion only, no June critDate."},
+    {"query": "Radiation Effects Reactor first criticality 1958 June", "outcome": "OpenCode websearch: Reactor Atlas RER (first criticality 1958 only), Y-12 June 16 1958 accident pages; no June day for RER."},
+    {"query": "Reactor Atlas RER Radiation Effects Reactor first criticality", "outcome": "OpenCode websearch: Reactor Atlas RER page (Data: IAEA RRDB, updated Nov 10, 2026; First criticality 1958) and research list; no June day."},
+    {"query": "RRDB API 439 US0178 and Reactor Atlas us-rer 2027-01-02", "outcome": "Shell curl: RRDB record 439 critDate 1958-01-01T00:00:00 (3000 kW), 570 critDate 1958-06-09T00:00:00 (0.08 kW). Reactor Atlas 439 HTTP 200, 31,807 bytes; 'June' count 0, '1958' count 2, 'First criticality 1958'."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-mirror-439-no-june-2027",
+      "kind": "claim",
+      "title": "No mirror gives 439 a June critDate",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, the IAEA RRDB API record for rreactorId 439 (iaeaCode US0178, RER Radiation Effects Reactor, Dawsonville, GA, therPowSte 3000.0 kW) gives critDate 1958-01-01T00:00:00, and the Reactor Atlas mirror page gives only 'First criticality 1958' with zero occurrences of 'June' in the rendered text. The neighbouring rreactorId 570 (iaeaCode US0179, Lockheed Critical Experiment Reactor, 0.08 kW) gives critDate 1958-06-09 in RRDB, but its mirror also gives only '1958'. The 5 August 1958 ACRS letter (ML25126A161) says the RER was reviewed for the first time on 4 August 1958, with no criticality day. The January 1 date for 439 is consistent with a year-only placeholder.",
+      "status": "tentative",
+      "rationale": "Direct RRDB record and rendered Reactor Atlas page on 2027-01-02 confirming laps 303, 531 and 537; the mirror draws on RRDB, so they are not fully independent.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-iaea-rrdb-api-570", "locator": "rreactorId 439 / US0178 and rreactorId 570 / US0179, critDate fields", "stance": "supports", "note": "439 critDate 1958-01-01T00:00:00 (3000 kW); 570 critDate 1958-06-09T00:00:00 (0.08 kW)."},
+        {"source": "src-reactoratlas-rer", "locator": "First criticality field and rendered text, 2027-01-02", "stance": "supports", "note": "'First criticality 1958' only; 'June' count 0; Data: IAEA RRDB, updated Nov 10, 2026."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-rrdb-us0178-no-june-2027"},
+        {"relation": "supports", "target": "claim-mirror-439-no-june-critdate"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "rrdb-439-june-critdate",
+      "revision": 3,
+      "topic": "Reactors",
+      "question": "Does any mirror give 439 a June 1958 critDate?",
+      "answer": "No. Both mirrors consulted still give only the year 1958 for the Radiation Effects Reactor — the IAEA database as a January 1 placeholder and Reactor Atlas as just “1958”. The only June date in the database belongs to the neighbouring small critical assembly (June 9, 1958), not to 439.",
+      "technical": "IAEA RRDB API record rreactorId 439 (iaeaCode US0178, RER Radiation Effects Reactor, Dawsonville, GA, therPowSte 3000.0 kW) gives critDate 1958-01-01T00:00:00; rreactorId 570 (iaeaCode US0179, Lockheed Critical Experiment Reactor, 0.08 kW) gives critDate 1958-06-09T00:00:00. The Reactor Atlas mirror for 439 (Data: IAEA RRDB, updated Nov 10, 2026) gives 'First criticality 1958' with zero occurrences of 'June' in the rendered text. A January 1 date in such databases conventionally encodes year-only precision. The 5 August 1958 ACRS letter (ML25126A161) records the RER being reviewed for the first time on 4 August 1958, with no criticality day. A June day for 439 would need a dated primary source.",
+      "verdict": "Documented",
+      "records": ["claim-mirror-439-no-june-2027", "claim-rrdb-us0178-no-june-2027"],
+      "aliases": ["Is the RER criticality date in June 1958?", "Does RRDB give a June critDate for 439?", "Does any database mirror give the Radiation Effects Reactor a June 1958 criticality date?", "Does a US0178 mirror set a June 1958 criticality date?"]
+    }
+  ],
+  "next": [
+    {"id": "rrdb-439-flux-2027", "question": "Does RRDB give a flux value for 439?", "basis": "claim-mirror-439-no-june-2027", "query": "nucleus.iaea.org rrdb 439 flux thermal neutrons", "test": "A fluxTher value must be present; a power value alone does not."},
+    {"id": "rrdb-439-constdate-2027", "question": "Does RRDB give a construction date for 439?", "basis": "claim-mirror-439-no-june-2027", "query": "nucleus.iaea.org rrdb 439 construction date RER", "test": "A constDate must be present and dated; a null constDate does not."},
+    {"id": "acrs-1958-rer-reviewed", "question": "Does ML25126A161 give a RER criticality date?", "basis": "claim-mirror-439-no-june-2027", "query": "ML25126A161 Radiation Effects Reactor criticality date", "test": "The 5 August 1958 letter must give a criticality day; the review date alone does not."}
+  ]
+}
