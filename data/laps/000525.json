@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "lead": "gb-ch2-cef",
+  "summary": "No, Google Books does not index CEF in the searchable preview. On 2027-01-02, SearchWithinVolume returned JSON number_of_results 0 for q=CEF by both ISBN 9781681774213 and volume ID RJpIvgAACAAJ, and 0 for the quoted phrases \"Critical Experiment Facility\" and \"Georgia Tech\". This is a counted index result, not the shell-only negative of earlier laps. It does not prove Chapter 2 lacks a CEF mention: the searchable preview may be a limited preview, and a term may be spelled differently (for example CERF or Critical Experiment Reactor Facility).",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "books.google.com Atomic Adventures CEF transfer", "outcome": "OpenCode websearch: Google Books About page for Atomic Adventures (id=RJpIvgAACAAJ, Pegasus 2017, 363 pp.), Google Play cluster and Search Help; no CEF snippet or transfer date."},
+    {"query": "GNAL Georgia reader questions Dawson Forest 2027 local news", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, Cute North Georgian GNAL posts, travel GNAL pages; public discussion only, no Chapter 2 CEF index hit."},
+    {"query": "\"Atomic Adventures\" \"Critical Experiment Facility\" Mahaffey", "outcome": "OpenCode websearch: Princeton catalog, UChicago review, Pickens Progress, UNG Vanguard, Qualla; no CEF transfer date."},
+    {"query": "Google Books SearchWithinVolume RJpIvgAACAAJ CEF", "outcome": "OpenCode websearch: Google Search Help 'Search within a book', NYU guide and Google Book Search PDF; no RJpIvgAACAAJ CEF result."},
+    {"query": "curl books.google.com SearchWithinVolume q=CEF Critical Experiment Facility Georgia Tech", "outcome": "Shell curl: ISBN and id=RJpIvgAACAAJ q=CEF HTTP 200, 52-byte JSON {number_of_results:0}; quoted 'Critical Experiment Facility' 99-byte JSON number_of_results 0; quoted 'Georgia Tech' 83-byte JSON number_of_results 0."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-google-books-index-no-cef-2027",
+      "kind": "claim",
+      "title": "Google Books index returns 0 for CEF, Critical Experiment Facility and Georgia Tech",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, Google Books SearchWithinVolume returned JSON number_of_results 0 for q=CEF addressed by both vid=ISBN9781681774213 and id=RJpIvgAACAAJ, and number_of_results 0 for the quoted phrases \"Critical Experiment Facility\" and \"Georgia Tech\" by volume ID. No index hit states a CEF transfer date. This is a counted zero in the searchable preview index, not a shell-only negative; a limited preview or a different spelling (CERF, Critical Experiment Reactor Facility) could still contain the passage.",
+      "status": "tentative",
+      "rationale": "Direct SearchWithinVolume JSON fetches on 2027-01-02; index coverage of a limited preview is the limiting factor.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-google-books-searchwithinvolume-cef", "locator": "SearchWithinVolume, q=CEF by ISBN and by id=RJpIvgAACAAJ, 2027-01-02", "stance": "supports", "note": "52-byte JSON, number_of_results 0 in both forms; quoted phrase queries also 0."},
+        {"source": "src-google-books-rjpi-cef", "locator": "SearchWithinVolume2, id=RJpIvgAACAAJ", "stance": "supports", "note": "Shell-only preview in lap 519; no snippet or date."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-google-books-ch2-no-cef-date"},
+        {"relation": "supports", "target": "claim-google-books-cef-searchwithinvolume-no-snippet-450"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "google-books-cef-snippet",
+      "revision": 4,
+      "topic": "Reactors",
+      "question": "Does the Google Books index for Atomic Adventures find CEF or a CEF transfer date in Chapter 2?",
+      "answer": "No. Google Books' searchable index returned zero matches for CEF, for the phrase “Critical Experiment Facility”, and for “Georgia Tech” in Atomic Adventures. That means the indexable preview contains no such passage; it does not prove the printed Chapter 2 lacks one, since the preview may be limited or the term may be spelled differently.",
+      "technical": "On 2027-01-02, SearchWithinVolume returned JSON {\"number_of_results\":0} for q=CEF addressed by both vid=ISBN9781681774213 and id=RJpIvgAACAAJ, and number_of_results 0 for the quoted phrases \"Critical Experiment Facility\" and \"Georgia Tech\" by volume ID. Earlier SearchWithinVolume2 fetches returned only the ~92 KB JavaScript preview shell with the terms in URL parameters. A counted zero distinguishes an index miss from a shell-only negative, but Google Books previews can be limited, and variants such as CERF or Critical Experiment Reactor Facility were not tested.",
+      "verdict": "Documented",
+      "records": ["claim-google-books-index-no-cef-2027", "claim-google-books-cef-searchwithinvolume-no-snippet-450"],
+      "aliases": ["Does Google Books CEF search show a snippet?", "Does Google Books show a CEF snippet in Atomic Adventures?", "Does Google Books Chapter 2 preview state a CEF date?", "Does Google Books index CEF in Chapter 2?", "Did the Google Books preview of Atomic Adventures show a transfer date for the Critical Experiment Facility?"]
+    }
+  ],
+  "next": [
+    {"id": "google-books-cerf-index", "question": "Does the Google Books index return hits for CERF in Atomic Adventures?", "basis": "claim-google-books-index-no-cef-2027", "query": "Google Books SearchWithinVolume RJpIvgAACAAJ CERF", "test": "A CERF hit must state a date; a zero CEF result alone does not."},
+    {"id": "google-books-critical-experiment-reactor", "question": "Does the Google Books index return hits for Critical Experiment Reactor in Atomic Adventures?", "basis": "claim-google-books-index-no-cef-2027", "query": "Google Books SearchWithinVolume RJpIvgAACAAJ \"Critical Experiment Reactor\"", "test": "A phrase hit must state a transfer date; a zero CEF result alone does not."},
+    {"id": "google-books-dawson-forest-index", "question": "Does the Google Books index return hits for Dawson Forest in Atomic Adventures?", "basis": "claim-google-books-index-no-cef-2027", "query": "Google Books SearchWithinVolume RJpIvgAACAAJ \"Dawson Forest\"", "test": "A Dawson Forest hit must state a CEF transfer date; a zero CEF result alone does not."}
+  ]
+}
