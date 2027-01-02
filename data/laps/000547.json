@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "ajc-5404-coverage-point",
+  "summary": "No source ties 34.4443 to the landmark. GeoNames lists 34.4443, -84.17064 as Dawson County itself (ADM2, GeonameId 4190959) and 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979), matching the DLG Location facets exactly. The DLG record for gsu_ajc_5404 contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building', and its description is only the envelope inscription. The pictured structure (tall lattice mast behind a garaged building, lap 529) is southwest of Dawsonville in Dawson Forest, so neither county nor town centroid can be its position. This confirms lap 315; a landmark tie would need a source naming the structure at a specific coordinate.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "gsu_ajc_5404 coverage Dawsonville 34.42121", "outcome": "OpenCode websearch: DLG record gsu_ajc_5404 and GeoNames Dawsonville (34.42121, -84.11908); no landmark tie."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" historical societies oral histories fresh angle 2027", "outcome": "OpenCode websearch: Forsyth News, Dawson County News Mahaffey history, North Georgia History, Kennesaw thesis; public discussion only, no 34.4443 landmark tie."},
+    {"query": "\"34.4443\" \"-84.17064\" Dawson County GNAL", "outcome": "OpenCode websearch: DLG record and GeoNames Dawson County (34.44430, -84.17064); no GNAL landmark tie."},
+    {"query": "\"34.42121\" \"-84.11908\" Dawsonville GNAL landmark", "outcome": "OpenCode websearch: GeoNames Dawsonville, Census Dawsonville profile, GNAT GNIS record; town centre only, no landmark."},
+    {"query": "DLG record gsu_ajc_5404 Location facets tower cooling 2027-01-02", "outcome": "Shell Python on cached DLG record: 'tower' 0, 'cooling' 0, 'landmark' 0, 'structure' 0, 'building' 0; Locations 34.4443,-84.17064 (Dawson County) and 34.42121,-84.11908 (Dawsonville)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ajc-5404-344443-county-centroid",
+      "kind": "claim",
+      "title": "34.4443 is Dawson County, not the 5404 landmark",
+      "date": "1960-06-23",
+      "detail": "The DLG Location facet for gsu_ajc_5404 gives 'United States, Georgia, Dawson County, 34.4443, -84.17064'. GeoNames lists exactly 34.44430, -84.17064 as Dawson County (ADM2, GeonameId 4190959), and 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979, GNIS Feature ID 331529). The DLG record contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building', and its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The pictured structure (lap 529) is in Dawson Forest southwest of Dawsonville, so neither county nor town centroid is its position. No source ties 34.4443 to the landmark.",
+      "status": "tentative",
+      "rationale": "DLG record re-inspected on 2027-01-02 and GeoNames coordinates match the facets exactly; county/town centroids cannot pinpoint a structure.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-ajc-5404", "locator": "Location fields and all text, 2027-01-02", "stance": "supports", "note": "Locations 34.4443,-84.17064 (Dawson County) and 34.42121,-84.11908 (Dawsonville); 'tower'/'cooling'/'landmark'/'structure'/'building' all count 0."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ajc-5404-coverage-dawsonville-point"},
+        {"relation": "supports", "target": "claim-dlg-5404-no-tower-name"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ajc-5404-coverage-point",
+      "revision": 1,
+      "topic": "Photographs and films",
+      "question": "Does any source tie 34.4443, -84.17064 to the landmark in photo 5404?",
+      "answer": "No. That coordinate is simply the centre of Dawson County itself, and the other coordinate on the record is the town centre of Dawsonville. Neither one marks the tower in the 1960 photograph, which stands in Dawson Forest southwest of town. The record never uses the words tower, cooling, landmark, structure or building.",
+      "technical": "dlg.usg.edu/record/gsu_ajc_5404 (19,710 bytes) gives Location facets 'United States, Georgia, Dawson County, 34.4443, -84.17064' and 'United States, Georgia, Dawson County, Dawsonville, 34.42121, -84.11908'. GeoNames lists exactly 34.44430, -84.17064 as Dawson County (ADM2, GeonameId 4190959) and 34.42121, -84.11908 as Dawsonville (P PPLA2, GeonameId 4190979; GNIS Feature ID 331529). The record contains zero occurrences of 'tower', 'cooling', 'landmark', 'structure' or 'building', and its description is only the envelope inscription 'Dawsonville reactor plant life, atomic reactor.' The IIIF image (lap 529) shows a tall lattice mast behind a garaged building in Dawson Forest. County and town centroids cannot pinpoint a structure, and no source ties either point to the pictured tower.",
+      "verdict": "Documented",
+      "records": ["claim-ajc-5404-344443-county-centroid", "claim-ajc-5404-coverage-dawsonville-point"],
+      "aliases": ["Does any source tie 34.42121 to the landmark?", "Does DLG tie either point to the landmark?"]
+    }
+  ],
+  "next": [
+    {"id": "ajc-5404-gsu-json-coverage", "question": "Does the DLG JSON record for 5404 give a landmark coordinate?", "basis": "claim-ajc-5404-344443-county-centroid", "query": "dlg.usg.edu record gsu_ajc_5404.json location", "test": "The JSON record must give a landmark coordinate; HTML facets alone do not."},
+    {"id": "ajc-5404-34-35-landmark", "question": "Does any source place the 5404 landmark near 34.35, -84.14?", "basis": "claim-ajc-5404-344443-county-centroid", "query": "AJCN045-064f 34.35 -84.14 landmark", "test": "A source must place the structure at a specific coordinate; county/town centroids alone do not."},
+    {"id": "ajc-5404-5400-coverage", "question": "Do DLG Location facets for 5400 tie a point to its structure?", "basis": "claim-ajc-5404-344443-county-centroid", "query": "dlg.usg.edu record gsu_ajc_5400 location", "test": "A 5400 Location facet must name a structure point; county/town alone does not."}
+  ]
+}
