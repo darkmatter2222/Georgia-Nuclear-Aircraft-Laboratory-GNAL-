@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-starred-501",
+  "summary": "No, no starred Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Robert Goolrick NYT obituary, Newspapers.com other-article clippings, Instagram Page Goolrick, and unrelated Goolrick and clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping starred on page, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Historic Fredericksburg John Goolrick, Virginia Chronicle Free Lance-Star 1934, Undercover Reporting book, Newspapers.com Cheryl Gutierrez clipping, Robert Goolrick Virginian-Pilot, Chester County News Clipping File; no starred clipping for 399075614."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" public forums Reddit fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Reddit r/Georgia North Ga Paranormal, r/urbanexploration GNAL Hot Cell, r/abandoned GNAL, Rocketry Forum GNAL, Dawson County News Mahaffey, North Georgia History GNAL; public discussion only, no starred clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping starred", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, NYU Undercover Reporting 13461, Chester Goolrick III obituary, GoFundMe Allie Goolrick, Robert Goolrick NYT obituary, LaTeX pstricks starred clipping, GitHub starred repositories; no starred clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" starred", "outcome": "OpenCode websearch: Newspapers.com Bebe Daniels article only; no starred Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping starred", "outcome": "OpenCode websearch: Instagram Page Goolrick, NYU Undercover Reporting 13461, Robert Goolrick NYT obituary, clipping.net, Find a Grave Fannie Chester Goolrick, neonclipping GitHub stars, Streampal leaderboards; no starred clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-starred-399075614-502",
+      "kind": "claim",
+      "title": "No starred Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a starred Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Robert Goolrick NYT obituary, Newspapers.com other-article clippings, Instagram Page Goolrick, and unrelated Goolrick and clipping results. No starred clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a starred clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no starred clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-pinned-399075614-501"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-starred", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, starred in the clipper's starred set for that issue?", "answer": "No. Searches on January 1, 2027 found no starred Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com other-article clippings, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-starred-399075614-502"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 was ever starred in the clipper's starred set for that issue?"], "technical": "The test required a clipping explicitly shown as starred for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no starred clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-highlighted-502", "question": "Does any record show a Chester Goolrick clipping for 399075614 as highlighted?", "basis": "claim-newspaperscom-no-chester-clipping-starred-399075614-502", "query": "399075614 Chester Goolrick clipping highlighted on page, May 20 1978", "test": "A highlighted Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-flagged-502", "question": "Does any record show a Chester Goolrick clipping for 399075614 as flagged?", "basis": "claim-newspaperscom-no-chester-clipping-starred-399075614-502", "query": "newspapers.com 399075614 Chester Goolrick clipping flagged, May 20 1978", "test": "A flagged Chester Goolrick clipping must be shown for 399075614."}
+  ]
+}
