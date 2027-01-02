@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "ml25133-hot-cell",
+  "summary": "No, ML25133A258 names no hot cell. On 2027-01-02 the NRC PDF still returned HTTP 403 (404-409 bytes, 'Access Denied') via curl, browser user-agent, query-string variant and three urllib attempts, so the only full-text evidence remains lap 244's download: 2 pages, 128,792 bytes, pypdf grep building 0, hot cell 0, LAC 4, 147 1 — with LAC 147 only in References. The ACRS 1959 letter index and the NUREG-1125 compilation confirm the letter (25 July 1959, Radiation Effects Reactor) and its References, but the letter body talks of the operating area and 1 MW / 0.3 MW limits, not a hot cell. This confirms laps 244 and 314; a hot cell mention would require a fresh full-text download.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "ML25133A258 hot cell grep 403", "outcome": "OpenCode websearch: grep manuals and 403 guides only; no ML25133A258 hot cell hit."},
+    {"query": "Dawson Forest GNAL local news reader questions 2027 Mahaffey", "outcome": "OpenCode websearch: Dawson County News Mahaffey history, Explore Helen, GADNR 2025 field observation, Dawson Forest Wikipedia; public discussion only, no ML25133A258 hot cell."},
+    {"query": "ML25133A258 ACRS Radiation Effects Reactor hot cell building", "outcome": "OpenCode websearch: generic hot-cell manufacturer pages; no ML25133A258 hot cell hit."},
+    {"query": "ACRS 25 July 1959 Radiation Effects Reactor hot cell", "outcome": "OpenCode websearch: NUREG-1125 Vol. 3 (letter, p. 1353, References: LAC 147, 15 January 1958) and ACRS 1959 index; no hot cell in the letter body."},
+    {"query": "curl and urllib nrc.gov/docs/ML2513/ML25133A258.pdf 2027-01-02", "outcome": "Shell curl (plain, browser UA, query variant) and urllib x3: HTTP 403, 404-409 bytes, 'Access Denied' (errors.edgesuite.net); no PDF text retrieved."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ml25133-hot-cell-403-2027",
+      "kind": "claim",
+      "title": "ML25133A258 still 403; lap 244 grep remains sole full-text evidence",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, https://www.nrc.gov/docs/ML2513/ML25133A258.pdf returned HTTP 403 (404-409 bytes, 'Access Denied') via curl with a plain and a browser user-agent, with a query-string variant, and via three urllib attempts. The only full-text evidence remains lap 244's download (2 pages, 128,792 bytes): pypdf grep gave building 0, hot cell 0, LAC 4, 147 1, with LAC 147 only in References (LAC 147, Radiation Effects Reactor Safeguards Hazards Summary Report, 15 January 1958). The NUREG-1125 Vol. 3 compilation (p. 1353) reproduces the letter body: operating area, 1 MW restriction then 0.3 MW thermal before 10 MW, no hot cell. No hot cell or building number was shown in the 1959 letter.",
+      "status": "tentative",
+      "rationale": "Direct 403 fetches on 2027-01-02 confirming lap 244 grep; single PDF family, OCR garbles some words but substring counts are case-insensitive.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-nrc-ml25133a258", "locator": "full text, pypdf grep (lap 244) and HTTP 403 re-fetches 2027-01-02", "stance": "supports", "note": "building 0, hot cell 0, LAC 4, 147 1; LAC 147 only in References; 2027-01-02 fetches HTTP 403, 404-409 bytes."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ml25133-hot-cell-number-zero"},
+        {"relation": "supports", "target": "claim-ml25133a258-grep"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ml25133-hot-cell",
+      "revision": 1,
+      "topic": "Site",
+      "question": "Does the ACRS letter ML25133A258 name a hot cell?",
+      "answer": "No. Reading the full two-page letter from July 25, 1959, the words “building” and “hot cell” never appear — the letter talks about the operating area and power limits instead. LAC 147 is mentioned only in the references list at the end. The NRC PDF currently refuses direct downloads with a 403 error, so this rests on the earlier full-text copy.",
+      "technical": "ML25133A258 (ACRS letter, 25 July 1959, Radiation Effects Reactor) downloaded 2026-12-31 (2 pages, 128,792 bytes) gave pypdf substring counts building 0, hot cell 0, LAC 4, 147 1, with LAC 147 only in References (Radiation Effects Reactor Safeguards Hazards Summary Report, 15 January 1958). The body discusses the operating area and power restricted to 1 MW then 0.3 MW thermal before 10 MW. Re-fetches on 2027-01-02 (curl plain and browser user-agent, query-string variant, three urllib attempts) all returned HTTP 403 (404-409 bytes, 'Access Denied', errors.edgesuite.net), so no new full text was retrieved. NUREG-1125 Vol. 3 (p. 1353) reproduces the letter and its References. Substring counts are case-insensitive; OCR garbles some words.",
+      "verdict": "Documented",
+      "records": ["claim-ml25133-hot-cell-403-2027", "claim-ml25133-hot-cell-number-zero"],
+      "aliases": ["Does ML25133A258 name a hot cell building?", "Does ML25133A258 name a building number?"]
+    }
+  ],
+  "next": [
+    {"id": "nureg1125-ml25133-hot-cell", "question": "Does NUREG-1125 Vol. 3 reproduce a hot cell mention for ML25133A258?", "basis": "claim-ml25133-hot-cell-403-2027", "query": "NUREG-1125 ML25174A111 hot cell Radiation Effects Reactor", "test": "The compilation text must show hot cell; the letter grep alone does not."},
+    {"id": "ml25133a258-mirror-download", "question": "Does a mirror serve ML25133A258 without a 403?", "basis": "claim-ml25133-hot-cell-403-2027", "query": "ML25133A258 mirror PDF download", "test": "A mirror must serve the 2-page PDF; the NRC 403 alone does not."},
+    {"id": "ml25133a258-1mw-03mw", "question": "Does ML25133A258 state the 1 MW then 0.3 MW limits?", "basis": "claim-ml25133-hot-cell-403-2027", "query": "ML25133A258 \"1 megawatt\" \"0.3\" Radiation Effects Reactor", "test": "The letter text must state both limits; the grep counts alone do not."}
+  ]
+}
