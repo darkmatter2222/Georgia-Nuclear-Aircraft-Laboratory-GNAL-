@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "lead": "newspaperscom-399075614-chester-clipping-highlighted-502",
+  "summary": "No, no highlighted Chester Goolrick clipping for May 20, 1978 page 399075614 was shown. Searches returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Robert Goolrick NYT obituary, Newspapers.com help and blog pages, and unrelated Goolrick and clipping results.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "399075614 Chester Goolrick clipping highlighted on page, May 20 1978", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Undercover Reporting book, Free Lance-Star 1934, GoFundMe Allie Goolrick, BIA petition Goolrick 1977, Chester Bernard Goolrick Jr., NewspaperArchive Daily News-Record clipping, Daily Reflector May 28 1978; no highlighted clipping for 399075614."},
+    {"query": "\"Air Force Plant 67\" historical societies oral histories fresh angle 2027 GNAL", "outcome": "OpenCode websearch: Qualla GNAL, North Georgia History GNAL, Air Force Historical Research Agency oral history catalogue, Air Force Historical Foundation oral histories; public discussion only, no highlighted clipping or proof."},
+    {"query": "399075614 \"Chester Goolrick\" clipping highlighted", "outcome": "OpenCode websearch: StoryCorps Allie and Chester Goolrick, Historic Fredericksburg John Goolrick, Free Lance-Star 1934, Undercover Reporting book, NYU Undercover Reporting 13461, Chester Goolrick III obituary, Robert Goolrick NYT obituary; no highlighted clipping for 399075614."},
+    {"query": "site:newspapers.com 399075614 \"Chester Goolrick\" highlighted", "outcome": "OpenCode websearch: Newspapers.com basics help, Beginner Search Tips blog, 5 More Strategies blog, Search Alerts help, Delaware County Daily Times archive; no highlighted Chester Goolrick clipping for 399075614."},
+    {"query": "\"399075614\" Goolrick clipping highlighted", "outcome": "OpenCode websearch: NYU Undercover Reporting 13461, Find a Grave Fannie Chester Goolrick, clipping.net, Adobe highlight clipping, Wikipedia Clipping, CalliopeLabs list_clipping, GoblinClip FAQ, Digiday clipping; no highlighted clipping for 399075614."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-newspaperscom-no-chester-clipping-highlighted-399075614-503",
+      "kind": "claim",
+      "title": "No highlighted Chester Goolrick clipping shown for 399075614",
+      "date": "2027-01-01",
+      "detail": "Searches on 2027-01-01 for a highlighted Chester Goolrick clipping for May 20, 1978 page 399075614 returned only StoryCorps, Chester Goolrick III obituary, NYU Undercover Reporting 1979, Robert Goolrick NYT obituary, Newspapers.com help and blog pages, and unrelated Goolrick and clipping results. No highlighted clipping for 399075614 was shown.",
+      "status": "tentative",
+      "rationale": "Five searches on 2027-01-01; a signed-in view may show a highlighted clipping, so this is a negative search result, not proof none exists.",
+      "evidence": [
+        {"source": "src-newspaperscom-406", "locator": "May 20, 1978 page 399075614 (Page 29); searches 2027-01-01", "stance": "supports", "note": "Page confirmed; no highlighted clipping naming Chester Goolrick shown."}
+      ],
+      "links": [{"relation": "supports", "target": "claim-newspaperscom-no-chester-clipping-starred-399075614-502"}],
+      "publication": "journal"
+    }
+  ],
+  "faq": [
+    {"id": "newspaperscom-399075614-chester-clipping-highlighted", "revision": 1, "topic": "Accidents and public disclosure", "question": "Does any record show a Chester Goolrick clipping for 399075614, the May 20, 1978 page, carrying a yellow highlight marker added by its clipper?", "answer": "No. Searches on January 1, 2027 found no highlighted Chester Goolrick clipping for May 20, 1978 page 399075614. They returned only Chester Goolrick obituary, StoryCorps, NYU Undercover Reporting 1979 articles, Newspapers.com help and blog pages, and unrelated Goolrick results.", "verdict": "Documented", "records": ["claim-newspaperscom-no-chester-clipping-highlighted-399075614-503"], "aliases": ["Is there evidence that a Chester Goolrick clipping tied to the May 20, 1978 page 399075614 ever carried a yellow highlight marker added by its clipper?"], "technical": "The test required a clipping explicitly shown as highlighted for 399075614 and Chester Goolrick. Searches showed only other Goolrick records and general Newspapers.com pages. This establishes no highlighted clipping was shown, not that no clipping exists."}
+  ],
+  "next": [
+    {"id": "newspaperscom-399075614-chester-clipping-flagged-503", "question": "Does any record show a Chester Goolrick clipping for 399075614 as flagged?", "basis": "claim-newspaperscom-no-chester-clipping-highlighted-399075614-503", "query": "399075614 Chester Goolrick clipping flagged on page, May 20 1978", "test": "A flagged Chester Goolrick clipping must be shown for 399075614."},
+    {"id": "newspaperscom-399075614-chester-clipping-pinned-top-503", "question": "Does any record show a Chester Goolrick clipping for 399075614 pinned to the top of a results list?", "basis": "claim-newspaperscom-no-chester-clipping-highlighted-399075614-503", "query": "newspapers.com 399075614 Chester Goolrick clipping pinned to top of results, May 20 1978", "test": "A Chester Goolrick clipping must be shown pinned to the top of a results list for 399075614."}
+  ]
+}
