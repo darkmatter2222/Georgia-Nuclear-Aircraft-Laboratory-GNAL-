@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "phillips-dlg-author",
+  "summary": "No, DLG author search returns no 1976 Phillips record. On 2027-01-02, search_field=author with q='Phillips' returned total_count 16,682, and with the 1976 year-range filter returned 231, none by T. Roland Phillips. q='Phillips, T. Roland' with the 1976 filter returned 125 generic 1976 items (Farmers and consumers market bulletins, Georgia official directory, yearbooks, serials) — none by Phillips, and the first 125 docs inspected contain no T. Roland Phillips. Author search is fuzzy/token-based, unlike the exact creator search, so a 0 would not be expected and a Phillips report could be hidden among broad hits. This confirms laps 302, 536 and 542; the report may be indexed by title, contributor or fulltext instead.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "DLG API author Phillips 1976 Dawson", "outcome": "OpenCode websearch: DLG API docs and DLG_API_Parser, USGS DLG data dictionaries; no Phillips 1976 record."},
+    {"query": "North Georgia Outdoors Air Force Plant 67 YouTube GNAL 2027", "outcome": "OpenCode websearch: North Georgia Outdoors YouTube Air Force Plant 67, Explore Helen, Wikipedia, Unfamiliar Land; public discussion only, no author Phillips record."},
+    {"query": "\"T. Roland Phillips\" 1976 survey Dawson Forest", "outcome": "OpenCode websearch: Facing South 'The Leavings of Power' credits a survey headed by T. Roland Phillips (late 1976); no DLG record."},
+    {"query": "site:dlg.usg.edu \"Phillips\" 1976 Dawson Forest", "outcome": "OpenCode websearch: DLG 1976 Georgia official directory, System Summary, natural resource guide; no Phillips, T. Roland record."},
+    {"query": "DLG records.json author Phillips T Roland range year 1976 per_page 250", "outcome": "Shell Python DLG API: q='Phillips' author total_count 16,682; 1976 range total_count 231. q='Phillips, T. Roland' author total_count 13,471; 1976 range total_count 125, all generic 1976 items inspected, none by T. Roland Phillips."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-dlg-author-phillips-1976-broad",
+      "kind": "claim",
+      "title": "DLG author search is broad; no 1976 T. Roland Phillips among 125 hits",
+      "date": "2027-01-02",
+      "detail": "On 2027-01-02, DLG API search_field=author with q='Phillips' returned total_count 16,682, and with range[year_facet] 1976-1976 returned total_count 231. q='Phillips, T. Roland' returned total_count 13,471, and with the 1976 range returned total_count 125 — all generic 1976 items inspected (Farmers and consumers market bulletins, Georgia official directory, yearbooks, serials), none by T. Roland Phillips. Author search is fuzzy/token-based, unlike the exact creator search, so a Phillips report could be hidden among broad hits. Secondary accounts name T. Roland Phillips as head of the late-1976 survey (Facing South).",
+      "status": "tentative",
+      "rationale": "Direct DLG API JSON on 2027-01-02 confirming laps 302, 536 and 542; author search is fuzzy, so absence among first 125 docs is not conclusive.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-dlg-author-phillips-1976", "locator": "response.pages.total_count, author 'Phillips' and 'Phillips, T. Roland', with and without 1976 range, 2027-01-02", "stance": "supports", "note": "Phillips author 16,682; 1976 range 231. 'Phillips, T. Roland' author 13,471; 1976 range 125, all generic 1976 items, none by T. Roland Phillips."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-dlg-phillips-roland-zero"},
+        {"relation": "supports", "target": "claim-dlg-phillips-1976-range-zero"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "dlg-phillips-1976",
+      "revision": 3,
+      "topic": "Incident",
+      "question": "Does DLG author search return a 1976 Phillips record?",
+      "answer": "No. No record by T. Roland Phillips appeared. Searching DLG by author for “Phillips” found 231 items from 1976, but they are ordinary 1976 publications — farmers' bulletins, yearbooks and government directories — not a Phillips report. The author search is loose and matches by word, so a Phillips report could still be buried among those hits, but none of the 125 most relevant 1976 results was by him.",
+      "technical": "DLG API (api_version=2) records.json with search_field=author returned response.pages.total_count 16,682 for q='Phillips' and 231 with range[year_facet][begin]=1976 and [end]=1976. q='Phillips, T. Roland' returned 13,471 unfiltered and 125 with the 1976 range; all 125 docs inspected were generic 1976 items (Farmers and consumers market bulletins, Georgia official directory, yearbooks, serials) with no T. Roland Phillips. Author search is fuzzy/token-based, unlike the exact creator search (laps 536 and 542, which returned 0 for 'Phillips, Roland' and 'Roland Phillips'). Facing South's 'The Leavings of Power' credits 'a survey headed by T. Roland Phillips' in late 1976. The report may be indexed by title, contributor or fulltext instead.",
+      "verdict": "Documented",
+      "records": ["claim-dlg-author-phillips-1976-broad", "claim-dlg-phillips-roland-zero"],
+      "aliases": ["Does DLG index Phillips as T. Roland?", "Is there a 1976 Phillips record in DLG?", "Does DLG creator search return a 1976 T. Roland Phillips record?"]
+    }
+  ],
+  "next": [
+    {"id": "dlg-subject-phillips-1976", "question": "Does DLG subject search return a 1976 Phillips record?", "basis": "claim-dlg-author-phillips-1976-broad", "query": "DLG API subject Phillips Dawson Forest 1976", "test": "A subject search must return a 1976 Phillips record; author search alone does not."},
+    {"id": "dlg-callnumber-phillips-1976", "question": "Does DLG call_number search return a 1976 Phillips record?", "basis": "claim-dlg-author-phillips-1976-broad", "query": "DLG API call_number Phillips 1976", "test": "A call_number search must return a 1976 record; author search alone does not."},
+    {"id": "phillips-1976-dawson-report", "question": "Does any source name the 1976 Phillips Dawson Forest report?", "basis": "claim-dlg-author-phillips-1976-broad", "query": "T. Roland Phillips 1976 Dawson Forest radiation survey report", "test": "A source must name the report title or publisher; the Facing South credit alone does not."}
+  ]
+}
