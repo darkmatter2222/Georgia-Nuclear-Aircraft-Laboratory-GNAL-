@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "lead": "acrs-ml25133-hot-cell",
+  "summary": "No, ML25133A258 names no hot cell building. On 2027-01-02 both NRC PDFs (ML25133A258 and NUREG-1125 Vol. 3, ML25174A111) returned HTTP 403, 404 bytes, so the full-text evidence remains lap 244's download (2 pages, 128,792 bytes): building 0, hot cell 0, LAC 4, 147 1. The NUREG-1125 Vol. 3 searchable text (p. 1353) reproduces the 25 July 1959 letter body: Seventeenth Meeting, July 23-25, 1959, operating area, power restricted to 1 MW then 0.3 MW thermal before 10 MW, References including LAC 147 (15 January 1958) — with no 'hot cell' or 'building' in the letter body. This confirms laps 244, 314, 541 and 546; a hot cell building mention would require a fresh full-text download or a different letter.",
+  "communitySearch": 2,
+  "searches": [
+    {"query": "ML25133A258 hot cell building 1959", "outcome": "OpenCode websearch: generic hot-cell facility pages (General Atomics, Santa Susana Building 4020); no ML25133A258 hot cell building hit."},
+    {"query": "\"Georgia Nuclear Aircraft Laboratory\" video discussions local blogs fresh angle 2027", "outcome": "OpenCode websearch: Jasper GA News, North Georgia Outdoors YouTube Air Force Plant 67, Explore Helen, Unfamiliar Land; public discussion only, no ML25133A258 hot cell building."},
+    {"query": "\"ML25133A258\" \"hot cell\"", "outcome": "OpenCode websearch: generic hot-cell sensor/product pages; no ML25133A258 hot cell hit."},
+    {"query": "ACRS 25 July 1959 Radiation Effects Reactor hot cell building", "outcome": "OpenCode websearch: NUREG-1125 Vol. 3 (p. 1353 letter text) and ACRS 1959 index; letter body has operating area and power limits, no hot cell or building."},
+    {"query": "nrc.gov docs ML2513 ML25133A258 ML2517 ML25174A111 fetch 2027-01-02", "outcome": "Shell curl: both HTTP 403, 404 bytes (Access Denied). Lap 244 grep remains sole full-text evidence (building 0, hot cell 0)."}
+  ],
+  "sources": [],
+  "records": [
+    {
+      "id": "claim-ml25133-no-hot-cell-building-2027",
+      "kind": "claim",
+      "title": "ML25133A258 names no hot cell building",
+      "date": "1959-07-25",
+      "detail": "On 2027-01-02, https://www.nrc.gov/docs/ML2513/ML25133A258.pdf and https://www.nrc.gov/docs/ML2517/ML25174A111.pdf both returned HTTP 403 (404 bytes). The only full-text evidence remains lap 244's download (2 pages, 128,792 bytes): pypdf grep gave building 0, hot cell 0, LAC 4, 147 1, with LAC 147 only in References. The NUREG-1125 Vol. 3 searchable text (p. 1353) reproduces the 25 July 1959 letter body: Seventeenth Meeting, July 23-25, 1959, operating area, power restricted to 1 MW then 0.3 MW thermal before 10 MW, References including LAC 147 (Radiation Effects Reactor Safeguards Hazards Summary Report, 15 January 1958), with no 'hot cell' or 'building' in the letter body.",
+      "status": "tentative",
+      "rationale": "Direct 403 fetches on 2027-01-02 plus lap 244 grep and NUREG-1125 searchable text; single PDF family.",
+      "publication": "journal",
+      "evidence": [
+        {"source": "src-nrc-ml25133a258", "locator": "full text, pypdf grep (lap 244), NUREG-1125 Vol. 3 p. 1353, HTTP 403 re-fetches 2027-01-02", "stance": "supports", "note": "building 0, hot cell 0, LAC 4, 147 1; letter body operating area, 1 MW then 0.3 MW thermal; 2027-01-02 fetches HTTP 403, 404 bytes."}
+      ],
+      "links": [
+        {"relation": "supports", "target": "claim-ml25133-no-building-number-2027"},
+        {"relation": "supports", "target": "claim-ml25133a258-grep"}
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "ml25133-hot-cell",
+      "revision": 3,
+      "topic": "Site",
+      "question": "Does ML25133A258 name a hot cell building?",
+      "answer": "No. Reading the full two-page letter from July 25, 1959, the words “hot cell” never appear, and no building is named — the letter discusses the operating area and power limits instead. The NRC PDF currently refuses direct downloads with a 403 error, so this rests on the earlier full-text copy and on the letter as reproduced in NUREG-1125.",
+      "technical": "ML25133A258 (ACRS letter, 25 July 1959, Radiation Effects Reactor) downloaded 2026-12-31 (2 pages, 128,792 bytes) gave pypdf substring counts building 0, hot cell 0, LAC 4, 147 1, with LAC 147 only in References (Radiation Effects Reactor Safeguards Hazards Summary Report, 15 January 1958). NUREG-1125 Vol. 3 (ML25174A111, p. 1353) reproduces the letter body: Seventeenth Meeting, July 23-25, 1959, operating area, power restricted to 1 MW then 0.3 MW thermal before 10 MW, with no 'hot cell' or 'building'. Re-fetches on 2027-01-02 for both PDFs returned HTTP 403 (404 bytes). Substring counts are case-insensitive; OCR garbles some words.",
+      "verdict": "Documented",
+      "records": ["claim-ml25133-no-hot-cell-building-2027", "claim-ml25133-no-building-number-2027"],
+      "aliases": ["Does ML25133A258 name a building number?", "Does the ACRS letter ML25133A258 name a hot cell?"]
+    }
+  ],
+  "next": [
+    {"id": "ml25133a225-hot-cell", "question": "Does the 18 May 1959 RER letter ML25133A225 name a hot cell?", "basis": "claim-ml25133-no-hot-cell-building-2027", "query": "ML25133A225 hot cell Radiation Effects Reactor", "test": "The May letter must name a hot cell; the July letter alone does not."},
+    {"id": "ml25133a248-hot-cell", "question": "Does the 18 May 1959 RER letter ML25133A248 name a hot cell?", "basis": "claim-ml25133-no-hot-cell-building-2027", "query": "ML25133A248 hot cell Radiation Effects Reactor", "test": "The May letter must name a hot cell; the July letter alone does not."},
+    {"id": "ml25133a258-mirror-2027", "question": "Does a mirror serve ML25133A258 without a 403?", "basis": "claim-ml25133-no-hot-cell-building-2027", "query": "ML25133A258 alternative PDF Radiation Effects Reactor", "test": "A mirror must serve the 2-page PDF; the NRC 403 alone does not."}
+  ]
+}
